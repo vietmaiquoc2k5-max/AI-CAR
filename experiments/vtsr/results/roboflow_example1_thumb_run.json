@@ -1,0 +1,125 @@
+{
+  "model": "vtsr_int8.onnx",
+  "model_bytes": 3367466,
+  "model_sha256": "08586b55e8761ba257035a4c1fcd12aeec5ae5206eb737f4fe16029e64c01854",
+  "license_model": "AGPL-3.0 License (https://ultralytics.com/license)",
+  "dataset": "Vietnam Traffic Sign Dataset v3 (Roboflow; CC BY 4.0 per project/model card)",
+  "input": [
+    {
+      "name": "images",
+      "type": "tensor(float)",
+      "shape": [
+        1,
+        3,
+        640,
+        640
+      ]
+    }
+  ],
+  "output": [
+    {
+      "name": "output0",
+      "type": "tensor(float)",
+      "shape": [
+        1,
+        60,
+        8400
+      ]
+    }
+  ],
+  "onnxruntime": "1.32.0",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "test_image": "roboflow_example1_thumb.jpg",
+  "test_image_source": "https://universe.roboflow.com/giang-yp9g1/vietnam-traffic-sign-altsi ; CC BY 4.0 project example image (thumbnail from source.roboflow.com)",
+  "image_size": [
+    200,
+    200
+  ],
+  "preprocess": "RGB, stretch to 640x640, float32 [0,1], NCHW",
+  "confidence_threshold": 0.25,
+  "nms_iou_threshold": 0.45,
+  "inference_ms_cpu": 338.17,
+  "detections": [
+    {
+      "class_id": 6,
+      "class_code": "P-106a",
+      "description_vi": "Cấm xe ô tô tải",
+      "confidence": 0.9928311705589294,
+      "x1": 15.43,
+      "y1": 50.09,
+      "x2": 44.06,
+      "y2": 103.72
+    },
+    {
+      "class_id": 20,
+      "class_code": "P-131a",
+      "description_vi": "Cấm đỗ xe",
+      "confidence": 0.9962949156761169,
+      "x1": 101.33,
+      "y1": 55.33,
+      "x2": 138.04,
+      "y2": 122.32
+    }
+  ],
+  "class_count": 56,
+  "class_codes": [
+    "DP-135",
+    "P-102",
+    "P-103a",
+    "P-103b",
+    "P-103c",
+    "P-104",
+    "P-106a",
+    "P-106b",
+    "P-107a",
+    "P-112",
+    "P-115",
+    "P-117",
+    "P-123a",
+    "P-123b",
+    "P-124a",
+    "P-124b",
+    "P-124c",
+    "P-127",
+    "P-128",
+    "P-130",
+    "P-131a",
+    "P-137",
+    "P-245a",
+    "R-301c",
+    "R-301d",
+    "R-301e",
+    "R-302a",
+    "R-302b",
+    "R-303",
+    "R-407a",
+    "R-409",
+    "R-425",
+    "R-434",
+    "S-509a",
+    "W-201a",
+    "W-201b",
+    "W-202a",
+    "W-202b",
+    "W-203b",
+    "W-203c",
+    "W-205a",
+    "W-205b",
+    "W-205d",
+    "W-207a",
+    "W-207b",
+    "W-207c",
+    "W-208",
+    "W-209",
+    "W-210",
+    "W-219",
+    "W-224",
+    "W-225",
+    "W-227",
+    "W-233",
+    "W-235",
+    "W-245a"
+  ]
+}

@@ -1,0 +1,1 @@
+These copies render detections_last_measured_run from the actual Android report. Red boxes show model outputs; text is model class code and confidence. No detections are written as NO DETECTIONS. See ../device-benchmark-report.json for exact coordinates, class IDs, thresholds, ground truth, and latency.

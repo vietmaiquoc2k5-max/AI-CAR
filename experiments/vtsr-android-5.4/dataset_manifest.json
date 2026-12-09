@@ -1,0 +1,476 @@
+{
+  "dataset": "star092304/Traffic-sign-detection-VietNam",
+  "dataset_license": "CC BY 4.0",
+  "dataset_card_url": "https://huggingface.co/datasets/star092304/Traffic-sign-detection-VietNam",
+  "archive_url": "https://huggingface.co/datasets/star092304/Traffic-sign-detection-VietNam/resolve/main/traffic-sign-detection-vietnam.zip",
+  "archive_bytes": 904774951,
+  "test_split_only": true,
+  "selection_note": "One test-split image per target; classes are from dataset classid.csv, not inferred from model output. Negative is an empty YOLO label file.",
+  "target_to_model_contract": {
+    "speed_40": "P-127 generic only; exact speed UNSUPPORTED",
+    "speed_50": "P-127 generic only; exact speed UNSUPPORTED",
+    "speed_60": "P-127 generic only; exact speed UNSUPPORTED",
+    "speed_80": "P-127 generic only; exact speed UNSUPPORTED",
+    "P-102": "P-102 supported",
+    "STOP": "UNSUPPORTED",
+    "NO_SIGN": "expect no detections"
+  },
+  "test_images": [
+    {
+      "case": "speed_40",
+      "image": "speed_40_0468.jpg",
+      "source_archive_path": "dataset/test/images/0468.jpg",
+      "label_path": "dataset/test/labels/0468.txt",
+      "ground_truth_yolo": [
+        [
+          47,
+          0.186224,
+          0.367239,
+          0.034219,
+          0.029063
+        ],
+        [
+          2,
+          0.189208,
+          0.337016,
+          0.03575,
+          0.032219
+        ]
+      ],
+      "image_bytes": 91630,
+      "ground_truth": [
+        {
+          "dataset_class_id": 47,
+          "class_en": "Pedestrian Crossing",
+          "class_vi": "Cảnh báo Người đi bộ cắt ngang",
+          "xywh_normalized": [
+            0.186224,
+            0.367239,
+            0.034219,
+            0.029063
+          ]
+        },
+        {
+          "dataset_class_id": 2,
+          "class_en": "Speed limit 40hm/h",
+          "class_vi": "Giới hạn tốc độ 40km/h",
+          "xywh_normalized": [
+            0.189208,
+            0.337016,
+            0.03575,
+            0.032219
+          ]
+        }
+      ],
+      "target_instances": [
+        {
+          "dataset_class_id": 2,
+          "class_en": "Speed limit 40hm/h",
+          "class_vi": "Giới hạn tốc độ 40km/h",
+          "xywh_normalized": [
+            0.189208,
+            0.337016,
+            0.03575,
+            0.032219
+          ]
+        }
+      ],
+      "model_expected": "P-127_GENERIC_ONLY",
+      "sha256": "888d3b91f4c01ab4010baea1aaeb653f63fd61e1c958609e9054915d9c8d6964",
+      "target_dataset_class_id": 2
+    },
+    {
+      "case": "P-102",
+      "image": "P-102_1010.jpg",
+      "source_archive_path": "dataset/test/images/1010.jpg",
+      "label_path": "dataset/test/labels/1010.txt",
+      "ground_truth_yolo": [
+        [
+          0,
+          0.095557,
+          0.631563,
+          0.008885,
+          0.008958
+        ],
+        [
+          1,
+          0.095844,
+          0.640531,
+          0.008729,
+          0.007688
+        ]
+      ],
+      "image_bytes": 85683,
+      "ground_truth": [
+        {
+          "dataset_class_id": 0,
+          "class_en": "No Entry",
+          "class_vi": "Cấm đi ngược chiều",
+          "xywh_normalized": [
+            0.095557,
+            0.631563,
+            0.008885,
+            0.008958
+          ]
+        },
+        {
+          "dataset_class_id": 1,
+          "class_en": "Turn Right Only",
+          "class_vi": "Đi về bên phải",
+          "xywh_normalized": [
+            0.095844,
+            0.640531,
+            0.008729,
+            0.007688
+          ]
+        }
+      ],
+      "target_instances": [
+        {
+          "dataset_class_id": 0,
+          "class_en": "No Entry",
+          "class_vi": "Cấm đi ngược chiều",
+          "xywh_normalized": [
+            0.095557,
+            0.631563,
+            0.008885,
+            0.008958
+          ]
+        }
+      ],
+      "model_expected": "P-102",
+      "sha256": "b07b8714b4a3681a8c4fc27199287b4eafa43653e2cc20a6e2b714f1d046bbd1",
+      "target_dataset_class_id": 0
+    },
+    {
+      "case": "speed_50",
+      "image": "speed_50_2914.jpg",
+      "source_archive_path": "dataset/test/images/2914.jpg",
+      "label_path": "dataset/test/labels/2914.txt",
+      "ground_truth_yolo": [
+        [
+          69,
+          0.213867,
+          0.422112,
+          0.036745,
+          0.052547
+        ],
+        [
+          39,
+          0.170547,
+          0.263977,
+          0.02299,
+          0.02413
+        ],
+        [
+          28,
+          0.214523,
+          0.380571,
+          0.036964,
+          0.035412
+        ],
+        [
+          39,
+          0.352328,
+          0.280692,
+          0.026177,
+          0.026219
+        ]
+      ],
+      "image_bytes": 111740,
+      "ground_truth": [
+        {
+          "dataset_class_id": 69,
+          "class_en": "Bus Stop",
+          "class_vi": "Bến xe buýt",
+          "xywh_normalized": [
+            0.213867,
+            0.422112,
+            0.036745,
+            0.052547
+          ]
+        },
+        {
+          "dataset_class_id": 39,
+          "class_en": "Speed limit 50hm/h",
+          "class_vi": "Giới hạn tốc độ 50km/h",
+          "xywh_normalized": [
+            0.170547,
+            0.263977,
+            0.02299,
+            0.02413
+          ]
+        },
+        {
+          "dataset_class_id": 28,
+          "class_en": "Sharp Right Turn",
+          "class_vi": "Cua gấp phải",
+          "xywh_normalized": [
+            0.214523,
+            0.380571,
+            0.036964,
+            0.035412
+          ]
+        },
+        {
+          "dataset_class_id": 39,
+          "class_en": "Speed limit 50hm/h",
+          "class_vi": "Giới hạn tốc độ 50km/h",
+          "xywh_normalized": [
+            0.352328,
+            0.280692,
+            0.026177,
+            0.026219
+          ]
+        }
+      ],
+      "target_instances": [
+        {
+          "dataset_class_id": 39,
+          "class_en": "Speed limit 50hm/h",
+          "class_vi": "Giới hạn tốc độ 50km/h",
+          "xywh_normalized": [
+            0.170547,
+            0.263977,
+            0.02299,
+            0.02413
+          ]
+        },
+        {
+          "dataset_class_id": 39,
+          "class_en": "Speed limit 50hm/h",
+          "class_vi": "Giới hạn tốc độ 50km/h",
+          "xywh_normalized": [
+            0.352328,
+            0.280692,
+            0.026177,
+            0.026219
+          ]
+        }
+      ],
+      "model_expected": "P-127_GENERIC_ONLY",
+      "sha256": "d861a0c6c975ef53992464e49cf1270cd6272d207cbe9fdc27275cb13ce59428",
+      "target_dataset_class_id": 39
+    },
+    {
+      "case": "STOP",
+      "image": "STOP_3478.jpg",
+      "source_archive_path": "dataset/test/images/3478.jpg",
+      "label_path": "dataset/test/labels/3478.txt",
+      "ground_truth_yolo": [
+        [
+          64,
+          0.526442,
+          0.519231,
+          0.657452,
+          0.647837
+        ]
+      ],
+      "image_bytes": 58353,
+      "ground_truth": [
+        {
+          "dataset_class_id": 64,
+          "class_en": "Stop",
+          "class_vi": "Dừng lại",
+          "xywh_normalized": [
+            0.526442,
+            0.519231,
+            0.657452,
+            0.647837
+          ]
+        }
+      ],
+      "target_instances": [
+        {
+          "dataset_class_id": 64,
+          "class_en": "Stop",
+          "class_vi": "Dừng lại",
+          "xywh_normalized": [
+            0.526442,
+            0.519231,
+            0.657452,
+            0.647837
+          ]
+        }
+      ],
+      "model_expected": "UNSUPPORTED",
+      "sha256": "164fc27b0a5dbc0387d17727821afc0fde94d0732099fd1b6488d62326edce9c",
+      "target_dataset_class_id": 64
+    },
+    {
+      "case": "speed_80",
+      "image": "speed_80_3715.jpg",
+      "source_archive_path": "dataset/test/images/3715.jpg",
+      "label_path": "dataset/test/labels/3715.txt",
+      "ground_truth_yolo": [
+        [
+          41,
+          0.545673,
+          0.481971,
+          0.277644,
+          0.509615
+        ]
+      ],
+      "image_bytes": 144896,
+      "ground_truth": [
+        {
+          "dataset_class_id": 41,
+          "class_en": "Speed limit 80hm/h",
+          "class_vi": "Giới hạn tốc độ 80km/h",
+          "xywh_normalized": [
+            0.545673,
+            0.481971,
+            0.277644,
+            0.509615
+          ]
+        }
+      ],
+      "target_instances": [
+        {
+          "dataset_class_id": 41,
+          "class_en": "Speed limit 80hm/h",
+          "class_vi": "Giới hạn tốc độ 80km/h",
+          "xywh_normalized": [
+            0.545673,
+            0.481971,
+            0.277644,
+            0.509615
+          ]
+        }
+      ],
+      "model_expected": "P-127_GENERIC_ONLY",
+      "sha256": "d53023ae97132b2f8dbb09cc44184f675deebdafab325646b0f18ab66c8af938",
+      "target_dataset_class_id": 41
+    },
+    {
+      "case": "speed_60",
+      "image": "speed_60_6418.jpg",
+      "source_archive_path": "dataset/test/images/6418.jpg",
+      "label_path": "dataset/test/labels/6418.txt",
+      "ground_truth_yolo": [
+        [
+          29,
+          0.58828125,
+          0.38125,
+          0.0298828125,
+          0.0501953125
+        ],
+        [
+          23,
+          0.32421875,
+          0.43359375,
+          0.034375,
+          0.0611328125
+        ],
+        [
+          12,
+          0.5875,
+          0.43046875,
+          0.025390625,
+          0.0486328125
+        ],
+        [
+          15,
+          0.04140625,
+          0.24921875,
+          0.01875,
+          0.0330078125
+        ],
+        [
+          5,
+          0.07890625,
+          0.25546875,
+          0.0201171875,
+          0.0294921875
+        ]
+      ],
+      "image_bytes": 60543,
+      "ground_truth": [
+        {
+          "dataset_class_id": 29,
+          "class_en": "Intersection with a Minor Road",
+          "class_vi": "Giao nhau với đường không ưu tiên",
+          "xywh_normalized": [
+            0.58828125,
+            0.38125,
+            0.0298828125,
+            0.0501953125
+          ]
+        },
+        {
+          "dataset_class_id": 23,
+          "class_en": "No Stopping & No Parking",
+          "class_vi": "Cấm dừng, đỗ xe",
+          "xywh_normalized": [
+            0.32421875,
+            0.43359375,
+            0.034375,
+            0.0611328125
+          ]
+        },
+        {
+          "dataset_class_id": 12,
+          "class_en": "Speed limit 60hm/h",
+          "class_vi": "Giới hạn tốc độ 60km/h",
+          "xywh_normalized": [
+            0.5875,
+            0.43046875,
+            0.025390625,
+            0.0486328125
+          ]
+        },
+        {
+          "dataset_class_id": 15,
+          "class_en": "Height Limit",
+          "class_vi": "Biển Cấm Hạn chế chiều cao",
+          "xywh_normalized": [
+            0.04140625,
+            0.24921875,
+            0.01875,
+            0.0330078125
+          ]
+        },
+        {
+          "dataset_class_id": 5,
+          "class_en": "Low Clearance",
+          "class_vi": "Cảnh báo giới hạn chiều cao",
+          "xywh_normalized": [
+            0.07890625,
+            0.25546875,
+            0.0201171875,
+            0.0294921875
+          ]
+        }
+      ],
+      "target_instances": [
+        {
+          "dataset_class_id": 12,
+          "class_en": "Speed limit 60hm/h",
+          "class_vi": "Giới hạn tốc độ 60km/h",
+          "xywh_normalized": [
+            0.5875,
+            0.43046875,
+            0.025390625,
+            0.0486328125
+          ]
+        }
+      ],
+      "model_expected": "P-127_GENERIC_ONLY",
+      "sha256": "2813a95588b3884dcc6cfeaedc0c191e365b7c708614cd37e51e12fb78d631a2",
+      "target_dataset_class_id": 12
+    },
+    {
+      "case": "NO_SIGN",
+      "image": "NO_SIGN_1705.jpg",
+      "source_archive_path": "dataset/test/images/1705.jpg",
+      "label_path": "dataset/test/labels/1705.txt",
+      "ground_truth_yolo": [],
+      "image_bytes": 81023,
+      "ground_truth": [],
+      "target_instances": [],
+      "model_expected": "NO_DETECTION",
+      "sha256": "4170ef39bec8da6ab8e1bcbff8730937204338f20fe8ea0a818b3d467a9f7078",
+      "target_dataset_class_id": -1
+    }
+  ]
+}

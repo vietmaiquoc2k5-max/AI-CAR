@@ -1,0 +1,30 @@
+﻿11-24 00:40:28.914  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=64.86 detections=2
+11-24 00:40:28.914  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:40:28.914  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86
+11-24 00:40:29.157  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=67.14 detections=2
+11-24 00:40:29.157  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:40:29.157  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86
+11-24 00:40:29.415  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=65.79 detections=2
+11-24 00:40:29.415  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:40:29.415  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86
+11-24 00:40:29.675  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=75.25 detections=2
+11-24 00:40:29.675  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:40:29.675  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86
+11-24 00:40:29.904  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=65.20 detections=2
+11-24 00:40:29.904  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:40:29.904  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86
+11-24 00:40:30.151  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=78.02 detections=2
+11-24 00:40:30.151  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:40:30.151  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86
+11-24 00:40:30.383  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=70.92 detections=2
+11-24 00:40:30.383  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:40:30.383  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86
+11-24 00:40:30.629  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=82.67 detections=2
+11-24 00:40:30.629  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:40:30.629  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86
+11-24 00:40:30.819  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=72.44 detections=2
+11-24 00:40:30.819  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:40:30.819  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86
+11-24 00:41:01.999  8991  9213 I VTSR_TEST: Inference source=bundled_cc_by_4_image image=200x200 latency_ms=74.24 detections=2
+11-24 00:41:01.999  8991  9213 I VTSR_TEST: P-131a | Cấm đỗ xe | 0.99635 | 101.38 | 55.36 | 138.06 | 122.23
+11-24 00:41:01.999  8991  9213 I VTSR_TEST: P-106a | Cấm xe ô tô tải | 0.99270 | 15.41 | 49.99 | 44.09 | 103.86

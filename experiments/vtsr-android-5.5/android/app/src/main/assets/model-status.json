@@ -1,0 +1,6 @@
+{
+  "mode": "THỬ NGHIỆM",
+  "checkpoint_start_epoch": 10,
+  "accuracy_status": "validation_pending",
+  "driving_use": false
+}

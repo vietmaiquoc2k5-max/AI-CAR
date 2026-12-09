@@ -1,0 +1,18 @@
+{
+  "class_order": [
+    "speed_40",
+    "speed_50",
+    "speed_60",
+    "speed_80",
+    "stop",
+    "no_entry"
+  ],
+  "labels_vi": {
+    "speed_40": "Giới hạn tốc độ 40 km/h",
+    "speed_50": "Giới hạn tốc độ 50 km/h",
+    "speed_60": "Giới hạn tốc độ 60 km/h",
+    "speed_80": "Giới hạn tốc độ 80 km/h",
+    "stop": "Dừng (STOP)",
+    "no_entry": "Cấm vào (P-102)"
+  }
+}

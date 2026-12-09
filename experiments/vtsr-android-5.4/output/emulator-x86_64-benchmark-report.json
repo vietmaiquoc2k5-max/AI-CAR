@@ -1,0 +1,706 @@
+﻿{
+    "phase":  "5.4",
+    "device":  "Android Emulator emulator-5554 / sdk_gphone64_x86_64 / API 37",
+    "model":  "liamxdev/vtsr vtsr_int8.onnx",
+    "model_sha256":  "08586b55e8761ba257035a4c1fcd12aeec5ae5206eb737f4fe16029e64c01854",
+    "onnxruntime_android":  "1.32.0",
+    "input":  "images float32 [1,3,640,640] NCHW; RGB stretch /255",
+    "output":  "output0 float32 [1,60,8400]; YOLO xywh+56 class scores; per-class NMS IoU 0.45; conf 0.25",
+    "timing_definition":  "onnx_session is session.run only; per_image_pipeline includes bitmap resize/normalization/tensor creation + session.run + decode/NMS; image_decode_ms_once is reported separately",
+    "warmup_runs_per_image":  5,
+    "measured_runs_per_image":  30,
+    "thresholds":  {
+                       "confidence":  0.25,
+                       "iou_for_object_match":  0.5
+                   },
+    "dataset":  "star092304/Traffic-sign-detection-VietNam test split; CC BY 4.0",
+    "test_images":  [
+                        {
+                            "case":  "speed_40",
+                            "image":  "speed_40_0468.jpg",
+                            "image_width":  640,
+                            "image_height":  640,
+                            "image_decode_ms_once":  7.6136,
+                            "warmup_runs_excluded":  5,
+                            "measured_runs":  30,
+                            "latency_ms":  {
+                                               "onnx_session":  {
+                                                                    "median_ms":  496.8437,
+                                                                    "p90_ms":  1137.6137,
+                                                                    "p95_ms":  1621.2009,
+                                                                    "min_ms":  391.8852,
+                                                                    "max_ms":  1847.5815
+                                                                },
+                                               "preprocess":  {
+                                                                  "median_ms":  13.793,
+                                                                  "p90_ms":  22.7848,
+                                                                  "p95_ms":  23.4454,
+                                                                  "min_ms":  10.0527,
+                                                                  "max_ms":  28.1381
+                                                              },
+                                               "postprocess_decode_nms":  {
+                                                                              "median_ms":  0.9605,
+                                                                              "p90_ms":  1.4634,
+                                                                              "p95_ms":  1.6333,
+                                                                              "min_ms":  0.813,
+                                                                              "max_ms":  3.3862
+                                                                          },
+                                               "per_image_pipeline_excluding_file_load":  {
+                                                                                              "median_ms":  523.3206,
+                                                                                              "p90_ms":  1167.4168,
+                                                                                              "p95_ms":  1634.8825,
+                                                                                              "min_ms":  411.6111,
+                                                                                              "max_ms":  1862.4051
+                                                                                          }
+                                           },
+                            "ground_truth":  [
+                                                 {
+                                                     "dataset_class_id":  47,
+                                                     "dataset_class":  "Pedestrian Crossing",
+                                                     "box_xyxy":  [
+                                                                      108.23328,
+                                                                      225.7328,
+                                                                      130.13344,
+                                                                      244.33311
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "dataset_class_id":  2,
+                                                     "dataset_class":  "Speed limit 40hm/h",
+                                                     "box_xyxy":  [
+                                                                      109.65312,
+                                                                      205.38016,
+                                                                      132.53313,
+                                                                      226.0003
+                                                                  ]
+                                                 }
+                                             ],
+                            "detections_last_measured_run":  [
+                                                                 {
+                                                                     "class_id":  17,
+                                                                     "class_code":  "P-127",
+                                                                     "label_vi":  "Tốc độ tối đa cho phép",
+                                                                     "confidence":  0.5285364985466003,
+                                                                     "box_xyxy":  [
+                                                                                      111.19539,
+                                                                                      206.19563,
+                                                                                      131.25911,
+                                                                                      226.76614
+                                                                                  ]
+                                                                 }
+                                                             ],
+                            "object_localization_iou50":  {
+                                                              "tp":  1,
+                                                              "fp":  0,
+                                                              "fn":  1
+                                                          },
+                            "exact_target_class_evaluation":  {
+                                                                  "status":  "UNSUPPORTED_EXACT_CLASS",
+                                                                  "tp":  0,
+                                                                  "fp":  0,
+                                                                  "fn":  1,
+                                                                  "generic_P127_box_matches":  1,
+                                                                  "note":  "P-127 is generic; it is recorded as generic-only and never counted as exact speed TP."
+                                                              }
+                        },
+                        {
+                            "case":  "P-102",
+                            "image":  "P-102_1010.jpg",
+                            "image_width":  640,
+                            "image_height":  640,
+                            "image_decode_ms_once":  2.8773,
+                            "warmup_runs_excluded":  5,
+                            "measured_runs":  30,
+                            "latency_ms":  {
+                                               "onnx_session":  {
+                                                                    "median_ms":  626.6316,
+                                                                    "p90_ms":  861.1341,
+                                                                    "p95_ms":  896.3776,
+                                                                    "min_ms":  386.8345,
+                                                                    "max_ms":  1003.0496
+                                                                },
+                                               "preprocess":  {
+                                                                  "median_ms":  15.8413,
+                                                                  "p90_ms":  30.4673,
+                                                                  "p95_ms":  335.3683,
+                                                                  "min_ms":  11.7811,
+                                                                  "max_ms":  461.9887
+                                                              },
+                                               "postprocess_decode_nms":  {
+                                                                              "median_ms":  1.0971,
+                                                                              "p90_ms":  1.9769,
+                                                                              "p95_ms":  2.0809,
+                                                                              "min_ms":  0.7658,
+                                                                              "max_ms":  6.291
+                                                                          },
+                                               "per_image_pipeline_excluding_file_load":  {
+                                                                                              "median_ms":  660.8676,
+                                                                                              "p90_ms":  893.3851,
+                                                                                              "p95_ms":  1003.8906,
+                                                                                              "min_ms":  400.6096,
+                                                                                              "max_ms":  1026.2106
+                                                                                          }
+                                           },
+                            "ground_truth":  [
+                                                 {
+                                                     "dataset_class_id":  0,
+                                                     "dataset_class":  "No Entry",
+                                                     "box_xyxy":  [
+                                                                      58.31328,
+                                                                      401.33377,
+                                                                      63.99968,
+                                                                      407.06686
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "dataset_class_id":  1,
+                                                     "dataset_class":  "Turn Right Only",
+                                                     "box_xyxy":  [
+                                                                      58.54688,
+                                                                      407.47968,
+                                                                      64.13344,
+                                                                      412.40002
+                                                                  ]
+                                                 }
+                                             ],
+                            "detections_last_measured_run":  [
+
+                                                             ],
+                            "object_localization_iou50":  {
+                                                              "tp":  0,
+                                                              "fp":  0,
+                                                              "fn":  2
+                                                          },
+                            "exact_target_class_evaluation":  {
+                                                                  "status":  "SUPPORTED_CLASS_EVALUATED",
+                                                                  "tp":  0,
+                                                                  "fp":  0,
+                                                                  "fn":  1,
+                                                                  "generic_P127_box_matches":  0,
+                                                                  "note":  ""
+                                                              }
+                        },
+                        {
+                            "case":  "speed_50",
+                            "image":  "speed_50_2914.jpg",
+                            "image_width":  640,
+                            "image_height":  640,
+                            "image_decode_ms_once":  3.1561,
+                            "warmup_runs_excluded":  5,
+                            "measured_runs":  30,
+                            "latency_ms":  {
+                                               "onnx_session":  {
+                                                                    "median_ms":  667.1632,
+                                                                    "p90_ms":  832.9043,
+                                                                    "p95_ms":  956.4059,
+                                                                    "min_ms":  543.4621,
+                                                                    "max_ms":  973.8153
+                                                                },
+                                               "preprocess":  {
+                                                                  "median_ms":  19.2254,
+                                                                  "p90_ms":  33.4235,
+                                                                  "p95_ms":  54.4736,
+                                                                  "min_ms":  11.6979,
+                                                                  "max_ms":  153.9477
+                                                              },
+                                               "postprocess_decode_nms":  {
+                                                                              "median_ms":  1.5831,
+                                                                              "p90_ms":  3.139,
+                                                                              "p95_ms":  4.7421,
+                                                                              "min_ms":  0.8618,
+                                                                              "max_ms":  5.1506
+                                                                          },
+                                               "per_image_pipeline_excluding_file_load":  {
+                                                                                              "median_ms":  693.5276,
+                                                                                              "p90_ms":  870.3632,
+                                                                                              "p95_ms":  1000.5267,
+                                                                                              "min_ms":  563.0806,
+                                                                                              "max_ms":  1008.0529
+                                                                                          }
+                                           },
+                            "ground_truth":  [
+                                                 {
+                                                     "dataset_class_id":  69,
+                                                     "dataset_class":  "Bus Stop",
+                                                     "box_xyxy":  [
+                                                                      125.11648,
+                                                                      253.33664,
+                                                                      148.63327,
+                                                                      286.9667
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "dataset_class_id":  39,
+                                                     "dataset_class":  "Speed limit 50hm/h",
+                                                     "box_xyxy":  [
+                                                                      101.793274,
+                                                                      161.22368,
+                                                                      116.50688,
+                                                                      176.66689
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "dataset_class_id":  28,
+                                                     "dataset_class":  "Sharp Right Turn",
+                                                     "box_xyxy":  [
+                                                                      125.46625,
+                                                                      232.23361,
+                                                                      149.1232,
+                                                                      254.89728
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "dataset_class_id":  39,
+                                                     "dataset_class":  "Speed limit 50hm/h",
+                                                     "box_xyxy":  [
+                                                                      217.11328,
+                                                                      171.2528,
+                                                                      233.86658,
+                                                                      188.03296
+                                                                  ]
+                                                 }
+                                             ],
+                            "detections_last_measured_run":  [
+                                                                 {
+                                                                     "class_id":  17,
+                                                                     "class_code":  "P-127",
+                                                                     "label_vi":  "Tốc độ tối đa cho phép",
+                                                                     "confidence":  0.39496076107025146,
+                                                                     "box_xyxy":  [
+                                                                                      102.08496,
+                                                                                      160.6967,
+                                                                                      115.46604,
+                                                                                      176.85786
+                                                                                  ]
+                                                                 },
+                                                                 {
+                                                                     "class_id":  1,
+                                                                     "class_code":  "P-102",
+                                                                     "label_vi":  "Cấm đi ngược chiều",
+                                                                     "confidence":  0.37365907430648804,
+                                                                     "box_xyxy":  [
+                                                                                      234.65384,
+                                                                                      297.454,
+                                                                                      242.6832,
+                                                                                      305.26755
+                                                                                  ]
+                                                                 },
+                                                                 {
+                                                                     "class_id":  17,
+                                                                     "class_code":  "P-127",
+                                                                     "label_vi":  "Tốc độ tối đa cho phép",
+                                                                     "confidence":  0.31095772981643677,
+                                                                     "box_xyxy":  [
+                                                                                      0.28344393,
+                                                                                      167.18593,
+                                                                                      7.0142145,
+                                                                                      187.07097
+                                                                                  ]
+                                                                 },
+                                                                 {
+                                                                     "class_id":  35,
+                                                                     "class_code":  "W-201b",
+                                                                     "label_vi":  "Chỗ ngoặt nguy hiểm vòng bên phải",
+                                                                     "confidence":  0.30523765087127686,
+                                                                     "box_xyxy":  [
+                                                                                      128.86133,
+                                                                                      232.56499,
+                                                                                      148.41711,
+                                                                                      252.64026
+                                                                                  ]
+                                                                 }
+                                                             ],
+                            "object_localization_iou50":  {
+                                                              "tp":  2,
+                                                              "fp":  2,
+                                                              "fn":  2
+                                                          },
+                            "exact_target_class_evaluation":  {
+                                                                  "status":  "UNSUPPORTED_EXACT_CLASS",
+                                                                  "tp":  0,
+                                                                  "fp":  0,
+                                                                  "fn":  2,
+                                                                  "generic_P127_box_matches":  1,
+                                                                  "note":  "P-127 is generic; it is recorded as generic-only and never counted as exact speed TP."
+                                                              }
+                        },
+                        {
+                            "case":  "STOP",
+                            "image":  "STOP_3478.jpg",
+                            "image_width":  640,
+                            "image_height":  640,
+                            "image_decode_ms_once":  2.1489,
+                            "warmup_runs_excluded":  5,
+                            "measured_runs":  30,
+                            "latency_ms":  {
+                                               "onnx_session":  {
+                                                                    "median_ms":  667.2741,
+                                                                    "p90_ms":  820.606,
+                                                                    "p95_ms":  940.695,
+                                                                    "min_ms":  591.0339,
+                                                                    "max_ms":  972.4173
+                                                                },
+                                               "preprocess":  {
+                                                                  "median_ms":  18.6584,
+                                                                  "p90_ms":  25.6738,
+                                                                  "p95_ms":  27.8311,
+                                                                  "min_ms":  11.8403,
+                                                                  "max_ms":  33.3781
+                                                              },
+                                               "postprocess_decode_nms":  {
+                                                                              "median_ms":  1.1847,
+                                                                              "p90_ms":  3.2657,
+                                                                              "p95_ms":  5.0165,
+                                                                              "min_ms":  0.8088,
+                                                                              "max_ms":  7.7203
+                                                                          },
+                                               "per_image_pipeline_excluding_file_load":  {
+                                                                                              "median_ms":  687.1821,
+                                                                                              "p90_ms":  840.2095,
+                                                                                              "p95_ms":  966.8099,
+                                                                                              "min_ms":  612.1057,
+                                                                                              "max_ms":  996.5071
+                                                                                          }
+                                           },
+                            "ground_truth":  [
+                                                 {
+                                                     "dataset_class_id":  64,
+                                                     "dataset_class":  "Stop",
+                                                     "box_xyxy":  [
+                                                                      126.53824,
+                                                                      125.00003,
+                                                                      547.3075,
+                                                                      539.6157
+                                                                  ]
+                                                 }
+                                             ],
+                            "detections_last_measured_run":  [
+
+                                                             ],
+                            "object_localization_iou50":  {
+                                                              "tp":  0,
+                                                              "fp":  0,
+                                                              "fn":  1
+                                                          },
+                            "exact_target_class_evaluation":  {
+                                                                  "status":  "UNSUPPORTED_EXACT_CLASS",
+                                                                  "tp":  0,
+                                                                  "fp":  0,
+                                                                  "fn":  1,
+                                                                  "generic_P127_box_matches":  0,
+                                                                  "note":  "VTSR has no STOP class; exact STOP is unsupported."
+                                                              }
+                        },
+                        {
+                            "case":  "speed_80",
+                            "image":  "speed_80_3715.jpg",
+                            "image_width":  640,
+                            "image_height":  640,
+                            "image_decode_ms_once":  3.5075,
+                            "warmup_runs_excluded":  5,
+                            "measured_runs":  30,
+                            "latency_ms":  {
+                                               "onnx_session":  {
+                                                                    "median_ms":  672.8641,
+                                                                    "p90_ms":  1266.5169,
+                                                                    "p95_ms":  1497.5177,
+                                                                    "min_ms":  519.3825,
+                                                                    "max_ms":  2016.4708
+                                                                },
+                                               "preprocess":  {
+                                                                  "median_ms":  19.1714,
+                                                                  "p90_ms":  34.7655,
+                                                                  "p95_ms":  54.5697,
+                                                                  "min_ms":  13.2181,
+                                                                  "max_ms":  62.4982
+                                                              },
+                                               "postprocess_decode_nms":  {
+                                                                              "median_ms":  1.1461,
+                                                                              "p90_ms":  2.5818,
+                                                                              "p95_ms":  2.9448,
+                                                                              "min_ms":  0.8717,
+                                                                              "max_ms":  6.8819
+                                                                          },
+                                               "per_image_pipeline_excluding_file_load":  {
+                                                                                              "median_ms":  717.7839,
+                                                                                              "p90_ms":  1293.8204,
+                                                                                              "p95_ms":  1524.4626,
+                                                                                              "min_ms":  543.3342,
+                                                                                              "max_ms":  2086.8345
+                                                                                          }
+                                           },
+                            "ground_truth":  [
+                                                 {
+                                                     "dataset_class_id":  41,
+                                                     "dataset_class":  "Speed limit 80hm/h",
+                                                     "box_xyxy":  [
+                                                                      260.38464,
+                                                                      145.38463,
+                                                                      438.07678,
+                                                                      471.5382
+                                                                  ]
+                                                 }
+                                             ],
+                            "detections_last_measured_run":  [
+
+                                                             ],
+                            "object_localization_iou50":  {
+                                                              "tp":  0,
+                                                              "fp":  0,
+                                                              "fn":  1
+                                                          },
+                            "exact_target_class_evaluation":  {
+                                                                  "status":  "UNSUPPORTED_EXACT_CLASS",
+                                                                  "tp":  0,
+                                                                  "fp":  0,
+                                                                  "fn":  1,
+                                                                  "generic_P127_box_matches":  0,
+                                                                  "note":  "P-127 is generic; it is recorded as generic-only and never counted as exact speed TP."
+                                                              }
+                        },
+                        {
+                            "case":  "speed_60",
+                            "image":  "speed_60_6418.jpg",
+                            "image_width":  640,
+                            "image_height":  640,
+                            "image_decode_ms_once":  4.9826,
+                            "warmup_runs_excluded":  5,
+                            "measured_runs":  30,
+                            "latency_ms":  {
+                                               "onnx_session":  {
+                                                                    "median_ms":  814.8656,
+                                                                    "p90_ms":  894.4028,
+                                                                    "p95_ms":  1039.1222,
+                                                                    "min_ms":  746.7312,
+                                                                    "max_ms":  1099.2257
+                                                                },
+                                               "preprocess":  {
+                                                                  "median_ms":  21.6472,
+                                                                  "p90_ms":  33.5248,
+                                                                  "p95_ms":  41.1582,
+                                                                  "min_ms":  15.0227,
+                                                                  "max_ms":  55.4796
+                                                              },
+                                               "postprocess_decode_nms":  {
+                                                                              "median_ms":  1.9912,
+                                                                              "p90_ms":  4.0941,
+                                                                              "p95_ms":  7.4116,
+                                                                              "min_ms":  1.0406,
+                                                                              "max_ms":  7.4714
+                                                                          },
+                                               "per_image_pipeline_excluding_file_load":  {
+                                                                                              "median_ms":  842.4118,
+                                                                                              "p90_ms":  950.2368,
+                                                                                              "p95_ms":  1080.1856,
+                                                                                              "min_ms":  772.7278,
+                                                                                              "max_ms":  1124.0727
+                                                                                          }
+                                           },
+                            "ground_truth":  [
+                                                 {
+                                                     "dataset_class_id":  29,
+                                                     "dataset_class":  "Intersection with a Minor Road",
+                                                     "box_xyxy":  [
+                                                                      366.9375,
+                                                                      227.9375,
+                                                                      386.0625,
+                                                                      260.0625
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "dataset_class_id":  23,
+                                                     "dataset_class":  "No Stopping \u0026 No Parking",
+                                                     "box_xyxy":  [
+                                                                      196.5,
+                                                                      257.9375,
+                                                                      218.5,
+                                                                      297.0625
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "dataset_class_id":  12,
+                                                     "dataset_class":  "Speed limit 60hm/h",
+                                                     "box_xyxy":  [
+                                                                      367.875,
+                                                                      259.9375,
+                                                                      384.125,
+                                                                      291.0625
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "dataset_class_id":  15,
+                                                     "dataset_class":  "Height Limit",
+                                                     "box_xyxy":  [
+                                                                      20.5,
+                                                                      148.9375,
+                                                                      32.5,
+                                                                      170.0625
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "dataset_class_id":  5,
+                                                     "dataset_class":  "Low Clearance",
+                                                     "box_xyxy":  [
+                                                                      44.0625,
+                                                                      154.0625,
+                                                                      56.9375,
+                                                                      172.9375
+                                                                  ]
+                                                 }
+                                             ],
+                            "detections_last_measured_run":  [
+                                                                 {
+                                                                     "class_id":  44,
+                                                                     "class_code":  "W-207b",
+                                                                     "label_vi":  "Giao nhau với đường không ưu tiên (phía bên phải)",
+                                                                     "confidence":  0.9660974740982056,
+                                                                     "box_xyxy":  [
+                                                                                      367.91638,
+                                                                                      229.4082,
+                                                                                      386.35504,
+                                                                                      259.4073
+                                                                                  ]
+                                                                 },
+                                                                 {
+                                                                     "class_id":  17,
+                                                                     "class_code":  "P-127",
+                                                                     "label_vi":  "Tốc độ tối đa cho phép",
+                                                                     "confidence":  0.928492546081543,
+                                                                     "box_xyxy":  [
+                                                                                      367.0938,
+                                                                                      260.1339,
+                                                                                      384.24347,
+                                                                                      290.9336
+                                                                                  ]
+                                                                 },
+                                                                 {
+                                                                     "class_id":  19,
+                                                                     "class_code":  "P-130",
+                                                                     "label_vi":  "Cấm dừng xe và đỗ xe",
+                                                                     "confidence":  0.8925106525421143,
+                                                                     "box_xyxy":  [
+                                                                                      196.66446,
+                                                                                      257.73956,
+                                                                                      219.24179,
+                                                                                      296.6917
+                                                                                  ]
+                                                                 },
+                                                                 {
+                                                                     "class_id":  33,
+                                                                     "class_code":  "S-509a",
+                                                                     "label_vi":  "Chiều cao an toàn (Biển phụ thuyết minh)",
+                                                                     "confidence":  0.7841867208480835,
+                                                                     "box_xyxy":  [
+                                                                                      45.294365,
+                                                                                      154.33081,
+                                                                                      56.96496,
+                                                                                      172.87598
+                                                                                  ]
+                                                                 },
+                                                                 {
+                                                                     "class_id":  11,
+                                                                     "class_code":  "P-117",
+                                                                     "label_vi":  "Hạn chế chiều cao",
+                                                                     "confidence":  0.7792040109634399,
+                                                                     "box_xyxy":  [
+                                                                                      21.062157,
+                                                                                      147.41696,
+                                                                                      33.283592,
+                                                                                      169.67114
+                                                                                  ]
+                                                                 },
+                                                                 {
+                                                                     "class_id":  55,
+                                                                     "class_code":  "W-245a",
+                                                                     "label_vi":  "Đi chậm",
+                                                                     "confidence":  0.2518931031227112,
+                                                                     "box_xyxy":  [
+                                                                                      295.15253,
+                                                                                      290.58984,
+                                                                                      301.82147,
+                                                                                      303.88727
+                                                                                  ]
+                                                                 }
+                                                             ],
+                            "object_localization_iou50":  {
+                                                              "tp":  5,
+                                                              "fp":  1,
+                                                              "fn":  0
+                                                          },
+                            "exact_target_class_evaluation":  {
+                                                                  "status":  "UNSUPPORTED_EXACT_CLASS",
+                                                                  "tp":  0,
+                                                                  "fp":  0,
+                                                                  "fn":  1,
+                                                                  "generic_P127_box_matches":  1,
+                                                                  "note":  "P-127 is generic; it is recorded as generic-only and never counted as exact speed TP."
+                                                              }
+                        },
+                        {
+                            "case":  "NO_SIGN",
+                            "image":  "NO_SIGN_1705.jpg",
+                            "image_width":  640,
+                            "image_height":  640,
+                            "image_decode_ms_once":  4.2983,
+                            "warmup_runs_excluded":  5,
+                            "measured_runs":  30,
+                            "latency_ms":  {
+                                               "onnx_session":  {
+                                                                    "median_ms":  782.3965,
+                                                                    "p90_ms":  852.7298,
+                                                                    "p95_ms":  953.6786,
+                                                                    "min_ms":  655.8757,
+                                                                    "max_ms":  995.6386
+                                                                },
+                                               "preprocess":  {
+                                                                  "median_ms":  21.1252,
+                                                                  "p90_ms":  26.9998,
+                                                                  "p95_ms":  27.6135,
+                                                                  "min_ms":  14.1619,
+                                                                  "max_ms":  42.3182
+                                                              },
+                                               "postprocess_decode_nms":  {
+                                                                              "median_ms":  1.2629,
+                                                                              "p90_ms":  3.5297,
+                                                                              "p95_ms":  10.2329,
+                                                                              "min_ms":  0.9396,
+                                                                              "max_ms":  12.4061
+                                                                          },
+                                               "per_image_pipeline_excluding_file_load":  {
+                                                                                              "median_ms":  804.9238,
+                                                                                              "p90_ms":  888.0707,
+                                                                                              "p95_ms":  976.1076,
+                                                                                              "min_ms":  681.7556,
+                                                                                              "max_ms":  1025.405
+                                                                                          }
+                                           },
+                            "ground_truth":  [
+
+                                             ],
+                            "detections_last_measured_run":  [
+
+                                                             ],
+                            "object_localization_iou50":  {
+                                                              "tp":  0,
+                                                              "fp":  0,
+                                                              "fn":  0
+                                                          },
+                            "exact_target_class_evaluation":  {
+                                                                  "status":  "NEGATIVE_IMAGE_EVALUATED",
+                                                                  "tp":  0,
+                                                                  "fp":  0,
+                                                                  "fn":  0,
+                                                                  "generic_P127_box_matches":  0,
+                                                                  "note":  ""
+                                                              }
+                        }
+                    ],
+    "object_localization_iou50_total":  {
+                                            "tp":  8,
+                                            "fp":  3,
+                                            "fn":  7
+                                        },
+    "warning":  "Seven-image smoke set is too small for accuracy claims; no traffic warnings or instructions are issued.",
+    "abi":  "x86_64",
+    "device_context":  "Android Emulator; do not compare latency directly with physical-device runs"
+}

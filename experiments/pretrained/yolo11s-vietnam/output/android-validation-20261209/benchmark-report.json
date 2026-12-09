@@ -1,0 +1,850 @@
+{
+  "experiment": "YOLO11s Vietnam signs offline emulator test",
+  "device": {
+    "model": "sdk_gphone64_x86_64",
+    "manufacturer": "Google",
+    "abi": "x86_64",
+    "api_level": 37,
+    "system_total_ram_mb": 3912,
+    "system_available_ram_after_benchmark_mb": 2113
+  },
+  "model": "star092304\/traffic-sign-detection-vietnam-yolo best.onnx",
+  "model_sha256": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+  "model_bytes": 38055211,
+  "onnxruntime_android": "1.32.0",
+  "execution_provider": "CPUExecutionProvider",
+  "intra_op_threads": 4,
+  "input": "images float32 [1,3,640,640] NCHW; RGB \/255; centered letterbox with value 114",
+  "output": "output0 float32 [1,86,8400]; xywh pixels + 82 class scores; no embedded NMS",
+  "postprocessing": "class-wise NMS IoU 0.45; confidence 0.25; unletterbox coordinates",
+  "class_count": 82,
+  "warmup_runs_per_image": 5,
+  "measured_runs_per_image": 30,
+  "timing_definition": "session_run is OrtSession.run only; full_pipeline includes letterbox\/RGB tensor + session.run + decode\/NMS; image decode reported separately",
+  "aggregate_latency_ms": {
+    "onnx_session_run": {
+      "mean_ms": 164.67560403333334,
+      "median_ms": 159.711852,
+      "p90_ms": 190.164654,
+      "p95_ms": 207.907122,
+      "min_ms": 125.665941,
+      "max_ms": 321.11953
+    },
+    "full_pipeline_excluding_image_decode": {
+      "mean_ms": 185.31529961428558,
+      "median_ms": 180.052709,
+      "p90_ms": 214.141745,
+      "p95_ms": 233.500476,
+      "min_ms": 145.219334,
+      "max_ms": 346.754015
+    },
+    "fps_from_median_pipeline": 5.55392921080682,
+    "fps_from_mean_pipeline": 5.396208527204151
+  },
+  "process_memory_kib": {
+    "baseline_before_onnx": 36602,
+    "after_model_load": 119027,
+    "peak_sampled_during_benchmark": 314799,
+    "after_benchmark": 297163,
+    "loaded_delta_vs_baseline": 82425
+  },
+  "dataset": "star092304\/Traffic-sign-detection-VietNam test split (CC BY 4.0)",
+  "target_class_map": {
+    "P-102": 0,
+    "speed_40": 2,
+    "speed_50": 39,
+    "speed_60": 12,
+    "speed_80": 41,
+    "STOP": 64
+  },
+  "target_class_counts_iou50": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+  },
+  "all_object_class_aware_counts_iou50": {
+    "tp": 15,
+    "fp": 3,
+    "fn": 0
+  },
+  "test_images": [
+    {
+      "case": "P-102",
+      "image": "P-102_1010.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "image_decode_ms_once": 19.292562,
+      "warmup_runs_excluded": 5,
+      "measured_runs": 30,
+      "latency_ms": {
+        "onnx_session_run": {
+          "mean_ms": 151.2800742666667,
+          "median_ms": 150.364035,
+          "p90_ms": 163.049534,
+          "p95_ms": 170.181086,
+          "min_ms": 128.651886,
+          "max_ms": 192.904613
+        },
+        "preprocess_tensor": {
+          "mean_ms": 14.829301566666665,
+          "median_ms": 14.200318,
+          "p90_ms": 21.445294,
+          "p95_ms": 23.434372,
+          "min_ms": 9.621521,
+          "max_ms": 23.892507
+        },
+        "decode_nms": {
+          "mean_ms": 1.6316844666666668,
+          "median_ms": 1.65357,
+          "p90_ms": 2.093193,
+          "p95_ms": 2.238169,
+          "min_ms": 1.067383,
+          "max_ms": 2.689011
+        },
+        "full_pipeline_excluding_image_decode": {
+          "mean_ms": 169.55758756666663,
+          "median_ms": 168.619599,
+          "p90_ms": 179.403102,
+          "p95_ms": 195.956024,
+          "min_ms": 152.896419,
+          "max_ms": 218.078449
+        },
+        "fps_from_median_pipeline": 5.930508706760713
+      },
+      "ground_truth": [
+        {
+          "dataset_class_id": 0,
+          "class_vi": "Cấm đi ngược chiều",
+          "box_xyxy": [
+            58.31328,
+            401.33377,
+            63.99968,
+            407.06686
+          ]
+        },
+        {
+          "dataset_class_id": 1,
+          "class_vi": "Đi về bên phải",
+          "box_xyxy": [
+            58.54688,
+            407.47968,
+            64.13344,
+            412.40002
+          ]
+        }
+      ],
+      "detections_last_run": [
+        {
+          "class_id": 0,
+          "class_name": "No Entry",
+          "label_vi": "P-102 ? Cấm đi ngược chiều",
+          "confidence": 0.8251428604125977,
+          "box_xyxy": [
+            57.926773,
+            401.23163,
+            64.49128,
+            407.3247
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "Turn Right Only",
+          "label_vi": "Đi về bên phải",
+          "confidence": 0.7225193381309509,
+          "box_xyxy": [
+            59.02436,
+            406.9324,
+            64.506584,
+            412.2427
+          ]
+        },
+        {
+          "class_id": 23,
+          "class_name": "No Stopping & No Parking",
+          "label_vi": "Cấm dừng, đỗ xe",
+          "confidence": 0.4227650463581085,
+          "box_xyxy": [
+            120.58865,
+            376.32092,
+            129.42773,
+            384.84326
+          ]
+        },
+        {
+          "class_id": 10,
+          "class_name": "Obstacle on the Road",
+          "label_vi": "Cảnh báo chướng ngại vật phía trước",
+          "confidence": 0.2694006860256195,
+          "box_xyxy": [
+            279.66302,
+            182.64227,
+            338.44342,
+            228.32172
+          ]
+        }
+      ],
+      "all_object_class_aware_iou50": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 0
+      },
+      "target_class_id": 0,
+      "target_class_evaluation": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "case": "speed_40",
+      "image": "speed_40_0468.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "image_decode_ms_once": 7.032546,
+      "warmup_runs_excluded": 5,
+      "measured_runs": 30,
+      "latency_ms": {
+        "onnx_session_run": {
+          "mean_ms": 158.80667613333335,
+          "median_ms": 149.389856,
+          "p90_ms": 187.199339,
+          "p95_ms": 264.653755,
+          "min_ms": 128.511876,
+          "max_ms": 266.714828
+        },
+        "preprocess_tensor": {
+          "mean_ms": 16.475651133333333,
+          "median_ms": 16.504235,
+          "p90_ms": 20.65288,
+          "p95_ms": 22.730557,
+          "min_ms": 11.383272,
+          "max_ms": 24.762653
+        },
+        "decode_nms": {
+          "mean_ms": 1.9049245000000006,
+          "median_ms": 1.799336,
+          "p90_ms": 2.588182,
+          "p95_ms": 3.075088,
+          "min_ms": 1.192355,
+          "max_ms": 3.597878
+        },
+        "full_pipeline_excluding_image_decode": {
+          "mean_ms": 179.2893636,
+          "median_ms": 167.028221,
+          "p90_ms": 214.583442,
+          "p95_ms": 285.356993,
+          "min_ms": 146.133376,
+          "max_ms": 288.093885
+        },
+        "fps_from_median_pipeline": 5.9870122187315875
+      },
+      "ground_truth": [
+        {
+          "dataset_class_id": 47,
+          "class_vi": "Cảnh báo Người đi bộ cắt ngang",
+          "box_xyxy": [
+            108.23328,
+            225.7328,
+            130.13344,
+            244.33311
+          ]
+        },
+        {
+          "dataset_class_id": 2,
+          "class_vi": "Giới hạn tốc độ 40km\/h",
+          "box_xyxy": [
+            109.65312,
+            205.38016,
+            132.53313,
+            226.0003
+          ]
+        }
+      ],
+      "detections_last_run": [
+        {
+          "class_id": 2,
+          "class_name": "Speed limit 40km\/h",
+          "label_vi": "Giới hạn tốc độ 40km\/h",
+          "confidence": 0.9060674905776978,
+          "box_xyxy": [
+            110.2449,
+            205.74606,
+            132.25296,
+            227.03195
+          ]
+        },
+        {
+          "class_id": 47,
+          "class_name": "Pedestrian Crossing",
+          "label_vi": "Cảnh báo Người đi bộ cắt ngang",
+          "confidence": 0.8230280876159668,
+          "box_xyxy": [
+            109.427216,
+            227.25351,
+            131.19568,
+            244.15121
+          ]
+        }
+      ],
+      "all_object_class_aware_iou50": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "target_class_id": 2,
+      "target_class_evaluation": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "case": "speed_50",
+      "image": "speed_50_2914.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "image_decode_ms_once": 2.516896,
+      "warmup_runs_excluded": 5,
+      "measured_runs": 30,
+      "latency_ms": {
+        "onnx_session_run": {
+          "mean_ms": 156.7724730333333,
+          "median_ms": 155.91332,
+          "p90_ms": 183.979427,
+          "p95_ms": 190.111708,
+          "min_ms": 125.665941,
+          "max_ms": 198.995093
+        },
+        "preprocess_tensor": {
+          "mean_ms": 15.947853166666665,
+          "median_ms": 15.413604,
+          "p90_ms": 20.91528,
+          "p95_ms": 22.891609,
+          "min_ms": 11.186584,
+          "max_ms": 24.150401
+        },
+        "decode_nms": {
+          "mean_ms": 1.9205291333333332,
+          "median_ms": 1.995279,
+          "p90_ms": 2.34971,
+          "p95_ms": 2.408144,
+          "min_ms": 1.241552,
+          "max_ms": 2.610887
+        },
+        "full_pipeline_excluding_image_decode": {
+          "mean_ms": 177.21140369999998,
+          "median_ms": 174.294843,
+          "p90_ms": 202.772095,
+          "p95_ms": 207.947652,
+          "min_ms": 145.219334,
+          "max_ms": 222.128433
+        },
+        "fps_from_median_pipeline": 5.737404405017307
+      },
+      "ground_truth": [
+        {
+          "dataset_class_id": 69,
+          "class_vi": "Bến xe buýt",
+          "box_xyxy": [
+            125.11648,
+            253.33664,
+            148.63327,
+            286.9667
+          ]
+        },
+        {
+          "dataset_class_id": 39,
+          "class_vi": "Giới hạn tốc độ 50km\/h",
+          "box_xyxy": [
+            101.793274,
+            161.22368,
+            116.50688,
+            176.66689
+          ]
+        },
+        {
+          "dataset_class_id": 28,
+          "class_vi": "Cua gấp phải",
+          "box_xyxy": [
+            125.46625,
+            232.23361,
+            149.1232,
+            254.89728
+          ]
+        },
+        {
+          "dataset_class_id": 39,
+          "class_vi": "Giới hạn tốc độ 50km\/h",
+          "box_xyxy": [
+            217.11328,
+            171.2528,
+            233.86658,
+            188.03296
+          ]
+        }
+      ],
+      "detections_last_run": [
+        {
+          "class_id": 28,
+          "class_name": "Sharp Right Turn",
+          "label_vi": "Cua gấp phải",
+          "confidence": 0.9430887699127197,
+          "box_xyxy": [
+            125.81192,
+            232.0715,
+            150.28006,
+            254.52475
+          ]
+        },
+        {
+          "class_id": 39,
+          "class_name": "Speed limit 50km\/h",
+          "label_vi": "Giới hạn tốc độ 50km\/h",
+          "confidence": 0.8822960257530212,
+          "box_xyxy": [
+            101.052925,
+            160.89682,
+            115.961815,
+            176.40555
+          ]
+        },
+        {
+          "class_id": 39,
+          "class_name": "Speed limit 50km\/h",
+          "label_vi": "Giới hạn tốc độ 50km\/h",
+          "confidence": 0.8000676035881042,
+          "box_xyxy": [
+            218.02615,
+            172.49423,
+            232.52719,
+            187.79971
+          ]
+        },
+        {
+          "class_id": 69,
+          "class_name": "Bus Stop",
+          "label_vi": "Bến xe buýt",
+          "confidence": 0.765799880027771,
+          "box_xyxy": [
+            124.39366,
+            252.6795,
+            149.1327,
+            286.36334
+          ]
+        },
+        {
+          "class_id": 12,
+          "class_name": "Speed limit 60km\/h",
+          "label_vi": "Giới hạn tốc độ 60km\/h",
+          "confidence": 0.7371090054512024,
+          "box_xyxy": [
+            0,
+            166.84183,
+            6.2774353,
+            187.28116
+          ]
+        }
+      ],
+      "all_object_class_aware_iou50": {
+        "tp": 4,
+        "fp": 1,
+        "fn": 0
+      },
+      "target_class_id": 39,
+      "target_class_evaluation": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "case": "speed_60",
+      "image": "speed_60_6418.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "image_decode_ms_once": 1.828375,
+      "warmup_runs_excluded": 5,
+      "measured_runs": 30,
+      "latency_ms": {
+        "onnx_session_run": {
+          "mean_ms": 169.56775926666666,
+          "median_ms": 160.805241,
+          "p90_ms": 197.293242,
+          "p95_ms": 230.754832,
+          "min_ms": 136.673304,
+          "max_ms": 283.433867
+        },
+        "preprocess_tensor": {
+          "mean_ms": 16.213794366666665,
+          "median_ms": 15.980055,
+          "p90_ms": 20.268616,
+          "p95_ms": 22.860588,
+          "min_ms": 11.278959,
+          "max_ms": 23.405707
+        },
+        "decode_nms": {
+          "mean_ms": 2.193384333333334,
+          "median_ms": 1.992578,
+          "p90_ms": 3.004368,
+          "p95_ms": 3.460043,
+          "min_ms": 1.340919,
+          "max_ms": 4.510911
+        },
+        "full_pipeline_excluding_image_decode": {
+          "mean_ms": 189.98385076666665,
+          "median_ms": 181.974614,
+          "p90_ms": 217.182173,
+          "p95_ms": 261.136335,
+          "min_ms": 158.886324,
+          "max_ms": 311.430009
+        },
+        "fps_from_median_pipeline": 5.495271994367302
+      },
+      "ground_truth": [
+        {
+          "dataset_class_id": 29,
+          "class_vi": "Giao nhau với đường không ưu tiên",
+          "box_xyxy": [
+            366.9375,
+            227.9375,
+            386.0625,
+            260.0625
+          ]
+        },
+        {
+          "dataset_class_id": 23,
+          "class_vi": "Cấm dừng, đỗ xe",
+          "box_xyxy": [
+            196.5,
+            257.9375,
+            218.5,
+            297.0625
+          ]
+        },
+        {
+          "dataset_class_id": 12,
+          "class_vi": "Giới hạn tốc độ 60km\/h",
+          "box_xyxy": [
+            367.875,
+            259.9375,
+            384.125,
+            291.0625
+          ]
+        },
+        {
+          "dataset_class_id": 15,
+          "class_vi": "Biển Cấm Hạn chế chiều cao",
+          "box_xyxy": [
+            20.5,
+            148.9375,
+            32.5,
+            170.0625
+          ]
+        },
+        {
+          "dataset_class_id": 5,
+          "class_vi": "Cảnh báo giới hạn chiều cao",
+          "box_xyxy": [
+            44.0625,
+            154.0625,
+            56.9375,
+            172.9375
+          ]
+        }
+      ],
+      "detections_last_run": [
+        {
+          "class_id": 15,
+          "class_name": "Height Limit",
+          "label_vi": "Biển Cấm Hạn chế chiều cao",
+          "confidence": 0.9355650544166565,
+          "box_xyxy": [
+            20.274582,
+            147.77498,
+            32.39171,
+            169.5739
+          ]
+        },
+        {
+          "class_id": 12,
+          "class_name": "Speed limit 60km\/h",
+          "label_vi": "Giới hạn tốc độ 60km\/h",
+          "confidence": 0.9030718803405762,
+          "box_xyxy": [
+            366.6052,
+            260.21573,
+            384.09775,
+            291.3627
+          ]
+        },
+        {
+          "class_id": 23,
+          "class_name": "No Stopping & No Parking",
+          "label_vi": "Cấm dừng, đỗ xe",
+          "confidence": 0.8583705425262451,
+          "box_xyxy": [
+            196.94824,
+            257.9792,
+            218.88959,
+            295.84576
+          ]
+        },
+        {
+          "class_id": 29,
+          "class_name": "Intersection with a Minor Road",
+          "label_vi": "Giao nhau với đường không ưu tiên",
+          "confidence": 0.8101353049278259,
+          "box_xyxy": [
+            367.71753,
+            227.40887,
+            386.16833,
+            259.5943
+          ]
+        },
+        {
+          "class_id": 5,
+          "class_name": "Low Clearance",
+          "label_vi": "Cảnh báo giới hạn chiều cao",
+          "confidence": 0.7282952666282654,
+          "box_xyxy": [
+            45.99436,
+            153.70413,
+            57.25094,
+            173.20303
+          ]
+        }
+      ],
+      "all_object_class_aware_iou50": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "target_class_id": 12,
+      "target_class_evaluation": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "case": "speed_80",
+      "image": "speed_80_3715.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "image_decode_ms_once": 4.176556,
+      "warmup_runs_excluded": 5,
+      "measured_runs": 30,
+      "latency_ms": {
+        "onnx_session_run": {
+          "mean_ms": 161.8528113333333,
+          "median_ms": 158.000948,
+          "p90_ms": 174.285042,
+          "p95_ms": 207.595672,
+          "min_ms": 138.288248,
+          "max_ms": 213.797012
+        },
+        "preprocess_tensor": {
+          "mean_ms": 17.19620316666667,
+          "median_ms": 16.93135,
+          "p90_ms": 21.479656,
+          "p95_ms": 22.31794,
+          "min_ms": 10.718872,
+          "max_ms": 22.700771
+        },
+        "decode_nms": {
+          "mean_ms": 2.0453601999999997,
+          "median_ms": 1.89058,
+          "p90_ms": 2.762184,
+          "p95_ms": 2.83815,
+          "min_ms": 1.238506,
+          "max_ms": 3.616613
+        },
+        "full_pipeline_excluding_image_decode": {
+          "mean_ms": 183.1991503666667,
+          "median_ms": 181.062945,
+          "p90_ms": 194.020059,
+          "p95_ms": 233.500476,
+          "min_ms": 159.06803,
+          "max_ms": 234.024972
+        },
+        "fps_from_median_pipeline": 5.52294120699296
+      },
+      "ground_truth": [
+        {
+          "dataset_class_id": 41,
+          "class_vi": "Giới hạn tốc độ 80km\/h",
+          "box_xyxy": [
+            260.38464,
+            145.38463,
+            438.07678,
+            471.5382
+          ]
+        }
+      ],
+      "detections_last_run": [
+        {
+          "class_id": 41,
+          "class_name": "Speed limit 80km\/h",
+          "label_vi": "Giới hạn tốc độ 80km\/h",
+          "confidence": 0.9320694804191589,
+          "box_xyxy": [
+            258.94733,
+            140.03104,
+            435.15118,
+            469.9979
+          ]
+        }
+      ],
+      "all_object_class_aware_iou50": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "target_class_id": 41,
+      "target_class_evaluation": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "case": "STOP",
+      "image": "STOP_3478.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "image_decode_ms_once": 3.107038,
+      "warmup_runs_excluded": 5,
+      "measured_runs": 30,
+      "latency_ms": {
+        "onnx_session_run": {
+          "mean_ms": 178.83684423333338,
+          "median_ms": 162.79501,
+          "p90_ms": 207.907122,
+          "p95_ms": 255.217189,
+          "min_ms": 141.731692,
+          "max_ms": 321.11953
+        },
+        "preprocess_tensor": {
+          "mean_ms": 18.5055807,
+          "median_ms": 18.65403,
+          "p90_ms": 24.683301,
+          "p95_ms": 25.259145,
+          "min_ms": 13.159773,
+          "max_ms": 26.112087
+        },
+        "decode_nms": {
+          "mean_ms": 2.1630460333333335,
+          "median_ms": 2.059568,
+          "p90_ms": 2.727358,
+          "p95_ms": 3.446125,
+          "min_ms": 1.283895,
+          "max_ms": 4.076366
+        },
+        "full_pipeline_excluding_image_decode": {
+          "mean_ms": 201.72665456666667,
+          "median_ms": 183.680274,
+          "p90_ms": 231.917512,
+          "p95_ms": 280.195478,
+          "min_ms": 160.161691,
+          "max_ms": 346.754015
+        },
+        "fps_from_median_pipeline": 5.444242749768546
+      },
+      "ground_truth": [
+        {
+          "dataset_class_id": 64,
+          "class_vi": "Dừng lại",
+          "box_xyxy": [
+            126.53824,
+            125.00003,
+            547.3075,
+            539.6157
+          ]
+        }
+      ],
+      "detections_last_run": [
+        {
+          "class_id": 64,
+          "class_name": "Stop",
+          "label_vi": "STOP ? Dừng lại",
+          "confidence": 0.9196767210960388,
+          "box_xyxy": [
+            118.256226,
+            129.59332,
+            546.28815,
+            560.0025
+          ]
+        }
+      ],
+      "all_object_class_aware_iou50": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "target_class_id": 64,
+      "target_class_evaluation": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "case": "NO_SIGN",
+      "image": "NO_SIGN_1705.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "image_decode_ms_once": 4.690999,
+      "warmup_runs_excluded": 5,
+      "measured_runs": 30,
+      "latency_ms": {
+        "onnx_session_run": {
+          "mean_ms": 175.61258996666663,
+          "median_ms": 169.331769,
+          "p90_ms": 192.479876,
+          "p95_ms": 206.319803,
+          "min_ms": 150.147021,
+          "max_ms": 311.019181
+        },
+        "preprocess_tensor": {
+          "mean_ms": 16.643218000000005,
+          "median_ms": 16.6629,
+          "p90_ms": 19.571883,
+          "p95_ms": 21.242517,
+          "min_ms": 12.762966,
+          "max_ms": 23.004551
+        },
+        "decode_nms": {
+          "mean_ms": 1.7856930999999998,
+          "median_ms": 1.728841,
+          "p90_ms": 2.217194,
+          "p95_ms": 2.252484,
+          "min_ms": 1.141878,
+          "max_ms": 2.858352
+        },
+        "full_pipeline_excluding_image_decode": {
+          "mean_ms": 196.23908673333338,
+          "median_ms": 190.324291,
+          "p90_ms": 213.396509,
+          "p95_ms": 226.021396,
+          "min_ms": 172.376373,
+          "max_ms": 334.233914
+        },
+        "fps_from_median_pipeline": 5.254190070777671
+      },
+      "ground_truth": [],
+      "detections_last_run": [],
+      "all_object_class_aware_iou50": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "target_class_id": -1,
+      "target_class_evaluation": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  ],
+  "warning": "Seven images are a smoke set, not a general accuracy estimate. Detections only; no driving instructions or alerts."
+}
