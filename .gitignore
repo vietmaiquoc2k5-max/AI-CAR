@@ -1,0 +1,66 @@
+.gradle/
+.android/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# Local Android credentials and machine-specific state
+**/.android*/
+**/debug.keystore*
+**/*.keystore
+**/*.jks
+**/local.properties
+
+# Tool caches, generated builds, and Python environments
+**/.gradle*/
+**/.kotlin/
+**/.python-deps/
+**/.pip-cache/
+**/__pycache__/
+**/wheels/
+**/build/
+**/*.apk
+
+# Local datasets, downloaded archives, and test recordings
+**/data/
+**/datasets/
+**/dataset*/
+**/*.zip
+**/*.tar.gz
+**/*.mp4
+
+# Preserve old training outputs locally without publishing them by default
+experiments/**/training/
+experiments/**/output/training/
+
+# Local screenshots, logs, and backed-up workspace snapshots
+screenshots/
+backup-*/
+checkpoints/
+videotest/
+.vscode/
+/device_*.png
+/device_*.xml
+/picker.png
+/picknow.png
+/s24fe_*.png
+/video_test_capture.png
+/lane_*.xml
+**/output/**/*.png
+**/output/**/*.jpg
+**/output/**/*.jpeg
+**/output/**/*.gif
+**/assets/benchmark/
+**/output/**/logcat*.txt
+**/output/**/meminfo*.txt
+
+# Model files whose public redistribution rights are not yet confirmed.
+# They remain in the local experiment workspace and are documented by SHA-256.
+experiments/pretrained/yolo11s-vietnam/best.onnx
+experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/assets/traffic_sign_yolo11s.onnx
+experiments/pretrained/yolopv2/yolopv2.pt
+experiments/pretrained/yolopv2/yolopv2-drivable-area-fp32.onnx
+experiments/yolopv2/app/src/main/assets/yolopv2-drivable-area-fp32.onnx
+experiments/yolopv2/app/src/main/assets/example.jpg

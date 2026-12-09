@@ -1,0 +1,22 @@
+AI Drive Assist - experimental VTSR image sign recognition
+
+This build bundles the liamxdev/vtsr INT8 ONNX model and its 56-class Vietnamese
+label mapping. The upstream model card declares AGPL-3.0 and is available at:
+https://huggingface.co/liamxdev/vtsr
+
+The model is run on-device with ONNX Runtime Android (MIT license):
+https://github.com/microsoft/onnxruntime
+
+The model card identifies Vietnam Traffic Sign Dataset v3 under CC BY 4.0.
+The app's class-code and Vietnamese-label mappings are derived from the upstream
+VTSR model assets. Model SHA-256:
+08586b55e8761ba257035a4c1fcd12aeec5ae5206eb737f4fe16029e64c01854
+
+This experimental detector is for static-image inspection only. It has not been
+validated for driving or safety use. It does not include a STOP class or
+distinct 40/50/60/80 speed-limit classes. No driving instruction or alert is
+issued. The corresponding inference and decoder source is in the app source and
+the standalone experiment under experiments/onnx-android-test.
+
+Before redistributing this APK, review the upstream model's license and provide
+the corresponding source and license materials required by that license.

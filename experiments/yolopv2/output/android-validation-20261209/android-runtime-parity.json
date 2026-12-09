@@ -1,0 +1,9 @@
+{
+  "input": "official YOLOPv2 data/example.jpg",
+  "comparison": "PC TorchScript drivable mask versus mask recovered from Android ONNX Runtime overlay",
+  "pc_torch_drivable_fraction": 0.22609592013888888,
+  "android_drivable_fraction": 0.2256857638888889,
+  "cross_runtime_mask_iou": 0.9967006354154179,
+  "pixel_disagreement_fraction": 0.0007465277777777778,
+  "note": "Cross-runtime consistency only; no ground-truth mask was available, so this is not an accuracy score."
+}

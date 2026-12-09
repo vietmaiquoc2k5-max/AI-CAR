@@ -1,0 +1,22 @@
+YOLOPv2 official BDD100K checkpoint / drivable-area-only experiment
+runtime=ONNX Runtime Android CPUExecutionProvider; intra_op_threads=4; inter_op_threads=1
+onnx_asset=yolopv2-drivable-area-fp32.onnx; app_package=com.aidrive.assist.yolopv2experiment
+sample_asset=example.jpg; source_frame=1280x720
+input_contract=float32 [1,3,384,640], RGB NCHW, /255; official 1280x720 stretch then 640x360 letterbox with 12px vertical pad
+output_contract=float32 [1,2,384,640], drivable-area binary logits only
+decoder=remove 12 top/bottom rows, bilinear x2, argmax over 2 classes
+warmup_runs=1; measured_runs=10
+onnx_run_ms_median=233.7
+onnx_run_ms_p95=272.3
+onnx_run_ms_mean=237.2
+onnx_inference_fps_from_mean=4.2
+preprocess_run_decode_ms_median=315.8
+preprocess_run_decode_ms_p95=360.3
+preprocess_run_decode_ms_mean=316.9
+pipeline_fps_from_mean=3.2
+per_run_inference_ms=273.5,247.5,223.6,216.6,207.8,198.0,236.5,230.9,267.4,270.8
+pss_kib_before_model=40475; pss_kib_after_model_load=183171; pss_kib_peak_sampled=323915; pss_kib_after_run=321071
+finite_logits=491520/491520; drivable_pixel_fraction=0.2
+paired_ground_truth=NOT_AVAILABLE; accuracy_not_claimed
+outputs_used=drivable_area_segmentation_only; detection_and_lane_outputs=not_exported
+traffic_instruction=none; distance_output=none

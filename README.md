@@ -21,6 +21,16 @@ The APK is created at `app/build/outputs/apk/debug/app-debug.apk`.
 
 The app bundles on-device YOLO26n object detection with object tracking, CameraX, local MP4 analysis, GPU inference when available, and optional Vietnamese TTS. Lane detection is paused: `ai/LaneDetector.kt` is retained as source for possible future restoration, but it is not instantiated or called by CameraX, MP4 processing, or the active analysis pipeline. The UI does not show lane controls, lane overlays, lane status, or lane departure alerts. No network permission is declared.
 
-## Next perception work
+## Perception development direction
 
-Traffic sign and traffic light module contracts, a serialized CameraX/MP4 frame coordinator, conservative signal-state filtering, and disabled UI status are present. No traffic model is bundled; `TRAFFIC MODEL UNAVAILABLE` and `TRAFFIC AI: OFF` are expected. The local loader requires a manifest with source, license, tensor contract, class map, and SHA-256, plus a manifest digest approved by the app build and a reviewed Android adapter. The YOLO26n COCO model is not used for traffic classes. Dataset/model provenance and remaining validation work are in [`TRAFFIC_MODEL_RESEARCH.md`](TRAFFIC_MODEL_RESEARCH.md). Lane detection is out of scope unless explicitly requested.
+Pause new model training and keep all existing training outputs. Evaluate pretrained, offline models one at a time; keep the main app unchanged until each module passes PC, license, tensor-contract, accuracy, and emulator checks. No paid inference API is used.
+
+| Area | Candidate and current result | Integration status |
+| --- | --- | --- |
+| Vehicles | Existing YOLO26n TFLite and `ObjectTracker` | Keep unchanged |
+| Vietnam signs | Pretrained YOLO11s tested in a separate experiment ([validation](experiments/pretrained/yolo11s-vietnam/VALIDATION.md)) | Not bundled in the main app |
+| Distance | Depth Anything V2 Metric VKITTI Small ran on PC ground-truth frames and emulator; measured accuracy and throughput were inadequate for useful distance display ([validation](experiments/depth/output/validation-20261209.md)) | Do not display distances |
+| Drivable area | Official YOLOPv2 exported to segmentation-only ONNX and ran on PC/emulator; no ground-truth mask was available and checkpoint rights remain unclear ([validation](experiments/yolopv2/output/validation-20261209.md)) | Experiment only; not integrated |
+| Traffic lights | No candidate has passed the target-state and license checks | Keep traffic status unavailable |
+
+Keep experimental inference serialized on one worker and do not load/run the sign, depth, and segmentation models simultaneously before device benchmarking. Do not issue traffic instructions from an experimental model. The main app still has no traffic-sign, distance, or drivable-area model bundled; its `TRAFFIC MODEL UNAVAILABLE` and `TRAFFIC AI: OFF` states remain correct. See [`YOLOPv2 experiment results`](experiments/yolopv2/output/validation-20261209.md) and [`TRAFFIC_MODEL_RESEARCH.md`](TRAFFIC_MODEL_RESEARCH.md) for provenance and remaining validation work. Lane detection remains out of scope unless explicitly requested.

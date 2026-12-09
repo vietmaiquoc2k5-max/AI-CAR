@@ -1,0 +1,15 @@
+{
+  "model": "yolo11s.pt",
+  "epochs": 50,
+  "imgsz": 640,
+  "batch": 16,
+  "patience": 20,
+  "cache": true,
+  "seed": 42,
+  "dataset_path": "/kaggle/input/datasets/stardng/traffic-sign-detection-vietnam/dataset",
+  "yaml_path": "/kaggle/working/data.yaml",
+  "run_name": "traffic_sign_yolo11s",
+  "run_dir": "/kaggle/working/runs/detect/traffic_sign_yolo11s",
+  "output_dir": "/kaggle/working/outputs",
+  "hf_repo_id": "star092304/traffic-sign-detection-vietnam-yolo"
+}

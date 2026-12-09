@@ -1,0 +1,64 @@
+{
+  "checkpoint_sha256": "f2a8c8374203ae3e67ff9c184e931f763957de92a993b23269e4e721627f1f8c",
+  "onnx_path": "yolopv2-drivable-area-fp32.onnx",
+  "onnx_bytes": 90981578,
+  "onnx_sha256": "dfbe824671123783dc7695ec19337f9d491e2eb46464089671e2c8e5e3c1f5ce",
+  "exporter": "torch 2.13.0+cpu, legacy torch.onnx.export, opset 18, fixed shapes",
+  "graph_validation": "onnx.checker.check_model passed",
+  "runtime": "onnxruntime 1.32.0, CPUExecutionProvider, 4 intra-op threads",
+  "input_contract": {
+    "name": "images",
+    "shape": [
+      1,
+      3,
+      384,
+      640
+    ],
+    "type": "tensor(float)",
+    "observed_tensor": [
+      1,
+      3,
+      384,
+      640
+    ]
+  },
+  "output_contract": {
+    "name": "677",
+    "shape": [
+      1,
+      2,
+      384,
+      640
+    ],
+    "type": "tensor(float)",
+    "observed_tensor": [
+      1,
+      2,
+      384,
+      640
+    ],
+    "semantics": "binary drivable-area logits only"
+  },
+  "torch_vs_onnx_max_abs_error": 1.3589859008789062e-05,
+  "torch_vs_onnx_mean_abs_error": 5.398527899534138e-08,
+  "all_outputs_finite": true,
+  "warmup_runs": 2,
+  "measured_runs": 10,
+  "inference_ms_samples": [
+    224.36610000022483,
+    223.3476999999766,
+    237.44189999979426,
+    246.88330000026326,
+    230.6919000002381,
+    233.05030000028637,
+    239.67480000010255,
+    234.9832999998398,
+    233.99459999927785,
+    237.44520000036573
+  ],
+  "inference_ms_median": 234.48894999955883,
+  "inference_ms_p95": 243.63947500019094,
+  "inference_ms_mean": 234.18791000003694,
+  "fps_from_mean": 4.27007525708668,
+  "sample": "official data/example.jpg; no paired ground truth available"
+}

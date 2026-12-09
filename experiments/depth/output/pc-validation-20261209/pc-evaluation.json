@@ -1,0 +1,80 @@
+{
+  "model": "Q:\\experiments\\depth\\app\\src\\main\\assets\\Depth-Anything-V2-Metric-VKITTI-Small-fp32.tflite",
+  "model_sha256": "b6baf9e88a898350a9c2f517eaf26f638e0f6d53c33775157df51d69dcdba75a",
+  "tflite_signature": {
+    "main": {
+      "inputs": [
+        "pixel_values"
+      ],
+      "outputs": [
+        "depth_metres"
+      ]
+    }
+  },
+  "raw_input_tensor": {
+    "name": "g0::x",
+    "shape": [
+      1,
+      3,
+      518,
+      518
+    ],
+    "dtype": "<class 'numpy.float32'>"
+  },
+  "raw_output_tensor": {
+    "name": "g0::squeeze",
+    "shape": [
+      1,
+      518,
+      518
+    ],
+    "dtype": "<class 'numpy.float32'>"
+  },
+  "preprocessing": "RGB center-square crop; OpenCV INTER_CUBIC resize to 518; /255; ImageNet mean/std; NCHW float32",
+  "dataset": "Micro-KITTI test split",
+  "dataset_revision": "af28d6d8411231254d0b7e238db53d90897b9c69",
+  "dataset_card": "https://huggingface.co/datasets/idsia-robotics/micro-kitti",
+  "dataset_archive": "Q:\\experiments\\depth\\data\\micro-kitti\\kitti_48x48-current.tar.gz",
+  "dataset_archive_sha256": "f066cae940742e0767a88d9cdc5b370ef454ae17a8a3e55f5ecaf77bcb5defa5",
+  "dataset_license": "CC-BY-NC-SA-3.0",
+  "dataset_split_size": 697,
+  "metric_frames": 697,
+  "measured_inference_frames": 694,
+  "warmup_frames": 3,
+  "ground_truth": "velodyneGT NPY; each measured file SHA-256 verified against the LFS OID recorded in the pinned dataset package",
+  "ground_truth_shape": [
+    360,
+    360
+  ],
+  "valid_gt_range_m": [
+    0.0,
+    80.0
+  ],
+  "metric_protocol": "Direct metric scale; no median scaling; predicted depths clipped to [0.001, 80] m for error metrics; prediction resized bilinearly to GT resolution",
+  "metrics": {
+    "valid_pixels": 4545622,
+    "abs_rel": 0.786090708703612,
+    "sq_rel": 14.05798741661814,
+    "mae_m": 16.291019106539125,
+    "rmse_m": 21.356578621475407,
+    "rmse_log": 1.811421006786805,
+    "delta1": 2.199918954985698e-05,
+    "delta2": 0.0010559610983931352,
+    "delta3": 0.006465781800598466,
+    "prediction_min_m": 2.5684263706207275,
+    "prediction_median_m": 2.8175313472747803,
+    "prediction_max_m": 3.0773162841796875
+  },
+  "pc_runtime": {
+    "backend": "LiteRT Interpreter with XNNPACK CPU delegate",
+    "threads": 4,
+    "model_allocate_ms": 119.8660000000018,
+    "inference_median_ms": 746.0915000001478,
+    "inference_p95_ms": 842.7885949996835,
+    "inference_mean_ms": 752.6551746397491,
+    "inference_fps_from_mean": 1.3286296749087523,
+    "preprocess_inference_and_gt_io_mean_ms": 761.5755145532771,
+    "preprocess_inference_and_gt_io_fps": 1.3130674252133452
+  },
+  "safety": "Offline evaluation only. No distance values are enabled in the app and no traffic guidance is emitted."
+}
