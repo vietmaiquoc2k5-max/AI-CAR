@@ -1,0 +1,294 @@
+--------- beginning of main
+12-10 02:37:41.889  4332  4332 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10240
+12-10 02:37:41.963  4332  4332 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10240/pid_4332
+12-10 02:37:41.971  4332  4332 I Zygote  : Process 4332 created for com.aidrive.yolo11stest
+12-10 02:37:41.972  4332  4332 I ive.yolo11stest: Late-enabling -Xcheck:jni
+12-10 02:37:42.026  4332  4332 I ive.yolo11stest: Using generational CollectorTypeCMC GC.
+12-10 02:37:42.028  4332  4332 W ive.yolo11stest: Unexpected CPU variant for x86: x86_64.
+12-10 02:37:42.028  4332  4332 W ive.yolo11stest: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-10 02:37:42.127  4332  4332 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-10 02:37:42.494  4332  4332 D nativeloader: Configuring clns-9 for other apk /data/app/~~R1h_Tg8ImB5Ujqo6VstxOQ==/com.aidrive.yolo11stest-1SDFZ2I1xXWnWHafYVvS4g==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~R1h_Tg8ImB5Ujqo6VstxOQ==/com.aidrive.yolo11stest-1SDFZ2I1xXWnWHafYVvS4g==/lib/x86_64:/data/app/~~R1h_Tg8ImB5Ujqo6VstxOQ==/com.aidrive.yolo11stest-1SDFZ2I1xXWnWHafYVvS4g==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.yolo11stest
+12-10 02:37:42.499  4332  4332 D CompatChangeReporter: Compat change id reported: 202956589; UID 10240; state: ENABLED
+12-10 02:37:42.517  4332  4332 V GraphicsEnvironment: Currently set values for:
+12-10 02:37:42.517  4332  4332 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-10 02:37:42.517  4332  4332 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-10 02:37:42.517  4332  4332 V GraphicsEnvironment: com.aidrive.yolo11stest is not listed in per-application setting
+12-10 02:37:42.518  4332  4332 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-10 02:37:42.519  4332  4332 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-10 02:37:42.549  4332  4332 D nativeloader: Load /data/app/~~R1h_Tg8ImB5Ujqo6VstxOQ==/com.aidrive.yolo11stest-1SDFZ2I1xXWnWHafYVvS4g==/base.apk!/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~R1h_Tg8ImB5Ujqo6VstxOQ==/com.aidrive.yolo11stest-1SDFZ2I1xXWnWHafYVvS4g==/base.apk): ok
+12-10 02:37:42.550  4332  4332 E ive.yolo11stest: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: Unable to initialize telemetry
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-10 02:37:42.554  4332  4332 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+--------- beginning of system
+12-10 02:37:42.638  4332  4357 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-10 02:37:42.887  4332  4357 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-10 02:37:42.887  4332  4357 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-10 02:37:42.891  4332  4357 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-10 02:37:42.912  4332  4357 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 02:37:42.915  4332  4332 D CompatChangeReporter: Compat change id reported: 309578419; UID 10240; state: ENABLED
+12-10 02:37:42.916  4332  4357 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 02:37:42.976  4332  4332 I ive.yolo11stest: Using smaps_rollup for pss collection
+12-10 02:37:43.064  4332  4363 D nativeloader: Load /data/app/~~R1h_Tg8ImB5Ujqo6VstxOQ==/com.aidrive.yolo11stest-1SDFZ2I1xXWnWHafYVvS4g==/base.apk!/lib/x86_64/libonnxruntime4j_jni.so using class loader ns clns-9 (caller=/data/app/~~R1h_Tg8ImB5Ujqo6VstxOQ==/com.aidrive.yolo11stest-1SDFZ2I1xXWnWHafYVvS4g==/base.apk): ok
+12-10 02:37:43.077  4332  4332 D CompatChangeReporter: Compat change id reported: 349153669; UID 10240; state: ENABLED
+12-10 02:37:43.090  4332  4332 W HWUI    : Unknown dataspace 0
+12-10 02:37:43.141  4332  4332 D InsetsController: Setting requestedVisibleTypes to 496 (was 503)
+12-10 02:37:43.170  4332  4332 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84]
+12-10 02:37:43.171  4332  4332 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@feea374
+12-10 02:37:43.176  4332  4332 I HWUI    : Using FreeType backend (prop=Auto)
+12-10 02:37:43.207  4332  4366 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-10 02:37:43.229  4332  4332 I Surface : Creating surface for consumer unnamed-4332-0 with slotExpansion=1 for 64 slots
+12-10 02:37:43.231  4332  4332 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-10 02:37:43.245  4332  4332 D VRI[MainActivity]: WindowInsets changed: statusBars:null navigationBars:null
+12-10 02:37:43.406  4332  4363 W onnxruntime:  [W:onnxruntime:ort-java, telemetry_1ds.cc:414 Initialize] Android telemetry is unavailable because the 1DS Java HttpClient was not initialized
+12-10 02:37:43.510  4332  4332 D InsetsController: hide(ime())
+12-10 02:37:43.510  4332  4332 I ImeTracker: com.aidrive.yolo11stest:c33ae2c4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-10 02:37:43.929  4332  4374 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.aidrive.yolo11stest
+12-10 02:37:44.351  4332  4363 I YOLO11S_BENCH: Model loaded sha256=9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063 bytes=38055211 input=[1, 3, 640, 640] output=[1, 86, 8400] classes=82 provider=CPU threads=4
+12-10 02:37:46.983  4332  4342 I ive.yolo11stest: NativeAlloc concurrent mark compact GC freed 1498KB AllocSpace bytes, 96(15MB) LOS objects, 49% free, 8471KB/16MB, paused 1.077ms,3.175ms total 180.835ms
+12-10 02:37:46.998  4332  4344 E System  : Uncaught exception thrown by finalizer
+12-10 02:37:46.999  4332  4344 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-10 02:37:46.999  4332  4344 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-10 02:37:46.999  4332  4344 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-10 02:37:46.999  4332  4344 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-10 02:37:46.999  4332  4344 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-10 02:37:46.999  4332  4344 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-10 02:37:46.999  4332  4344 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-10 02:37:46.999  4332  4344 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-10 02:37:46.999  4332  4344 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-10 02:37:46.999  4332  4344 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-10 02:37:47.432  4332  4342 W ive.yolo11stest: Suspending all threads took: 7.950ms
+12-10 02:37:47.560  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 104KB AllocSpace bytes, 0(0B) LOS objects, 21% free, 12MB/16MB, paused 9.398ms,22.539ms total 205.179ms
+12-10 02:37:49.281  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 8463KB/16MB, paused 1.963ms,24.964ms total 111.419ms
+12-10 02:37:49.851  4332  4342 W ive.yolo11stest: Suspending all threads took: 32.818ms
+12-10 02:37:49.937  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 156KB AllocSpace bytes, 0(0B) LOS objects, 21% free, 12MB/16MB, paused 34.909ms,1.421ms total 189.777ms
+12-10 02:37:51.566  4332  4342 W ive.yolo11stest: Suspending all threads took: 5.355ms
+12-10 02:37:51.663  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 8463KB/16MB, paused 6.420ms,12.134ms total 145.828ms
+12-10 02:37:51.677  4332  4341 I ive.yolo11stest: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-10 02:37:55.256  4332  4342 W ive.yolo11stest: Suspending all threads took: 5.248ms
+12-10 02:37:55.396  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 5.491ms,3.193ms total 152.563ms
+12-10 02:37:55.749  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 3(10MB) LOS objects, 47% free, 26MB/50MB, paused 56us,9.475ms total 75.847ms
+12-10 02:37:56.391  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 7% free, 47MB/50MB, paused 143us,7.268ms total 54.108ms
+12-10 02:37:56.720  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 180(34MB) LOS objects, 49% free, 12MB/25MB, paused 241us,3.271ms total 322.685ms
+12-10 02:37:57.010  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 110us,8.539ms total 66.768ms
+12-10 02:37:58.923  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 180(34MB) LOS objects, 49% free, 12MB/25MB, paused 118us,4.287ms total 227.656ms
+12-10 02:37:59.481  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 213us,5.749ms total 214.340ms
+12-10 02:38:00.915  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 115us,10.969ms total 203.195ms
+12-10 02:38:01.215  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 21% free, 12MB/16MB, paused 59us,5.841ms total 35.065ms
+12-10 02:38:01.826  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 12MB/25MB, paused 478us,2.862ms total 232.492ms
+12-10 02:38:02.111  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 25% free, 19MB/25MB, paused 146us,6.624ms total 25.424ms
+12-10 02:38:02.719  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 12MB/25MB, paused 221us,5.925ms total 80.477ms
+12-10 02:38:03.244  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 26% free, 19MB/25MB, paused 47us,3.363ms total 114.103ms
+12-10 02:38:04.240  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 15MB/31MB, paused 57us,5.285ms total 52.539ms
+12-10 02:38:04.773  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 89(13MB) LOS objects, 15% free, 26MB/31MB, paused 488us,5.309ms total 42.413ms
+12-10 02:38:05.005  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 12MB/25MB, paused 300us,3.308ms total 223.857ms
+12-10 02:38:05.364  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 112us,5.570ms total 119.818ms
+12-10 02:38:05.823  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 12MB/25MB, paused 162us,3.716ms total 203.745ms
+12-10 02:38:06.184  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 103us,2.517ms total 116.953ms
+12-10 02:38:06.320  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 12MB/25MB, paused 21.144ms,2.530ms total 127.687ms
+12-10 02:38:07.383  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 139us,8.745ms total 533.542ms
+12-10 02:38:08.452  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 12MB/25MB, paused 124us,2.558ms total 580.669ms
+12-10 02:38:08.700  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 12MB/25MB, paused 53us,15.327ms total 91.690ms
+12-10 02:38:09.076  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 49us,2.764ms total 150.225ms
+12-10 02:38:10.078  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 89(13MB) LOS objects, 39% free, 26MB/44MB, paused 52us,2.525ms total 139.211ms
+12-10 02:38:10.802  4332  4363 I YOLO11S_BENCH: BENCH case=P-102 n=30 warmup=5 inference_median_ms=432.47 inference_p95_ms=815.68 pipeline_median_ms=481.46 fps=2.08 detections=4 object_tp=2 object_fp=2 object_fn=0 target_tp=1 target_fp=0 target_fn=0
+12-10 02:38:11.952  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 120KB AllocSpace bytes, 267(41MB) LOS objects, 49% free, 12MB/25MB, paused 50us,2.416ms total 232.757ms
+12-10 02:38:12.342  4332  4342 W ive.yolo11stest: Suspending all threads took: 10.532ms
+12-10 02:38:12.402  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 100KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 10.707ms,21.151ms total 92.957ms
+12-10 02:38:12.495  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 12MB/25MB, paused 49us,20.082ms total 91.595ms
+12-10 02:38:14.104  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 12MB/25MB, paused 354us,5.469ms total 105.946ms
+12-10 02:38:15.268  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 25% free, 19MB/25MB, paused 61us,10.167ms total 30.253ms
+12-10 02:38:15.321  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 12MB/25MB, paused 59us,6.091ms total 40.091ms
+12-10 02:38:16.230  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 128us,9.425ms total 99.425ms
+12-10 02:38:17.496  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 22MB/44MB, paused 60us,18.366ms total 74.675ms
+12-10 02:38:19.009  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 156KB AllocSpace bytes, 89(13MB) LOS objects, 39% free, 26MB/44MB, paused 51us,19.612ms total 251.120ms
+12-10 02:38:22.379  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 267(41MB) LOS objects, 49% free, 12MB/25MB, paused 124us,18.884ms total 368.387ms
+12-10 02:38:23.537  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 12MB/25MB, paused 69us,6.624ms total 72.825ms
+12-10 02:38:24.474  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 1.405ms,2.863ms total 217.455ms
+12-10 02:38:26.661  4332  4342 W ive.yolo11stest: Suspending all threads took: 6.419ms
+12-10 02:38:26.973  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 268(43MB) LOS objects, 49% free, 12MB/25MB, paused 6.597ms,3.233ms total 378.802ms
+12-10 02:38:27.255  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 4.825ms,10.398ms total 104.455ms
+12-10 02:38:27.885  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 252us,4.600ms total 164.651ms
+12-10 02:38:28.302  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 12MB/25MB, paused 2.370ms,11.471ms total 125.675ms
+12-10 02:38:28.713  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 19MB/25MB, paused 50us,8.876ms total 117.435ms
+12-10 02:38:28.830  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 2(6408KB) LOS objects, 49% free, 12MB/25MB, paused 62us,2.526ms total 114.676ms
+12-10 02:38:29.316  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 153us,19.255ms total 139.033ms
+12-10 02:38:29.648  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 22MB/44MB, paused 2.232ms,6.632ms total 38.823ms
+12-10 02:38:30.310  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 89(13MB) LOS objects, 39% free, 26MB/44MB, paused 139us,17.370ms total 190.364ms
+12-10 02:38:31.332  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 267(41MB) LOS objects, 49% free, 12MB/25MB, paused 64us,3.143ms total 223.602ms
+12-10 02:38:32.616  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 91(20MB) LOS objects, 49% free, 12MB/25MB, paused 122us,24.007ms total 324.377ms
+12-10 02:38:34.849  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 181(38MB) LOS objects, 49% free, 12MB/25MB, paused 64us,10.235ms total 343.404ms
+12-10 02:38:35.288  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 26% free, 19MB/25MB, paused 108us,5.659ms total 105.878ms
+12-10 02:38:36.017  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 91(20MB) LOS objects, 49% free, 12MB/25MB, paused 78us,13.964ms total 58.418ms
+12-10 02:38:37.560  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 26% free, 19MB/25MB, paused 123us,12.159ms total 662.041ms
+12-10 02:38:37.951  4332  4363 I YOLO11S_BENCH: BENCH case=speed_40 n=30 warmup=5 inference_median_ms=537.20 inference_p95_ms=1323.68 pipeline_median_ms=584.30 fps=1.71 detections=2 object_tp=2 object_fp=0 object_fn=0 target_tp=1 target_fp=0 target_fn=0
+12-10 02:38:38.261  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 92KB AllocSpace bytes, 91(20MB) LOS objects, 49% free, 12MB/25MB, paused 1.421ms,7.204ms total 291.627ms
+12-10 02:38:38.765  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 100KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 1.092ms,9.102ms total 104.898ms
+12-10 02:38:39.432  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 60us,6.470ms total 287.522ms
+12-10 02:38:39.630  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 3(10MB) LOS objects, 47% free, 26MB/50MB, paused 71us,12.269ms total 77.963ms
+12-10 02:38:40.510  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 34% free, 33MB/50MB, paused 136us,16.748ms total 280.386ms
+12-10 02:38:41.936  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 269(48MB) LOS objects, 49% free, 13MB/26MB, paused 91us,6.949ms total 185.214ms
+12-10 02:38:43.033  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 2(6408KB) LOS objects, 49% free, 22MB/44MB, paused 253us,5.428ms total 36.307ms
+12-10 02:38:43.652  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 88(12MB) LOS objects, 35% free, 28MB/44MB, paused 57us,4.510ms total 158.264ms
+12-10 02:38:44.917  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 179(29MB) LOS objects, 47% free, 26MB/50MB, paused 55us,3.719ms total 136.627ms
+12-10 02:38:45.696  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 89(13MB) LOS objects, 47% free, 26MB/50MB, paused 131us,10.587ms total 108.168ms
+12-10 02:38:47.417  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 267(41MB) LOS objects, 49% free, 12MB/25MB, paused 69us,2.650ms total 505.728ms
+12-10 02:38:49.412  4332  4342 W ive.yolo11stest: Suspending all threads took: 10.004ms
+12-10 02:38:49.427  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 89(13MB) LOS objects, 36% free, 22MB/35MB, paused 11.536ms,4.938ms total 30.324ms
+12-10 02:38:50.021  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 178(27MB) LOS objects, 49% free, 13MB/26MB, paused 105us,5.252ms total 47.185ms
+12-10 02:38:50.387  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 44% free, 14MB/26MB, paused 493us,5.303ms total 21.074ms
+12-10 02:38:51.639  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 0% free, 19MB/19MB, paused 65us,16.263ms total 99.789ms
+12-10 02:38:52.145  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 1.080ms,10.670ms total 115.063ms
+12-10 02:38:53.687  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 180(34MB) LOS objects, 49% free, 12MB/25MB, paused 59us,7.490ms total 342.915ms
+12-10 02:38:54.088  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 149us,2.835ms total 183.348ms
+12-10 02:38:55.542  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 13MB/26MB, paused 713us,3.468ms total 269.961ms
+12-10 02:38:56.156  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 19MB/26MB, paused 1.677ms,8.984ms total 108.366ms
+12-10 02:38:59.267  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 175(16MB) LOS objects, 25% free, 37MB/50MB, paused 114us,3.129ms total 140.626ms
+12-10 02:38:59.380  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 12MB/25MB, paused 110us,6.439ms total 101.622ms
+12-10 02:39:00.270  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 54us,8.685ms total 143.985ms
+12-10 02:39:01.014  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 22MB/44MB, paused 124us,9.320ms total 46.820ms
+12-10 02:39:01.908  4332  4363 I YOLO11S_BENCH: BENCH case=speed_50 n=30 warmup=5 inference_median_ms=629.21 inference_p95_ms=1045.58 pipeline_median_ms=689.71 fps=1.45 detections=5 object_tp=4 object_fp=1 object_fn=0 target_tp=2 target_fp=0 target_fn=0
+12-10 02:39:02.117  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 152KB AllocSpace bytes, 88(12MB) LOS objects, 35% free, 28MB/44MB, paused 50us,2.185ms total 189.119ms
+12-10 02:39:03.998  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 92KB AllocSpace bytes, 179(29MB) LOS objects, 47% free, 26MB/50MB, paused 658us,21.944ms total 394.225ms
+12-10 02:39:06.077  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 0% free, 51MB/51MB, paused 49us,8.121ms total 261.340ms
+12-10 02:39:06.400  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 36KB AllocSpace bytes, 181(38MB) LOS objects, 49% free, 12MB/25MB, paused 299us,2.862ms total 304.265ms
+12-10 02:39:07.781  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 764us,29.131ms total 223.888ms
+12-10 02:39:09.724  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 12MB/25MB, paused 428us,17.490ms total 83.661ms
+12-10 02:39:10.889  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 472us,2.607ms total 113.567ms
+12-10 02:39:11.055  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 12MB/25MB, paused 61us,1.996ms total 163.313ms
+12-10 02:39:12.849  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 124us,10.661ms total 126.116ms
+12-10 02:39:15.002  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 3(10MB) LOS objects, 47% free, 26MB/50MB, paused 120us,28.651ms total 196.787ms
+12-10 02:39:19.011  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 58us,9.972ms total 75.557ms
+12-10 02:39:20.485  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 128KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 16MB/32MB, paused 106us,11.357ms total 56.674ms
+12-10 02:39:22.165  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 89(13MB) LOS objects, 15% free, 26MB/32MB, paused 342us,5.207ms total 51.291ms
+12-10 02:39:22.203  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 12MB/25MB, paused 51us,5.129ms total 34.866ms
+12-10 02:39:22.960  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 51us,4.149ms total 184.457ms
+12-10 02:39:23.351  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 22MB/44MB, paused 327us,10.657ms total 41.326ms
+12-10 02:39:24.042  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 33MB/44MB, paused 54us,12.226ms total 216.745ms
+12-10 02:39:24.793  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 180(34MB) LOS objects, 49% free, 12MB/25MB, paused 113us,2.657ms total 102.955ms
+12-10 02:39:25.521  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 77us,5.846ms total 335.799ms
+12-10 02:39:25.884  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 8527KB/16MB, paused 79us,5.973ms total 66.868ms
+12-10 02:39:25.920  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 21% free, 12MB/16MB, paused 60us,7.224ms total 31.676ms
+12-10 02:39:26.767  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 12MB/25MB, paused 114us,7.264ms total 173.371ms
+12-10 02:39:27.562  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 110us,7.737ms total 140.984ms
+12-10 02:39:27.616  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 32KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 12MB/25MB, paused 139us,11.347ms total 53.599ms
+12-10 02:39:28.220  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/25MB, paused 57us,7.343ms total 131.158ms
+12-10 02:39:28.699  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 485us,23.822ms total 121.607ms
+12-10 02:39:30.131  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 91(20MB) LOS objects, 49% free, 13MB/26MB, paused 447us,7.681ms total 46.203ms
+12-10 02:39:30.499  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 19MB/26MB, paused 114us,6.811ms total 110.941ms
+12-10 02:39:31.149  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 34% free, 33MB/50MB, paused 55us,19.048ms total 93.709ms
+12-10 02:39:32.885  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 26% free, 19MB/26MB, paused 125us,4.662ms total 166.371ms
+12-10 02:39:33.401  4332  4363 I YOLO11S_BENCH: BENCH case=speed_60 n=30 warmup=5 inference_median_ms=650.03 inference_p95_ms=1845.66 pipeline_median_ms=681.10 fps=1.47 detections=5 object_tp=5 object_fp=0 object_fn=0 target_tp=1 target_fp=0 target_fn=0
+12-10 02:39:33.501  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 124KB AllocSpace bytes, 91(20MB) LOS objects, 49% free, 13MB/26MB, paused 718us,3.782ms total 115.609ms
+12-10 02:39:36.132  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 132us,9.241ms total 227.627ms
+12-10 02:39:37.520  4332  4342 W ive.yolo11stest: Suspending all threads took: 11.966ms
+12-10 02:39:37.543  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 44% free, 14MB/26MB, paused 12.208ms,3.676ms total 46.902ms
+12-10 02:39:38.888  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 128KB AllocSpace bytes, 2(6408KB) LOS objects, 47% free, 26MB/50MB, paused 130us,6.909ms total 152.301ms
+12-10 02:39:40.613  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 25% free, 37MB/50MB, paused 119us,3.407ms total 218.584ms
+12-10 02:39:41.573  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 181(38MB) LOS objects, 49% free, 13MB/26MB, paused 55us,7.515ms total 380.305ms
+12-10 02:39:42.168  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 155us,24.571ms total 283.131ms
+12-10 02:39:42.563  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 107us,13.263ms total 106.661ms
+12-10 02:39:42.925  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 13MB/26MB, paused 263us,4.173ms total 114.570ms
+12-10 02:39:44.542  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 1.408ms,13.988ms total 351.518ms
+12-10 02:39:45.227  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 19MB/26MB, paused 50us,6.501ms total 56.082ms
+12-10 02:39:45.255  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 2(6408KB) LOS objects, 49% free, 13MB/26MB, paused 49us,5.143ms total 27.309ms
+12-10 02:39:45.989  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 263us,13.372ms total 132.825ms
+12-10 02:39:46.780  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 120us,6.061ms total 85.184ms
+12-10 02:39:47.300  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 19MB/26MB, paused 1.006ms,19.023ms total 98.254ms
+12-10 02:39:47.380  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 2(6408KB) LOS objects, 49% free, 13MB/26MB, paused 56us,7.508ms total 78.495ms
+12-10 02:39:47.906  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 134us,12.388ms total 108.921ms
+12-10 02:39:48.454  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 1.907ms,7.507ms total 177.262ms
+12-10 02:39:48.751  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 14% free, 22MB/26MB, paused 142us,6.271ms total 35.283ms
+12-10 02:39:48.777  4332  4342 W ive.yolo11stest: Suspending all threads took: 7.432ms
+12-10 02:39:48.873  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 13MB/26MB, paused 7.767ms,3.420ms total 116.127ms
+12-10 02:39:50.210  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 89(13MB) LOS objects, 23% free, 27MB/35MB, paused 58us,8.157ms total 25.639ms
+12-10 02:39:52.100  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 178(27MB) LOS objects, 49% free, 13MB/26MB, paused 62us,7.754ms total 504.561ms
+12-10 02:39:53.620  4332  4354 I ive.yolo11stest: Waiting for a blocking GC ProfileSaver
+12-10 02:39:53.877  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 89(13MB) LOS objects, 39% free, 26MB/44MB, paused 61us,17.381ms total 486.170ms
+12-10 02:39:53.882  4332  4354 I ive.yolo11stest: WaitForGcToComplete blocked ProfileSaver on Background for 262.180ms
+12-10 02:39:55.484  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 267(41MB) LOS objects, 49% free, 13MB/26MB, paused 62us,7.767ms total 428.085ms
+12-10 02:39:55.702  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 19MB/26MB, paused 122us,9.134ms total 128.120ms
+12-10 02:39:56.202  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 91(20MB) LOS objects, 49% free, 13MB/26MB, paused 125us,13.151ms total 221.173ms
+12-10 02:39:56.716  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 13MB/26MB, paused 56us,3.920ms total 107.526ms
+12-10 02:39:57.184  4332  4363 I YOLO11S_BENCH: BENCH case=speed_80 n=30 warmup=5 inference_median_ms=519.55 inference_p95_ms=892.38 pipeline_median_ms=562.05 fps=1.78 detections=1 object_tp=1 object_fp=0 object_fn=0 target_tp=1 target_fp=0 target_fn=0
+12-10 02:39:57.725  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 120KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 59us,5.769ms total 526.949ms
+12-10 02:39:57.810  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 36KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 13MB/26MB, paused 79us,12.943ms total 84.918ms
+12-10 02:39:58.364  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 100KB AllocSpace bytes, 3(10MB) LOS objects, 50% free, 22MB/44MB, paused 1.203ms,5.197ms total 62.619ms
+12-10 02:39:59.089  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 33MB/44MB, paused 117us,3.971ms total 175.906ms
+12-10 02:39:59.924  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 180(34MB) LOS objects, 49% free, 13MB/26MB, paused 61us,22.909ms total 470.185ms
+12-10 02:40:00.608  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 57us,4.271ms total 382.572ms
+12-10 02:40:02.033  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 7% free, 47MB/51MB, paused 184us,4.017ms total 128.041ms
+12-10 02:40:02.332  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 180(34MB) LOS objects, 49% free, 13MB/26MB, paused 244us,5.974ms total 298.614ms
+12-10 02:40:03.390  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 143us,33.903ms total 733.858ms
+12-10 02:40:04.419  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 88(12MB) LOS objects, 35% free, 28MB/44MB, paused 63us,54.873ms total 239.400ms
+12-10 02:40:06.363  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 268(43MB) LOS objects, 49% free, 13MB/26MB, paused 58us,3.357ms total 414.055ms
+12-10 02:40:08.538  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 33MB/44MB, paused 439us,4.202ms total 118.449ms
+12-10 02:40:09.350  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 180(34MB) LOS objects, 49% free, 13MB/26MB, paused 141us,24.771ms total 378.536ms
+12-10 02:40:12.648  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 14% free, 22MB/26MB, paused 23.408ms,6.883ms total 56.965ms
+12-10 02:40:12.935  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 13MB/26MB, paused 3.036ms,32.535ms total 285.980ms
+12-10 02:40:18.026  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 34% free, 33MB/51MB, paused 60us,6.706ms total 75.829ms
+12-10 02:40:20.580  4332  4342 W ive.yolo11stest: Suspending all threads took: 5.467ms
+12-10 02:40:20.797  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 269(48MB) LOS objects, 49% free, 13MB/26MB, paused 6.999ms,1.964ms total 248.612ms
+12-10 02:40:22.729  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 13MB/26MB, paused 59us,13.010ms total 89.209ms
+12-10 02:40:24.150  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 394us,12.081ms total 99.306ms
+12-10 02:40:25.058  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 132us,9.381ms total 95.174ms
+12-10 02:40:26.034  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 175us,28.009ms total 125.786ms
+12-10 02:40:26.138  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 13MB/26MB, paused 61us,7.444ms total 88.589ms
+12-10 02:40:27.257  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 156KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 17.332ms,25.255ms total 131.153ms
+12-10 02:40:28.893  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 2111KB/4222KB, paused 102us,22.263ms total 75.895ms
+12-10 02:40:30.111  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 72us,2.478ms total 119.314ms
+12-10 02:40:30.770  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 119us,8.588ms total 72.404ms
+12-10 02:40:31.555  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 19MB/26MB, paused 135us,5.374ms total 61.880ms
+12-10 02:40:31.718  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 2(6408KB) LOS objects, 49% free, 13MB/26MB, paused 109us,6.326ms total 162.568ms
+12-10 02:40:32.152  4332  4363 I YOLO11S_BENCH: BENCH case=STOP n=30 warmup=5 inference_median_ms=883.92 inference_p95_ms=1953.03 pipeline_median_ms=912.29 fps=1.10 detections=1 object_tp=1 object_fp=0 object_fn=0 target_tp=1 target_fp=0 target_fn=0
+12-10 02:40:32.348  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 120KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 224us,8.472ms total 163.165ms
+12-10 02:40:32.797  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 119us,4.793ms total 139.452ms
+12-10 02:40:33.553  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 124KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 253us,6.516ms total 52.832ms
+12-10 02:40:33.784  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 13MB/26MB, paused 57us,3.349ms total 214.291ms
+12-10 02:40:35.434  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 70us,5.741ms total 556.848ms
+12-10 02:40:36.515  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 47% free, 27MB/51MB, paused 463us,4.455ms total 158.329ms
+12-10 02:40:38.540  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 180(34MB) LOS objects, 49% free, 13MB/26MB, paused 124us,10.629ms total 426.953ms
+12-10 02:40:38.967  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 1.168ms,11.359ms total 228.637ms
+12-10 02:40:39.591  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 88us,7.180ms total 115.091ms
+12-10 02:40:40.165  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 92(24MB) LOS objects, 49% free, 13MB/26MB, paused 122us,9.946ms total 265.685ms
+12-10 02:40:40.483  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 14% free, 22MB/26MB, paused 58us,5.983ms total 41.737ms
+12-10 02:40:40.600  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 13MB/26MB, paused 124us,14.393ms total 116.048ms
+12-10 02:40:41.305  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 81us,58.624ms total 339.335ms
+12-10 02:40:41.488  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 3(10MB) LOS objects, 49% free, 13MB/26MB, paused 65us,3.159ms total 177.119ms
+12-10 02:40:41.862  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 2.773ms,14.724ms total 197.097ms
+12-10 02:40:42.921  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 25% free, 33MB/44MB, paused 79us,2.788ms total 200.495ms
+12-10 02:40:43.236  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 180(34MB) LOS objects, 49% free, 13MB/26MB, paused 63us,7.615ms total 113.655ms
+12-10 02:40:43.624  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 86(3096KB) LOS objects, 7% free, 23MB/26MB, paused 56us,3.059ms total 141.482ms
+12-10 02:40:45.226  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 91(20MB) LOS objects, 49% free, 13MB/26MB, paused 1.320ms,7.043ms total 140.654ms
+12-10 02:40:45.696  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 26% free, 19MB/26MB, paused 48us,2.449ms total 117.733ms
+12-10 02:40:46.632  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 89(13MB) LOS objects, 39% free, 26MB/44MB, paused 61us,7.999ms total 129.993ms
+12-10 02:40:48.023  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 267(41MB) LOS objects, 49% free, 13MB/26MB, paused 80us,6.698ms total 122.921ms
+12-10 02:40:48.783  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 26% free, 19MB/26MB, paused 252us,10.795ms total 224.583ms
+12-10 02:40:49.182  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 2(6408KB) LOS objects, 47% free, 27MB/51MB, paused 332us,8.879ms total 73.337ms
+12-10 02:40:50.125  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 87(7900KB) LOS objects, 34% free, 33MB/51MB, paused 53us,23.461ms total 270.595ms
+12-10 02:40:51.143  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 21% free, 13MB/16MB, paused 57us,9.894ms total 42.779ms
+12-10 02:40:51.992  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 68KB AllocSpace bytes, 89(13MB) LOS objects, 49% free, 13MB/26MB, paused 855us,6.689ms total 73.049ms
+12-10 02:40:53.146  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 92KB AllocSpace bytes, 87(7900KB) LOS objects, 26% free, 19MB/26MB, paused 61us,9.984ms total 297.385ms
+12-10 02:40:53.669  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 2(6408KB) LOS objects, 47% free, 26MB/50MB, paused 153us,23.556ms total 134.922ms
+12-10 02:40:54.542  4332  4342 I ive.yolo11stest: Background young concurrent mark compact GC freed 96KB AllocSpace bytes, 86(3096KB) LOS objects, 25% free, 37MB/50MB, paused 62us,3.923ms total 105.328ms
+12-10 02:40:55.339  4332  4342 I ive.yolo11stest: Background concurrent mark compact GC freed 64KB AllocSpace bytes, 181(38MB) LOS objects, 49% free, 13MB/26MB, paused 829us,24.649ms total 445.174ms
+12-10 02:40:55.413  4332  4363 I YOLO11S_BENCH: BENCH case=NO_SIGN n=30 warmup=5 inference_median_ms=535.26 inference_p95_ms=870.33 pipeline_median_ms=560.74 fps=1.78 detections=0 object_tp=0 object_fp=0 object_fn=0 target_tp=0 target_fp=0 target_fn=0
+12-10 02:40:55.455  4332  4363 I YOLO11S_BENCH: BENCH_REPORT_PATH=/data/user/0/com.aidrive.yolo11stest/files/benchmark-report.json target_tp=7 target_fp=0 target_fn=0 object_tp=15 object_fp=3 object_fn=0 pss_baseline_kib=34433 pss_loaded_kib=118629 pss_peak_kib=319822 pss_after_kib=280999

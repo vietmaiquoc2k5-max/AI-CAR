@@ -1,4 +1,20 @@
-﻿plugins { id("com.android.application") }
+plugins { id("com.android.application") }
+
+abstract class StageVehicleModelAsset : org.gradle.api.DefaultTask() {
+    @get:org.gradle.api.tasks.InputFile
+    abstract val modelSource: org.gradle.api.file.RegularFileProperty
+
+    @get:org.gradle.api.tasks.OutputDirectory
+    abstract val outputDirectory: org.gradle.api.file.DirectoryProperty
+
+    @org.gradle.api.tasks.TaskAction
+    fun stage() {
+        val source = modelSource.get().asFile
+        val destination = outputDirectory.file(source.name).get().asFile
+        destination.parentFile.mkdirs()
+        source.copyTo(destination, overwrite = true)
+    }
+}
 
 android {
     namespace = "com.aidrive.yolo11sexperiment"
@@ -13,6 +29,26 @@ android {
     androidResources { noCompress += "onnx" }
 }
 
+val stageVehicleModelAsset = tasks.register<StageVehicleModelAsset>("stageVehicleModelAsset") {
+    modelSource.set(rootProject.layout.projectDirectory.file("../../../../app/src/main/assets/yolo26n_w8a32.tflite"))
+    outputDirectory.set(layout.buildDirectory.dir("generated/vehicle-assets"))
+}
+
+androidComponents.onVariants { variant ->
+    variant.sources.assets?.addGeneratedSourceDirectory(
+        stageVehicleModelAsset,
+        StageVehicleModelAsset::outputDirectory,
+    )
+}
+
 dependencies {
     implementation("com.microsoft.onnxruntime:onnxruntime-android:1.32.0")
+    implementation("com.google.ai.edge.litert:litert:2.3.0")
+    implementation("com.google.ai.edge.litert:litert-gpu:2.3.0")
+    implementation("androidx.camera:camera-core:1.4.2")
+}
+
+// LiteRT 2.3.0 publishes Kotlin 2.4 metadata; the Android plugin compiler is Kotlin 2.2.
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    compilerOptions.freeCompilerArgs.add("-Xskip-metadata-version-check")
 }

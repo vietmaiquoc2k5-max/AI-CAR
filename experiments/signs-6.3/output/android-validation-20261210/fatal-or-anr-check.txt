@@ -1,0 +1,1 @@
+﻿No FATAL EXCEPTION or ANR entry matched for com.aidrive.yolo11stest in the captured emulator Logcat.

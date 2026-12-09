@@ -1,0 +1,164 @@
+{
+  "experiment": "VR-TSD target-class evaluation on seven labeled images",
+  "model": "experiments/candidates/vr-tsd/best.onnx",
+  "model_bytes": 12270026,
+  "model_sha256": "f5366288bea79236161afaa26f12a6a99d0073d4c4b36573ac779a2a829da702",
+  "runtime": "Ultralytics ONNX Runtime CPU",
+  "classes": 40,
+  "exact_target_class_ids": {
+    "102-cam-di-nguoc-chieu": 0,
+    "127-toc-do-toi-da-40": 2,
+    "127-toc-do-toi-da-50": 39,
+    "127-toc-do-toi-da-60": 12,
+    "127-toc-do-toi-da-80": 41
+  },
+  "stop_class_supported": false,
+  "confidence_threshold": 0.25,
+  "nms_iou_threshold": 0.45,
+  "match_iou_threshold": 0.5,
+  "workload": "Seven held-out labeled test images; model initialization excluded; one measured prediction pass per image; no warm-up.",
+  "target_counts_iou50": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 3
+  },
+  "target_precision": 1.0,
+  "target_recall": 0.5714285714285714,
+  "first_pass_latency_ms": {
+    "mean": 1004.2784142857662,
+    "median": 362.2550999998566,
+    "min": 294.76480000039373,
+    "max": 4937.378699999954
+  },
+  "note": "Only exact named speed classes and P-102 are counted. No generic maximum-speed class is converted into 40/50/60/80; STOP is unsupported.",
+  "per_image": [
+    {
+      "case": "P-102",
+      "image": "P-102_1010.jpg",
+      "latency_ms_first_pass_no_warmup": 4937.378699999954,
+      "target_counts_iou50": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "target_detections": []
+    },
+    {
+      "case": "speed_40",
+      "image": "speed_40_0468.jpg",
+      "latency_ms_first_pass_no_warmup": 376.370400000269,
+      "target_counts_iou50": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "target_detections": [
+        {
+          "class_id": 11,
+          "class_name": "127-toc-do-toi-da-40",
+          "dataset_class_id": 2,
+          "confidence": 0.3479745090007782,
+          "box_xyxy": [
+            110.18553161621094,
+            205.76531982421875,
+            132.26678466796875,
+            225.51766967773438
+          ]
+        }
+      ]
+    },
+    {
+      "case": "speed_50",
+      "image": "speed_50_2914.jpg",
+      "latency_ms_first_pass_no_warmup": 362.2550999998566,
+      "target_counts_iou50": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "target_detections": [
+        {
+          "class_id": 12,
+          "class_name": "127-toc-do-toi-da-50",
+          "dataset_class_id": 39,
+          "confidence": 0.593719482421875,
+          "box_xyxy": [
+            100.90557098388672,
+            159.83396911621094,
+            115.94762420654297,
+            176.45240783691406
+          ]
+        },
+        {
+          "class_id": 12,
+          "class_name": "127-toc-do-toi-da-50",
+          "dataset_class_id": 39,
+          "confidence": 0.5311020016670227,
+          "box_xyxy": [
+            217.5186309814453,
+            171.50656127929688,
+            233.12989807128906,
+            188.29925537109375
+          ]
+        }
+      ]
+    },
+    {
+      "case": "speed_60",
+      "image": "speed_60_6418.jpg",
+      "latency_ms_first_pass_no_warmup": 313.7624000000869,
+      "target_counts_iou50": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "target_detections": [
+        {
+          "class_id": 13,
+          "class_name": "127-toc-do-toi-da-60",
+          "dataset_class_id": 12,
+          "confidence": 0.763879656791687,
+          "box_xyxy": [
+            366.5482177734375,
+            259.61053466796875,
+            386.4454345703125,
+            290.46966552734375
+          ]
+        }
+      ]
+    },
+    {
+      "case": "speed_80",
+      "image": "speed_80_3715.jpg",
+      "latency_ms_first_pass_no_warmup": 333.9363999998568,
+      "target_counts_iou50": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "target_detections": []
+    },
+    {
+      "case": "STOP",
+      "image": "STOP_3478.jpg",
+      "latency_ms_first_pass_no_warmup": 294.76480000039373,
+      "target_counts_iou50": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "target_detections": []
+    },
+    {
+      "case": "NO_SIGN",
+      "image": "NO_SIGN_1705.jpg",
+      "latency_ms_first_pass_no_warmup": 411.4810999999463,
+      "target_counts_iou50": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "target_detections": []
+    }
+  ]
+}

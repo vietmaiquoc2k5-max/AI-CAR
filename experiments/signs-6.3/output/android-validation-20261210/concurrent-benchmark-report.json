@@ -1,0 +1,244 @@
+{
+  "experiment": "YOLO26n + YOLO11s concurrent labeled-image resource benchmark",
+  "device": {
+    "model": "sdk_gphone64_x86_64",
+    "manufacturer": "Google",
+    "abi": "x86_64",
+    "api_level": 37
+  },
+  "runtime": "YOLO26n LiteRT 2.3.0 on GPU; YOLO11s ONNX Runtime Android 1.32.0 CPU (4 intra-op threads)",
+  "workload": {
+    "labeled_images": 7,
+    "warmup_runs_per_sign_image": 5,
+    "measured_sign_runs_per_image": 30,
+    "sign_worker_period_ms": 200,
+    "vehicle_worker_period_ms": 100,
+    "note": "Both models ran on separate workers using the bundled seven labeled still images. Resource test only; not a video or accuracy claim for the vehicle model."
+  },
+  "duration_seconds": 152.003833226,
+  "vehicle_model": {
+    "name": "YOLO26n w8a32",
+    "sha256": "15c3726c854de95b3b676aa677f7f57727cb61221012aa741a9cc383c1665e50",
+    "bytes": 2875561,
+    "measured_frames": 1110,
+    "actual_fps": 7.302447421504475,
+    "pipeline_latency_ms": {
+      "mean_ms": 113.02935427567584,
+      "median_ms": 81.379305,
+      "p90_ms": 184.187837,
+      "p95_ms": 245.3425,
+      "min_ms": 36.047836,
+      "max_ms": 2947.167345
+    }
+  },
+  "sign_model": {
+    "name": "YOLO11s Vietnam",
+    "sha256": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+    "bytes": 38055211,
+    "measured_inferences": 210,
+    "actual_fps": 1.381544106771117,
+    "session_latency_ms": {
+      "mean_ms": 529.9726254095235,
+      "median_ms": 300.795828,
+      "p90_ms": 1149.691993,
+      "p95_ms": 1250.166243,
+      "min_ms": 205.058199,
+      "max_ms": 1739.90019
+    },
+    "pipeline_latency_ms": {
+      "mean_ms": 585.0725787714287,
+      "median_ms": 324.140031,
+      "p90_ms": 1262.74008,
+      "p95_ms": 1451.132772,
+      "min_ms": 230.577327,
+      "max_ms": 1962.764395
+    },
+    "target_counts_iou50": {
+      "tp": 7,
+      "fp": 1,
+      "fn": 0
+    },
+    "per_image": [
+      {
+        "case": "P-102",
+        "image": "P-102_1010.jpg",
+        "target_counts_iou50": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "detections": [
+          {
+            "class_id": 0,
+            "class_name": "No Entry",
+            "label_vi": "P-102 ? Cấm đi ngược chiều",
+            "confidence": 0.8251428604125977,
+            "box_xyxy": [
+              57.926773,
+              401.23163,
+              64.49128,
+              407.3247
+            ]
+          }
+        ]
+      },
+      {
+        "case": "speed_40",
+        "image": "speed_40_0468.jpg",
+        "target_counts_iou50": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "detections": [
+          {
+            "class_id": 2,
+            "class_name": "Speed limit 40km\/h",
+            "label_vi": "Giới hạn tốc độ 40km\/h",
+            "confidence": 0.9060674905776978,
+            "box_xyxy": [
+              110.2449,
+              205.74606,
+              132.25296,
+              227.03195
+            ]
+          }
+        ]
+      },
+      {
+        "case": "speed_50",
+        "image": "speed_50_2914.jpg",
+        "target_counts_iou50": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0
+        },
+        "detections": [
+          {
+            "class_id": 39,
+            "class_name": "Speed limit 50km\/h",
+            "label_vi": "Giới hạn tốc độ 50km\/h",
+            "confidence": 0.8822960257530212,
+            "box_xyxy": [
+              101.052925,
+              160.89682,
+              115.961815,
+              176.40555
+            ]
+          },
+          {
+            "class_id": 39,
+            "class_name": "Speed limit 50km\/h",
+            "label_vi": "Giới hạn tốc độ 50km\/h",
+            "confidence": 0.8000676035881042,
+            "box_xyxy": [
+              218.02615,
+              172.49423,
+              232.52719,
+              187.79971
+            ]
+          },
+          {
+            "class_id": 12,
+            "class_name": "Speed limit 60km\/h",
+            "label_vi": "Giới hạn tốc độ 60km\/h",
+            "confidence": 0.7371090054512024,
+            "box_xyxy": [
+              0,
+              166.84183,
+              6.2774353,
+              187.28116
+            ]
+          }
+        ]
+      },
+      {
+        "case": "speed_60",
+        "image": "speed_60_6418.jpg",
+        "target_counts_iou50": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "detections": [
+          {
+            "class_id": 12,
+            "class_name": "Speed limit 60km\/h",
+            "label_vi": "Giới hạn tốc độ 60km\/h",
+            "confidence": 0.9030718803405762,
+            "box_xyxy": [
+              366.6052,
+              260.21573,
+              384.09775,
+              291.3627
+            ]
+          }
+        ]
+      },
+      {
+        "case": "speed_80",
+        "image": "speed_80_3715.jpg",
+        "target_counts_iou50": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "detections": [
+          {
+            "class_id": 41,
+            "class_name": "Speed limit 80km\/h",
+            "label_vi": "Giới hạn tốc độ 80km\/h",
+            "confidence": 0.9320694804191589,
+            "box_xyxy": [
+              258.94733,
+              140.03104,
+              435.15118,
+              469.9979
+            ]
+          }
+        ]
+      },
+      {
+        "case": "STOP",
+        "image": "STOP_3478.jpg",
+        "target_counts_iou50": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "detections": [
+          {
+            "class_id": 64,
+            "class_name": "Stop",
+            "label_vi": "STOP ? Dừng lại",
+            "confidence": 0.9196767210960388,
+            "box_xyxy": [
+              118.256226,
+              129.59332,
+              546.28815,
+              560.0025
+            ]
+          }
+        ]
+      },
+      {
+        "case": "NO_SIGN",
+        "image": "NO_SIGN_1705.jpg",
+        "target_counts_iou50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "detections": []
+      }
+    ]
+  },
+  "process_memory_kib": {
+    "process_baseline_before_sign_model_kib": 36742,
+    "after_sign_model_load_kib": 127808,
+    "both_models_loaded_kib": 181488,
+    "peak_sampled_while_both_workers_ran_kib": 393653,
+    "after_benchmark_kib": 344012
+  },
+  "warning": "Experimental resource run on still images. No traffic advice or alerts were generated."
+}

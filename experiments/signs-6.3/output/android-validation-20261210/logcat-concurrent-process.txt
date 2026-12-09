@@ -1,0 +1,1045 @@
+12-10 02:23:09.858 D/LauncherAppsService(  721): onPackageAdded: user=UserHandle{0}, packageName=com.aidrive.yolo11stest
+12-10 02:23:09.861 D/LauncherAppsService(  721): onPackageAdded: Skipping - package filtered for user=UserHandle{0}, packageName=com.aidrive.yolo11stest
+12-10 02:23:09.861 D/LauncherAppsService(  721): onPackageAdded: triggering onPackageAdded for user=UserHandle{0}, packageName=com.aidrive.yolo11stest
+12-10 02:23:09.861 D/LauncherAppsService(  721): onPackageAdded: triggering onPackageAdded for user=UserHandle{0}, packageName=com.aidrive.yolo11stest
+12-10 02:23:09.862 D/LauncherAppsService(  721): onPackageAdded: triggering onPackageAdded for user=UserHandle{0}, packageName=com.aidrive.yolo11stest
+12-10 02:23:09.865 D/LauncherApps( 1219): onPackageAdded 0,com.aidrive.yolo11stest
+12-10 02:23:09.870 D/LauncherAppsCallbackImpl( 1219): onPackageAdded triggered for packageName=com.aidrive.yolo11stest, user=UserHandle{0}
+12-10 02:23:09.875 D/LauncherApps( 1051): onPackageAdded 0,com.aidrive.yolo11stest
+12-10 02:23:09.886 I/AppsFilter(  721): interaction: PackageSetting{c33ccec com.android.microdroid.empty_payload/10223} -> PackageSetting{50658b5 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:09.886 I/AppsFilter(  721): interaction: PackageSetting{3b91b4a com.aidrive.assist.vtsryoloxexperiment/10239} -> PackageSetting{50658b5 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:09.887 I/AppsFilter(  721): interaction: PackageSetting{15d5abb com.aidrive.assist.depthexperiment/10237} -> PackageSetting{50658b5 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:09.887 I/AppsFilter(  721): interaction: PackageSetting{e06cbd8 com.aidrive.vtsrtest54/10235} -> PackageSetting{50658b5 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:09.887 I/AppsFilter(  721): interaction: PackageSetting{c10cb31 com.aidrive.assist.roadsegexperiment/10238} -> PackageSetting{50658b5 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:09.887 I/AppsFilter(  721): interaction: PackageSetting{9f5a216 com.aidrive.assist/10236} -> PackageSetting{50658b5 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:09.947 D/LauncherApps( 1569): onPackageAdded 0,com.aidrive.yolo11stest
+12-10 02:23:09.951 I/adbd    (  540): adbd service requested 'shell,v2,TERM=dumb,raw:am start -n com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity -a com.aidrive.yolo11sexperiment.CONCURRENT_BENCHMARK'
+12-10 02:23:10.026 V/MessagingReadRestrictionAllowlistMonitor( 1199): onBroadcastReceived: No AppOp changes for package: com.aidrive.yolo11stest
+12-10 02:23:10.051 I/SatelliteAppTracker( 1199): onPackageModified : com.aidrive.yolo11stest
+12-10 02:23:10.052 D/SatelliteAppTracker( 1199): packageName: com.aidrive.yolo11stest, value: null
+12-10 02:23:10.059 D/CarrierSvcBindHelper( 1199): onPackageModified: com.aidrive.yolo11stest
+12-10 02:23:10.154 D/ShortcutService(  721): changing package: com.aidrive.yolo11stest userId=0
+12-10 02:23:10.397 V/ActivityTaskManager(  721): TaskLaunchParamsModifier: phase=3 task=Task{6050b92 #30 type=standard A=10240:com.aidrive.yolo11stest} activity=ActivityRecord{207048365 u0 com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@73825910 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@73825910 skip-bounds-fullscreen
+12-10 02:23:10.399 I/ActivityTaskManager(  721): START u0 {act=com.aidrive.yolo11sexperiment.CONCURRENT_BENCHMARK flg=0x10000000 xflg=0x5 cmp=com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (com.android.shell) (BAL_ALLOW_PERMISSION) result code=0
+12-10 02:23:10.561 V/WindowManagerShell( 1051): Transition requested (#27): android.os.BinderProxy@70685de TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=30 effectiveUid=10240 displayId=0 isRunning=true baseIntent=Intent { act=com.aidrive.yolo11sexperiment.CONCURRENT_BENCHMARK flg=0x10000000 cmp=com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity } baseActivity=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity} topActivity=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity} origActivity=null realActivity=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=765903 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@244d3bf} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{48c8a8c com.aidrive.yolo11sexperiment.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isInteractive=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 2400, 1080) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransitionInfo = null, displayChanges = null, requestedLocation = null, userChange = null, windowingLayerChange = null, fullscreenRequestChange = null, flags = 0, debugId = 27 }
+12-10 02:23:10.616 I/ActivityManager(  721): Start proc 5303:com.aidrive.yolo11stest/u0a240 for next-top-activity {com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity}
+12-10 02:23:10.649 D/ImsResolver( 1199): maybeAddedImsService, packageName: com.aidrive.yolo11stest
+12-10 02:23:10.649 V/ImsResolver( 1199): searchForImsServices: package=com.aidrive.yolo11stest, users=[UserHandle{0}]
+12-10 02:23:10.653 V/ImsResolver( 1199): searchForImsServices: package=com.aidrive.yolo11stest, users=[UserHandle{0}]
+12-10 02:23:10.716 W/LauncherActivityCachingLogic( 1219): loadIcon: Default app icon returned from PackageManager. component=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity}, user=UserHandle{0}
+12-10 02:23:10.716 D/SatelliteController( 1199): packageStateChanged: package:com.aidrive.yolo11stest defaultSmsPackageName: com.google.android.apps.messaging satelliteGatewayServicePackageName:
+12-10 02:23:10.786 W/LauncherActivityCachingLogic( 1219): loadIcon: Default app icon returned from PackageManager. component=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity}, user=UserHandle{0}
+12-10 02:23:10.788 D/AlphabeticIndexCompat( 1219): computeSectionName: cs: AI Drive Assist YOLO11s Lab sectionName: A
+12-10 02:23:10.790 I/AppsFilter(  721): interaction: PackageSetting{c33ccec com.android.microdroid.empty_payload/10223} -> PackageSetting{99fb813 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:10.793 I/AppsFilter(  721): interaction: PackageSetting{3b91b4a com.aidrive.assist.vtsryoloxexperiment/10239} -> PackageSetting{99fb813 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:10.793 I/AppsFilter(  721): interaction: PackageSetting{15d5abb com.aidrive.assist.depthexperiment/10237} -> PackageSetting{99fb813 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:10.793 I/AppsFilter(  721): interaction: PackageSetting{e06cbd8 com.aidrive.vtsrtest54/10235} -> PackageSetting{99fb813 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:10.793 I/AppsFilter(  721): interaction: PackageSetting{c10cb31 com.aidrive.assist.roadsegexperiment/10238} -> PackageSetting{99fb813 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:10.793 I/AppsFilter(  721): interaction: PackageSetting{9f5a216 com.aidrive.assist/10236} -> PackageSetting{99fb813 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:10.880 I/Zygote  ( 5303): Process 5303 created for com.aidrive.yolo11stest
+12-10 02:23:10.880 I/ive.yolo11stest( 5303): Late-enabling -Xcheck:jni
+12-10 02:23:11.004 D/Launcher.IconCache( 1219): Default icon returned for com.aidrive.yolo11stest
+12-10 02:23:11.178 I/ProximityAuth( 1593): [RecentAppsMediator] Package added: (user=UserHandle{0}) com.aidrive.yolo11stest
+12-10 02:23:11.224 I/ive.yolo11stest( 5303): Using generational CollectorTypeCMC GC.
+12-10 02:23:11.225 W/ive.yolo11stest( 5303): Unexpected CPU variant for x86: x86_64.
+12-10 02:23:11.225 W/ive.yolo11stest( 5303): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-10 02:23:11.377 D/WindowManager(  721): setClientSurface Surface(name=VRI-Splash Screen com.aidrive.yolo11stest#211)/@0xd59c91f for 2ae14a4 Splash Screen com.aidrive.yolo11stest
+12-10 02:23:11.380 D/CoreBackPreview(  721): Window{2ae14a4 u0 Splash Screen com.aidrive.yolo11stest}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@77c446c, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-10 02:23:11.407 I/Surface ( 1051): Creating surface for consumer VRI[yolo11stest]#7(BLAST Consumer)7 with slotExpansion=1 for 64 slots
+12-10 02:23:11.454 I/system_server(  721): Background concurrent mark compact GC freed 6635KB AllocSpace bytes, 7(140KB) LOS objects, 35% free, 43MB/67MB, paused 58.860ms,3.112ms total 2.665s
+12-10 02:23:11.740 I/AiAiEcho( 1569): AppFetcherImplV2 updateApps package:[com.aidrive.yolo11stest], userId:[0], reason:[package is added.].
+12-10 02:23:11.774 V/WindowManager(  721): Sent Transition (#27) createdAt=12-10 02:23:10.209 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=30 effectiveUid=10240 displayId=0 isRunning=true baseIntent=Intent { act=com.aidrive.yolo11sexperiment.CONCURRENT_BENCHMARK flg=0x10000000 cmp=com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity } baseActivity=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity} topActivity=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity} origActivity=null realActivity=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=765903 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{d5fa3f5 Task{6050b92 #30 type=standard A=10240:com.aidrive.yolo11stest}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{a2ba58a com.aidrive.yolo11sexperiment.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isInteractive=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 2400, 1080) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransitionInfo = null, displayChanges = null, requestedLocation = null, userChange = null, windowingLayerChange = null, fullscreenRequestChange = null, flags = 0, debugId = 27 }
+12-10 02:23:11.774 V/WindowManager(  721):         {WCT{RemoteToken{d5fa3f5 Task{6050b92 #30 type=standard A=10240:com.aidrive.yolo11stest}}} m=OPEN f=MOVE_TO_TOP|FLAG_CHANGED_INTERACTIVE leash=Surface(name=Task=30#206)/@0xc3c8f94 sb=Rect(0, 0 - 2400, 1080) eb=Rect(0, 0 - 2400, 1080) epz=Point(2400, 1080) d=0 endFixedRotation=0 taskParent=-1 winMode=1 userId=0},
+12-10 02:23:12.042 I/AiAiEcho( 1569): AppIndexer Package:[com.aidrive.yolo11stest] UserProfile:[0] Enabled:[true].
+12-10 02:23:12.043 I/AiAiEcho( 1569): AppFetcherImplV2 updateApps package:[com.aidrive.yolo11stest], userId:[0], reason:[package is updated.].
+12-10 02:23:12.161 W/LauncherActivityCachingLogic( 1219): loadIcon: Default app icon returned from PackageManager. component=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity}, user=UserHandle{0}
+12-10 02:23:12.287 W/LauncherActivityCachingLogic( 1219): loadIcon: Default app icon returned from PackageManager. component=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity}, user=UserHandle{0}
+12-10 02:23:12.287 D/AlphabeticIndexCompat( 1219): computeSectionName: cs: AI Drive Assist YOLO11s Lab sectionName: A
+12-10 02:23:12.512 D/nativeloader( 5303): Configuring clns-9 for other apk /data/app/~~D8cfW5Gouku1rpjoR9peEQ==/com.aidrive.yolo11stest-PR7lmuifzSIzb_bzZEb_iQ==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~D8cfW5Gouku1rpjoR9peEQ==/com.aidrive.yolo11stest-PR7lmuifzSIzb_bzZEb_iQ==/lib/x86_64:/data/app/~~D8cfW5Gouku1rpjoR9peEQ==/com.aidrive.yolo11stest-PR7lmuifzSIzb_bzZEb_iQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.yolo11stest
+12-10 02:23:12.548 V/GraphicsEnvironment( 5303): com.aidrive.yolo11stest is not listed in per-application setting
+12-10 02:23:12.636 D/nativeloader( 5303): Load /data/app/~~D8cfW5Gouku1rpjoR9peEQ==/com.aidrive.yolo11stest-PR7lmuifzSIzb_bzZEb_iQ==/base.apk!/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~D8cfW5Gouku1rpjoR9peEQ==/com.aidrive.yolo11stest-PR7lmuifzSIzb_bzZEb_iQ==/base.apk): ok
+12-10 02:23:12.638 E/ive.yolo11stest( 5303): No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-10 02:23:13.077 I/ive.yolo11stest( 5303): Using smaps_rollup for pss collection
+12-10 02:23:13.553 D/nativeloader( 5303): Load /data/app/~~D8cfW5Gouku1rpjoR9peEQ==/com.aidrive.yolo11stest-PR7lmuifzSIzb_bzZEb_iQ==/base.apk!/lib/x86_64/libonnxruntime4j_jni.so using class loader ns clns-9 (caller=/data/app/~~D8cfW5Gouku1rpjoR9peEQ==/com.aidrive.yolo11stest-PR7lmuifzSIzb_bzZEb_iQ==/base.apk): ok
+12-10 02:23:13.738 I/AppsFilter(  721): interaction: PackageSetting{c33ccec com.android.microdroid.empty_payload/10223} -> PackageSetting{2341e02 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:13.738 I/AppsFilter(  721): interaction: PackageSetting{3b91b4a com.aidrive.assist.vtsryoloxexperiment/10239} -> PackageSetting{2341e02 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:13.739 I/AppsFilter(  721): interaction: PackageSetting{15d5abb com.aidrive.assist.depthexperiment/10237} -> PackageSetting{2341e02 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:13.739 I/AppsFilter(  721): interaction: PackageSetting{e06cbd8 com.aidrive.vtsrtest54/10235} -> PackageSetting{2341e02 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:13.739 I/AppsFilter(  721): interaction: PackageSetting{c10cb31 com.aidrive.assist.roadsegexperiment/10238} -> PackageSetting{2341e02 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:13.739 I/AppsFilter(  721): interaction: PackageSetting{9f5a216 com.aidrive.assist/10236} -> PackageSetting{2341e02 com.aidrive.yolo11stest/10240} BLOCKED
+12-10 02:23:13.786 V/WindowManager(  721):         {WCT{RemoteToken{d5fa3f5 Task{6050b92 #30 type=standard A=10240:com.aidrive.yolo11stest}}} m=CHANGE f=NONE p=WCT{RemoteToken{acc686f DefaultTaskDisplayArea@73825910}} leash=Surface(name=Task=30#206)/@0xc3c8f94 sb=Rect(0, 0 - 2400, 1080) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 r=1->0:-1 taskParent=-1 winMode=1 userId=0},
+12-10 02:23:13.857 D/ShortcutService(  721): changing package: com.aidrive.yolo11stest userId=0
+12-10 02:23:13.909 V/MessagingReadRestrictionAllowlistMonitor( 1199): onBroadcastReceived: No AppOp changes for package: com.aidrive.yolo11stest
+12-10 02:23:14.037 I/SatelliteAppTracker( 1199): onPackageModified : com.aidrive.yolo11stest
+12-10 02:23:14.081 D/SatelliteAppTracker( 1199): packageName: com.aidrive.yolo11stest, value: null
+12-10 02:23:14.384 I/AiAiEcho( 1569): AppIndexer Package:[com.aidrive.yolo11stest] UserProfile:[0] Enabled:[true].
+12-10 02:23:14.384 I/AiAiEcho( 1569): AppFetcherImplV2 updateApps package:[com.aidrive.yolo11stest], userId:[0], reason:[package is updated.].
+12-10 02:23:14.506 D/CarrierSvcBindHelper( 1199): onPackageModified: com.aidrive.yolo11stest
+12-10 02:23:14.744 D/SatelliteController( 1199): packageStateChanged: package:com.aidrive.yolo11stest defaultSmsPackageName: com.google.android.apps.messaging satelliteGatewayServicePackageName:
+12-10 02:23:14.745 D/ImsResolver( 1199): maybeAddedImsService, packageName: com.aidrive.yolo11stest
+12-10 02:23:14.745 V/ImsResolver( 1199): searchForImsServices: package=com.aidrive.yolo11stest, users=[UserHandle{0}]
+12-10 02:23:14.746 V/ImsResolver( 1199): searchForImsServices: package=com.aidrive.yolo11stest, users=[UserHandle{0}]
+12-10 02:23:14.807 W/LauncherActivityCachingLogic( 1219): loadIcon: Default app icon returned from PackageManager. component=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity}, user=UserHandle{0}
+12-10 02:23:14.914 W/LauncherActivityCachingLogic( 1219): loadIcon: Default app icon returned from PackageManager. component=ComponentInfo{com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity}, user=UserHandle{0}
+12-10 02:23:14.927 D/CoreBackPreview(  721): Window{fd65c87 u0 com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2686e11, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-10 02:23:14.958 D/AlphabeticIndexCompat( 1219): computeSectionName: cs: AI Drive Assist YOLO11s Lab sectionName: A
+12-10 02:23:15.115 I/system_server(  721): Background young concurrent mark compact GC freed 25MB AllocSpace bytes, 26(1036KB) LOS objects, 40% free, 35MB/59MB, paused 1.246ms,1.175ms total 1.289s
+12-10 02:23:15.173 W/WellbeingSettingsProvid( 2209): java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 12 milliseconds, 595135 nanoseconds delay) for ojl@f4cb06d[status=PENDING, info=[inputFuture=[ojk@2b684a2[status=PENDING, setFuture=[oir@b6c0533[status=PENDING, info=[inputFuture=[ojl@f05f0f0[status=PENDING, info=[inputFuture=[ojl@e90e669[status=PENDING, info=[inputFuture=[okf@81c48ee[status=PENDING, info=[futures=[ojl@857c18f[status=PENDING, info=[inputFuture=[ojl@df12c1c[status=PENDING, info=[inputFuture=[olf@4c88025[status=PENDING, info=[delegate=[oml@20805fa[status=PENDING, setFuture=[ojl@898e7ab[status=PENDING, info=[inputFuture=[ojk@8f2ee08[status=PENDING, info=[inputFuture=[olf@625f9a1[status=PENDING, info=[delegate=[oml@3c087c6[status=PENDING, setFuture=[ojk@b7c5387[status=PENDING, info=[function=[propagating=[ela@6cce2b4]]]]]]]]]], function=[propagating=[eck@d878edd]]]]], function=[propagating=[ecm@c2d5a52]]]]]]]]]], function=[propagating=[ebx@e40a123]]]]], function=[propagating=[fis@6af7620]]]]]]]], function=[propagating=[fej@b733bd9]]]]], function=[propagating=[dzn@f22c99e]]]]], exceptionType=[class java.lang.Throwable], fallback=[propagating=[ecm@9722c7f]]]]]]], function=[propagating=[dzn@865d44c]]]]
+12-10 02:23:15.404 D/WindowManager(  721): setClientSurface Surface(name=VRI-com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity#219)/@0x98746b2 for fd65c87 com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity
+12-10 02:23:16.283 I/ActivityTaskManager(  721): Displayed com.aidrive.yolo11stest/com.aidrive.yolo11sexperiment.MainActivity for user 0: +6s164ms
+12-10 02:23:16.412 I/ImeTracker(  721): com.aidrive.yolo11stest:d616ed43: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+12-10 02:23:16.445 I/ImeTracker( 5303): com.aidrive.yolo11stest:d616ed43: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-10 02:23:16.734 D/CoreBackPreview(  721): Window{2ae14a4 u0 Splash Screen com.aidrive.yolo11stest EXITING}: Setting back callback null
+12-10 02:23:17.000 I/ActivityManager(  721): Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10165; uidState: BFGS; uidBFSL: [BFSL]; BFGS denied: false; intent: Intent { xflg=0x4 cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<null>; allowWiu:58; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null; isBindService:false]
+12-10 02:23:17.003 W/InteractionJankMonitor( 5303): Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.aidrive.yolo11stest
+12-10 02:23:17.311 W/DynamicLanguageSetterModule( 1413): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-10 02:23:17.311 W/DynamicLanguageSetterModule( 1413): 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-10 02:23:17.311 W/DynamicLanguageSetterModule( 1413): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:17.311 W/DynamicLanguageSetterModule( 1413): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:17.401 I/GoogleInputMethodService( 1413): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.aidrive.yolo11stest, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 02:23:17.414 W/PackageConfigPersister(  721): App-specific configuration not found for packageName: com.aidrive.yolo11stest and userId: 0
+12-10 02:23:18.176 D/ProfileInstaller( 5303): Installing profile for com.aidrive.yolo11stest
+12-10 02:23:19.691 I/YOLO11S_BENCH( 5303): Model loaded sha256=9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063 bytes=38055211 input=[1, 3, 640, 640] output=[1, 86, 8400] classes=82 provider=CPU threads=4
+12-10 02:23:19.873 D/nativeloader( 5303): Load /data/app/~~D8cfW5Gouku1rpjoR9peEQ==/com.aidrive.yolo11stest-PR7lmuifzSIzb_bzZEb_iQ==/base.apk!/lib/x86_64/liblitert_jni.so using class loader ns clns-9 (caller=/data/app/~~D8cfW5Gouku1rpjoR9peEQ==/com.aidrive.yolo11stest-PR7lmuifzSIzb_bzZEb_iQ==/base.apk): ok
+12-10 02:23:19.987 I/litert  ( 5303): [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.yolo11stest/cache
+12-10 02:23:20.462 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:20.462 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:20.463 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:20.463 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:21.513 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1986KB AllocSpace bytes, 8(2176KB) LOS objects, 49% free, 11MB/23MB, paused 1.413ms,27.314ms total 177.773ms
+12-10 02:23:21.818 I/YOLO11S_CONCURRENT( 5303): YOLO26n ready sha256=15c3726c854de95b3b676aa677f7f57727cb61221012aa741a9cc383c1665e50 bytes=2875561 backend=GPU
+12-10 02:23:21.848 I/YOLO11S_CONCURRENT( 5303): START vehicle_hz=10.0 sign_hz=5.0 samples=7 pss_both_models_kib=181488
+12-10 02:23:22.052 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 152KB AllocSpace bytes, 1(2760KB) LOS objects, 16% free, 19MB/23MB, paused 675us,2.280ms total 127.733ms
+12-10 02:23:22.619 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:22.619 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:22.628 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:22.628 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:22.749 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 92KB AllocSpace bytes, 1(4804KB) LOS objects, 50% free, 19MB/38MB, paused 2.429ms,49.989ms total 277.889ms
+12-10 02:23:22.894 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:22.894 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:22.896 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:22.896 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:23.144 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:23.144 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:23.153 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:23.153 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:23.300 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:23.300 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:23.340 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:23.340 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:24.059 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:24.059 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:24.067 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:24.067 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:24.220 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:24.220 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:24.218 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:24.218 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:25.828 I/ive.yolo11stest( 5303): Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-10 02:23:26.947 I/ive.yolo11stest( 5303): NativeAlloc concurrent mark compact GC freed 664KB AllocSpace bytes, 4(8728KB) LOS objects, 49% free, 20MB/41MB, paused 414us,3.064ms total 107.857ms
+12-10 02:23:28.928 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:28.928 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:28.931 I/ive.yolo11stest( 5303): NativeAlloc concurrent mark compact GC freed 668KB AllocSpace bytes, 93(22MB) LOS objects, 50% free, 19MB/38MB, paused 2.627ms,46.479ms total 430.455ms
+12-10 02:23:28.931 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:28.931 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:28.960 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:28.960 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:28.961 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:28.961 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.021 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.021 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.035 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.035 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.039 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.039 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.049 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.049 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.050 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.050 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.057 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.057 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.067 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.067 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.085 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.085 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.089 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.089 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.091 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.091 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.099 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.099 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.113 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.113 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.139 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.139 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.191 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.191 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.931 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.931 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.937 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.937 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.949 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.949 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.955 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.955 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.958 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.958 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.966 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.966 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.974 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.974 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.979 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.979 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.986 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.986 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.992 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.992 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.997 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.997 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:29.999 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:29.999 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:30.004 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:30.004 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:30.011 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:30.011 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:30.018 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:30.018 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:30.027 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:30.027 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:30.626 W/ive.yolo11stest( 5303): Suspending all threads took: 5.694ms
+12-10 02:23:30.755 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 864KB AllocSpace bytes, 90(11MB) LOS objects, 14% free, 33MB/38MB, paused 6.850ms,7.524ms total 376.901ms
+12-10 02:23:30.899 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 96KB AllocSpace bytes, 5(15MB) LOS objects, 50% free, 19MB/38MB, paused 4.901ms,4.803ms total 132.784ms
+12-10 02:23:31.676 I/Finsky  ( 1940): [2] Received an install/uninstall event for package com.aidrive.yolo11stest
+12-10 02:23:31.759 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 90(11MB) LOS objects, 10% free, 34MB/38MB, paused 144us,3.064ms total 163.857ms
+12-10 02:23:31.880 I/system_server(  721): Background young concurrent mark compact GC freed 21MB AllocSpace bytes, 5(132KB) LOS objects, 39% free, 35MB/59MB, paused 1.101ms,1.597ms total 112.881ms
+12-10 02:23:32.600 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1596KB AllocSpace bytes, 96(23MB) LOS objects, 16% free, 36MB/44MB, paused 926us,2.859ms total 211.312ms
+12-10 02:23:34.105 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 644KB AllocSpace bytes, 93(22MB) LOS objects, 49% free, 23MB/47MB, paused 236us,2.853ms total 172.330ms
+12-10 02:23:35.187 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 644KB AllocSpace bytes, 182(36MB) LOS objects, 50% free, 17MB/34MB, paused 686us,19.560ms total 101.393ms
+12-10 02:23:35.430 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 920KB AllocSpace bytes, 4(8728KB) LOS objects, 32% free, 23MB/34MB, paused 605us,11.151ms total 68.676ms
+12-10 02:23:35.989 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 91(14MB) LOS objects, 10% free, 34MB/38MB, paused 1.450ms,7.915ms total 52.213ms
+12-10 02:23:36.014 W/ive.yolo11stest( 5303): Suspending all threads took: 5.051ms
+12-10 02:23:36.050 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 260KB AllocSpace bytes, 5(14MB) LOS objects, 50% free, 22MB/44MB, paused 5.775ms,2.999ms total 60.474ms
+12-10 02:23:36.979 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1180KB AllocSpace bytes, 7(14MB) LOS objects, 43% free, 22MB/38MB, paused 59us,8.173ms total 46.733ms
+12-10 02:23:37.937 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 612KB AllocSpace bytes, 94(25MB) LOS objects, 50% free, 22MB/44MB, paused 128us,2.179ms total 123.520ms
+12-10 02:23:38.367 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1180KB AllocSpace bytes, 92(15MB) LOS objects, 22% free, 34MB/44MB, paused 219us,1.589ms total 106.495ms
+12-10 02:23:39.295 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 808KB AllocSpace bytes, 96(29MB) LOS objects, 49% free, 22MB/44MB, paused 7.185ms,7.641ms total 62.887ms
+12-10 02:23:39.766 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1272KB AllocSpace bytes, 7(14MB) LOS objects, 44% free, 24MB/44MB, paused 146us,1.873ms total 137.257ms
+12-10 02:23:39.998 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 648KB AllocSpace bytes, 95(27MB) LOS objects, 49% free, 23MB/47MB, paused 175us,30.119ms total 101.353ms
+12-10 02:23:40.558 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1436KB AllocSpace bytes, 9(19MB) LOS objects, 49% free, 23MB/47MB, paused 226us,5.893ms total 89.681ms
+12-10 02:23:40.783 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 896KB AllocSpace bytes, 96(28MB) LOS objects, 49% free, 17MB/35MB, paused 97us,8.251ms total 85.711ms
+12-10 02:23:41.222 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 928KB AllocSpace bytes, 6(12MB) LOS objects, 19% free, 28MB/35MB, paused 58us,5.315ms total 31.930ms
+12-10 02:23:41.400 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:41.400 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:41.404 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:41.404 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:41.408 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:41.408 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:41.414 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:41.414 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:41.514 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:41.514 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:41.512 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:41.512 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:41.512 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:41.512 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:41.513 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:41.513 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:41.978 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 93(22MB) LOS objects, 49% free, 22MB/44MB, paused 77us,6.956ms total 175.567ms
+12-10 02:23:42.285 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:42.285 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:42.293 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:42.293 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:42.420 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:42.420 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:42.564 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 136KB AllocSpace bytes, 91(18MB) LOS objects, 48% free, 25MB/49MB, paused 176us,4.342ms total 184.672ms
+12-10 02:23:42.675 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:42.675 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:42.677 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:42.677 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:42.760 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:42.760 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:42.760 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:42.760 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:43.119 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1720KB AllocSpace bytes, 9(18MB) LOS objects, 30% free, 34MB/49MB, paused 2.926ms,6.535ms total 98.420ms
+12-10 02:23:43.316 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 92(20MB) LOS objects, 50% free, 22MB/44MB, paused 156us,3.419ms total 185.861ms
+12-10 02:23:44.462 W/ive.yolo11stest( 5303): Suspending all threads took: 11.520ms
+12-10 02:23:44.491 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1180KB AllocSpace bytes, 7(14MB) LOS objects, 37% free, 27MB/44MB, paused 11.811ms,7.505ms total 88.168ms
+12-10 02:23:44.834 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 92(20MB) LOS objects, 50% free, 22MB/44MB, paused 120us,1.426ms total 157.603ms
+12-10 02:23:44.861 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.861 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.862 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.862 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.866 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.866 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.871 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.871 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.873 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.873 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.874 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.874 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.877 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.877 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.881 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.881 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.882 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.882 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.886 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.886 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.887 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.887 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.888 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.888 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.889 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.889 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.891 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.891 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.893 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.893 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.895 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.895 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.897 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.897 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.902 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.902 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.904 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.904 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.908 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.908 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.912 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.912 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.919 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.919 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.929 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.929 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.936 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.936 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.944 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.944 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.946 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.946 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.958 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.958 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.961 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.961 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.973 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.973 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.981 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.981 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.987 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.987 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.991 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.991 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:44.996 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:44.996 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.009 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.009 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.011 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.011 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.013 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.013 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.021 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.021 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.031 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.031 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.045 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.045 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.054 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.054 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.059 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.059 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.285 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.285 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.292 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.292 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.293 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.293 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.300 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.300 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.306 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.306 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.307 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.307 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.324 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.324 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.326 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.326 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.333 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.333 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.338 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.338 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:45.358 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:45.358 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:46.100 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1184KB AllocSpace bytes, 7(15MB) LOS objects, 8% free, 40MB/44MB, paused 270us,1.676ms total 142.211ms
+12-10 02:23:46.766 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 92(19MB) LOS objects, 49% free, 24MB/48MB, paused 160us,146.305ms total 664.070ms
+12-10 02:23:47.769 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1184KB AllocSpace bytes, 93(18MB) LOS objects, 19% free, 39MB/48MB, paused 934us,27.143ms total 114.299ms
+12-10 02:23:48.563 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.563 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.584 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.584 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.587 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.587 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.590 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.590 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.598 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.598 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.624 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.624 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.791 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.791 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.794 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.794 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.802 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.802 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.810 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.810 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.840 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.840 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.847 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.847 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.850 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.850 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.853 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.853 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.856 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.856 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.864 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.864 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.868 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.868 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.873 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.873 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.877 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.877 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.882 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:48.882 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:48.987 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 672KB AllocSpace bytes, 96(28MB) LOS objects, 48% free, 25MB/49MB, paused 4.454ms,3.453ms total 140.611ms
+12-10 02:23:49.701 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 2016KB AllocSpace bytes, 10(20MB) LOS objects, 44% free, 27MB/49MB, paused 134us,4.851ms total 171.489ms
+12-10 02:23:50.477 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 896KB AllocSpace bytes, 5(10MB) LOS objects, 21% free, 38MB/49MB, paused 46us,10.337ms total 80.052ms
+12-10 02:23:51.410 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 640KB AllocSpace bytes, 94(25MB) LOS objects, 39% free, 36MB/60MB, paused 387us,27.500ms total 471.161ms
+12-10 02:23:53.151 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:53.151 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:53.155 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:53.155 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:53.156 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 896KB AllocSpace bytes, 99(39MB) LOS objects, 50% free, 22MB/44MB, paused 155us,9.564ms total 242.695ms
+12-10 02:23:53.318 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:53.318 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:53.339 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:53.339 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:53.365 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:53.365 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:53.424 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:53.424 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:53.531 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:53.531 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:53.813 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:53.813 E/ckap    ( 1940): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:53.817 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:53.817 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:53.975 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1180KB AllocSpace bytes, 93(18MB) LOS objects, 11% free, 39MB/44MB, paused 522us,2.904ms total 169.619ms
+12-10 02:23:54.120 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 644KB AllocSpace bytes, 9(23MB) LOS objects, 50% free, 19MB/38MB, paused 105us,7.280ms total 98.675ms
+12-10 02:23:54.733 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1144KB AllocSpace bytes, 8(15MB) LOS objects, 39% free, 23MB/38MB, paused 68us,5.411ms total 101.065ms
+12-10 02:23:55.006 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 616KB AllocSpace bytes, 93(23MB) LOS objects, 50% free, 19MB/38MB, paused 3.448ms,3.778ms total 105.826ms
+12-10 02:23:55.141 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:55.141 E/ckap    ( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:55.144 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:23:55.144 E/Finsky:background( 2768): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:23:56.435 W/ive.yolo11stest( 5303): Suspending all threads took: 9.271ms
+12-10 02:23:56.648 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 90(11MB) LOS objects, 18% free, 36MB/44MB, paused 9.908ms,10.600ms total 255.009ms
+12-10 02:23:57.058 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 580KB AllocSpace bytes, 7(19MB) LOS objects, 49% free, 22MB/44MB, paused 167us,7.707ms total 176.204ms
+12-10 02:23:57.696 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1212KB AllocSpace bytes, 93(18MB) LOS objects, 32% free, 29MB/44MB, paused 65us,11.527ms total 54.748ms
+12-10 02:23:57.878 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 8(21MB) LOS objects, 49% free, 22MB/44MB, paused 88us,16.677ms total 151.020ms
+12-10 02:23:59.312 W/ive.yolo11stest( 5303): Suspending all threads took: 6.765ms
+12-10 02:23:59.361 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1436KB AllocSpace bytes, 9(18MB) LOS objects, 35% free, 25MB/38MB, paused 7.035ms,13.381ms total 112.715ms
+12-10 02:23:59.527 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 91(18MB) LOS objects, 47% free, 26MB/50MB, paused 98us,3.670ms total 149.452ms
+12-10 02:24:00.403 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 644KB AllocSpace bytes, 96(29MB) LOS objects, 47% free, 26MB/50MB, paused 163us,17.988ms total 280.568ms
+12-10 02:24:01.151 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1176KB AllocSpace bytes, 94(20MB) LOS objects, 31% free, 34MB/50MB, paused 51us,21.654ms total 177.726ms
+12-10 02:24:01.963 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 416KB AllocSpace bytes, 92(19MB) LOS objects, 50% free, 22MB/44MB, paused 197us,6.201ms total 123.978ms
+12-10 02:24:02.391 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1376KB AllocSpace bytes, 7(14MB) LOS objects, 44% free, 24MB/44MB, paused 285us,10.366ms total 83.132ms
+12-10 02:24:02.760 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 672KB AllocSpace bytes, 95(27MB) LOS objects, 47% free, 26MB/50MB, paused 182us,8.716ms total 178.727ms
+12-10 02:24:03.062 I/dex2oat64( 5486): Explicit concurrent mark compact GC freed 50MB AllocSpace bytes, 0(0B) LOS objects, 76% free, 7343KB/31MB, paused 19us,306us total 56.659ms
+12-10 02:24:03.409 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 72KB AllocSpace bytes, 92(19MB) LOS objects, 48% free, 25MB/49MB, paused 187us,15.418ms total 146.932ms
+12-10 02:24:03.469 I/system_server(  721): Background young concurrent mark compact GC freed 23MB AllocSpace bytes, 24(396KB) LOS objects, 38% free, 36MB/59MB, paused 1.680ms,1.576ms total 105.772ms
+12-10 02:24:03.955 W/ive.yolo11stest( 5303): Suspending all threads took: 6.414ms
+12-10 02:24:03.995 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1728KB AllocSpace bytes, 10(21MB) LOS objects, 30% free, 34MB/49MB, paused 6.772ms,2.423ms total 94.615ms
+12-10 02:24:04.130 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 316KB AllocSpace bytes, 91(18MB) LOS objects, 49% free, 22MB/44MB, paused 816us,8.691ms total 134.105ms
+12-10 02:24:04.551 W/ive.yolo11stest( 5303): Suspending all threads took: 10.839ms
+12-10 02:24:04.575 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1184KB AllocSpace bytes, 8(17MB) LOS objects, 29% free, 31MB/44MB, paused 11.110ms,3.674ms total 66.350ms
+12-10 02:24:05.314 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1500KB AllocSpace bytes, 8(17MB) LOS objects, 50% free, 20MB/41MB, paused 57us,15.897ms total 58.808ms
+12-10 02:24:05.582 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 640KB AllocSpace bytes, 93(22MB) LOS objects, 49% free, 22MB/44MB, paused 177us,5.673ms total 34.167ms
+12-10 02:24:06.214 I/system_server(  721): Background young concurrent mark compact GC freed 22MB AllocSpace bytes, 19(668KB) LOS objects, 32% free, 39MB/59MB, paused 19.227ms,3.168ms total 352.622ms
+12-10 02:24:06.852 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:06.852 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:06.863 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1156KB AllocSpace bytes, 96(24MB) LOS objects, 40% free, 34MB/58MB, paused 2.438ms,7.266ms total 116.739ms
+12-10 02:24:06.881 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:06.881 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:06.921 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:06.921 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:07.744 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1348KB AllocSpace bytes, 103(47MB) LOS objects, 50% free, 20MB/41MB, paused 555us,5.281ms total 79.147ms
+12-10 02:24:07.862 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:07.862 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:07.863 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:07.863 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.186 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1152KB AllocSpace bytes, 7(15MB) LOS objects, 53% free, 19MB/41MB, paused 134us,9.520ms total 73.121ms
+12-10 02:24:08.493 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.493 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.496 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.496 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.509 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.509 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.513 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.513 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.516 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.516 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.517 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.517 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.521 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.521 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.522 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.522 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.525 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.525 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.532 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.532 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.533 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.533 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.534 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.534 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.536 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.536 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.541 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.541 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.545 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.545 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.550 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.550 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.557 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.557 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.565 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.565 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.566 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.566 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.569 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.569 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.576 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.576 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.577 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.577 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.585 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.585 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.587 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.587 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.589 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.589 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.590 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.590 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.605 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.605 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.616 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.616 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.620 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.620 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.624 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.624 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.629 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.629 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.641 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.641 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.644 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.644 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.669 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:08.669 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:08.822 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1436KB AllocSpace bytes, 9(18MB) LOS objects, 39% free, 36MB/60MB, paused 4.291ms,5.334ms total 110.811ms
+12-10 02:24:08.911 I/dex2oat64( 5788): Explicit concurrent mark compact GC freed 3751KB AllocSpace bytes, 0(0B) LOS objects, 99% free, 20KB/24MB, paused 16us,8.923ms total 17.220ms
+12-10 02:24:09.058 I/AppsFilter(  721): interaction: PackageSetting{dc073e9 com.aidrive.yolo11stest/10240} -> PackageSetting{832755b com.google.android.apps.pulse/10160} BLOCKED
+12-10 02:24:09.144 I/AppsFilter(  721): interaction: PackageSetting{2341e02 com.aidrive.yolo11stest/10240} -> PackageSetting{6d14696 com.google.android.apps.pulse/10160} BLOCKED
+12-10 02:24:09.343 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1248KB AllocSpace bytes, 6(12MB) LOS objects, 32% free, 40MB/60MB, paused 197us,13.286ms total 68.052ms
+12-10 02:24:10.152 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 900KB AllocSpace bytes, 188(49MB) LOS objects, 49% free, 20MB/41MB, paused 148us,2.233ms total 105.633ms
+12-10 02:24:10.594 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.594 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.604 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.604 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.607 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.607 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.621 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.621 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.623 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.623 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.637 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.637 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.640 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.640 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.667 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.667 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.670 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.670 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.672 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.672 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.694 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.694 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.695 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.695 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.708 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.708 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.724 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.724 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.750 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:10.750 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:10.773 I/system_server(  721): Background concurrent mark compact GC freed 31MB AllocSpace bytes, 68(1888KB) LOS objects, 38% free, 38MB/62MB, paused 3.582ms,6.696ms total 1.627s
+12-10 02:24:10.801 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1432KB AllocSpace bytes, 8(17MB) LOS objects, 50% free, 20MB/41MB, paused 107us,26.097ms total 77.836ms
+12-10 02:24:11.334 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1156KB AllocSpace bytes, 97(31MB) LOS objects, 49% free, 22MB/44MB, paused 141us,14.183ms total 151.755ms
+12-10 02:24:12.010 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1184KB AllocSpace bytes, 8(15MB) LOS objects, 41% free, 26MB/44MB, paused 66us,2.479ms total 107.370ms
+12-10 02:24:12.371 I/android.vending( 5575): Compiler allocated 4343KB to compile void nqd.b(android.content.Context, java.util.concurrent.Executor, nqc, boolean)
+12-10 02:24:12.482 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1124KB AllocSpace bytes, 9(20MB) LOS objects, 49% free, 22MB/44MB, paused 149us,14.640ms total 145.546ms
+12-10 02:24:12.569 I/android.vending( 5575): Compiler allocated 4883KB to compile void nqd.b(android.content.Context, java.util.concurrent.Executor, nqc, boolean)
+12-10 02:24:12.601 I/android.vending( 5575): Background concurrent mark compact GC freed 32MB AllocSpace bytes, 209(10MB) LOS objects, 50% free, 15MB/30MB, paused 6.035ms,11.248ms total 568.509ms
+12-10 02:24:12.979 I/android.vending( 5575): Background young concurrent mark compact GC freed 12MB AllocSpace bytes, 14(684KB) LOS objects, 60% free, 11MB/30MB, paused 5.225ms,8.265ms total 374.030ms
+12-10 02:24:13.249 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 804KB AllocSpace bytes, 8(21MB) LOS objects, 49% free, 22MB/44MB, paused 144us,16.457ms total 114.999ms
+12-10 02:24:13.704 I/system_server(  721): Background young concurrent mark compact GC freed 19MB AllocSpace bytes, 9(264KB) LOS objects, 39% free, 36MB/60MB, paused 11.434ms,1.749ms total 471.917ms
+12-10 02:24:14.361 I/dex2oat64( 5850): Explicit concurrent mark compact GC freed 5389KB AllocSpace bytes, 0(0B) LOS objects, 96% free, 986KB/24MB, paused 14us,98us total 22.939ms
+12-10 02:24:14.547 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1128KB AllocSpace bytes, 98(33MB) LOS objects, 49% free, 17MB/35MB, paused 3.134ms,25.578ms total 68.830ms
+12-10 02:24:14.839 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 700KB AllocSpace bytes, 4(8728KB) LOS objects, 36% free, 22MB/35MB, paused 134us,14.837ms total 61.080ms
+12-10 02:24:15.773 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1436KB AllocSpace bytes, 8(17MB) LOS objects, 25% free, 33MB/44MB, paused 100us,14.412ms total 99.848ms
+12-10 02:24:15.884 I/system_server(  721): Background concurrent mark compact GC freed 22MB AllocSpace bytes, 25(844KB) LOS objects, 39% free, 37MB/61MB, paused 38.206ms,20.726ms total 955.160ms
+12-10 02:24:15.996 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 324KB AllocSpace bytes, 92(19MB) LOS objects, 49% free, 24MB/48MB, paused 944us,16.989ms total 211.731ms
+12-10 02:24:17.117 W/PhBaseOp( 1593): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:17.117 W/PhBaseOp( 1593): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:17.118 W/AsyncOperation( 1593): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:17.118 W/AsyncOperation( 1593): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:17.906 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1440KB AllocSpace bytes, 98(33MB) LOS objects, 49% free, 23MB/47MB, paused 188us,43.551ms total 411.865ms
+12-10 02:24:18.202 I/system_server(  721): Background young concurrent mark compact GC freed 17MB AllocSpace bytes, 19(616KB) LOS objects, 40% free, 35MB/59MB, paused 1.016ms,29.107ms total 554.302ms
+12-10 02:24:18.591 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1152KB AllocSpace bytes, 8(17MB) LOS objects, 44% free, 26MB/47MB, paused 107us,15.119ms total 76.585ms
+12-10 02:24:18.726 I/android.vending( 5575): Background concurrent mark compact GC freed 5636KB AllocSpace bytes, 24(1056KB) LOS objects, 49% free, 10MB/20MB, paused 1.062ms,1.863ms total 122.561ms
+12-10 02:24:19.401 W/ive.yolo11stest( 5303): Suspending all threads took: 19.968ms
+12-10 02:24:19.525 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 572KB AllocSpace bytes, 89(9064KB) LOS objects, 19% free, 35MB/44MB, paused 24.892ms,1.684ms total 207.587ms
+12-10 02:24:19.803 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 776KB AllocSpace bytes, 8(22MB) LOS objects, 49% free, 22MB/44MB, paused 176us,2.652ms total 102.843ms
+12-10 02:24:19.846 W/KernelCpuProcStringReader(  721): File not found. It's normal if not implemented: /proc/uid_concurrent_active_time
+12-10 02:24:19.846 W/KernelCpuProcStringReader(  721): File not found. It's normal if not implemented: /proc/uid_concurrent_policy_time
+12-10 02:24:20.309 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1436KB AllocSpace bytes, 8(17MB) LOS objects, 33% free, 29MB/44MB, paused 4.336ms,5.200ms total 62.388ms
+12-10 02:24:20.514 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 640KB AllocSpace bytes, 96(29MB) LOS objects, 49% free, 19MB/38MB, paused 439us,3.921ms total 189.495ms
+12-10 02:24:21.350 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 900KB AllocSpace bytes, 96(28MB) LOS objects, 49% free, 22MB/44MB, paused 142us,34.059ms total 80.170ms
+12-10 02:24:21.870 W/ive.yolo11stest( 5303): Suspending all threads took: 15.719ms
+12-10 02:24:21.943 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1468KB AllocSpace bytes, 8(17MB) LOS objects, 34% free, 29MB/44MB, paused 16.018ms,6.197ms total 119.279ms
+12-10 02:24:21.969 W/ive.yolo11stest( 5303): Suspending all threads took: 10.142ms
+12-10 02:24:22.171 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 228KB AllocSpace bytes, 91(18MB) LOS objects, 48% free, 25MB/49MB, paused 10.416ms,28.294ms total 223.612ms
+12-10 02:24:22.397 I/android.vending( 5575): Background concurrent mark compact GC freed 3764KB AllocSpace bytes, 120(5040KB) LOS objects, 49% free, 11MB/23MB, paused 646us,3.397ms total 100.911ms
+12-10 02:24:22.863 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:22.863 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:22.906 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:22.906 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:22.906 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:22.906 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:22.964 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:22.964 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:22.980 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:22.980 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:22.980 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:22.980 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:23.028 W/ive.yolo11stest( 5303): Suspending all threads took: 5.232ms
+12-10 02:24:23.151 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 736KB AllocSpace bytes, 94(25MB) LOS objects, 49% free, 22MB/44MB, paused 5.508ms,13.258ms total 210.792ms
+12-10 02:24:23.236 I/PhBaseOp( 1593): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:23.236 I/PhBaseOp( 1593): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:23.237 W/AsyncOperation( 1593): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:23.237 W/AsyncOperation( 1593): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:23.552 I/AppsFilter(  721): interaction: PackageSetting{dc073e9 com.aidrive.yolo11stest/10240} -> PackageSetting{e51352d com.google.android.partnersetup/10156} BLOCKED
+12-10 02:24:23.659 I/AppsFilter(  721): interaction: PackageSetting{2341e02 com.aidrive.yolo11stest/10240} -> PackageSetting{97949c0 com.google.android.partnersetup/10156} BLOCKED
+12-10 02:24:24.045 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1276KB AllocSpace bytes, 95(21MB) LOS objects, 22% free, 34MB/44MB, paused 74us,4.572ms total 134.722ms
+12-10 02:24:24.265 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 644KB AllocSpace bytes, 7(20MB) LOS objects, 49% free, 23MB/47MB, paused 230us,4.897ms total 213.816ms
+12-10 02:24:24.310 I/android.vending( 5575): Background young concurrent mark compact GC freed 9317KB AllocSpace bytes, 35(1608KB) LOS objects, 41% free, 14MB/23MB, paused 1.616ms,2.941ms total 127.942ms
+12-10 02:24:24.639 I/system_server(  721): Background concurrent mark compact GC freed 29MB AllocSpace bytes, 44(1208KB) LOS objects, 39% free, 37MB/61MB, paused 10.818ms,7.885ms total 941.219ms
+12-10 02:24:24.865 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1692KB AllocSpace bytes, 9(19MB) LOS objects, 41% free, 28MB/47MB, paused 5.886ms,3.059ms total 179.625ms
+12-10 02:24:25.227 I/ding:background( 5609): Background young concurrent mark compact GC freed 4908KB AllocSpace bytes, 35(1408KB) LOS objects, 42% free, 8070KB/13MB, paused 23.704ms,4.280ms total 175.178ms
+12-10 02:24:25.592 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 896KB AllocSpace bytes, 97(29MB) LOS objects, 43% free, 31MB/55MB, paused 1.669ms,14.135ms total 468.153ms
+12-10 02:24:26.401 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1440KB AllocSpace bytes, 12(25MB) LOS objects, 49% free, 24MB/48MB, paused 263us,34.082ms total 93.492ms
+12-10 02:24:26.871 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 5(10MB) LOS objects, 24% free, 36MB/48MB, paused 555us,9.856ms total 53.908ms
+12-10 02:24:27.395 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 868KB AllocSpace bytes, 95(26MB) LOS objects, 49% free, 22MB/44MB, paused 203us,4.190ms total 177.309ms
+12-10 02:24:27.763 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 91(14MB) LOS objects, 15% free, 37MB/44MB, paused 2.817ms,11.007ms total 88.909ms
+12-10 02:24:28.452 I/ding:background( 5609): Background young concurrent mark compact GC freed 5946KB AllocSpace bytes, 7(168KB) LOS objects, 46% free, 6482KB/11MB, paused 6.580ms,2.600ms total 95.114ms
+12-10 02:24:28.527 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1436KB AllocSpace bytes, 10(21MB) LOS objects, 46% free, 22MB/41MB, paused 1.688ms,6.124ms total 43.328ms
+12-10 02:24:28.532 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:28.532 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:28.564 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:28.564 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:28.590 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:28.590 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:29.462 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1152KB AllocSpace bytes, 8(17MB) LOS objects, 49% free, 22MB/44MB, paused 153us,14.022ms total 101.763ms
+12-10 02:24:29.715 W/PeoplePU( 1593): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:29.715 W/PeoplePU( 1593): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:29.726 W/PeoplePU( 1593): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:29.726 W/PeoplePU( 1593): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:29.742 W/PeoplePU( 1593): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:29.742 W/PeoplePU( 1593): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:29.824 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 896KB AllocSpace bytes, 96(29MB) LOS objects, 50% free, 22MB/44MB, paused 287us,19.533ms total 82.625ms
+12-10 02:24:30.324 I/system_server(  721): Background young concurrent mark compact GC freed 16MB AllocSpace bytes, 26(792KB) LOS objects, 40% free, 35MB/59MB, paused 1.167ms,2.049ms total 229.358ms
+12-10 02:24:30.514 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1344KB AllocSpace bytes, 8(17MB) LOS objects, 46% free, 23MB/44MB, paused 154us,6.276ms total 77.118ms
+12-10 02:24:30.647 I/android.vending( 5575): Background young concurrent mark compact GC freed 11MB AllocSpace bytes, 16(632KB) LOS objects, 36% free, 15MB/23MB, paused 4.668ms,15.974ms total 652.525ms
+12-10 02:24:31.010 W/ive.yolo11stest( 5303): Suspending all threads took: 12.840ms
+12-10 02:24:31.179 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1312KB AllocSpace bytes, 98(32MB) LOS objects, 48% free, 25MB/49MB, paused 14.087ms,1.851ms total 221.358ms
+12-10 02:24:31.293 E/AmbientMusicServiceMana( 1569): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-10 02:24:31.293 E/AmbientMusicServiceMana( 1569): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-10 02:24:31.293 E/AmbientMusicServiceMana( 1569): 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-10 02:24:31.293 E/AmbientMusicServiceMana( 1569): 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-10 02:24:31.293 E/AmbientMusicServiceMana( 1569): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:31.293 E/AmbientMusicServiceMana( 1569): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:32.709 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 228KB AllocSpace bytes, 1(2760KB) LOS objects, 49% free, 22MB/44MB, paused 161us,9.523ms total 49.644ms
+12-10 02:24:32.935 W/KernelCpuProcStringReader(  721): File not found. It's normal if not implemented: /proc/uid_concurrent_active_time
+12-10 02:24:32.935 W/KernelCpuProcStringReader(  721): File not found. It's normal if not implemented: /proc/uid_concurrent_policy_time
+12-10 02:24:33.563 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1532KB AllocSpace bytes, 11(22MB) LOS objects, 47% free, 23MB/44MB, paused 202us,7.291ms total 111.763ms
+12-10 02:24:33.878 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 896KB AllocSpace bytes, 94(25MB) LOS objects, 49% free, 15MB/31MB, paused 2.038ms,11.343ms total 58.058ms
+12-10 02:24:34.190 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 640KB AllocSpace bytes, 4(8728KB) LOS objects, 30% free, 22MB/31MB, paused 264us,10.531ms total 97.943ms
+12-10 02:24:34.436 I/system_server(  721): Background young concurrent mark compact GC freed 22MB AllocSpace bytes, 52(1312KB) LOS objects, 39% free, 36MB/59MB, paused 8.792ms,2.324ms total 216.126ms
+12-10 02:24:34.771 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 868KB AllocSpace bytes, 6(12MB) LOS objects, 48% free, 25MB/49MB, paused 222us,9.272ms total 132.277ms
+12-10 02:24:34.992 I/ding:background( 5609): Background young concurrent mark compact GC freed 4444KB AllocSpace bytes, 0(0B) LOS objects, 45% free, 6670KB/11MB, paused 922us,1.603ms total 185.237ms
+12-10 02:24:35.225 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 90(11MB) LOS objects, 23% free, 37MB/49MB, paused 3.280ms,13.197ms total 102.013ms
+12-10 02:24:35.568 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 612KB AllocSpace bytes, 10(26MB) LOS objects, 49% free, 23MB/47MB, paused 75us,1.869ms total 121.984ms
+12-10 02:24:36.708 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 91(17MB) LOS objects, 48% free, 25MB/49MB, paused 149us,1.982ms total 122.979ms
+12-10 02:24:37.575 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:37.575 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:37.601 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:37.601 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:37.609 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:37.609 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:37.637 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 7(14MB) LOS objects, 42% free, 22MB/38MB, paused 54us,11.814ms total 26.277ms
+12-10 02:24:37.754 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 90(16MB) LOS objects, 49% free, 22MB/44MB, paused 86us,9.606ms total 72.628ms
+12-10 02:24:38.011 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.011 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.016 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.016 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.038 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.038 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.053 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.053 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.061 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.061 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.135 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.135 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.138 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.138 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.145 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.145 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.154 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.154 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.164 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.164 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.167 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:38.167 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:38.651 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1724KB AllocSpace bytes, 97(25MB) LOS objects, 4% free, 42MB/44MB, paused 180us,14.980ms total 303.180ms
+12-10 02:24:38.753 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 640KB AllocSpace bytes, 9(23MB) LOS objects, 49% free, 20MB/41MB, paused 407us,14.235ms total 90.871ms
+12-10 02:24:39.165 I/ding:background( 5609): Background young concurrent mark compact GC freed 4819KB AllocSpace bytes, 47(1612KB) LOS objects, 47% free, 6444KB/12MB, paused 5.229ms,1.626ms total 95.136ms
+12-10 02:24:39.264 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:39.264 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:39.268 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:39.268 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:39.441 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1536KB AllocSpace bytes, 9(19MB) LOS objects, 31% free, 28MB/41MB, paused 122us,9.919ms total 128.642ms
+12-10 02:24:39.512 W/ive.yolo11stest( 5303): Suspending all threads took: 7.669ms
+12-10 02:24:39.562 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 384KB AllocSpace bytes, 92(19MB) LOS objects, 49% free, 22MB/44MB, paused 7.921ms,2.334ms total 101.312ms
+12-10 02:24:39.896 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1056KB AllocSpace bytes, 6(12MB) LOS objects, 50% free, 22MB/44MB, paused 164us,5.041ms total 70.821ms
+12-10 02:24:40.363 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:40.363 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:40.368 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:40.368 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:40.758 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1152KB AllocSpace bytes, 98(33MB) LOS objects, 50% free, 23MB/47MB, paused 70us,8.249ms total 276.555ms
+12-10 02:24:40.850 I/ding:background( 5609): Background concurrent mark compact GC freed 3802KB AllocSpace bytes, 6(1144KB) LOS objects, 49% free, 6756KB/13MB, paused 1.589ms,1.594ms total 105.581ms
+12-10 02:24:40.951 I/android.vending( 5575): Background young concurrent mark compact GC freed 6502KB AllocSpace bytes, 3(48KB) LOS objects, 44% free, 13MB/23MB, paused 743us,2.059ms total 130.230ms
+12-10 02:24:41.454 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1440KB AllocSpace bytes, 9(19MB) LOS objects, 37% free, 30MB/47MB, paused 82us,67.683ms total 184.707ms
+12-10 02:24:41.564 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 93(21MB) LOS objects, 50% free, 20MB/41MB, paused 219us,5.938ms total 91.215ms
+12-10 02:24:41.797 I/dex2oat64( 6413): Explicit concurrent mark compact GC freed 9214KB AllocSpace bytes, 0(0B) LOS objects, 97% free, 533KB/24MB, paused 16us,2.710ms total 20.712ms
+12-10 02:24:42.088 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1440KB AllocSpace bytes, 8(17MB) LOS objects, 46% free, 22MB/41MB, paused 170us,5.693ms total 93.103ms
+12-10 02:24:42.272 I/AppsFilter(  721): interaction: PackageSetting{dc073e9 com.aidrive.yolo11stest/10240} -> PackageSetting{567691c com.google.android.as.oss/10148} BLOCKED
+12-10 02:24:42.398 I/AppsFilter(  721): interaction: PackageSetting{2341e02 com.aidrive.yolo11stest/10240} -> PackageSetting{a4ce275 com.google.android.as.oss/10148} BLOCKED
+12-10 02:24:42.694 W/ive.yolo11stest( 5303): Suspending all threads took: 5.373ms
+12-10 02:24:42.789 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1120KB AllocSpace bytes, 8(17MB) LOS objects, 39% free, 36MB/60MB, paused 5.790ms,12.485ms total 182.029ms
+12-10 02:24:43.246 I/system_server(  721): Background concurrent mark compact GC freed 28MB AllocSpace bytes, 68(1824KB) LOS objects, 39% free, 36MB/60MB, paused 24.499ms,10.337ms total 814.217ms
+12-10 02:24:43.263 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1120KB AllocSpace bytes, 7(14MB) LOS objects, 35% free, 38MB/60MB, paused 254us,15.912ms total 87.993ms
+12-10 02:24:43.848 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.848 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.857 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.857 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.860 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.860 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.861 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.861 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.868 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.868 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.869 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.869 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.872 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.872 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.874 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.874 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.877 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.877 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.937 I/ding:background( 5609): Background young concurrent mark compact GC freed 5488KB AllocSpace bytes, 39(1504KB) LOS objects, 45% free, 7364KB/13MB, paused 8.086ms,9.942ms total 170.296ms
+12-10 02:24:43.950 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.950 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.958 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.958 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:43.988 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:43.988 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:44.009 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:44.009 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:44.244 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1628KB AllocSpace bytes, 100(37MB) LOS objects, 35% free, 43MB/67MB, paused 68us,7.164ms total 197.877ms
+12-10 02:24:44.833 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:44.833 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:44.836 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:44.836 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:44.897 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 736KB AllocSpace bytes, 184(41MB) LOS objects, 47% free, 26MB/50MB, paused 171us,5.386ms total 179.386ms
+12-10 02:24:45.519 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.519 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.526 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.526 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.537 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.537 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.541 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.541 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.549 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.549 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.563 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.563 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.573 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.573 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.581 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.581 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.585 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.585 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.598 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.598 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.608 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.608 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.617 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.617 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.712 W/ive.yolo11stest( 5303): Suspending all threads took: 10.045ms
+12-10 02:24:45.757 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 896KB AllocSpace bytes, 95(25MB) LOS objects, 50% free, 22MB/44MB, paused 10.315ms,7.962ms total 112.741ms
+12-10 02:24:45.892 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.892 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:45.913 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:45.913 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:46.023 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 672KB AllocSpace bytes, 89(10220KB) LOS objects, 15% free, 37MB/44MB, paused 0,21.368ms total 107.307ms
+12-10 02:24:46.029 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:46.029 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:46.123 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 320KB AllocSpace bytes, 7(19MB) LOS objects, 50% free, 19MB/38MB, paused 65us,23.291ms total 95.100ms
+12-10 02:24:46.666 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1468KB AllocSpace bytes, 8(17MB) LOS objects, 15% free, 33MB/38MB, paused 5.877ms,1.886ms total 108.511ms
+12-10 02:24:47.449 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1400KB AllocSpace bytes, 8(17MB) LOS objects, 40% free, 26MB/44MB, paused 2.512ms,14.577ms total 208.201ms
+12-10 02:24:48.139 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1160KB AllocSpace bytes, 8(18MB) LOS objects, 49% free, 19MB/38MB, paused 335us,18.255ms total 179.056ms
+12-10 02:24:48.731 W/ive.yolo11stest( 5303): Suspending all threads took: 47.507ms
+12-10 02:24:48.744 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 636KB AllocSpace bytes, 90(10MB) LOS objects, 14% free, 33MB/38MB, paused 48.026ms,1.530ms total 118.053ms
+12-10 02:24:48.973 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 132KB AllocSpace bytes, 5(15MB) LOS objects, 49% free, 20MB/41MB, paused 246us,2.564ms total 202.423ms
+12-10 02:24:50.134 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1368KB AllocSpace bytes, 8(17MB) LOS objects, 39% free, 25MB/41MB, paused 167us,10.040ms total 163.455ms
+12-10 02:24:50.293 I/system_server(  721): Background young concurrent mark compact GC freed 14MB AllocSpace bytes, 34(1872KB) LOS objects, 40% free, 35MB/59MB, paused 2.685ms,2.726ms total 198.817ms
+12-10 02:24:50.324 I/ding:background( 5609): Background young concurrent mark compact GC freed 4706KB AllocSpace bytes, 11(1772KB) LOS objects, 45% free, 7300KB/13MB, paused 36.766ms,2.819ms total 356.498ms
+12-10 02:24:50.420 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 360KB AllocSpace bytes, 93(22MB) LOS objects, 49% free, 22MB/44MB, paused 4.097ms,25.253ms total 168.341ms
+12-10 02:24:51.025 I/dex2oat64( 6467): Explicit concurrent mark compact GC freed 16MB AllocSpace bytes, 0(0B) LOS objects, 99% free, 4096B/24MB, paused 13us,4.419ms total 19.819ms
+12-10 02:24:51.522 I/android.vending( 5575): Background concurrent mark compact GC freed 11MB AllocSpace bytes, 19(740KB) LOS objects, 49% free, 8806KB/17MB, paused 1.005ms,4.631ms total 118.198ms
+12-10 02:24:51.791 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 740KB AllocSpace bytes, 95(27MB) LOS objects, 45% free, 28MB/52MB, paused 281us,21.272ms total 285.992ms
+12-10 02:24:52.152 I/system_server(  721): Background concurrent mark compact GC freed 16MB AllocSpace bytes, 15(428KB) LOS objects, 37% free, 39MB/63MB, paused 49.535ms,9.768ms total 752.754ms
+12-10 02:24:52.444 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1656KB AllocSpace bytes, 9(18MB) LOS objects, 41% free, 30MB/52MB, paused 43us,3.329ms total 193.699ms
+12-10 02:24:52.910 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1124KB AllocSpace bytes, 11(22MB) LOS objects, 40% free, 34MB/58MB, paused 197us,1.102ms total 118.189ms
+12-10 02:24:53.153 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.153 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.208 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.208 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.343 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.343 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.402 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1184KB AllocSpace bytes, 92(15MB) LOS objects, 38% free, 35MB/58MB, paused 212us,7.354ms total 112.215ms
+12-10 02:24:53.451 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.451 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.589 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.589 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.594 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.594 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.598 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.598 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.601 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.601 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.693 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.693 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.870 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.870 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.932 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.932 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:53.948 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:53.948 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.053 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1184KB AllocSpace bytes, 102(47MB) LOS objects, 49% free, 22MB/44MB, paused 179us,2.092ms total 129.033ms
+12-10 02:24:54.158 I/system_server(  721): Background young concurrent mark compact GC freed 26MB AllocSpace bytes, 29(992KB) LOS objects, 39% free, 36MB/60MB, paused 14.812ms,6.429ms total 588.457ms
+12-10 02:24:54.288 I/ding:background( 5609): Background concurrent mark compact GC freed 4808KB AllocSpace bytes, 43(2184KB) LOS objects, 49% free, 6952KB/13MB, paused 32.066ms,1.271ms total 425.355ms
+12-10 02:24:54.334 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.334 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.337 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.337 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.518 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1184KB AllocSpace bytes, 7(15MB) LOS objects, 47% free, 23MB/44MB, paused 322us,6.932ms total 90.604ms
+12-10 02:24:54.715 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.715 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.718 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.718 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.724 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.724 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.733 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.733 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.779 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.779 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.819 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.819 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.833 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.833 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:54.922 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 896KB AllocSpace bytes, 96(28MB) LOS objects, 49% free, 23MB/47MB, paused 375us,11.217ms total 128.736ms
+12-10 02:24:54.998 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:54.998 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.016 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.016 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.025 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.025 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.052 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.052 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.056 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.056 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.072 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.072 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.082 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.082 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.086 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.086 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.097 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.097 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.110 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.110 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.115 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:24:55.115 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:24:55.434 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1440KB AllocSpace bytes, 9(19MB) LOS objects, 53% free, 21MB/45MB, paused 108us,11.213ms total 69.171ms
+12-10 02:24:56.081 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1440KB AllocSpace bytes, 99(34MB) LOS objects, 49% free, 24MB/48MB, paused 316us,1.990ms total 162.587ms
+12-10 02:24:57.020 W/ive.yolo11stest( 5303): Suspending all threads took: 5.545ms
+12-10 02:24:57.115 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1472KB AllocSpace bytes, 8(17MB) LOS objects, 45% free, 26MB/48MB, paused 5.824ms,8.933ms total 190.373ms
+12-10 02:24:57.958 I/dex2oat64( 6647): Explicit concurrent mark compact GC freed 12MB AllocSpace bytes, 0(0B) LOS objects, 96% free, 920KB/24MB, paused 12us,1.794ms total 24.058ms
+12-10 02:24:58.344 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1152KB AllocSpace bytes, 99(35MB) LOS objects, 48% free, 25MB/49MB, paused 420us,2.885ms total 378.241ms
+12-10 02:24:58.578 I/AppsFilter(  721): interaction: PackageSetting{dc073e9 com.aidrive.yolo11stest/10240} -> PackageSetting{ec688c com.google.android.apps.restore/10152} BLOCKED
+12-10 02:24:58.721 I/AppsFilter(  721): interaction: PackageSetting{2341e02 com.aidrive.yolo11stest/10240} -> PackageSetting{88b2f55 com.google.android.apps.restore/10152} BLOCKED
+12-10 02:24:59.131 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1504KB AllocSpace bytes, 9(18MB) LOS objects, 43% free, 27MB/49MB, paused 240us,20.424ms total 230.196ms
+12-10 02:24:59.282 I/system_server(  721): Background young concurrent mark compact GC freed 19MB AllocSpace bytes, 11(252KB) LOS objects, 25% free, 45MB/60MB, paused 9.965ms,1.904ms total 612.093ms
+12-10 02:24:59.355 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 93(23MB) LOS objects, 49% free, 22MB/44MB, paused 4.065ms,18.848ms total 143.968ms
+12-10 02:24:59.630 I/android.vending( 5575): Background concurrent mark compact GC freed 6111KB AllocSpace bytes, 24(1008KB) LOS objects, 49% free, 9786KB/19MB, paused 64.251ms,1.733ms total 893.477ms
+12-10 02:25:00.254 I/ding:background( 5609): Background young concurrent mark compact GC freed 5304KB AllocSpace bytes, 37(1532KB) LOS objects, 53% free, 6444KB/13MB, paused 530us,19.485ms total 424.812ms
+12-10 02:25:00.290 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1468KB AllocSpace bytes, 8(17MB) LOS objects, 40% free, 26MB/44MB, paused 265us,9.816ms total 182.668ms
+12-10 02:25:00.318 I/system_server(  721): Background young concurrent mark compact GC freed 14MB AllocSpace bytes, 24(880KB) LOS objects, 35% free, 39MB/60MB, paused 16.557ms,2.057ms total 925.761ms
+12-10 02:25:00.610 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 384KB AllocSpace bytes, 93(22MB) LOS objects, 47% free, 26MB/50MB, paused 235us,2.979ms total 239.311ms
+12-10 02:25:00.789 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:00.789 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:00.922 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:00.922 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:00.959 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:00.959 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:01.306 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1664KB AllocSpace bytes, 10(20MB) LOS objects, 45% free, 27MB/50MB, paused 76us,3.674ms total 105.162ms
+12-10 02:25:01.761 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 896KB AllocSpace bytes, 97(32MB) LOS objects, 50% free, 19MB/38MB, paused 150us,6.937ms total 81.921ms
+12-10 02:25:02.565 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 992KB AllocSpace bytes, 6(12MB) LOS objects, 42% free, 22MB/38MB, paused 214us,3.043ms total 160.213ms
+12-10 02:25:03.718 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 182(36MB) LOS objects, 49% free, 23MB/47MB, paused 10.293ms,2.491ms total 236.913ms
+12-10 02:25:04.495 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:04.495 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:04.500 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:04.500 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:04.650 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1436KB AllocSpace bytes, 8(17MB) LOS objects, 50% free, 23MB/47MB, paused 318us,3.909ms total 145.681ms
+12-10 02:25:04.916 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:04.916 E/cmec    ( 5575): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:04.919 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:04.919 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:04.949 I/system_server(  721): Background young concurrent mark compact GC freed 17MB AllocSpace bytes, 5(148KB) LOS objects, 39% free, 36MB/60MB, paused 1.019ms,6.794ms total 198.219ms
+12-10 02:25:05.140 I/ding:background( 5609): Background concurrent mark compact GC freed 6217KB AllocSpace bytes, 9(328KB) LOS objects, 49% free, 8460KB/16MB, paused 1.051ms,6.686ms total 121.539ms
+12-10 02:25:05.286 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:05.286 E/cmec    ( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:05.289 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:05.289 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:05.693 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1216KB AllocSpace bytes, 8(17MB) LOS objects, 43% free, 25MB/44MB, paused 1.903ms,20.691ms total 71.933ms
+12-10 02:25:05.994 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 608KB AllocSpace bytes, 94(25MB) LOS objects, 49% free, 22MB/44MB, paused 714us,6.012ms total 86.924ms
+12-10 02:25:07.125 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1472KB AllocSpace bytes, 8(17MB) LOS objects, 40% free, 26MB/44MB, paused 469us,5.858ms total 97.712ms
+12-10 02:25:07.570 I/android.vending( 5575): Background young concurrent mark compact GC freed 8976KB AllocSpace bytes, 4(176KB) LOS objects, 53% free, 9190KB/19MB, paused 1.024ms,1.709ms total 305.732ms
+12-10 02:25:07.588 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 93(22MB) LOS objects, 49% free, 24MB/48MB, paused 267us,28.548ms total 211.155ms
+12-10 02:25:08.952 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1184KB AllocSpace bytes, 8(17MB) LOS objects, 46% free, 20MB/38MB, paused 88us,8.407ms total 34.893ms
+12-10 02:25:10.055 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 90(15MB) LOS objects, 49% free, 22MB/44MB, paused 80us,8.251ms total 90.398ms
+12-10 02:25:10.713 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 636KB AllocSpace bytes, 89(10220KB) LOS objects, 21% free, 34MB/44MB, paused 183us,10.056ms total 78.174ms
+12-10 02:25:11.637 W/ive.yolo11stest( 5303): Suspending all threads took: 5.650ms
+12-10 02:25:11.674 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 612KB AllocSpace bytes, 97(35MB) LOS objects, 50% free, 22MB/44MB, paused 6.527ms,5.448ms total 53.656ms
+12-10 02:25:14.493 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 89(10220KB) LOS objects, 21% free, 34MB/44MB, paused 164us,8.463ms total 66.035ms
+12-10 02:25:14.845 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 88(7460KB) LOS objects, 10% free, 34MB/38MB, paused 184us,5.188ms total 63.597ms
+12-10 02:25:15.753 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 179(29MB) LOS objects, 48% free, 25MB/49MB, paused 135us,2.328ms total 148.314ms
+12-10 02:25:16.016 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 92(15MB) LOS objects, 27% free, 35MB/49MB, paused 2.321ms,5.986ms total 105.592ms
+12-10 02:25:16.594 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 100KB AllocSpace bytes, 179(30MB) LOS objects, 49% free, 24MB/48MB, paused 0,938us total 124.148ms
+12-10 02:25:17.502 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 92(19MB) LOS objects, 49% free, 23MB/47MB, paused 3.487ms,5.958ms total 105.631ms
+12-10 02:25:17.962 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 616KB AllocSpace bytes, 98(37MB) LOS objects, 49% free, 22MB/44MB, paused 89us,7.459ms total 88.132ms
+12-10 02:25:18.407 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 644KB AllocSpace bytes, 5(13MB) LOS objects, 50% free, 22MB/44MB, paused 196us,12.950ms total 86.086ms
+12-10 02:25:18.798 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 324KB AllocSpace bytes, 7(19MB) LOS objects, 49% free, 22MB/44MB, paused 155us,5.334ms total 64.458ms
+12-10 02:25:18.947 W/ive.yolo11stest( 5303): Suspending all threads took: 6.580ms
+12-10 02:25:19.001 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 636KB AllocSpace bytes, 89(10220KB) LOS objects, 21% free, 34MB/44MB, paused 6.822ms,2.191ms total 71.264ms
+12-10 02:25:19.754 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 640KB AllocSpace bytes, 90(11MB) LOS objects, 21% free, 34MB/44MB, paused 152us,10.775ms total 101.031ms
+12-10 02:25:20.214 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:20.214 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:20.218 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:20.218 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:20.218 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:20.218 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:20.846 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:20.846 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:20.848 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:20.848 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:20.848 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:20.848 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:22.662 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 89(9064KB) LOS objects, 12% free, 35MB/41MB, paused 63us,8.105ms total 95.977ms
+12-10 02:25:23.385 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 640KB AllocSpace bytes, 92(17MB) LOS objects, 12% free, 31MB/35MB, paused 1.762ms,19.054ms total 134.419ms
+12-10 02:25:23.825 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 580KB AllocSpace bytes, 6(17MB) LOS objects, 49% free, 20MB/41MB, paused 305us,13.458ms total 45.245ms
+12-10 02:25:26.119 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 828KB AllocSpace bytes, 90(11MB) LOS objects, 22% free, 34MB/44MB, paused 70us,9.087ms total 75.167ms
+12-10 02:25:27.030 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 920KB AllocSpace bytes, 90(11MB) LOS objects, 16% free, 37MB/44MB, paused 109us,7.103ms total 161.426ms
+12-10 02:25:28.194 I/ive.yolo11stest( 5303): Waiting for a blocking GC ProfileSaver
+12-10 02:25:28.261 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 100KB AllocSpace bytes, 90(16MB) LOS objects, 50% free, 22MB/44MB, paused 5.163ms,1.852ms total 106.183ms
+12-10 02:25:28.265 I/ive.yolo11stest( 5303): WaitForGcToComplete blocked ProfileSaver on Background for 70.752ms
+12-10 02:25:29.538 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 320KB AllocSpace bytes, 6(17MB) LOS objects, 49% free, 22MB/44MB, paused 158us,5.807ms total 64.586ms
+12-10 02:25:30.333 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 93(22MB) LOS objects, 49% free, 23MB/47MB, paused 256us,2.453ms total 125.080ms
+12-10 02:25:30.992 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 1116KB AllocSpace bytes, 9(23MB) LOS objects, 50% free, 22MB/44MB, paused 59us,12.084ms total 88.109ms
+12-10 02:25:31.809 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 608KB AllocSpace bytes, 8(21MB) LOS objects, 49% free, 23MB/47MB, paused 305us,2.397ms total 141.515ms
+12-10 02:25:32.167 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1176KB AllocSpace bytes, 92(15MB) LOS objects, 27% free, 34MB/47MB, paused 193us,2.319ms total 137.071ms
+12-10 02:25:32.381 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 584KB AllocSpace bytes, 8(21MB) LOS objects, 49% free, 22MB/44MB, paused 144us,12.171ms total 84.386ms
+12-10 02:25:32.705 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 1052KB AllocSpace bytes, 93(17MB) LOS objects, 22% free, 34MB/44MB, paused 489us,7.099ms total 32.453ms
+12-10 02:25:33.150 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 892KB AllocSpace bytes, 92(15MB) LOS objects, 14% free, 33MB/38MB, paused 161us,21.966ms total 92.132ms
+12-10 02:25:33.967 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 89(10220KB) LOS objects, 21% free, 34MB/44MB, paused 160us,8.513ms total 82.993ms
+12-10 02:25:34.149 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 612KB AllocSpace bytes, 94(24MB) LOS objects, 41% free, 33MB/57MB, paused 187us,7.728ms total 60.112ms
+12-10 02:25:34.929 W/ive.yolo11stest( 5303): Suspending all threads took: 5.375ms
+12-10 02:25:34.937 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 640KB AllocSpace bytes, 8(21MB) LOS objects, 49% free, 22MB/45MB, paused 5.376ms,2.272ms total 27.925ms
+12-10 02:25:35.340 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 100KB AllocSpace bytes, 180(32MB) LOS objects, 49% free, 24MB/48MB, paused 172us,2.363ms total 114.039ms
+12-10 02:25:35.602 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 93(23MB) LOS objects, 47% free, 25MB/48MB, paused 58us,5.272ms total 68.424ms
+12-10 02:25:36.940 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 179(29MB) LOS objects, 48% free, 25MB/49MB, paused 206us,2.057ms total 137.338ms
+12-10 02:25:37.783 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 4(10MB) LOS objects, 49% free, 20MB/41MB, paused 205us,14.379ms total 42.813ms
+12-10 02:25:38.137 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 328KB AllocSpace bytes, 7(20MB) LOS objects, 49% free, 19MB/38MB, paused 101us,6.957ms total 31.752ms
+12-10 02:25:38.796 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 360KB AllocSpace bytes, 96(34MB) LOS objects, 49% free, 22MB/44MB, paused 81us,12.485ms total 84.278ms
+12-10 02:25:39.073 W/ive.yolo11stest( 5303): Suspending all threads took: 7.716ms
+12-10 02:25:39.148 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 164KB AllocSpace bytes, 91(17MB) LOS objects, 49% free, 22MB/44MB, paused 8.227ms,2.679ms total 107.211ms
+12-10 02:25:39.370 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 860KB AllocSpace bytes, 90(11MB) LOS objects, 25% free, 33MB/44MB, paused 170us,8.626ms total 69.763ms
+12-10 02:25:39.979 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 100KB AllocSpace bytes, 178(27MB) LOS objects, 49% free, 24MB/48MB, paused 205us,7.921ms total 135.272ms
+12-10 02:25:40.185 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 92(18MB) LOS objects, 43% free, 27MB/48MB, paused 237us,8.204ms total 55.164ms
+12-10 02:25:40.746 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 94(24MB) LOS objects, 30% free, 37MB/53MB, paused 57us,10.033ms total 46.507ms
+12-10 02:25:41.125 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 91(14MB) LOS objects, 28% free, 32MB/44MB, paused 75us,10.684ms total 80.417ms
+12-10 02:25:41.365 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 864KB AllocSpace bytes, 9(22MB) LOS objects, 44% free, 29MB/53MB, paused 127us,7.282ms total 37.013ms
+12-10 02:25:42.744 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 420KB AllocSpace bytes, 93(22MB) LOS objects, 50% free, 23MB/47MB, paused 72us,2.133ms total 104.076ms
+12-10 02:25:42.981 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 90(11MB) LOS objects, 27% free, 34MB/47MB, paused 85us,14.643ms total 83.610ms
+12-10 02:25:43.078 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 356KB AllocSpace bytes, 96(33MB) LOS objects, 49% free, 19MB/39MB, paused 43us,11.396ms total 51.207ms
+12-10 02:25:43.421 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 93(20MB) LOS objects, 33% free, 25MB/39MB, paused 37us,9.083ms total 61.460ms
+12-10 02:25:43.435 I/system_server(  721): Background young concurrent mark compact GC freed 24MB AllocSpace bytes, 5(100KB) LOS objects, 37% free, 37MB/60MB, paused 4.687ms,4.055ms total 113.527ms
+12-10 02:25:45.157 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 672KB AllocSpace bytes, 90(14MB) LOS objects, 20% free, 45MB/57MB, paused 3.250ms,1.620ms total 100.269ms
+12-10 02:25:45.260 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 94(26MB) LOS objects, 49% free, 24MB/48MB, paused 161us,6.231ms total 99.450ms
+12-10 02:25:45.415 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:45.415 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:45.417 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:45.417 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:45.417 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:45.417 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:45.705 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 640KB AllocSpace bytes, 97(35MB) LOS objects, 49% free, 22MB/44MB, paused 1.728ms,10.958ms total 100.951ms
+12-10 02:25:45.776 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:45.776 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:45.782 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:45.782 E/Finsky:background( 5609): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:45.782 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-10 02:25:45.782 E/Finsky:background( 5609): 		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-10 02:25:48.598 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 352KB AllocSpace bytes, 92(20MB) LOS objects, 49% free, 24MB/48MB, paused 168us,1.760ms total 108.302ms
+12-10 02:25:50.214 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 89(10220KB) LOS objects, 18% free, 36MB/44MB, paused 181us,7.512ms total 121.977ms
+12-10 02:25:50.533 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 89(9064KB) LOS objects, 13% free, 35MB/41MB, paused 120us,5.980ms total 80.552ms
+12-10 02:25:50.894 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 89(10220KB) LOS objects, 21% free, 34MB/44MB, paused 202us,8.653ms total 77.185ms
+12-10 02:25:52.231 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 636KB AllocSpace bytes, 89(10220KB) LOS objects, 10% free, 34MB/38MB, paused 1.460ms,10.838ms total 80.018ms
+12-10 02:25:52.282 W/ive.yolo11stest( 5303): Suspending all threads took: 7.354ms
+12-10 02:25:52.310 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 324KB AllocSpace bytes, 6(16MB) LOS objects, 49% free, 19MB/38MB, paused 7.598ms,10.525ms total 56.655ms
+12-10 02:25:52.910 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 668KB AllocSpace bytes, 89(10220KB) LOS objects, 21% free, 34MB/44MB, paused 76us,7.309ms total 133.386ms
+12-10 02:25:53.436 I/ive.yolo11stest( 5303): Background young concurrent mark compact GC freed 924KB AllocSpace bytes, 5(10MB) LOS objects, 31% free, 35MB/52MB, paused 136us,6.562ms total 39.772ms
+12-10 02:25:53.658 I/ive.yolo11stest( 5303): Background concurrent mark compact GC freed 360KB AllocSpace bytes, 96(34MB) LOS objects, 49% free, 24MB/48MB, paused 114us,8.004ms total 149.073ms
+12-10 02:25:53.881 I/YOLO11S_CONCURRENT( 5303): REPORT_PATH=/data/user/0/com.aidrive.yolo11stest/files/concurrent-benchmark-report.json vehicle_frames=1110 vehicle_fps=7.30 vehicle_pipeline_p50_ms=81.38 sign_p50_ms=324.14 sign_p95_ms=1451.13 target_tp=7 target_fp=1 target_fn=0 peak_pss_kib=393653

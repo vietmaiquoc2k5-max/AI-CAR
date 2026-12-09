@@ -1,0 +1,1 @@
+﻿No FATAL EXCEPTION or ANR in captured logcat.

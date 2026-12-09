@@ -20,6 +20,7 @@ import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
+import com.aidrive.assist.ai.Yolo26nDetector
 import ai.onnxruntime.OnnxJavaType
 import ai.onnxruntime.OnnxTensor
 import ai.onnxruntime.OrtEnvironment
@@ -32,7 +33,12 @@ import java.nio.FloatBuffer
 import java.security.MessageDigest
 import java.util.Collections
 import java.util.Locale
+import java.util.concurrent.CountDownLatch
 import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicBoolean
+import java.util.concurrent.atomic.AtomicLong
+import java.util.concurrent.atomic.AtomicReference
 import kotlin.math.ceil
 import kotlin.math.min
 import kotlin.math.roundToInt
@@ -45,6 +51,13 @@ private data class TimedInference(
 private data class GroundTruth(
     val datasetClassId: Int, val name: String,
     val x1: Float, val y1: Float, val x2: Float, val y2: Float,
+)
+
+private data class ConcurrentSample(
+    val caseName: String,
+    val imageName: String,
+    val bitmap: Bitmap,
+    val groundTruth: List<GroundTruth>,
 )
 
 class MainActivity : Activity() {
@@ -105,7 +118,10 @@ class MainActivity : Activity() {
                     status.text = "Model ONNX đã xác minh · 82 class · CPU offline · không phát chỉ dẫn"
                     benchmarkButton.isEnabled = true
                 }
-                if (intent?.action == ACTION_BENCHMARK) runBenchmark()
+                when (intent?.action) {
+                    ACTION_BENCHMARK -> runBenchmark()
+                    ACTION_CONCURRENT_BENCHMARK -> runConcurrentBenchmark()
+                }
             } catch (error: Exception) {
                 android.util.Log.e(TAG, "Model load or contract check failed", error)
                 runOnUiThread { status.text = "Model error: ${error.javaClass.simpleName}: ${error.message}" }
@@ -322,6 +338,196 @@ class MainActivity : Activity() {
         }
     }
 
+    /** Isolated resource test: unchanged YOLO26n on its own worker and signs on a slower worker. */
+    private fun runConcurrentBenchmark() {
+        val vehiclePeriodMs = 100L
+        val signPeriodMs = 200L
+        val peakPssKiB = AtomicLong(maxOf(Debug.getPss(), modelLoadedPssKiB))
+        val vehicleRunning = AtomicBoolean(true)
+        val vehicleReady = CountDownLatch(1)
+        val startGate = CountDownLatch(1)
+        val vehicleDone = CountDownLatch(1)
+        val vehicleFailure = AtomicReference<Throwable?>(null)
+        val vehicleLatencies = Collections.synchronizedList(ArrayList<Double>())
+        var vehicleBackend = "unknown"
+
+        try {
+            val manifest = JSONObject(assets.open(BENCHMARK_MANIFEST).bufferedReader(Charsets.UTF_8).use { it.readText() })
+            val items = manifest.getJSONArray("test_images")
+            val samples = (0 until items.length()).map { index ->
+                val item = items.getJSONObject(index)
+                val imageName = item.getString("image")
+                val bitmap = assets.open("$BENCHMARK_DIR/$imageName").use(BitmapFactory::decodeStream)
+                    ?: error("Cannot decode $imageName")
+                ConcurrentSample(
+                    item.getString("case"), imageName, bitmap,
+                    parseGroundTruth(item.getJSONArray("ground_truth"), bitmap.width, bitmap.height),
+                )
+            }
+            check(samples.isNotEmpty()) { "Concurrent benchmark has no labeled images" }
+            val vehicleAsset = File(cacheDir, "yolo26n_w8a32.tflite")
+            if (!vehicleAsset.exists()) assets.open("yolo26n_w8a32.tflite").use { input ->
+                vehicleAsset.outputStream().use(input::copyTo)
+            }
+            check(vehicleAsset.length() == VEHICLE_MODEL_BYTES) { "YOLO26n asset size mismatch: ${vehicleAsset.length()}" }
+            val vehicleModelSha256 = sha256(vehicleAsset)
+            check(vehicleModelSha256.equals(VEHICLE_MODEL_SHA256, ignoreCase = true)) {
+                "YOLO26n asset SHA-256 mismatch: $vehicleModelSha256"
+            }
+
+            Thread {
+                var detector: Yolo26nDetector? = null
+                try {
+                    detector = Yolo26nDetector.create(applicationContext)
+                    vehicleBackend = detector.accelerator
+                    android.util.Log.i(
+                        CONCURRENT_TAG,
+                        "YOLO26n ready sha256=$vehicleModelSha256 bytes=${vehicleAsset.length()} backend=$vehicleBackend",
+                    )
+                    peakPssKiB.updateAndGet { maxOf(it, Debug.getPss().toLong()) }
+                    vehicleReady.countDown()
+                    check(startGate.await(60, TimeUnit.SECONDS)) { "Concurrent benchmark start timed out" }
+                    var frameIndex = 0
+                    while (vehicleRunning.get()) {
+                        val frameStarted = System.nanoTime()
+                        val bitmap = samples[frameIndex % samples.size].bitmap
+                        val result = detector.detect(bitmap, collectDiagnostics = false)
+                        vehicleLatencies.add(
+                            result.preprocessingMs + result.inferenceMs + result.postprocessingMs,
+                        )
+                        frameIndex++
+                        if (frameIndex % 5 == 0) peakPssKiB.updateAndGet { maxOf(it, Debug.getPss().toLong()) }
+                        val remainingMs = vehiclePeriodMs - elapsedMs(frameStarted).toLong()
+                        if (remainingMs > 0) Thread.sleep(remainingMs)
+                    }
+                } catch (error: Throwable) {
+                    vehicleFailure.set(error)
+                    vehicleRunning.set(false)
+                    vehicleReady.countDown()
+                    android.util.Log.e(CONCURRENT_TAG, "YOLO26n worker failed", error)
+                } finally {
+                    detector?.close()
+                    vehicleDone.countDown()
+                }
+            }.apply { name = "yolo26n-concurrent-worker" }.start()
+
+            check(vehicleReady.await(60, TimeUnit.SECONDS)) { "YOLO26n worker did not load in 60 seconds" }
+            vehicleFailure.get()?.let { throw it }
+            val pssBothModelsLoadedKiB = Debug.getPss()
+            peakPssKiB.updateAndGet { maxOf(it, pssBothModelsLoadedKiB.toLong()) }
+            val concurrentStarted = System.nanoTime()
+            startGate.countDown()
+            android.util.Log.i(
+                CONCURRENT_TAG,
+                "START vehicle_hz=${1000.0 / vehiclePeriodMs} sign_hz=${1000.0 / signPeriodMs} " +
+                    "samples=${samples.size} pss_both_models_kib=$pssBothModelsLoadedKiB",
+            )
+
+            val signStarted = System.nanoTime()
+            val signSessionLatencies = ArrayList<Double>()
+            val signPipelineLatencies = ArrayList<Double>()
+            val signCases = JSONArray()
+            var targetTp = 0
+            var targetFp = 0
+            var targetFn = 0
+            var displaySample: ConcurrentSample? = null
+            var displayDetections: List<Detection> = emptyList()
+
+            for (sample in samples) {
+                repeat(WARMUP_RUNS + MEASURED_RUNS) { runIndex ->
+                    val output = inferDetailed(sample.bitmap)
+                    if (runIndex >= WARMUP_RUNS) {
+                        signSessionLatencies += output.inferenceMs
+                        signPipelineLatencies += output.pipelineMs
+                        peakPssKiB.updateAndGet { maxOf(it, Debug.getPss().toLong()) }
+                    }
+                    val pauseMs = signPeriodMs - output.pipelineMs.toLong()
+                    if (pauseMs > 0) Thread.sleep(pauseMs)
+                    if (runIndex == WARMUP_RUNS + MEASURED_RUNS - 1) {
+                        val targetPredictions = output.detections.filter { it.classId in TARGET_CLASS_IDS }
+                        val targetTruth = sample.groundTruth.filter { it.datasetClassId in TARGET_CLASS_IDS }
+                        val counts = matchObjects(targetPredictions, targetTruth)
+                        targetTp += counts.first; targetFp += counts.second; targetFn += counts.third
+                        signCases.put(JSONObject()
+                            .put("case", sample.caseName).put("image", sample.imageName)
+                            .put("target_counts_iou50", countsJson(counts))
+                            .put("detections", detectionsJson(targetPredictions)))
+                        if (sample.caseName == "STOP") {
+                            displaySample = sample
+                            displayDetections = output.detections
+                        }
+                    }
+                }
+            }
+
+            vehicleRunning.set(false)
+            check(vehicleDone.await(60, TimeUnit.SECONDS)) { "YOLO26n worker did not stop" }
+            vehicleFailure.get()?.let { throw it }
+            val elapsedSeconds = (System.nanoTime() - concurrentStarted) / 1_000_000_000.0
+            val pssAfterKiB = Debug.getPss()
+            val vehicleLatencyArray = synchronized(vehicleLatencies) { vehicleLatencies.toDoubleArray() }
+            check(vehicleLatencyArray.isNotEmpty()) { "YOLO26n produced no measured frames" }
+            check(signPipelineLatencies.isNotEmpty()) { "YOLO11s produced no measured frames" }
+
+            val memory = JSONObject()
+                .put("process_baseline_before_sign_model_kib", baselinePssKiB)
+                .put("after_sign_model_load_kib", modelLoadedPssKiB)
+                .put("both_models_loaded_kib", pssBothModelsLoadedKiB)
+                .put("peak_sampled_while_both_workers_ran_kib", peakPssKiB.get())
+                .put("after_benchmark_kib", pssAfterKiB)
+            val report = JSONObject()
+                .put("experiment", "YOLO26n + YOLO11s concurrent labeled-image resource benchmark")
+                .put("device", JSONObject()
+                    .put("model", Build.MODEL).put("manufacturer", Build.MANUFACTURER)
+                    .put("abi", Build.SUPPORTED_ABIS.firstOrNull() ?: "unknown")
+                    .put("api_level", Build.VERSION.SDK_INT))
+                .put("runtime", "YOLO26n LiteRT 2.3.0 on $vehicleBackend; YOLO11s ONNX Runtime Android 1.32.0 CPU (4 intra-op threads)")
+                .put("workload", JSONObject()
+                    .put("labeled_images", samples.size).put("warmup_runs_per_sign_image", WARMUP_RUNS)
+                    .put("measured_sign_runs_per_image", MEASURED_RUNS)
+                    .put("sign_worker_period_ms", signPeriodMs).put("vehicle_worker_period_ms", vehiclePeriodMs)
+                    .put("note", "Both models ran on separate workers using the bundled seven labeled still images. Resource test only; not a video or accuracy claim for the vehicle model."))
+                .put("duration_seconds", elapsedSeconds)
+                .put("vehicle_model", JSONObject()
+                    .put("name", "YOLO26n w8a32")
+                    .put("sha256", vehicleModelSha256).put("bytes", vehicleAsset.length())
+                    .put("measured_frames", vehicleLatencyArray.size)
+                    .put("actual_fps", vehicleLatencyArray.size / elapsedSeconds)
+                    .put("pipeline_latency_ms", stats(vehicleLatencyArray)))
+                .put("sign_model", JSONObject()
+                    .put("name", "YOLO11s Vietnam")
+                    .put("sha256", MODEL_SHA256).put("bytes", MODEL_BYTES)
+                    .put("measured_inferences", signPipelineLatencies.size)
+                    .put("actual_fps", signPipelineLatencies.size / elapsedSeconds)
+                    .put("session_latency_ms", stats(signSessionLatencies.toDoubleArray()))
+                    .put("pipeline_latency_ms", stats(signPipelineLatencies.toDoubleArray()))
+                    .put("target_counts_iou50", JSONObject().put("tp", targetTp).put("fp", targetFp).put("fn", targetFn))
+                    .put("per_image", signCases))
+                .put("process_memory_kib", memory)
+                .put("warning", "Experimental resource run on still images. No traffic advice or alerts were generated.")
+
+            File(filesDir, CONCURRENT_REPORT_FILENAME).writeText(report.toString(2), Charsets.UTF_8)
+            android.util.Log.i(
+                CONCURRENT_TAG,
+                "REPORT_PATH=${File(filesDir, CONCURRENT_REPORT_FILENAME).absolutePath} " +
+                    "vehicle_frames=${vehicleLatencyArray.size} vehicle_fps=${fmt(vehicleLatencyArray.size / elapsedSeconds)} " +
+                    "vehicle_pipeline_p50_ms=${fmt(percentile(vehicleLatencyArray, 0.5))} " +
+                    "sign_p50_ms=${fmt(percentile(signPipelineLatencies.toDoubleArray(), 0.5))} " +
+                    "sign_p95_ms=${fmt(percentile(signPipelineLatencies.toDoubleArray(), 0.95))} " +
+                    "target_tp=$targetTp target_fp=$targetFp target_fn=$targetFn peak_pss_kib=${peakPssKiB.get()}",
+            )
+            runOnUiThread {
+                displaySample?.let { imageView.setResult(it.bitmap, displayDetections) }
+                status.text = "Đồng thời xong · YOLO26n=${vehicleLatencyArray.size} frames · target TP=$targetTp FP=$targetFp FN=$targetFn"
+            }
+        } catch (error: Throwable) {
+            vehicleRunning.set(false)
+            startGate.countDown()
+            android.util.Log.e(CONCURRENT_TAG, "Concurrent benchmark failed", error)
+            runOnUiThread { status.text = "Concurrent benchmark error: ${error.javaClass.simpleName}: ${error.message}" }
+        }
+    }
+
     private fun inferDetailed(bitmap: Bitmap): TimedInference {
         val pipelineStart = System.nanoTime()
         val preprocessStart = System.nanoTime()
@@ -441,6 +647,7 @@ class MainActivity : Activity() {
     private fun fmt(value: Double) = String.format(Locale.US, "%.2f", value)
 
     override fun onDestroy() {
+        vehicleExecutor.shutdownNow()
         executor.shutdown()
         session?.close()
         if (::env.isInitialized) env.close()
@@ -449,13 +656,18 @@ class MainActivity : Activity() {
 
     companion object {
         const val ACTION_BENCHMARK = "com.aidrive.yolo11sexperiment.BENCHMARK"
+        const val ACTION_CONCURRENT_BENCHMARK = "com.aidrive.yolo11sexperiment.CONCURRENT_BENCHMARK"
         private const val TAG = "YOLO11S_BENCH"
+        private const val CONCURRENT_TAG = "YOLO11S_CONCURRENT"
         private const val MODEL_ASSET = "traffic_sign_yolo11s.onnx"
         private const val CLASS_CODES_ASSET = "class-codes.json"
         private const val LABELS_ASSET = "label-mapping.json"
         private const val BENCHMARK_DIR = "benchmark"
         private const val BENCHMARK_MANIFEST = "benchmark/manifest.json"
         private const val REPORT_FILENAME = "benchmark-report.json"
+        private const val CONCURRENT_REPORT_FILENAME = "concurrent-benchmark-report.json"
+        private const val VEHICLE_MODEL_BYTES = 2_875_561L
+        private const val VEHICLE_MODEL_SHA256 = "15c3726c854de95b3b676aa677f7f57727cb61221012aa741a9cc383c1665e50"
         private const val MODEL_BYTES = 38_055_211L
         private const val MODEL_SHA256 = "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063"
         private const val INPUT_NAME = "images"
@@ -468,6 +680,7 @@ class MainActivity : Activity() {
         private const val WARMUP_RUNS = 5
         private const val MEASURED_RUNS = 30
         private const val IMAGE_REQUEST = 54
+        private val vehicleExecutor = Executors.newSingleThreadExecutor { Thread(it, "yolo26n-concurrent-worker") }
         private val TARGET_CLASS_IDS = setOf(0, 2, 12, 39, 41, 64)
     }
 }
