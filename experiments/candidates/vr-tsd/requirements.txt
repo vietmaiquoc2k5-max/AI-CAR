@@ -1,0 +1,5 @@
+ultralytics==8.4.100
+torch==2.13.0
+onnx==1.23.2
+onnxruntime==1.32.0
+Pillow==13.0.0
