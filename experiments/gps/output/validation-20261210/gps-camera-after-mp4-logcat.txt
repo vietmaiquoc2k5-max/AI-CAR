@@ -1,0 +1,56 @@
+﻿--------- beginning of main
+12-10 02:04:15.608 13182 13182 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 02:04:15.615 13182 13182 I AndroidRuntime: Using default boot image
+12-10 02:04:15.615 13182 13182 I AndroidRuntime: Leaving lock profiling enabled
+12-10 02:04:15.764 13182 13182 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 02:04:16.844 13182 13182 D AndroidRuntime: Shutting down VM
+12-10 02:05:32.967 13395 13395 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 02:05:32.972 13395 13395 I AndroidRuntime: Using default boot image
+12-10 02:05:32.972 13395 13395 I AndroidRuntime: Leaving lock profiling enabled
+12-10 02:05:33.171 13395 13395 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 02:05:34.268 13395 13395 D AndroidRuntime: Shutting down VM
+12-10 02:06:51.922 12508 12551 I VideoAI : START session=4 source=VideoView-PixelCopy uri=content://com.android.providers.downloads.documents/document/msf%3A99
+12-10 02:06:51.966 12508 12508 W VideoAI : PixelCopy failed result=3
+12-10 02:06:54.333 12508 12551 I VideoAI : TRACK_RESET from=88 to=1560 loop=0
+12-10 02:06:56.686 13466 13466 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 02:06:56.699 13466 13466 I AndroidRuntime: Using default boot image
+12-10 02:06:56.699 13466 13466 I AndroidRuntime: Leaving lock profiling enabled
+12-10 02:06:57.013 13466 13466 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 02:07:04.516 13466 13466 D AndroidRuntime: Shutting down VM
+12-10 02:07:24.295 12508 12551 I VideoAI_SUMMARY: frames=41 wallAverageAiFps=1.3 p95ProcessingMs=981.6 idSwitchCandidates=5
+12-10 02:07:26.913 12508 12508 I GpsSpeed: GPS updates started; provider=gps
+12-10 02:07:26.913 12508 12508 D GpsSpeed: GPS sample source=start issue=STALE accuracy_m=5.0 age_ms=760527
+12-10 02:07:27.064 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=760677
+12-10 02:07:28.129 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=761742
+12-10 02:07:29.149 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=762762
+12-10 02:07:30.157 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=763771
+12-10 02:07:30.950 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=79
+12-10 02:07:31.207 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=309
+12-10 02:07:31.907 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=13
+12-10 02:07:32.159 13526 13526 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 02:07:32.175 13526 13526 I AndroidRuntime: Using default boot image
+12-10 02:07:32.184 13526 13526 I AndroidRuntime: Leaving lock profiling enabled
+12-10 02:07:32.248 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=354
+12-10 02:07:32.623 13526 13526 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 02:07:33.022 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=79
+12-10 02:07:33.255 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=312
+12-10 02:07:34.258 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1315
+12-10 02:07:34.937 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=44
+12-10 02:07:35.260 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=367
+12-10 02:07:36.265 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1372
+12-10 02:07:37.050 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=110
+12-10 02:07:37.335 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=395
+12-10 02:07:38.346 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1406
+12-10 02:07:38.499 13526 13526 D AndroidRuntime: Shutting down VM
+12-10 02:07:38.997 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=67
+12-10 02:07:39.453 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=522
+12-10 02:07:40.008 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=45
+12-10 02:07:40.473 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=510
+12-10 02:07:41.577 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1614
+12-10 02:07:41.913 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=7
+12-10 02:07:42.593 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=686
+12-10 02:07:42.986 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=72
+12-10 02:07:43.634 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=720
+12-10 02:07:43.970 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=52
+12-10 02:07:44.638 12508 12508 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=720
+12-10 02:07:45.018 12508 12508 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=99
