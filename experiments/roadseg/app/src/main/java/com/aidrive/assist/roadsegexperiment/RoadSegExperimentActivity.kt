@@ -2,7 +2,9 @@
 
 import android.content.pm.ActivityInfo
 import android.graphics.Bitmap
+import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.Paint
 import android.media.MediaMetadataRetriever
 import android.net.Uri
 import android.os.Bundle
@@ -95,56 +97,124 @@ class RoadSegExperimentActivity : ComponentActivity() {
         worker.execute {
             try {
                 val retriever = MediaMetadataRetriever()
-                var finalFrame: Bitmap? = null
                 val timings = mutableListOf<Double>()
-                val smoothedMargin = FloatArray(TwinLiteRunner.PIXELS)
-                var sampleStartUs = 0L
+                val windows = mutableListOf<String>()
+                var durationMs = 0L
+                var finalFrame: Bitmap? = null
+                var finalOverlay: Bitmap? = null
+                var finalSmoothedMargin: FloatArray? = null
                 try {
                     retriever.setDataSource(this, uri)
-                    val durationMs = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)
+                    durationMs = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)
                         ?.toLongOrNull() ?: error("Không đọc được thời lượng video")
-                    sampleStartUs = (durationMs.coerceAtLeast(1L) * 1_000L / 3L - 600_000L).coerceAtLeast(0L)
                     val depthRunner = runner ?: TwinLiteRunner.create(this).also { runner = it }
-                    val frameCount = 5
                     val smoothingAlpha = 0.65f
-                    for (frameIndex in 0 until frameCount) {
-                        val timestampUs = sampleStartUs + frameIndex * 300_000L
-                        val frame = retriever.getFrameAtTime(timestampUs, MediaMetadataRetriever.OPTION_CLOSEST)
-                            ?: error("Không giải mã được khung hình tại ${timestampUs}us")
-                        val result = depthRunner.infer(frame)
-                        timings += result.inferenceMs
-                        for (pixel in smoothedMargin.indices) {
-                            val margin = result.drivableLogits[pixel + TwinLiteRunner.PIXELS] - result.drivableLogits[pixel]
-                            smoothedMargin[pixel] = if (frameIndex == 0) margin else
-                                smoothingAlpha * margin + (1f - smoothingAlpha) * smoothedMargin[pixel]
+                    val sampleSpanMs = (SAMPLE_FRAMES_PER_WINDOW - 1) * SAMPLE_SPACING_MS
+                    val overviewWidth = 960
+                    val overviewHeight = 540
+                    val overview = Bitmap.createBitmap(
+                        overviewWidth,
+                        overviewHeight * SAMPLE_WINDOW_FRACTIONS.size,
+                        Bitmap.Config.ARGB_8888,
+                    )
+                    try {
+                        val overviewCanvas = Canvas(overview)
+                        val overviewPaint = Paint(Paint.FILTER_BITMAP_FLAG)
+                        val labelPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                            color = Color.WHITE
+                            textSize = 22f
+                            setShadowLayer(3f, 1f, 1f, Color.BLACK)
                         }
-                        finalFrame?.recycle()
-                        finalFrame = frame
+                        for ((windowIndex, fraction) in SAMPLE_WINDOW_FRACTIONS.withIndex()) {
+                            val centerMs = (durationMs * fraction).toLong()
+                            val latestStartMs = (durationMs - sampleSpanMs).coerceAtLeast(0L)
+                            val sampleStartMs = (centerMs - sampleSpanMs / 2L).coerceIn(0L, latestStartMs)
+                            val smoothedMargin = FloatArray(TwinLiteRunner.PIXELS)
+                            var windowFrame: Bitmap? = null
+                            val windowTimings = mutableListOf<Double>()
+                            for (frameIndex in 0 until SAMPLE_FRAMES_PER_WINDOW) {
+                                val timestampMs = (sampleStartMs + frameIndex * SAMPLE_SPACING_MS).coerceAtMost(durationMs)
+                                val frame = retriever.getFrameAtTime(timestampMs * 1_000L, MediaMetadataRetriever.OPTION_CLOSEST)
+                                    ?: error("Không giải mã được khung hình tại ${timestampMs}ms")
+                                val result = depthRunner.infer(frame)
+                                check(result.drivableLogits.size == TwinLiteRunner.PIXELS * 2) {
+                                    "Sai kích thước tensor segmentation: ${result.drivableLogits.size}"
+                                }
+                                check(result.drivableLogits.all { it.isFinite() }) { "Logit segmentation không hữu hạn" }
+                                timings += result.inferenceMs
+                                windowTimings += result.inferenceMs
+                                for (pixel in smoothedMargin.indices) {
+                                    val margin = result.drivableLogits[pixel + TwinLiteRunner.PIXELS] - result.drivableLogits[pixel]
+                                    smoothedMargin[pixel] = if (frameIndex == 0) margin else
+                                        smoothingAlpha * margin + (1f - smoothingAlpha) * smoothedMargin[pixel]
+                                }
+                                windowFrame?.recycle()
+                                windowFrame = frame
+                            }
+
+                            val frame = checkNotNull(windowFrame)
+                            val overlay = drawOverlay(frame, smoothedMargin)
+                            val activePixels = smoothedMargin.count { it > 0f }
+                            val maskFraction = activePixels.toDouble() / TwinLiteRunner.PIXELS
+                            val thumbnail = Bitmap.createScaledBitmap(overlay, overviewWidth, overviewHeight, true)
+                            val top = windowIndex * overviewHeight
+                            overviewCanvas.drawBitmap(thumbnail, 0f, top.toFloat(), overviewPaint)
+                            overviewCanvas.drawText(
+                                "${windowIndex + 1}/${SAMPLE_WINDOW_FRACTIONS.size} · ${sampleStartMs}–${sampleStartMs + sampleSpanMs} ms",
+                                14f,
+                                top + 28f,
+                                labelPaint,
+                            )
+                            thumbnail.recycle()
+                            windows += "window_${windowIndex + 1}_start_ms=$sampleStartMs frames=$SAMPLE_FRAMES_PER_WINDOW " +
+                                "mean_inference_ms=${"%.1f".format(Locale.US, windowTimings.average())} " +
+                                "drivable_fraction=${"%.4f".format(Locale.US, maskFraction)}"
+                            File(filesDir, "roadseg-overlay-window-${windowIndex + 1}.png").outputStream().use {
+                                overlay.compress(Bitmap.CompressFormat.PNG, 100, it)
+                            }
+                            if (windowIndex == SAMPLE_WINDOW_FRACTIONS.lastIndex) {
+                                finalFrame = frame
+                                finalOverlay = overlay
+                                finalSmoothedMargin = smoothedMargin
+                            } else {
+                                frame.recycle()
+                                overlay.recycle()
+                            }
+                        }
+                        File(filesDir, "roadseg-window-overview.png").outputStream().use {
+                            overview.compress(Bitmap.CompressFormat.PNG, 100, it)
+                        }
+                    } finally {
+                        overview.recycle()
                     }
                 } finally {
                     retriever.release()
                 }
 
                 val frame = checkNotNull(finalFrame)
-                val activePixels = smoothedMargin.count { it > 0f }
-                val overlay = drawOverlay(frame, smoothedMargin)
+                val overlay = checkNotNull(finalOverlay)
+                val smoothedMargin = checkNotNull(finalSmoothedMargin)
                 val avgInferenceMs = timings.average()
                 val finite = smoothedMargin.count { it.isFinite() }
                 val report = buildString {
                     appendLine("TwinLiteNet LiteRT drivable-area experiment")
-                    appendLine("input_uri=$uri")
+                    appendLine("input_source=locally_selected_mp4")
                     appendLine("source_frame=${frame.width}x${frame.height}")
-                    appendLine("sample_start_us=$sampleStartUs")
+                    appendLine("video_duration_ms=$durationMs")
+                    appendLine("sample_window_count=${SAMPLE_WINDOW_FRACTIONS.size}")
                     appendLine("sample_count=${timings.size}")
-                    appendLine("sample_spacing_us=300000")
+                    appendLine("samples_per_window=$SAMPLE_FRAMES_PER_WINDOW")
+                    appendLine("window_fractions=${SAMPLE_WINDOW_FRACTIONS.joinToString(",")}")
+                    appendLine("sample_spacing_ms=$SAMPLE_SPACING_MS")
+                    windows.forEach(::appendLine)
                     appendLine("input_contract=float32 [1,3,360,640], RGB NCHW, x/255, direct 16:9 resize")
                     appendLine("output_contract=two float32 [1,2,360,640] logits (drivable_area, lane_line)")
                     appendLine("backend=${runner?.backend}")
                     appendLine("per_frame_inference_ms=${timings.joinToString(",") { "%.1f".format(Locale.US, it) }}")
                     appendLine("mean_inference_ms=${"%.1f".format(Locale.US, avgInferenceMs)}")
-                    appendLine("smoothed_drivable_pixels=$activePixels/${TwinLiteRunner.PIXELS}")
                     appendLine("finite_smoothed_values=$finite/${TwinLiteRunner.PIXELS}")
-                    appendLine("temporal_smoothing=EMA margin, current=0.65 previous=0.35, 5 nearby samples")
+                    appendLine("temporal_smoothing=independent EMA margin per window, current=0.65 previous=0.35")
+                    appendLine("overview=roadseg-window-overview.png; each row is an independently smoothed video window")
                     appendLine("lane_output=present in model contract but not rendered or integrated")
                     appendLine("validation=visual experiment only; no frame-wise road segmentation ground truth for this MP4")
                     appendLine("display_policy=overlay shows model class-1 drivable-area mask only; no lane guidance or control advice")
@@ -156,15 +226,15 @@ class RoadSegExperimentActivity : ComponentActivity() {
                 }
                 Log.i(
                     "RoadSegExperiment",
-                    "backend=${runner?.backend} input=1x3x360x640 outputs=2x1x2x360x640 samples=${timings.size} " +
-                        "meanInferenceMs=${"%.1f".format(Locale.US, avgInferenceMs)} " +
-                        "smoothedDrivablePixels=$activePixels/${TwinLiteRunner.PIXELS} validation=NO_GROUND_TRUTH",
+                    "backend=${runner?.backend} input=1x3x360x640 outputs=2x1x2x360x640 " +
+                        "windows=${SAMPLE_WINDOW_FRACTIONS.size} samples=${timings.size} " +
+                        "meanInferenceMs=${"%.1f".format(Locale.US, avgInferenceMs)} validation=NO_GROUND_TRUTH",
                 )
                 runOnUiThread {
                     sourceImage.setImageBitmap(frame)
                     overlayImage.setImageBitmap(overlay)
                     statusText.text = "${runner?.backend} · ${"%.1f".format(Locale.US, avgInferenceMs)} ms/frame · " +
-                        "5 khung đã làm mượt · vùng thử nghiệm, chưa xác nhận trên đường Việt Nam"
+                        "${SAMPLE_WINDOW_FRACTIONS.size} cửa sổ · ${timings.size} khung · vùng thử nghiệm, chưa xác nhận"
                 }
             } catch (error: Exception) {
                 Log.e("RoadSegExperiment", "Segmentation failed", error)
@@ -213,6 +283,10 @@ class RoadSegExperimentActivity : ComponentActivity() {
 
     private fun dp(value: Int): Int = (value * resources.displayMetrics.density).toInt()
 }
+
+private val SAMPLE_WINDOW_FRACTIONS = listOf(0.1, 0.3, 0.5, 0.7, 0.9)
+private const val SAMPLE_FRAMES_PER_WINDOW = 5
+private const val SAMPLE_SPACING_MS = 300L
 
 private data class SegmentationResult(
     val drivableLogits: FloatArray,
