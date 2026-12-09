@@ -87,7 +87,9 @@ class LeadVehicleMotionMonitor(
             val accumulatedCenterShift = hypot(lead.centerX - anchor.centerX, lead.centerY - anchor.centerY)
             val accumulatedAreaChange = (lead.areaFraction - anchor.areaFraction) /
                 anchor.areaFraction.coerceAtLeast(MIN_AREA_FRACTION)
-            val movedEnough = accumulatedCenterShift >= movementThreshold || abs(accumulatedAreaChange) >= areaChangeThreshold
+            // Box geometry is stored as Float; tolerate only representational rounding at a threshold boundary.
+            val movedEnough = accumulatedCenterShift + THRESHOLD_COMPARISON_EPSILON >= movementThreshold ||
+                abs(accumulatedAreaChange) + THRESHOLD_COMPARISON_EPSILON >= areaChangeThreshold
             previous.movementCandidateCount = if (movedEnough) previous.movementCandidateCount + 1 else 0
             if (previous.movementCandidateCount >= movementConfirmations) {
                 previous.state = LeadVehicleMotionState.MOVING
@@ -141,5 +143,6 @@ class LeadVehicleMotionMonitor(
         const val CENTER_BIAS = 0.6f
         const val STABLE_CENTER_DELTA = 0.006f
         const val STABLE_AREA_DELTA = 0.045f
+        const val THRESHOLD_COMPARISON_EPSILON = 0.000001f
     }
 }

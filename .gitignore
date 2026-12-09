@@ -18,6 +18,8 @@ local.properties
 **/.kotlin/
 **/.python-deps/
 **/.pip-cache/
+.venv/
+venv/
 **/__pycache__/
 **/wheels/
 **/build/

@@ -296,8 +296,8 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
     private val gpsLocationPermission = registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { permissions ->
         gpsLocationPermissionLaunched = false
-        if (permissions[Manifest.permission.ACCESS_FINE_LOCATION] == true && currentScreen in setOf("camera", "video")) startGpsMonitoring()
-        else publishGpsStatus("Tốc độ GPS: chưa xác định · chưa cấp quyền vị trí")
+        if (permissions[Manifest.permission.ACCESS_FINE_LOCATION] == true && currentScreen == "camera" && !demoMode) startGpsMonitoring()
+        else if (currentScreen == "camera" && !demoMode) publishGpsStatus("Tốc độ GPS: chưa xác định · chưa cấp quyền vị trí")
     }
     private val videoPicker = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) {
@@ -701,6 +701,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         activeVideoUri = null
         recognitionMode = "video"
         showRecognition()
+        publishGpsStatus(VIDEO_GPS_STATUS)
         videoPicker.launch(arrayOf("video/mp4"))
     }
 
@@ -1472,7 +1473,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         demoVideo?.stopPlayback()
         activeVideoPlayer = null
         demoMode = true
-        ensureGpsMonitoring()
+        stopGpsMonitoring()
         cameraEnabled = false
         activeVideoUri = uri
         aiEnabled = true
@@ -1760,6 +1761,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun ensureGpsMonitoring() {
+        if (currentScreen != "camera" || demoMode || destroyed) return
         if (ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
             startGpsMonitoring()
         } else if (!gpsLocationPermissionLaunched) {
@@ -1769,7 +1771,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun startGpsMonitoring() {
-        if (currentScreen !in setOf("camera", "video") || destroyed) return
+        if (currentScreen != "camera" || demoMode || destroyed) return
         gpsLocationPermissionLaunched = false
         if (gpsSpeedMonitor == null) {
             gpsSpeedMonitor = GpsSpeedMonitor(applicationContext, ::publishGpsReading)
@@ -1781,10 +1783,11 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         gpsLocationPermissionLaunched = false
         gpsSpeedMonitor?.stop()
         gpsSpeedMonitor = null
-        publishGpsStatus("Tốc độ GPS: chưa xác định")
+        publishGpsStatus(if (currentScreen == "video" || demoMode) VIDEO_GPS_STATUS else "Tốc độ GPS: chưa xác định")
     }
 
     private fun publishGpsReading(reading: GpsSpeedReading) {
+        if (currentScreen != "camera" || demoMode) return
         val message = if (reading.speedKmh == null) {
             val reason = when (reading.issue) {
                 GpsSpeedIssue.NO_SIGNAL -> "chờ tín hiệu GPS"
@@ -1893,7 +1896,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             demoVideo?.start()
             startVideoAnalysis(activeVideoUri!!)
         }
-        if (currentScreen in setOf("camera", "video") && ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
+        if (currentScreen == "camera" && !demoMode && ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
             startGpsMonitoring()
         }
     }
@@ -2051,4 +2054,5 @@ private const val VIDEO_SAMPLE_INTERVAL_MS = 100L
 private const val SEEK_RESET_THRESHOLD_MS = 1200L
 private const val MAX_VIDEO_LATENCY_SAMPLES = 10000
 private const val MAX_VIDEO_OVERLAY_AGE_MS = 250L
+private const val VIDEO_GPS_STATUS = "Tốc độ GPS: không áp dụng cho video MP4 đã quay"
 private const val HUD_CONTROLS_TIMEOUT_MS = 4500L
