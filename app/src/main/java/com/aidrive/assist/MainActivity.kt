@@ -68,6 +68,9 @@ import com.aidrive.assist.ai.TrafficModelLoadResult
 import com.aidrive.assist.ai.TrafficModelState
 import com.aidrive.assist.ai.TrafficModelStatus
 import com.aidrive.assist.ai.VtsrImageSignRecognizer
+import com.aidrive.assist.location.GpsSpeedIssue
+import com.aidrive.assist.location.GpsSpeedMonitor
+import com.aidrive.assist.location.GpsSpeedReading
 import java.util.Locale
 import java.io.BufferedWriter
 import java.io.File
@@ -113,6 +116,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     private lateinit var trafficMetricsText: TextView
     private lateinit var leadVehicleStatusText: TextView
     private lateinit var leadVehicleDistanceText: TextView
+    private lateinit var gpsSpeedText: TextView
     private var hudControls: LinearLayout? = null
     private var hudOptionsPanel: LinearLayout? = null
     private var hudDebugPanel: LinearLayout? = null
@@ -206,6 +210,9 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     private var darkTheme = true
     private var vehicleRecognitionEnabled = true
     private var signExperimentEnabled = false
+    private var gpsSpeedMonitor: GpsSpeedMonitor? = null
+    private var latestGpsStatus = "Tốc độ GPS: chưa xác định"
+    private var gpsLocationPermissionLaunched = false
 
     private val hudAutoHideRunnable = Runnable { hideHudControls() }
 
@@ -286,6 +293,11 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             cameraRequested = false
             setStatus("CAMERA ERROR · Permission denied")
         }
+    }
+    private val gpsLocationPermission = registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { permissions ->
+        gpsLocationPermissionLaunched = false
+        if (permissions[Manifest.permission.ACCESS_FINE_LOCATION] == true && currentScreen in setOf("camera", "video")) startGpsMonitoring()
+        else publishGpsStatus("Tốc độ GPS: chưa xác định · chưa cấp quyền vị trí")
     }
     private val videoPicker = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) {
@@ -399,6 +411,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun showDashboard() {
+        stopGpsMonitoring()
         currentScreen = "home"
         mainHandler.removeCallbacks(hudAutoHideRunnable)
         imageAnalysisRequestId++
@@ -499,6 +512,8 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         }
         status = label("THỬ NGHIỆM · Camera đang dừng", 12, Color.WHITE, true)
         statusPanel.addView(status)
+        gpsSpeedText = label(latestGpsStatus, 12, Color.WHITE, true).apply { maxLines = 2 }
+        statusPanel.addView(gpsSpeedText)
         if (recognitionMode == "camera") {
             leadVehicleStatusText = label(latestLeadVehicleStatus, 12, Color.WHITE, true).apply { maxLines = 2 }
             leadVehicleDistanceText = label("Khoảng cách: Chưa xác định", 11, MUTED).apply { maxLines = 1 }
@@ -680,6 +695,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun openVideoScreen() {
+        stopGpsMonitoring()
         if (cameraRequested) stopCamera()
         if (demoMode) leaveVideoMode()
         activeVideoUri = null
@@ -689,6 +705,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun showImageCheck() {
+        stopGpsMonitoring()
         currentScreen = "image"
         imageAnalysisRequestId++
         if (::analysisImageView.isInitialized) analysisImageView.clearResult()
@@ -809,6 +826,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun showHistory() {
+        stopGpsMonitoring()
         currentScreen = "history"
         requestedOrientation = android.content.pm.ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
         if (cameraRequested) stopCamera()
@@ -824,6 +842,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun showSettings() {
+        stopGpsMonitoring()
         currentScreen = "settings"
         requestedOrientation = android.content.pm.ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
         if (cameraRequested) stopCamera()
@@ -868,6 +887,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun showAdvanced() {
+        stopGpsMonitoring()
         currentScreen = "advanced"
         requestedOrientation = android.content.pm.ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
         setSystemBarsHidden(false)
@@ -1001,6 +1021,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             cameraPermission.launch(Manifest.permission.CAMERA)
             return
         }
+        ensureGpsMonitoring()
         cameraRequested = true
         cameraEnabled = false
         if (::cameraButton.isInitialized) {
@@ -1393,6 +1414,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun stopCamera() {
+        stopGpsMonitoring()
         cameraRequested = false
         cameraEnabled = false
         mainHandler.removeCallbacks(fpsTicker)
@@ -1450,6 +1472,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         demoVideo?.stopPlayback()
         activeVideoPlayer = null
         demoMode = true
+        ensureGpsMonitoring()
         cameraEnabled = false
         activeVideoUri = uri
         aiEnabled = true
@@ -1736,6 +1759,59 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         objectTracker.reset(); motionAnalyzer.reset(); overlay.clear()
     }
 
+    private fun ensureGpsMonitoring() {
+        if (ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
+            startGpsMonitoring()
+        } else if (!gpsLocationPermissionLaunched) {
+            gpsLocationPermissionLaunched = true
+            gpsLocationPermission.launch(arrayOf(Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION))
+        }
+    }
+
+    private fun startGpsMonitoring() {
+        if (currentScreen !in setOf("camera", "video") || destroyed) return
+        gpsLocationPermissionLaunched = false
+        if (gpsSpeedMonitor == null) {
+            gpsSpeedMonitor = GpsSpeedMonitor(applicationContext, ::publishGpsReading)
+        }
+        gpsSpeedMonitor?.start()
+    }
+
+    private fun stopGpsMonitoring() {
+        gpsLocationPermissionLaunched = false
+        gpsSpeedMonitor?.stop()
+        gpsSpeedMonitor = null
+        publishGpsStatus("Tốc độ GPS: chưa xác định")
+    }
+
+    private fun publishGpsReading(reading: GpsSpeedReading) {
+        val message = if (reading.speedKmh == null) {
+            val reason = when (reading.issue) {
+                GpsSpeedIssue.NO_SIGNAL -> "chờ tín hiệu GPS"
+                GpsSpeedIssue.NO_SPEED -> "chưa có vận tốc GPS"
+                GpsSpeedIssue.POOR_ACCURACY -> "độ chính xác thấp"
+                GpsSpeedIssue.STALE -> "dữ liệu GPS cũ"
+                null -> "chưa xác định"
+            }
+            "Tốc độ GPS: chưa xác định · $reason"
+        } else {
+            val accuracy = reading.horizontalAccuracyMeters?.let { " · vị trí ±${it.roundToInt()} m" }.orEmpty()
+            val speedAccuracy = reading.speedAccuracyKmh?.let { " · vận tốc ±${it.roundToInt()} km/h" }.orEmpty()
+            val age = reading.ageMillis?.let { " · dữ liệu ${String.format(Locale.US, "%.1f", it / 1000.0)} s" }.orEmpty()
+            "Tốc độ GPS: ${String.format(Locale.US, "%.1f", reading.speedKmh)} km/h$accuracy$speedAccuracy$age"
+        }
+        publishGpsStatus(message)
+    }
+
+    private fun publishGpsStatus(message: String) {
+        latestGpsStatus = message
+        mainHandler.post {
+            if (::gpsSpeedText.isInitialized && currentScreen in setOf("camera", "video")) {
+                gpsSpeedText.text = message
+            }
+        }
+    }
+
     private fun setStatus(value: String) {
         if (::status.isInitialized) {
             val translated = when {
@@ -1795,6 +1871,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     override fun onPause() {
+        stopGpsMonitoring()
         resumeCameraAfterPause = cameraRequested
         if (cameraRequested) stopCamera()
         videoWasPlayingBeforePause = demoMode && (demoVideo?.isPlaying == true)
@@ -1816,6 +1893,9 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             demoVideo?.start()
             startVideoAnalysis(activeVideoUri!!)
         }
+        if (currentScreen in setOf("camera", "video") && ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
+            startGpsMonitoring()
+        }
     }
 
     override fun onDestroy() {
@@ -1823,6 +1903,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         imageAnalysisRequestId++
         if (::analysisImageView.isInitialized) analysisImageView.clearResult()
         stopCamera()
+        stopGpsMonitoring()
         stopVideoAnalysis()
         if (::tts.isInitialized) { tts.stop(); tts.shutdown() }
         cameraExecutor.execute {
