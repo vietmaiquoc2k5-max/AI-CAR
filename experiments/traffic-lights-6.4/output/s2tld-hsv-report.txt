@@ -1,0 +1,16 @@
+S2TLD high-resolution frame/crop evaluation
+dataset_zip_sha256=c81b968f8c365415c5f76f2fbfa5503b0bccdcb7926e75abf472cbc52b07a5de
+evaluation=ground-truth crops; YOLO26n detection is excluded
+instances=2436
+states=RED,YELLOW,GREEN,UNKNOWN
+confusion_rows=ground_truth;columns=prediction
+confusion_header=state,RED,YELLOW,GREEN,UNKNOWN
+RED,262,67,1,905
+YELLOW,0,73,0,2
+GREEN,1,0,400,415
+UNKNOWN,3,1,0,306
+per_state=state,support,precision,recall
+RED,1235,0.9850,0.2121
+YELLOW,75,0.5177,0.9733
+GREEN,816,0.9975,0.4902
+UNKNOWN,310,0.1880,0.9871

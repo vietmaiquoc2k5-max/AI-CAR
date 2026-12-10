@@ -30,6 +30,16 @@ dependencies {
     testImplementation("junit:junit:4.13.2")
 }
 
+tasks.withType<org.gradle.api.tasks.testing.Test>().configureEach {
+    systemProperty(
+        "traffic.light.output.dir",
+        rootProject.file("experiments/traffic-lights-6.4/output").absolutePath
+    )
+    providers.gradleProperty("trafficLightEvalZip").orNull?.let { archivePath ->
+        systemProperty("traffic.light.eval.zip", archivePath)
+    }
+}
+
 // The standalone LiteRT 2.3.0 API is published with Kotlin 2.4 metadata while this
 // Android Gradle Plugin's built-in Kotlin compiler is 2.2; the Java ABI remains compatible.
 tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {

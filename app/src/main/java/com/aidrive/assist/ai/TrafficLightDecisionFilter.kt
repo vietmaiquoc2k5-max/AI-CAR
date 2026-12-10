@@ -1,6 +1,6 @@
 package com.aidrive.assist.ai
 
-/** Per-ROI evidence produced by a trained classifier, never by a single sampled pixel. */
+/** Per-ROI color evidence; weak, ambiguous, occluded, or glared crops must remain UNKNOWN. */
 data class TrafficLightEvidence(
     val redScore: Float,
     val yellowScore: Float,
@@ -17,7 +17,7 @@ data class TrafficLightFilterConfig(
     val stableFrames: Int = 3,
 )
 
-/** Conservative temporal gate. Until stable model evidence exists, callers must display UNKNOWN. */
+/** Conservative temporal gate. Until stable evidence exists, callers must display UNKNOWN. */
 class TrafficLightDecisionFilter(private val config: TrafficLightFilterConfig = TrafficLightFilterConfig()) {
     private var candidate = TrafficLightState.UNKNOWN
     private var candidateFrames = 0
