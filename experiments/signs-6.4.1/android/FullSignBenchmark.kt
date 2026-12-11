@@ -62,7 +62,7 @@ private fun presentationTimes(file: File): List<Long> {
 }
 
 class FullSignBenchmark : Activity() {
-    private lateinit var overlay: DetectionView
+    private lateinit var detectionView: DetectionView
     private lateinit var status: TextView
     @Volatile private var active = true
     private val frames = AtomicReference<VideoFrame?>()
@@ -72,10 +72,10 @@ class FullSignBenchmark : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
-        overlay = DetectionView(this)
+        detectionView = DetectionView(this)
         status = TextView(this).apply { text = "6.4.1 · Đang kiểm thử hai model" }
         setContentView(FrameLayout(this).apply {
-            addView(overlay)
+            addView(detectionView)
             addView(status, FrameLayout.LayoutParams(-1, -2))
         })
         Thread({
@@ -116,7 +116,7 @@ class FullSignBenchmark : Activity() {
                 val found = sign.detect(bitmap)
                 labeled.put(JSONObject().put("image", name).put("width", bitmap.width)
                     .put("height", bitmap.height).put("detections", encode(found)))
-                if (i == 3) runOnUiThread { overlay.setResult(bitmap, found) } else bitmap.recycle()
+                if (i == 3) runOnUiThread { detectionView.setResult(bitmap, found) } else bitmap.recycle()
             }
             report.put("labeled_images", labeled)
             concurrent(sign, video, timestamps, report)

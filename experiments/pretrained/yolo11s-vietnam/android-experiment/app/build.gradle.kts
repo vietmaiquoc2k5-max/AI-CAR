@@ -31,8 +31,10 @@ android {
     }
     androidResources { noCompress += "onnx" }
     if (fullSignExperiment) {
+        // Extract native libraries so the benchmark can identify the loaded ABI in /proc/self/maps.
+        packaging.jniLibs.useLegacyPackaging = true
         sourceSets.getByName("main").apply {
-            java.srcDir(fullSignDirectory.resolve("android"))
+            kotlin.srcDir(fullSignDirectory.resolve("android"))
             assets.srcDir(fullSignDirectory.resolve("assets"))
             manifest.srcFile(fullSignDirectory.resolve("android/AndroidManifest.xml"))
         }
