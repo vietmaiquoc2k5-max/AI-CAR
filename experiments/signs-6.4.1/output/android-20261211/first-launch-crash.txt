@@ -1,0 +1,28 @@
+--------- beginning of crash
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: FATAL EXCEPTION: main
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: Process: com.aidrive.signs641, PID: 5159
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: java.lang.RuntimeException: Unable to instantiate activity ComponentInfo{com.aidrive.signs641/com.aidrive.yolo11sexperiment.FullSignBenchmark}
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4482)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4781)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:224)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:133)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:103)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3032)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:397)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: Caused by: java.lang.ClassNotFoundException: Didn't find class "com.aidrive.yolo11sexperiment.FullSignBenchmark" on path: DexPathList[[zip file "/data/app/~~EuOfClQ35hGnL3VezvdRRg==/com.aidrive.signs641-LtL32a2X7bTlvQg1FgmJ8A==/base.apk"],nativeLibraryDirectories=[/data/app/~~EuOfClQ35hGnL3VezvdRRg==/com.aidrive.signs641-LtL32a2X7bTlvQg1FgmJ8A==/lib/x86_64, /data/app/~~EuOfClQ35hGnL3VezvdRRg==/com.aidrive.signs641-LtL32a2X7bTlvQg1FgmJ8A==/base.apk!/lib/x86_64, /system/lib64, /system_ext/lib64]]
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at dalvik.system.BaseDexClassLoader.findClass(BaseDexClassLoader.java:259)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at java.lang.ClassLoader.loadClass(ClassLoader.java:644)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at java.lang.ClassLoader.loadClass(ClassLoader.java:580)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.AppComponentFactory.instantiateActivity(AppComponentFactory.java:99)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at androidx.core.app.CoreComponentFactory.instantiateActivity(CoreComponentFactory.java:45)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.Instrumentation.newActivity(Instrumentation.java:1460)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4471)
+12-11 10:18:54.069  5159  5159 E AndroidRuntime: 	... 14 more

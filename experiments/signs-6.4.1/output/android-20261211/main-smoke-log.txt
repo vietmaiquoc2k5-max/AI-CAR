@@ -1,0 +1,45 @@
+12-11 10:23:09.955  5306  5306 I CameraX : Back camera opened; preview=2400x1080
+12-11 10:25:15.976  5306  5306 I CameraX : Back camera opened; preview=2400x1080
+12-11 10:26:43.440  5306  5351 D VideoAI_TIMING: frame=1 ts=133 size=1920x1080 pre=198.9 inf=228.4 post=6.3 track=0.1
+total=766.4 objects=5 tracks=5 lost=0 idCandidates=0 detections=[Car#1:0.76, Person#2:0.60, Car#3:0.50, Car#4:0.40,
+Car#5:0.40]
+12-11 10:26:43.711  5306  5351 D VideoAI_TIMING: frame=2 ts=1066 size=1920x1080 pre=13.3 inf=92.8 post=11.5 track=0.1
+total=190.6 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Person#6:0.72, Car#7:0.53]
+12-11 10:26:43.997  5306  5351 D VideoAI_TIMING: frame=3 ts=1285 size=1920x1080 pre=16.2 inf=90.3 post=3.8 track=0.1
+total=258.3 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Person#6:0.63, Car#7:0.41]
+12-11 10:26:44.228  5306  5351 D VideoAI_TIMING: frame=4 ts=1593 size=1920x1080 pre=23.3 inf=108.0 post=3.4 track=0.1
+total=181.6 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Car#7:0.66, Person#6:0.63]
+12-11 10:26:44.407  5306  5351 D VideoAI_TIMING: frame=5 ts=1796 size=1920x1080 pre=15.0 inf=75.5 post=3.9 track=0.1
+total=156.6 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Car#7:0.74, Person#6:0.61]
+12-11 10:26:44.835  5306  5351 D VideoAI_TIMING: frame=6 ts=2034 size=1920x1080 pre=13.8 inf=207.5 post=12.1 track=0.1
+total=336.2 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Car#7:0.73, Person#6:0.53]
+12-11 10:26:45.051  5306  5351 D VideoAI_TIMING: frame=7 ts=2419 size=1920x1080 pre=12.6 inf=88.8 post=11.8 track=0.1
+total=174.1 objects=2 tracks=3 lost=1 idCandidates=0 detections=[Person#6:0.57, Car#8:0.38]
+12-11 10:26:45.259  5306  5351 D VideoAI_TIMING: frame=8 ts=2635 size=1920x1080 pre=8.7 inf=117.9 post=5.6 track=0.1
+total=168.6 objects=2 tracks=3 lost=1 idCandidates=0 detections=[Person#6:0.59, Car#8:0.38]
+12-11 10:26:45.503  5306  5351 D VideoAI_TIMING: frame=9 ts=2839 size=1920x1080 pre=10.4 inf=126.4 post=3.1 track=0.1
+total=210.0 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Person#6:0.64, Car#8:0.39]
+12-11 10:26:45.833  5306  5351 D VideoAI_TIMING: frame=10 ts=3144 size=1920x1080 pre=22.7 inf=135.8 post=3.1 track=0.1
+total=234.9 objects=3 tracks=3 lost=0 idCandidates=0 detections=[Person#6:0.63, Car#8:0.58, Car#9:0.36]
+12-11 10:26:46.168  5306  5351 D VideoAI_TIMING: frame=11 ts=3466 size=1920x1080 pre=41.0 inf=140.1 post=8.6 track=0.1
+total=247.4 objects=2 tracks=3 lost=1 idCandidates=0 detections=[Person#6:0.69, Car#8:0.40]
+12-11 10:26:46.452  5306  5351 D VideoAI_TIMING: frame=12 ts=3775 size=1920x1080 pre=10.5 inf=157.4 post=3.3 track=0.0
+total=223.8 objects=1 tracks=3 lost=2 idCandidates=0 detections=[Person#6:0.64]
+12-11 10:26:46.787  5306  5351 D VideoAI_TIMING: frame=13 ts=4082 size=1920x1080 pre=13.3 inf=162.1 post=17.1
+track=0.1 total=250.3 objects=1 tracks=2 lost=1 idCandidates=0 detections=[Person#6:0.63]
+12-11 10:26:47.118  5306  5351 D VideoAI_TIMING: frame=14 ts=4408 size=1920x1080 pre=25.7 inf=135.2 post=7.8 track=0.1
+total=251.1 objects=1 tracks=1 lost=0 idCandidates=0 detections=[Person#6:0.59]
+12-11 10:26:47.327  5306  5351 D VideoAI_TIMING: frame=15 ts=4720 size=1920x1080 pre=11.3 inf=88.2 post=4.7 track=0.0
+total=137.3 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Person#6:0.60, Car#10:0.50]
+12-11 10:26:47.533  5306  5351 D VideoAI_TIMING: frame=16 ts=4939 size=1920x1080 pre=10.2 inf=85.3 post=3.3 track=0.1
+total=137.5 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Car#10:0.70, Person#6:0.60]
+12-11 10:26:47.860  5306  5351 D VideoAI_TIMING: frame=17 ts=5146 size=1920x1080 pre=21.5 inf=173.1 post=4.6 track=0.1
+total=260.8 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Car#10:0.70, Person#6:0.66]
+12-11 10:26:48.098  5306  5351 D VideoAI_TIMING: frame=18 ts=5493 size=1920x1080 pre=12.6 inf=95.8 post=3.7 track=0.1
+total=150.8 objects=3 tracks=4 lost=1 idCandidates=0 detections=[Person#6:0.53, Person#11:0.43, Person#12:0.38]
+12-11 10:26:48.302  5306  5351 D VideoAI_TIMING: frame=19 ts=5696 size=1920x1080 pre=12.5 inf=105.6 post=3.6 track=0.1
+total=152.2 objects=1 tracks=4 lost=3 idCandidates=0 detections=[Person#6:0.51]
+12-11 10:26:48.482  5306  5351 D VideoAI_TIMING: frame=20 ts=5898 size=1920x1080 pre=17.3 inf=75.7 post=4.9 track=0.9
+total=126.2 objects=2 tracks=4 lost=2 idCandidates=0 detections=[Person#6:0.57, Car#13:0.38]
+12-11 10:26:48.701  5306  5351 D VideoAI_TIMING: frame=21 ts=6101 size=1920x1080 pre=17.9 inf=79.8 post=3.3 track=0.1
+total=143.9 objects=2 tracks=4 lost=2 idCandidates=0 detections=[Person#6:0.59, Car#13:0.55]

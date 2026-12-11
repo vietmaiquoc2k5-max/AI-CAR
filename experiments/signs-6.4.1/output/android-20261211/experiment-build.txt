@@ -1,0 +1,82 @@
+Starting a Gradle Daemon, 1 incompatible Daemon could not be reused, use --status for details
+
+> Configure project :app
+WARNING: The option setting 'android.overridePathCheck=true' is experimental.
+The current default is 'false'.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/build.gradle.kts:35:18: 'fun srcDir(srcDir: Any): Any' is deprecated. Use `directories` mutable set instead.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/build.gradle.kts:36:20: 'fun srcDir(srcDir: Any): Any' is deprecated. Use `directories` mutable set instead.
+gradle.bat : Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of
+version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were
+released at different times.
+At line:2 char:445
++ ... t -First 1; & $gradle.FullName --offline --console=plain -PfullSignEx ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: SDK pr...ifferent times.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:javaPreCompileDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugAarMetadata
+> Task :app:parseDebugLocalResources
+> Task :app:compileDebugNavigationResources
+> Task :app:generateDebugRFile
+> Task :app:mergeDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:stageVehicleModelAsset
+> Task :app:mergeDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugJniLibFolders
+> Task :app:checkDebugDuplicateClasses
+> Task :app:compressDebugAssets
+> Task :app:mergeLibDexDebug
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:mergeDebugNativeLibs
+> Task :app:stripDebugDebugSymbols
+> Task :app:mergeExtDexDebug
+
+> Task :app:compileDebugKotlin
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/java/com/aidrive/yolo11sexperiment/MainActivity.kt:77:52 'static field FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/java/com/aidrive/yolo11sexperiment/MainActivity.kt:78:26 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/java/com/aidrive/yolo11sexperiment/MainActivity.kt:79:18 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/java/com/aidrive/yolo11sexperiment/MainActivity.kt:79:52 'static field SYSTEM_UI_FLAG_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/java/com/aidrive/yolo11sexperiment/MainActivity.kt:80:22 'static field SYSTEM_UI_FLAG_IMMERSIVE_STICKY: Int' is deprecated. Deprecated in Java.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/java/com/aidrive/yolo11sexperiment/MainActivity.kt:80:62 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/java/com/aidrive/yolo11sexperiment/MainActivity.kt:81:22 'static field SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/java/com/aidrive/yolo11sexperiment/MainActivity.kt:81:68 'static field SYSTEM_UI_FLAG_LAYOUT_STABLE: Int' is deprecated. Deprecated in Java.
+w: file:///C:/Users/vietm/AppData/Local/Temp/aidrive-phase641-main-20261211/experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/java/com/aidrive/yolo11sexperiment/MainActivity.kt:554:47 Unchecked cast of 'Any!' to 'Array<Array<FloatArray>>'.
+
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:processDebugJavaRes
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :app:testDebugUnitTest NO-SOURCE
+> Task :app:mergeDebugJavaResource
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+BUILD SUCCESSFUL in 43s
+39 actionable tasks: 39 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.3.1/userguide/configuration_cache_enabling.html

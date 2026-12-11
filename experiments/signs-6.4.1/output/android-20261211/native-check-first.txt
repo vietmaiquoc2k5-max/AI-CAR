@@ -1,0 +1,7 @@
+--------- beginning of main
+12-11 10:23:56.900  5535  5586 E Signs641: Benchmark failed
+12-11 10:23:56.900  5535  5586 E Signs641: java.lang.IllegalArgumentException: ORT native libraries missing from process maps
+12-11 10:23:56.900  5535  5586 E Signs641: 	at com.aidrive.yolo11sexperiment.FullSignBenchmark.runExperiment(FullSignBenchmark.kt:107)
+12-11 10:23:56.900  5535  5586 E Signs641: 	at com.aidrive.yolo11sexperiment.FullSignBenchmark.onCreate$lambda$3(FullSignBenchmark.kt:83)
+12-11 10:23:56.900  5535  5586 E Signs641: 	at com.aidrive.yolo11sexperiment.FullSignBenchmark$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+12-11 10:23:56.900  5535  5586 E Signs641: 	at java.lang.Thread.run(Thread.java:1572)
