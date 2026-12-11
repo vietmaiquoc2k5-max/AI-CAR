@@ -1,0 +1,12 @@
+{
+  "optimized-640": {
+    "max_abs_error": 0.0,
+    "mean_abs_error": 0.0,
+    "same_argmax": true
+  },
+  "signs-640": {
+    "max_abs_error": 0.00018310546875,
+    "mean_abs_error": 4.560935167319258e-07,
+    "same_argmax": false
+  }
+}

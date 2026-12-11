@@ -25,6 +25,15 @@ android {
     compileSdk = 37
     defaultConfig {
         applicationId = if (optimizeSigns) "com.aidrive.signs642" else if (fullSignExperiment) "com.aidrive.signs641" else "com.aidrive.yolo11stest"
+        if (optimizeSigns) {
+            providers.gradleProperty("benchmarkAbi").orNull?.let { requestedAbi ->
+                require(requestedAbi in listOf("x86_64", "arm64-v8a"))
+                ndk { abiFilters += requestedAbi }
+            }
+            if (providers.gradleProperty("emulatorOnly").isPresent) {
+                ndk { abiFilters += "x86_64" }
+            }
+        }
         minSdk = 26
         targetSdk = 35
         versionCode = 1

@@ -34,7 +34,8 @@ private fun encode(detections: List<Detection>) = JSONArray().apply {
 }
 
 private fun timings(values: List<Double>, durationMs: Long): JSONObject {
-    require(values.isNotEmpty())
+    if (values.isEmpty()) return JSONObject().put("calls", 0).put("calls_per_second",0)
+        .put("p50_ms",JSONObject.NULL).put("p95_ms",JSONObject.NULL)
     val sorted = values.sorted()
     fun percentile(q: Double) = sorted[(ceil(q * sorted.size).toInt() - 1).coerceAtLeast(0)]
     return JSONObject().put("calls", values.size).put("calls_per_second", 1000.0 * values.size / durationMs)
@@ -102,10 +103,12 @@ class OptimizedSignBenchmark : Activity() {
             .put("video_bytes", video.length()).put("video_frames", timestamps.size)
             .put("baseline_pss_kib", baseline)
             .put("threads", intent.getIntExtra("threads", 2))
+            .put("input_size", intent.getIntExtra("size",640))
             .put("nnapi_requested", intent.getBooleanExtra("nnapi", false))
         val labeled = JSONArray()
         OptimizedTrafficSignDetector(this, intent.getIntExtra("threads", 2),
-            intent.getBooleanExtra("nnapi", false)).use { sign ->
+            intent.getBooleanExtra("nnapi", false), intent.getIntExtra("size",640)).use { sign ->
+            report.put("sign_model_sha256", sign.modelSha256)
             val libraries = File("/proc/self/maps").useLines { lines ->
                 lines.filter { "libonnxruntime" in it }.map { it.substringAfterLast('/') }.distinct().toList()
             }
@@ -121,7 +124,20 @@ class OptimizedSignBenchmark : Activity() {
                 val found = sign.detect(bitmap)
                 labeled.put(JSONObject().put("image", name).put("width", bitmap.width)
                     .put("height", bitmap.height).put("detections", encode(found)))
-                if (i == 3) runOnUiThread { detectionView.setResult(bitmap, found) } else bitmap.recycle()
+                if (i == 3) {
+                    val rendered = CountDownLatch(1)
+                    runOnUiThread {
+                        try {
+                            detectionView.setResult(bitmap, found)
+                            val target = Bitmap.createBitmap(640, 640, Bitmap.Config.ARGB_8888)
+                            val started = System.nanoTime()
+                            detectionView.draw(android.graphics.Canvas(target))
+                            report.put("offscreen_view_draw_ms", (System.nanoTime()-started)/1e6)
+                            target.recycle()
+                        } finally { rendered.countDown() }
+                    }
+                    check(rendered.await(30, TimeUnit.SECONDS))
+                } else bitmap.recycle()
             }
             report.put("labeled_images", labeled)
             for (mode in listOf("sign_only", "vehicle_only", "both")) {
@@ -170,30 +186,14 @@ class OptimizedSignBenchmark : Activity() {
         }
         try {
             val source = worker {
-                val decoder = MediaMetadataRetriever()
-                try {
-                    decoder.setDataSource(video.path)
-                    require(decoder.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_FRAME_COUNT)?.toInt() == pts.size)
-                    awaitStart()
-                    var last = -1
-                    while (running()) {
-                        val playbackUs = pts.first() + (now() - epoch.get()) * 1000
-                        val search = pts.binarySearch(playbackUs)
-                        val index = if (search >= 0) search else (-search - 2).coerceIn(0, pts.lastIndex)
-                        if (last != index) {
-                            val decodeStart = System.nanoTime()
-                            val bitmap = checkNotNull(decoder.getScaledFrameAtTime(
-                                pts[index], MediaMetadataRetriever.OPTION_CLOSEST, 640, 360))
-                            decodeTimes += (System.nanoTime() - decodeStart) / 1e6
-                            decodeAges += (now() - epoch.get() - (pts[index]-pts.first())/1000).toDouble()
-                            frames.set(VideoFrame(index, pts[index], epoch.get() + (pts[index]-pts.first())/1000, bitmap))
-                            last = index
-                            published++
-                        }
-                        Thread.sleep(35)
-                    }
-                } finally {
-                    decoder.release()
+                awaitStart()
+                streamVideo(video, ::running, epoch.get()) { ptsUs, bitmap, latency ->
+                    val index = pts.binarySearch(ptsUs)
+                    check(index >= 0) { "Decoded PTS missing from source timeline" }
+                    decodeTimes += latency
+                    decodeAges += (now()-epoch.get()-ptsUs/1000).toDouble()
+                    frames.set(VideoFrame(index, ptsUs, epoch.get()+ptsUs/1000, bitmap))
+                    published++
                 }
             }
             val vehicles = worker {

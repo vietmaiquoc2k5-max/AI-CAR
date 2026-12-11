@@ -70,3 +70,6 @@ experiments/yolopv2/app/src/main/assets/example.jpg
 # Phase 6.4.2 local conversion artifacts.
 experiments/signs-6.4.2/models/
 experiments/signs-6.4.2/.venv/
+experiments/signs-6.4.2/.tools/
+experiments/signs-6.4.2/.python/
+experiments/signs-6.4.2/.convert/

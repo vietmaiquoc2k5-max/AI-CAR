@@ -19,8 +19,7 @@ import java.security.MessageDigest
 import kotlin.math.roundToInt
 
 /** Thread-confined CPU detector. Box coordinates refer to the supplied upright bitmap. */
-internal class OptimizedTrafficSignDetector(context: Context, threads: Int = 2, nnapi: Boolean = false) : Closeable {
-    private val size = 640
+internal class OptimizedTrafficSignDetector(context: Context, threads: Int = 2, nnapi: Boolean = false, private val size: Int = 640) : Closeable {
     private val plane = size * size
     private val input = ByteBuffer.allocateDirect(3 * plane * 4).order(ByteOrder.nativeOrder()).asFloatBuffer()
     private val pixels = IntArray(plane)
@@ -28,12 +27,13 @@ internal class OptimizedTrafficSignDetector(context: Context, threads: Int = 2, 
     private val canvas = Canvas(scaled)
     private val paint = Paint(Paint.FILTER_BITMAP_FLAG)
     private val env = OrtEnvironment.getEnvironment()
-    private val inputTensor = OnnxTensor.createTensor(env, input, longArrayOf(1,3,640,640))
+    private val inputTensor = OnnxTensor.createTensor(env, input, longArrayOf(1,3,size.toLong(),size.toLong()))
     private val inputs = mapOf("images" to inputTensor)
     private val names: List<String>
     private val labels: Map<String, String>
     var lastTiming = JSONObject()
         private set
+    val modelSha256: String
     private val session: OrtSession
 
     init {
@@ -45,17 +45,20 @@ internal class OptimizedTrafficSignDetector(context: Context, threads: Int = 2, 
             row.getString("name")
         }
         labels = names.mapIndexed { i, name -> name to table.getJSONObject(i).getString("vi") }.toMap()
-        val bytes = context.assets.open("traffic_sign_yolo11s.onnx").use { it.readBytes() }
+        require(size in listOf(640,512,416))
+        val bytes = if (size == 640) context.assets.open("traffic_sign_yolo11s.onnx").use { it.readBytes() }
+            else java.io.File(context.getExternalFilesDir(null), "signs-$size.onnx").readBytes()
         val hash = MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
-        require(hash == MODEL_SHA256)
+        modelSha256 = hash
+        require(hash == when(size) { 512 -> "f5931a3bca34c1b8784b0ebdb18e32adefa908c3b24dc97828e038340a819ef3"; 416 -> "fd32589ea0917b503e42211f76fb326386f3dab7d89eb0e4b1754d35dabe08f5"; else -> MODEL_SHA256 })
         session = OrtSession.SessionOptions().use { options ->
             options.setIntraOpNumThreads(threads)
             if (nnapi) options.addNnapi()
             env.createSession(bytes, options)
         }
         try {
-            require((session.inputInfo.getValue("images").info as TensorInfo).shape.contentEquals(longArrayOf(1,3,640,640)))
-            require((session.outputInfo.getValue("output0").info as TensorInfo).shape.contentEquals(longArrayOf(1,86,8400)))
+            require((session.inputInfo.getValue("images").info as TensorInfo).shape.contentEquals(longArrayOf(1,3,size.toLong(),size.toLong())))
+            require((session.outputInfo.getValue("output0").info as TensorInfo).shape.contentEquals(longArrayOf(1,86, (listOf(8,16,32).sumOf { (size/it)*(size/it) }).toLong())))
         } catch (failure: Throwable) {
             session.close()
             throw failure
