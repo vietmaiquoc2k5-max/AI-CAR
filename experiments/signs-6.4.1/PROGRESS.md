@@ -12,3 +12,11 @@
 | App chính | Chờ quyền phân phối và kết quả kiểm thử video trước khi tích hợp. |
 
 Nguồn đối chiếu ngày 10/12/2026 gồm [model card](https://huggingface.co/star092304/traffic-sign-detection-vietnam-yolo), [điều khoản Ultralytics](https://www.ultralytics.com/license) và [dataset CC BY 4.0](https://huggingface.co/datasets/star092304/Traffic-sign-detection-VietNam). ONNX cục bộ có SHA-256 `9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063`.
+
+## Nhật ký khôi phục ngày 11/12/2026
+
+- Đã khôi phục prompt A–F từ lịch sử ngày 10/12. Checkpoint cuối là `b16cef17`, chỉ có tệp tiến độ. Kết quả sáu lớp và benchmark ngày 10/12 thuộc 6.3. Bốn chỉnh sửa chưa commit trong submodule YOLOX đã có từ trước.
+- Đã kiểm tra các tiến trình. Chỉ thấy dịch vụ Java/Gradle của IDE, chưa có build 6.4.1, download, benchmark hay emulator đang chạy. SHA-256 của ONNX và ZIP dữ liệu khớp với lượt trước. ZIP là `d8c8a777c691c15c15d72b1b2c9b0b2abd55090d1505dd3974f5fbab9ca2bbca`.
+- FFprobe đọc được `videotest/.mp4` H.264 1920×1080, 30 FPS, 3.631 frame. Thư mục chỉ chứa MP4. Chưa có tài liệu nguồn, quyền dùng hoặc nhãn theo frame đi kèm.
+- Chủ dự án xác nhận được dùng MP4 để kiểm thử nội bộ. Chưa có nhãn đối chứng cho video. Model card và metadata ONNX vẫn khác nhau về license.
+- Đã đối chiếu 82 ID với bảng `classid.xlsx` trong ZIP và danh sách model. Bảng nhãn tiếng Việt dùng nghĩa tiếng Anh cho ID 31 (rẽ trái). Hai màu đèn là lớp riêng của model. Nhóm trong bảng phục vụ tra cứu. Test split gốc có 1.016 cặp ảnh/nhãn, 1.967 box thuộc 82 lớp. Danh sách sáu lớp ở 6.3 thiếu ảnh 3691.jpg.
