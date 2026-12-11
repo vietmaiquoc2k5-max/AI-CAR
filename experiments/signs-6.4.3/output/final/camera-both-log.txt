@@ -1,0 +1,573 @@
+﻿--------- beginning of main
+12-11 13:02:42.208 13935 13935 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10242/pid_13935
+12-11 13:02:42.224 13935 13935 I Zygote  : Process 13935 created for com.aidrive.assist.internal
+12-11 13:02:42.224 13935 13935 I assist.internal: Late-enabling -Xcheck:jni
+12-11 13:02:42.238 13935 13935 I assist.internal: Using generational CollectorTypeCMC GC.
+12-11 13:02:42.239 13935 13935 W assist.internal: Unexpected CPU variant for x86: x86_64.
+12-11 13:02:42.239 13935 13935 W assist.internal: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 13:02:42.261 13935 13935 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 13:02:42.491 13935 13935 D nativeloader: Configuring clns-9 for other apk /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64:/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.assist.internal
+12-11 13:02:42.493 13935 13935 D CompatChangeReporter: Compat change id reported: 202956589; UID 10242; state: ENABLED
+12-11 13:02:42.506 13935 13935 V GraphicsEnvironment: Currently set values for:
+12-11 13:02:42.506 13935 13935 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 13:02:42.506 13935 13935 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 13:02:42.506 13935 13935 V GraphicsEnvironment: com.aidrive.assist.internal is not listed in per-application setting
+12-11 13:02:42.507 13935 13935 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 13:02:42.507 13935 13935 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 13:02:42.525 13935 13935 D nativeloader: Load /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk): ok
+12-11 13:02:42.526 13935 13935 E assist.internal: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: Unable to initialize telemetry
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 13:02:42.528 13935 13935 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 13:02:42.533 13935 13935 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-11 13:02:42.557 13935 13935 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-11 13:02:42.557 13935 13935 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-11 13:02:42.565 13935 13955 W assist.internal: Verification of long[] androidx.room.EntityInsertionAdapter.insertAndReturnIdsArray(java.lang.Object[]) took 18446744073.707s (0.00 bytecodes/s) (0B arena alloc)
+--------- beginning of system
+12-11 13:02:42.582 13935 13956 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 13:02:42.658 13935 13956 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 13:02:42.659 13935 13956 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 13:02:42.683 13935 13956 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:02:42.703 13935 13956 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 13:02:42.703 13935 13956 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 13:02:42.803 13935 13935 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 13:02:42.816 13935 13935 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-11 13:02:42.863 13935 13935 D CompatChangeReporter: Compat change id reported: 309578419; UID 10242; state: ENABLED
+12-11 13:02:43.002 13935 13977 D nativeloader: Load /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64/liblitert_jni.so using class loader ns clns-9 (caller=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk): ok
+12-11 13:02:43.032 13935 13935 D CompatChangeReporter: Compat change id reported: 349153669; UID 10242; state: ENABLED
+12-11 13:02:43.035 13935 13935 W HWUI    : Unknown dataspace 0
+12-11 13:02:43.048 13935 13979 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:02:43.085 13935 13977 I litert  : [litert_runtime_builtin.cc:63] Loaded runtime library and found kLiteRtRuntimeBuiltin.
+12-11 13:02:43.085 13935 13977 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 13:02:43.086 13935 13977 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 13:02:43.086 13935 13977 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 13:02:43.102 13935 13935 D VRI[MainActivity]: WindowInsets changed: 2400x1080 mandatorySystemGestures:[0,63,0,0] 
+12-11 13:02:43.105 13935 13935 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@9e14978
+12-11 13:02:43.106 13935 13935 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 13:02:43.117 13935 13977 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 13:02:43.165 13935 13977 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b542640fc70, name=LiteRT GPU
+12-11 13:02:43.165 13935 13977 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 13:02:43.165 13935 13977 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b542640cfd0, name=CpuAccelerator
+12-11 13:02:43.165 13935 13977 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 13:02:43.175 13935 13977 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:02:43.175 13935 13977 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:02:43.175 13935 13977 I tflite  : Initialized TensorFlow Lite runtime.
+12-11 13:02:43.184 13935 13935 I Surface : Creating surface for consumer unnamed-13935-0 with slotExpansion=1 for 64 slots
+12-11 13:02:43.185 13935 13935 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 13:02:43.199 13935 13977 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 13:02:43.203 13935 13935 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+12-11 13:02:43.204 13935 13977 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:02:43.205 13935 13935 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 13:02:43.301 13935 13977 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:02:43.337 13935 13977 I tflite  : Failed to load OpenCL library with dlopen: dlopen failed: library "libvndksupport.so" not found. Trying ICD loader.
+12-11 13:02:43.356 13935 13977 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-11 13:02:43.381 13935 13977 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:02:43.393 13935 13977 I tflite  : Replacing 414 out of 414 node(s) with delegate (LITERT_OPENGL) node, yielding 1 partitions for subgraph 0 (main).
+12-11 13:02:43.403 13935 13977 I native  : I0000 00:00:1796968963.403981   13977 delegate_kernel.cc:984] Initializing OpenGL-based API from graph.
+12-11 13:02:43.927 13935 13992 I TextToSpeech: Connected to TTS engine
+12-11 13:02:44.253 13935 13977 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 13:02:44.298 13935 13977 I YOLO    : MODEL_LOADED asset=yolo26n_w8a32.tflite backend=GPU cameraThreshold=0.35
+12-11 13:02:44.357 13935 13977 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 13:02:44.357 13935 13977 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 13:02:44.357 13935 13977 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 13:02:44.361 13935 13977 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 13:02:44.362 13935 13977 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b5426426e20, name=LiteRT GPU
+12-11 13:02:44.362 13935 13977 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 13:02:44.362 13935 13977 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b5426419a60, name=CpuAccelerator
+12-11 13:02:44.362 13935 13977 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 13:02:44.364 13935 13977 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:02:44.364 13935 13977 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:02:44.364 13935 13977 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 13:02:44.374 13935 13977 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:02:44.374 13935 13977 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-11 13:02:44.375 13935 13977 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:02:44.375 13935 13977 W tflite  : Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#69 is a dynamic-sized tensor).
+12-11 13:02:44.376 13935 13977 E litert  : [litert_compiled_model_jni.cc:816] Failed to create compiled model: Failed to compile model
+12-11 13:02:44.377 13935 13977 W VietnamSigns: GPU failed; using CPU
+12-11 13:02:44.377 13935 13977 W VietnamSigns: com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromFile(Native Method)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromFile(Model.kt:56)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromFile(Model.kt:0)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile(Model.kt:564)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile$default(Model.kt:544)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:600)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create$load(VietnamTrafficSignDetector.kt:154)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create(VietnamTrafficSignDetector.kt:170)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.aidrive.assist.MainActivity.setVietnamSignsEnabled$lambda$167(MainActivity.kt:1444)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at com.aidrive.assist.MainActivity$$ExternalSyntheticLambda47.run(D8$$SyntheticClass:0)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 13:02:44.377 13935 13977 W VietnamSigns: 	at java.lang.Thread.run(Thread.java:1572)
+12-11 13:02:44.379 13935 13977 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:02:44.379 13935 13977 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:02:44.380 13935 13977 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-11 13:02:44.380 13935 13977 I tflite  : Replacing 341 out of 381 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 29 partitions for subgraph 0 (signs-640).
+12-11 13:02:44.394 13935 13998 I TextToSpeech: Setting up the connection to TTS engine...
+12-11 13:02:44.470 13935 13940 I assist.internal: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 13:02:45.115 13935 13977 I VietnamSigns: MODEL_LOADED sha256=27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734 backend=CPU classes=82
+12-11 13:02:45.115 13935 13977 I VietnamSigns: TOGGLE ON ready=true
+12-11 13:02:45.180 13935 13941 I assist.internal: NativeAlloc concurrent mark compact GC freed 4918KB AllocSpace bytes, 6(14MB) LOS objects, 49% free, 14MB/28MB, paused 7.359ms,5.318ms total 64.042ms
+12-11 13:02:45.183 13935 13943 E System  : Uncaught exception thrown by finalizer
+12-11 13:02:45.184 13935 13943 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-11 13:02:45.184 13935 13943 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-11 13:02:45.184 13935 13943 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-11 13:02:45.184 13935 13943 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-11 13:02:45.184 13935 13943 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-11 13:02:45.184 13935 13943 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-11 13:02:45.184 13935 13943 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-11 13:02:45.184 13935 13943 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-11 13:02:45.184 13935 13943 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-11 13:02:45.184 13935 13943 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 13:02:45.188 13935 13935 D InsetsController: Setting requestedVisibleTypes to 496 (was 503)
+12-11 13:02:45.247 13935 13935 I assist.internal: hiddenapi: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app, TargetSdkVersion=35) using reflection: allowed
+12-11 13:02:45.313 13935 13935 I GpsSpeed: GPS updates started; provider=gps
+12-11 13:02:45.314 13935 13935 D GpsSpeed: GPS sample source=start issue=STALE accuracy_m=5.0 age_ms=1001009
+12-11 13:02:45.332 13935 13935 D QuirkSettingsLoader: QuirkSettings$MetadataHolderService is not found.
+12-11 13:02:45.332 13935 13935 D CameraX : QuirkSettings from app metadata: null
+12-11 13:02:45.333 13935 13935 D CameraX : QuirkSettings by default: QuirkSettings{enabledWhenDeviceHasQuirk=true, forceEnabledQuirks=[], forceDisabledQuirks=[]}
+12-11 13:02:45.378 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=1001074
+12-11 13:02:45.381 13935 13935 D VRI[MainActivity]: WindowInsets changed: 2400x1080 statusBars:null navigationBars:null 
+12-11 13:02:45.388 13935 14022 D DeviceQuirks: camera2 DeviceQuirks = CaptureSessionShouldUseMrirQuirk
+12-11 13:02:45.389 13935 14022 I CameraManagerGlobal: Connecting to camera service
+12-11 13:02:45.430 13935 14022 D CameraRepository: Added camera: 1
+12-11 13:02:45.432 13935 14022 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:02:45.438 13935 14022 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_FULL
+12-11 13:02:45.441 13935 14022 D CameraRepository: Added camera: 10
+12-11 13:02:45.442 13935 14022 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:02:45.443 13935 14022 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-11 13:02:45.443 13935 14022 D CameraValidator: Verifying camera lens facing on emu64xa, lensFacingInteger: null
+12-11 13:02:45.468 13935 13935 D DynamicRangeResolver: Resolved dynamic range for use case androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f460 to no compatible HDR dynamic ranges.
+12-11 13:02:45.468 13935 13935 D DynamicRangeResolver: DynamicRange@76ef991{encoding=UNSPECIFIED, bitDepth=0}
+12-11 13:02:45.468 13935 13935 D DynamicRangeResolver: ->
+12-11 13:02:45.468 13935 13935 D DynamicRangeResolver: DynamicRange@22137b8{encoding=SDR, bitDepth=8}
+12-11 13:02:45.472 13935 13935 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:02:45.472 13935 13935 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:02:45.476 13935 13935 D DeferrableSurface: Surface created[total_surfaces=1, used_surfaces=0](androidx.camera.core.processing.SurfaceEdge$SettableSurface@38e1764}
+12-11 13:02:45.478 13935 13935 D DeferrableSurface: Surface created[total_surfaces=2, used_surfaces=0](androidx.camera.core.SurfaceRequest$2@4c745d0}
+12-11 13:02:45.479 13935 13935 D DeferrableSurface: New surface in use[total_surfaces=2, used_surfaces=1](androidx.camera.core.SurfaceRequest$2@4c745d0}
+12-11 13:02:45.479 13935 13935 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.SurfaceRequest$2@4c745d0
+12-11 13:02:45.486 13935 13935 I Surface : Creating surface for consumer unnamed-13935-1 with slotExpansion=1 for 64 slots
+12-11 13:02:45.487 13935 13935 I Surface : Creating surface for consumer ImageReader-640x480f23m4-13935-0 with slotExpansion=1 for 64 slots
+12-11 13:02:45.489 13935 13935 D DeferrableSurface: Surface created[total_surfaces=3, used_surfaces=1](androidx.camera.core.impl.ImmediateSurface@498b985}
+12-11 13:02:45.490 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Use case androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412 ACTIVE
+12-11 13:02:45.490 13935 14028 D DeviceQuirks: core DeviceQuirks = SurfaceOrderQuirk
+12-11 13:02:45.490 13935 14028 D UseCaseAttachState: Active and attached use case: [] for camera: 10
+12-11 13:02:45.495 13935 13935 D PreviewView: Surface requested by Preview.
+12-11 13:02:45.496 13935 13935 D DeviceQuirks: view DeviceQuirks = 
+12-11 13:02:45.500 13935 13935 D PreviewView: Preview transformation info updated. TransformationInfo{getCropRect=Rect(0, 192 - 1280, 768), getRotationDegrees=0, getTargetRotation=1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, isMirroring=false}
+12-11 13:02:45.500 13935 13935 D PreviewTransform: Transformation info set: TransformationInfo{getCropRect=Rect(0, 192 - 1280, 768), getRotationDegrees=0, getTargetRotation=1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, isMirroring=false} 1280x960 false
+12-11 13:02:45.502 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Use case androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765 ACTIVE
+12-11 13:02:45.502 13935 14028 D UseCaseAttachState: Active and attached use case: [] for camera: 10
+12-11 13:02:45.502 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Use cases [androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412, androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765] now ATTACHED
+12-11 13:02:45.502 13935 14028 D Camera2CameraControlImp: setActive: isActive = true
+12-11 13:02:45.502 13935 14028 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412, androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765] for camera: 10
+12-11 13:02:45.503 13935 14028 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412, androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765] for camera: 10
+12-11 13:02:45.503 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Resetting Capture Session
+12-11 13:02:45.503 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Skipping Capture Session state check due to current camera state: INITIALIZED and previous session status: false
+12-11 13:02:45.503 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Releasing session in state INITIALIZED
+12-11 13:02:45.503 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Attempting to force open the camera.
+12-11 13:02:45.503 13935 14028 D CameraStateRegistry: tryOpenCamera(Camera@cd5523b[id=10]) [Available Cameras: 1, Already Open: false (Previous state: null)] --> SUCCESS
+12-11 13:02:45.503 13935 14028 D CameraStateRegistry: Recalculating open cameras:
+12-11 13:02:45.503 13935 14028 D CameraStateRegistry: Camera                                       State                 
+12-11 13:02:45.503 13935 14028 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:02:45.503 13935 14028 D CameraStateRegistry: Camera@d49d640[id=1]                         UNKNOWN               
+12-11 13:02:45.503 13935 14028 D CameraStateRegistry: Camera@cd5523b[id=10]                        OPENING               
+12-11 13:02:45.503 13935 14028 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:02:45.503 13935 14028 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-11 13:02:45.504 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Opening camera.
+12-11 13:02:45.504 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Transitioning camera internal state: INITIALIZED --> OPENING
+12-11 13:02:45.506 13935 14028 D CameraStateMachine: New public camera state CameraState{type=OPENING, error=null} from OPENING and null
+12-11 13:02:45.507 13935 14028 D CameraStateMachine: Publishing new public camera state CameraState{type=OPENING, error=null}
+12-11 13:02:45.507 13935 14028 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412, androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765] for camera: 10
+12-11 13:02:45.517 13935 13935 I Surface : Creating surface for consumer unnamed-13935-2 with slotExpansion=1 for 64 slots
+12-11 13:02:45.517 13935 13935 I Surface : Creating surface for consumer SurfaceTexture-0-13935-0 with slotExpansion=0 for 64 slots
+12-11 13:02:45.517 13935 13935 D TextureViewImpl: SurfaceTexture available. Size: 1280x960
+12-11 13:02:45.517 13935 13935 I Surface : Creating surface for consumer SurfaceTexture-0-13935-0 with slotExpansion=0 for 64 slots
+12-11 13:02:45.517 13935 13935 D TextureViewImpl: Surface set on Preview.
+12-11 13:02:45.556 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Use case androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412 ACTIVE
+12-11 13:02:45.556 13935 14028 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412, androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765] for camera: 10
+12-11 13:02:45.557 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Use case androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765 ACTIVE
+12-11 13:02:45.557 13935 14028 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412, androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765] for camera: 10
+12-11 13:02:45.557 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} CameraDevice.onOpened()
+12-11 13:02:45.557 13935 14028 D Camera2CameraImpl: {Camera@cd5523b[id=10]} Transitioning camera internal state: OPENING --> OPENED
+12-11 13:02:45.557 13935 14028 D CameraStateRegistry: Recalculating open cameras:
+12-11 13:02:45.557 13935 14028 D CameraStateRegistry: Camera                                       State                 
+12-11 13:02:45.557 13935 14028 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:02:45.557 13935 14028 D CameraStateRegistry: Camera@d49d640[id=1]                         UNKNOWN               
+12-11 13:02:45.557 13935 14028 D CameraStateRegistry: Camera@cd5523b[id=10]                        OPEN                  
+12-11 13:02:45.557 13935 14028 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:02:45.557 13935 14028 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-11 13:02:45.559 13935 14028 D CameraStateMachine: New public camera state CameraState{type=OPEN, error=null} from OPEN and null
+12-11 13:02:45.559 13935 14028 D CameraStateMachine: Publishing new public camera state CameraState{type=OPEN, error=null}
+12-11 13:02:45.559 13935 14028 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412, androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765] for camera: 10
+12-11 13:02:45.565 13935 13935 I CameraX : Back camera opened; preview=2400x1080
+12-11 13:02:45.569 13935 14028 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-ae1954ca-eb59-4250-ae6e-edf9e7d7f46058014412, androidx.camera.core.ImageAnalysis-73a1f4e6-714f-45d3-9f3e-232ec935a574110911765] for camera: 10
+12-11 13:02:45.570 13935 14028 D SyncCaptureSessionBase: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@4837d06] getSurface done with results: [Surface(name=android.graphics.SurfaceTexture@9540df5 mNativeObject=135600007400208)/@0x6c531fb, Surface(name=null mNativeObject=135600007111808)/@0x5727be1]
+12-11 13:02:45.570 13935 14028 D CaptureSession: Opening capture session.
+12-11 13:02:45.574 13935 14028 D Camera2CaptureRequestBuilder: template type = 1
+12-11 13:02:45.582 13935 14028 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@4837d06] start openCaptureSession
+12-11 13:02:45.582 13935 14028 D DeferrableSurface: use count+1, useCount=2 androidx.camera.core.SurfaceRequest$2@4c745d0
+12-11 13:02:45.582 13935 14028 D DeferrableSurface: New surface in use[total_surfaces=3, used_surfaces=2](androidx.camera.core.impl.ImmediateSurface@498b985}
+12-11 13:02:45.582 13935 14028 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.impl.ImmediateSurface@498b985
+12-11 13:02:45.635 13935 14028 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@4837d06] Session onConfigured()
+12-11 13:02:45.635 13935 14028 D CaptureSession: Attempting to send capture request onConfigured
+12-11 13:02:45.635 13935 14028 D CaptureSession: Issuing request for session.
+12-11 13:02:45.635 13935 14028 D Camera2CaptureRequestBuilder: createCaptureRequest
+12-11 13:02:45.639 13935 14028 D CaptureSession: CameraCaptureSession.onConfigured() mState=OPENED
+12-11 13:02:45.640 13935 14028 D CaptureSession: CameraCaptureSession.onReady() OPENED
+12-11 13:02:45.694 13935 13935 D StreamStateObserver: Update Preview stream state to STREAMING
+12-11 13:02:46.118 13935 13977 D BOX_AUDIT: source=CAMERA ts=3281016 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:46.393 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=1002089
+12-11 13:02:47.293 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3281016727116,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":411.32764,"inference_ms":600.451889,"postprocess_ms":159.889011,"pipeline_ms":1604,"completed_elapsed_ms":3282650,"count":0,"published":false,"publication_age_ms":1607}
+12-11 13:02:47.370 13935 13977 D BOX_AUDIT: source=CAMERA ts=3282621 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:47.394 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=1003089
+12-11 13:02:47.804 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3282621153516,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":46.344948,"inference_ms":319.082939,"postprocess_ms":65.756693,"pipeline_ms":510,"completed_elapsed_ms":3283161,"count":0,"published":true,"publication_age_ms":513}
+12-11 13:02:47.875 13935 13977 D BOX_AUDIT: source=CAMERA ts=3283121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:47.984 13935 13977 D BOX_AUDIT: source=CAMERA ts=3283221 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:48.075 13935 13977 D BOX_AUDIT: source=CAMERA ts=3283321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:48.156 13935 13977 D BOX_AUDIT: source=CAMERA ts=3283421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:48.174 13935 14026 I assist.internal: Waiting for a blocking GC Explicit
+12-11 13:02:48.181 13935 14026 I assist.internal: WaitForGcToComplete blocked Explicit on Background for 6.232ms
+12-11 13:02:48.211 13935 14026 I assist.internal: Explicit concurrent mark compact GC freed 420KB AllocSpace bytes, 1(2760KB) LOS objects, 49% free, 15MB/30MB, paused 138us,3.761ms total 30.064ms
+12-11 13:02:48.239 13935 14090 D ProfileInstaller: Installing profile for com.aidrive.assist.internal
+12-11 13:02:48.277 13935 13977 D BOX_AUDIT: source=CAMERA ts=3283487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:48.344 13935 13977 D BOX_AUDIT: source=CAMERA ts=3283621 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:48.397 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=1004093
+12-11 13:02:48.411 13935 13977 D BOX_AUDIT: source=CAMERA ts=3283687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:48.812 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3283687820172,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":40.97659,"inference_ms":290.026096,"postprocess_ms":53.359141,"pipeline_ms":451,"completed_elapsed_ms":3284155,"count":0,"published":true,"publication_age_ms":468}
+12-11 13:02:48.864 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:48.864 13935 13977 I YOLO_TIMING: camera pre=41.7ms inference=22.5ms post=3.7ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:48.936 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284187 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:48.979 13935 13935 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=11
+12-11 13:02:49.001 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284287 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:49.071 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:49.137 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:49.204 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:49.268 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:49.335 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284621 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:49.400 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=432
+12-11 13:02:49.403 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:49.489 13935 13977 D BOX_AUDIT: source=CAMERA ts=3284754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:49.900 13935 14103 W libbinder.Binder: Binder transaction to android.gui.IGraphicBufferProducer, function: UNKNOWN_FUNCTION_NAME, code: 6, took 18446744073709551615ms. Data bytes: 180 Reply bytes: 84 Flags: 16
+12-11 13:02:49.907 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3284754486828,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":46.571106,"inference_ms":315.328686,"postprocess_ms":55.642349,"pipeline_ms":503,"completed_elapsed_ms":3285267,"count":0,"published":true,"publication_age_ms":503}
+12-11 13:02:49.975 13935 13977 D BOX_AUDIT: source=CAMERA ts=3285254 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:49.975 13935 13977 I YOLO_TIMING: camera pre=37.7ms inference=25.1ms post=3.7ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:50.048 13935 13977 D BOX_AUDIT: source=CAMERA ts=3285321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:50.116 13935 13977 D BOX_AUDIT: source=CAMERA ts=3285387 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:50.188 13935 13977 D BOX_AUDIT: source=CAMERA ts=3285454 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:50.262 13935 13977 D BOX_AUDIT: source=CAMERA ts=3285521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:50.343 13935 13977 D BOX_AUDIT: source=CAMERA ts=3285587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:50.400 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1433
+12-11 13:02:50.419 13935 13977 D BOX_AUDIT: source=CAMERA ts=3285687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:50.495 13935 13977 D BOX_AUDIT: source=CAMERA ts=3285754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:50.520 13935 13946 I assist.internal: Explicit concurrent mark compact GC freed 888KB AllocSpace bytes, 3(8280KB) LOS objects, 49% free, 14MB/29MB, paused 792us,152us total 17.359ms
+12-11 13:02:50.888 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3285754486818,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":62.735762,"inference_ms":275.310064,"postprocess_ms":53.593677,"pipeline_ms":467,"completed_elapsed_ms":3286247,"count":0,"published":true,"publication_age_ms":467}
+12-11 13:02:50.955 13935 13977 D BOX_AUDIT: source=CAMERA ts=3286221 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:50.975 13935 13935 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=6
+12-11 13:02:51.027 13935 13977 D BOX_AUDIT: source=CAMERA ts=3286287 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:51.098 13935 13977 D BOX_AUDIT: source=CAMERA ts=3286354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:51.099 13935 13977 I YOLO_TIMING: camera pre=45.1ms inference=21.4ms post=3.8ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:51.170 13935 13977 D BOX_AUDIT: source=CAMERA ts=3286421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:51.254 13935 13977 D BOX_AUDIT: source=CAMERA ts=3286487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:51.329 13935 13977 D BOX_AUDIT: source=CAMERA ts=3286587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:51.404 13935 13977 D BOX_AUDIT: source=CAMERA ts=3286654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:51.403 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=434
+12-11 13:02:51.478 13935 13977 D BOX_AUDIT: source=CAMERA ts=3286754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:51.576 13935 13977 D BOX_AUDIT: source=CAMERA ts=3286821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:52.029 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3286821153474,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":44.115889,"inference_ms":328.829367,"postprocess_ms":74.827259,"pipeline_ms":540,"completed_elapsed_ms":3287384,"count":0,"published":true,"publication_age_ms":544}
+12-11 13:02:52.092 13935 13977 D BOX_AUDIT: source=CAMERA ts=3287354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:52.162 13935 13977 D BOX_AUDIT: source=CAMERA ts=3287421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:52.237 13935 13977 D BOX_AUDIT: source=CAMERA ts=3287487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:52.309 13935 13977 D BOX_AUDIT: source=CAMERA ts=3287587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:52.309 13935 13977 I YOLO_TIMING: camera pre=39.4ms inference=26.9ms post=4.9ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:52.384 13935 13977 D BOX_AUDIT: source=CAMERA ts=3287654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:52.404 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1434
+12-11 13:02:52.458 13935 13977 D BOX_AUDIT: source=CAMERA ts=3287721 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:52.527 13935 13977 D BOX_AUDIT: source=CAMERA ts=3287787 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:52.595 13935 13977 D BOX_AUDIT: source=CAMERA ts=3287854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:52.782 13935 13946 I assist.internal: Explicit concurrent mark compact GC freed 1500KB AllocSpace bytes, 6(16MB) LOS objects, 49% free, 15MB/30MB, paused 60us,1.500ms total 23.170ms
+12-11 13:02:52.969 13935 13935 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=3
+12-11 13:02:52.985 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3287854486797,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":43.734278,"inference_ms":291.854895,"postprocess_ms":52.410822,"pipeline_ms":455,"completed_elapsed_ms":3288343,"count":0,"published":true,"publication_age_ms":457}
+12-11 13:02:53.047 13935 13977 D BOX_AUDIT: source=CAMERA ts=3288321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:53.113 13935 13977 D BOX_AUDIT: source=CAMERA ts=3288387 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:53.178 13935 13977 D BOX_AUDIT: source=CAMERA ts=3288454 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:53.250 13935 13977 D BOX_AUDIT: source=CAMERA ts=3288521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:53.321 13935 13977 D BOX_AUDIT: source=CAMERA ts=3288587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:53.393 13935 13977 D BOX_AUDIT: source=CAMERA ts=3288654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:53.393 13935 13977 I YOLO_TIMING: camera pre=44.7ms inference=22.3ms post=4.0ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:53.409 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=442
+12-11 13:02:53.464 13935 13977 D BOX_AUDIT: source=CAMERA ts=3288721 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:53.529 13935 13977 D BOX_AUDIT: source=CAMERA ts=3288787 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:53.597 13935 13977 D BOX_AUDIT: source=CAMERA ts=3288854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:53.997 13935 13935 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=24
+12-11 13:02:54.030 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3288854486787,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":46.647073,"inference_ms":318.884472,"postprocess_ms":63.81772,"pipeline_ms":497,"completed_elapsed_ms":3289386,"count":0,"published":true,"publication_age_ms":500}
+12-11 13:02:54.109 13935 13977 D BOX_AUDIT: source=CAMERA ts=3289354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:54.182 13935 13977 D BOX_AUDIT: source=CAMERA ts=3289454 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:54.255 13935 13977 D BOX_AUDIT: source=CAMERA ts=3289521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:54.327 13935 13977 D BOX_AUDIT: source=CAMERA ts=3289587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:54.396 13935 13977 D BOX_AUDIT: source=CAMERA ts=3289654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:54.412 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=439
+12-11 13:02:54.465 13935 13977 D BOX_AUDIT: source=CAMERA ts=3289721 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:54.528 13935 13977 D BOX_AUDIT: source=CAMERA ts=3289787 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:54.528 13935 13977 I YOLO_TIMING: camera pre=37.2ms inference=20.5ms post=4.0ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:54.597 13935 13977 D BOX_AUDIT: source=CAMERA ts=3289854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.003 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3289854486777,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":53.905242,"inference_ms":289.2842,"postprocess_ms":59.053737,"pipeline_ms":471,"completed_elapsed_ms":3290360,"count":0,"published":true,"publication_age_ms":473}
+12-11 13:02:55.031 13935 13946 I assist.internal: Explicit concurrent mark compact GC freed 380KB AllocSpace bytes, 2(5584KB) LOS objects, 49% free, 14MB/29MB, paused 108us,1.440ms total 16.082ms
+12-11 13:02:55.079 13935 13977 D BOX_AUDIT: source=CAMERA ts=3290321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.148 13935 13977 D BOX_AUDIT: source=CAMERA ts=3290421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.219 13935 13977 D BOX_AUDIT: source=CAMERA ts=3290487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.288 13935 13977 D BOX_AUDIT: source=CAMERA ts=3290554 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.358 13935 13977 D BOX_AUDIT: source=CAMERA ts=3290621 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.413 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1440
+12-11 13:02:55.426 13935 13977 D BOX_AUDIT: source=CAMERA ts=3290687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.496 13935 13977 D BOX_AUDIT: source=CAMERA ts=3290754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.558 13935 13977 D BOX_AUDIT: source=CAMERA ts=3290821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.627 13935 13977 D BOX_AUDIT: source=CAMERA ts=3290887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:55.627 13935 13977 I YOLO_TIMING: camera pre=44.0ms inference=20.8ms post=3.6ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:55.979 13935 13935 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=9
+12-11 13:02:56.027 13935 13935 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3290887820100,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":45.279973,"inference_ms":296.661336,"postprocess_ms":55.37979,"pipeline_ms":466,"completed_elapsed_ms":3291384,"count":0,"published":true,"publication_age_ms":469}
+12-11 13:02:56.091 13935 13977 D BOX_AUDIT: source=CAMERA ts=3291354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:56.163 13935 13977 D BOX_AUDIT: source=CAMERA ts=3291421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:56.239 13935 13977 D BOX_AUDIT: source=CAMERA ts=3291487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:56.316 13935 13977 D BOX_AUDIT: source=CAMERA ts=3291587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:56.393 13935 13977 D BOX_AUDIT: source=CAMERA ts=3291654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:56.407 13935 13941 I assist.internal: Background young concurrent mark compact GC freed 1688KB AllocSpace bytes, 5(13MB) LOS objects, 42% free, 20MB/35MB, paused 108us,5.705ms total 18.637ms
+12-11 13:02:56.414 13935 13935 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=444
+12-11 13:02:56.473 13935 13977 D BOX_AUDIT: source=CAMERA ts=3291721 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:56.545 13935 13977 D BOX_AUDIT: source=CAMERA ts=3291821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:56.610 13935 13977 D BOX_AUDIT: source=CAMERA ts=3291887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:56.679 13935 13977 D BOX_AUDIT: source=CAMERA ts=3291954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:56.978 13935 13935 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=5
+12-11 13:02:57.149 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:57.150 13935 13977 I YOLO_TIMING: camera pre=39.9ms inference=21.2ms post=3.9ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:57.212 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:57.255 13935 13945 I assist.internal: Explicit concurrent mark compact GC freed 868KB AllocSpace bytes, 3(8344KB) LOS objects, 49% free, 14MB/29MB, paused 96us,1.360ms total 14.940ms
+12-11 13:02:57.276 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292554 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:57.339 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292621 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:57.397 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:57.460 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:57.524 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292787 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:57.593 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:57.655 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:57.712 13935 13977 D BOX_AUDIT: source=CAMERA ts=3292987 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.115 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293387 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.115 13935 13977 I YOLO_TIMING: camera pre=35.4ms inference=20.1ms post=2.7ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:58.175 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293454 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.237 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.300 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.368 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.433 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.499 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293787 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.562 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.624 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.689 13935 13977 D BOX_AUDIT: source=CAMERA ts=3293954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.754 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:58.754 13935 13977 I YOLO_TIMING: camera pre=35.5ms inference=23.5ms post=3.5ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:02:59.168 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294454 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.226 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.288 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294554 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.358 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294621 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.427 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.494 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.523 13935 13992 I assist.internal: Explicit concurrent mark compact GC freed 552KB AllocSpace bytes, 3(8280KB) LOS objects, 49% free, 14MB/29MB, paused 57us,1.309ms total 13.259ms
+12-11 13:02:59.575 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.637 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.700 13935 13977 D BOX_AUDIT: source=CAMERA ts=3294987 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.763 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:02:59.763 13935 13977 I YOLO_TIMING: camera pre=38.7ms inference=20.0ms post=4.0ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:00.176 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295454 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.236 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.298 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.360 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.425 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.488 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.555 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.622 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.689 13935 13977 D BOX_AUDIT: source=CAMERA ts=3295954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.758 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:00.759 13935 13977 I YOLO_TIMING: camera pre=42.0ms inference=21.0ms post=3.8ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:00.824 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296087 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.259 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.327 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.393 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.455 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296721 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.514 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296787 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.579 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.648 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.708 13935 13977 D BOX_AUDIT: source=CAMERA ts=3296987 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.748 13935 13946 I assist.internal: Explicit concurrent mark compact GC freed 384KB AllocSpace bytes, 2(5520KB) LOS objects, 49% free, 14MB/29MB, paused 71us,1.179ms total 13.233ms
+12-11 13:03:01.785 13935 13977 D BOX_AUDIT: source=CAMERA ts=3297054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:01.787 13935 13977 I YOLO_TIMING: camera pre=49.6ms inference=21.0ms post=3.1ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:01.848 13935 13977 D BOX_AUDIT: source=CAMERA ts=3297121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.294 13935 13977 D BOX_AUDIT: source=CAMERA ts=3297587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.356 13935 13977 D BOX_AUDIT: source=CAMERA ts=3297621 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.420 13935 13977 D BOX_AUDIT: source=CAMERA ts=3297687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.482 13935 13977 D BOX_AUDIT: source=CAMERA ts=3297754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.544 13935 13977 D BOX_AUDIT: source=CAMERA ts=3297821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.606 13935 13977 D BOX_AUDIT: source=CAMERA ts=3297887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.671 13935 13977 D BOX_AUDIT: source=CAMERA ts=3297954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.731 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.795 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:02.795 13935 13977 I YOLO_TIMING: camera pre=39.6ms inference=19.4ms post=4.0ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:02.860 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.302 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.369 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.433 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298721 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.499 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298787 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.560 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.622 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.688 13935 13977 D BOX_AUDIT: source=CAMERA ts=3298954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.749 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.812 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299087 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:03.813 13935 13977 I YOLO_TIMING: camera pre=36.4ms inference=20.8ms post=3.6ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:03.875 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299154 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.033 13935 13945 I assist.internal: Explicit concurrent mark compact GC freed 1392KB AllocSpace bytes, 5(13MB) LOS objects, 49% free, 15MB/30MB, paused 4.952ms,5.705ms total 53.240ms
+12-11 13:03:04.326 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.388 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299654 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.448 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299721 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.508 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299787 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.568 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.631 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.689 13935 13977 D BOX_AUDIT: source=CAMERA ts=3299987 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.750 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.809 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300087 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.809 13935 13977 I YOLO_TIMING: camera pre=33.4ms inference=20.2ms post=3.6ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:04.874 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300154 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:04.933 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300221 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.358 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300621 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.428 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.492 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.558 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.621 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.681 13935 13977 D BOX_AUDIT: source=CAMERA ts=3300954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.742 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.804 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301087 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.804 13935 13977 I YOLO_TIMING: camera pre=37.1ms inference=21.7ms post=3.1ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:05.868 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301154 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.927 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301221 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:05.988 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301254 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.272 13935 13946 I assist.internal: Explicit concurrent mark compact GC freed 1144KB AllocSpace bytes, 4(10MB) LOS objects, 49% free, 15MB/30MB, paused 69us,1.644ms total 19.770ms
+12-11 13:03:06.413 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301687 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.474 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.537 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.597 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.659 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.721 13935 13977 D BOX_AUDIT: source=CAMERA ts=3301987 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.782 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.782 13935 13977 I YOLO_TIMING: camera pre=38.3ms inference=20.0ms post=2.7ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:06.843 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.906 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302187 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:06.976 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302254 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.043 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.454 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302721 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.515 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302787 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.576 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.640 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.701 13935 13977 D BOX_AUDIT: source=CAMERA ts=3302987 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.760 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.760 13935 13977 I YOLO_TIMING: camera pre=34.4ms inference=19.2ms post=2.8ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:07.822 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303087 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.885 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303154 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:07.948 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303221 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.008 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303287 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.069 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.494 13935 13946 I assist.internal: Explicit concurrent mark compact GC freed 1172KB AllocSpace bytes, 5(13MB) LOS objects, 49% free, 17MB/35MB, paused 72us,1.704ms total 15.632ms
+12-11 13:03:08.503 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303754 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.565 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.627 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.690 13935 13977 D BOX_AUDIT: source=CAMERA ts=3303954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.750 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.751 13935 13977 I YOLO_TIMING: camera pre=36.9ms inference=18.7ms post=3.3ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:08.810 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304087 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.873 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304154 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.936 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304221 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:08.996 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304287 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.057 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.119 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304387 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.534 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304821 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.606 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.666 13935 13977 D BOX_AUDIT: source=CAMERA ts=3304954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.726 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.726 13935 13977 I YOLO_TIMING: camera pre=36.9ms inference=20.5ms post=2.3ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:09.788 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.846 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.907 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305187 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:09.971 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305254 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.031 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.090 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.149 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.576 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.640 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.705 13935 13977 D BOX_AUDIT: source=CAMERA ts=3305987 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.705 13935 13977 I YOLO_TIMING: camera pre=39.5ms inference=21.8ms post=3.3ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:10.742 13935 13947 I assist.internal: Explicit concurrent mark compact GC freed 1176KB AllocSpace bytes, 4(10MB) LOS objects, 49% free, 14MB/29MB, paused 131us,1.171ms total 15.515ms
+12-11 13:03:10.783 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.846 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.907 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306187 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:10.968 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306254 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.032 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.096 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.158 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.572 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306854 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.634 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.695 13935 13977 D BOX_AUDIT: source=CAMERA ts=3306987 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.695 13935 13977 I YOLO_TIMING: camera pre=37.4ms inference=20.0ms post=4.0ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:11.754 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.813 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307087 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.874 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307154 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:11.940 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307221 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.011 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307287 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.078 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.140 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.204 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.620 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307887 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.685 13935 13977 D BOX_AUDIT: source=CAMERA ts=3307954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.685 13935 13977 I YOLO_TIMING: camera pre=36.6ms inference=24.9ms post=3.0ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:12.743 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.806 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308087 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.871 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308154 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.930 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308221 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:12.939 13935 13945 I assist.internal: Waiting for a blocking GC Explicit
+12-11 13:03:12.956 13935 13945 I assist.internal: Explicit concurrent mark compact GC freed 24KB AllocSpace bytes, 2(5584KB) LOS objects, 49% free, 14MB/29MB, paused 75us,1.268ms total 11.715ms
+12-11 13:03:13.006 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308254 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.063 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.123 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308387 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.187 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308454 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.248 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.667 13935 13977 D BOX_AUDIT: source=CAMERA ts=3308954 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.667 13935 13977 I YOLO_TIMING: camera pre=34.6ms inference=21.4ms post=2.6ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:13.726 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.788 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.852 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.917 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309187 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:13.978 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309254 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.046 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309321 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.112 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309387 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.175 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309454 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.237 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309521 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.299 13935 13977 D BOX_AUDIT: source=CAMERA ts=3309587 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.299 13935 13977 I YOLO_TIMING: camera pre=36.6ms inference=20.7ms post=3.3ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:03:14.725 13935 13977 D BOX_AUDIT: source=CAMERA ts=3310021 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.790 13935 13977 D BOX_AUDIT: source=CAMERA ts=3310054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.853 13935 13977 D BOX_AUDIT: source=CAMERA ts=3310121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.913 13935 13977 D BOX_AUDIT: source=CAMERA ts=3310187 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:14.973 13935 13977 D BOX_AUDIT: source=CAMERA ts=3310254 no current detections; tracker returns no boxes for missed tracks
+12-11 13:03:15.037 13935 13977 D BOX_AUDIT: source=CAMERA ts=3310321 no current detections; tracker returns no boxes for missed tracks

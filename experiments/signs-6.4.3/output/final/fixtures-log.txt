@@ -1,0 +1,125 @@
+﻿--------- beginning of main
+12-11 13:01:15.618 13186 13186 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10242/pid_13186
+12-11 13:01:15.622 13186 13186 I Zygote  : Process 13186 created for com.aidrive.assist.internal
+12-11 13:01:15.622 13186 13186 I assist.internal: Late-enabling -Xcheck:jni
+12-11 13:01:15.640 13186 13186 I assist.internal: Using generational CollectorTypeCMC GC.
+12-11 13:01:15.641 13186 13186 W assist.internal: Unexpected CPU variant for x86: x86_64.
+12-11 13:01:15.641 13186 13186 W assist.internal: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 13:01:15.666 13186 13186 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 13:01:15.924 13186 13186 D nativeloader: Configuring clns-9 for other apk /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64:/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.assist.internal
+12-11 13:01:15.927 13186 13186 D CompatChangeReporter: Compat change id reported: 202956589; UID 10242; state: ENABLED
+12-11 13:01:15.942 13186 13186 V GraphicsEnvironment: Currently set values for:
+12-11 13:01:15.942 13186 13186 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 13:01:15.942 13186 13186 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 13:01:15.942 13186 13186 V GraphicsEnvironment: com.aidrive.assist.internal is not listed in per-application setting
+12-11 13:01:15.942 13186 13186 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 13:01:15.943 13186 13186 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 13:01:15.961 13186 13186 D nativeloader: Load /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk): ok
+12-11 13:01:15.962 13186 13186 E assist.internal: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: Unable to initialize telemetry
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 13:01:15.968 13186 13186 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 13:01:15.972 13186 13186 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-11 13:01:16.002 13186 13186 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-11 13:01:16.002 13186 13186 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-11 13:01:16.008 13186 13186 W assist.internal: Verification of void androidx.emoji2.text.EmojiCompatInitializer$BackgroundDefaultLoader.doLoad(androidx.emoji2.text.EmojiCompat$MetadataRepoLoaderCallback, java.util.concurrent.ThreadPoolExecutor) took 18446744073.707s (0.00 bytecodes/s) (0B arena alloc)
+--------- beginning of system
+12-11 13:01:16.026 13186 13201 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 13:01:16.084 13186 13186 D CompatChangeReporter: Compat change id reported: 309578419; UID 10242; state: ENABLED
+12-11 13:01:16.091 13186 13205 W assist.internal: Verification of java.util.List com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.verifiedLabels(android.content.Context) took 18446744073.707s (0.00 bytecodes/s) (0B arena alloc)
+12-11 13:01:16.106 13186 13201 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 13:01:16.107 13186 13201 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 13:01:16.138 13186 13201 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:01:16.146 13186 13201 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 13:01:16.146 13186 13201 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 13:01:16.145 13186 13186 D CompatChangeReporter: Compat change id reported: 349153669; UID 10242; state: ENABLED
+12-11 13:01:16.147 13186 13186 W HWUI    : Unknown dataspace 0
+12-11 13:01:16.197 13186 13208 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:01:16.953 13186 13186 I Choreographer: Skipped 55 frames!  The application may be doing too much work on its main thread.
+12-11 13:01:16.955 13186 13186 D VRI[SignIntegrationCheckActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 13:01:16.955 13186 13186 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@c8bd12a
+12-11 13:01:16.956 13186 13186 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 13:01:16.972 13186 13186 I Surface : Creating surface for consumer unnamed-13186-0 with slotExpansion=1 for 64 slots
+12-11 13:01:16.973 13186 13186 I Surface : Creating surface for consumer VRI[SignIntegrationCheckActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 13:01:16.977 13186 13186 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+12-11 13:01:17.067 13186 13196 I HWUI    : Davey! duration=1019ms; Flags=1, FrameTimelineVsyncId=96834, IntendedVsync=3191384123024, Vsync=3192300789654, InputEventId=0, HandleInputStart=3192313761393, AnimationStart=3192313770678, PerformTraversalsStart=3192313949554, DrawStart=3192367470667, FrameDeadline=3191400789690, FrameStartTime=3192313211885, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=3192300789654, SyncQueued=3192369776985, SyncStart=3192385053248, IssueDrawCommandsStart=3192385362939, SwapBuffers=3192409221869, FrameCompleted=3192418711292, DequeueBufferDuration=4538, QueueBufferDuration=363101, GpuCompleted=3192418711292, SwapBuffersCompleted=3192411795638, DisplayPresentTime=0, CommandSubmissionCompleted=3192409221869, 
+12-11 13:01:17.090 13186 13186 D InsetsController: hide(ime())
+12-11 13:01:17.090 13186 13186 I ImeTracker: com.aidrive.assist.internal:4b4d0b8f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 13:01:17.129 13186 13205 D nativeloader: Load /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64/libonnxruntime4j_jni.so using class loader ns clns-9 (caller=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk): ok
+12-11 13:01:17.181 13186 13205 W onnxruntime:  [W:onnxruntime:ort-java, telemetry_1ds.cc:414 Initialize] Android telemetry is unavailable because the 1DS Java HttpClient was not initialized
+12-11 13:01:17.540 13186 13191 I assist.internal: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 13:01:17.548 13186 13205 D nativeloader: Load /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64/liblitert_jni.so using class loader ns clns-9 (caller=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk): ok
+12-11 13:01:17.553 13186 13205 I litert  : [litert_runtime_builtin.cc:63] Loaded runtime library and found kLiteRtRuntimeBuiltin.
+12-11 13:01:17.553 13186 13205 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 13:01:17.553 13186 13205 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 13:01:17.553 13186 13205 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 13:01:17.557 13186 13205 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 13:01:17.562 13186 13205 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b5426453200, name=LiteRT GPU
+12-11 13:01:17.563 13186 13205 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 13:01:17.563 13186 13205 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b542644e500, name=CpuAccelerator
+12-11 13:01:17.563 13186 13205 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 13:01:17.565 13186 13205 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:01:17.565 13186 13205 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:01:17.565 13186 13205 I tflite  : Initialized TensorFlow Lite runtime.
+12-11 13:01:17.578 13186 13205 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 13:01:17.579 13186 13205 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:01:17.650 13186 13205 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:01:17.656 13186 13205 I tflite  : Failed to load OpenCL library with dlopen: dlopen failed: library "libvndksupport.so" not found. Trying ICD loader.
+12-11 13:01:17.658 13186 13205 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-11 13:01:17.658 13186 13205 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:01:17.658 13186 13205 W tflite  : Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#69 is a dynamic-sized tensor).
+12-11 13:01:17.659 13186 13205 E litert  : [litert_compiled_model_jni.cc:816] Failed to create compiled model: Failed to compile model
+12-11 13:01:17.660 13186 13205 W VietnamSigns: GPU failed; using CPU
+12-11 13:01:17.660 13186 13205 W VietnamSigns: com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromFile(Native Method)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromFile(Model.kt:56)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromFile(Model.kt:0)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile(Model.kt:564)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile$default(Model.kt:544)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:600)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create$load(VietnamTrafficSignDetector.kt:154)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create(VietnamTrafficSignDetector.kt:170)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.aidrive.assist.SignIntegrationCheckActivity.onCreate$lambda$14(SignIntegrationCheckActivity.kt:41)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at com.aidrive.assist.SignIntegrationCheckActivity$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 13:01:17.660 13186 13205 W VietnamSigns: 	at java.lang.Thread.run(Thread.java:1572)
+12-11 13:01:17.663 13186 13205 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:01:17.663 13186 13205 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:01:17.664 13186 13205 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-11 13:01:17.666 13186 13205 I tflite  : Replacing 341 out of 381 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 29 partitions for subgraph 0 (signs-640).
+12-11 13:01:17.697 13186 13194 E System  : Uncaught exception thrown by finalizer
+12-11 13:01:17.699 13186 13194 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-11 13:01:17.699 13186 13194 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-11 13:01:17.699 13186 13194 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-11 13:01:17.699 13186 13194 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-11 13:01:17.699 13186 13194 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-11 13:01:17.699 13186 13194 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-11 13:01:17.699 13186 13194 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-11 13:01:17.699 13186 13194 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-11 13:01:17.699 13186 13194 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-11 13:01:17.699 13186 13194 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 13:01:18.154 13186 13205 I VietnamSigns: MODEL_LOADED sha256=27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734 backend=CPU classes=82
+12-11 13:01:22.492 13186 13225 D ProfileInstaller: Installing profile for com.aidrive.assist.internal
+12-11 13:01:24.061 13186 13205 I assist.internal: Using smaps_rollup for pss collection
+12-11 13:01:24.099 13186 13205 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x7b542644e500, name=CpuAccelerator
+12-11 13:01:24.099 13186 13205 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x7b5426453200, name=LiteRT GPU
+12-11 13:01:24.137 13186 13205 I Signs643Check: COMPLETE sign-check-1796968884130.json

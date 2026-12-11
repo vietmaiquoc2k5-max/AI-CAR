@@ -14,3 +14,9 @@ Base: d003897f0e7e4891bcc439662c0995b5dca29644, main. Read AGENTS.md and phase 6
 - Emulator completed camera-both (emulator-5554 x86_64/API 37).
 - Emulator completed camera-sign-only (emulator-5554 x86_64/API 37).
 - Initial six emulator cases completed: default OFF, seven fixtures plus five synthetic lighting/no-sign cases, video both/sign-only, camera both/sign-only. Both runtimes score 15 TP/3 FP/0 FN. Diagnostic screenshot attempt exposed sign invalidation coupled to slow video sample intervals; corrected sign-only discontinuity detection using adjacent playback ticks, leaving vehicle tracker reset logic unchanged. Preserve initial outputs and rerun into output/final. The optional S2TLD unit test skipped because no archive property was provided; found the existing ZIP and will rerun all tests with it, without downloads.
+- Emulator completed final/default (emulator-5554 x86_64/API 37).
+- Emulator completed final/fixtures (emulator-5554 x86_64/API 37).
+- Emulator completed final/video-both (emulator-5554 x86_64/API 37).
+- Emulator completed final/video-sign-only (emulator-5554 x86_64/API 37).
+- Emulator completed final/camera-both (emulator-5554 x86_64/API 37).
+- Emulator completed final/camera-sign-only (emulator-5554 x86_64/API 37).

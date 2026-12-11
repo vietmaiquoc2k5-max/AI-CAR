@@ -1,0 +1,10 @@
+{
+  "tests": 28,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "apk": "integration-x86_64.apk",
+  "apk_sha256": "328ad4b480a998b77407ee768667f2eacd2cc4a10ef0ed3161a9779d5cdec0c6",
+  "apk_bytes": 109448242,
+  "internet_permission": false
+}

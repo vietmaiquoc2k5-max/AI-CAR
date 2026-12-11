@@ -1641,7 +1641,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         stopGpsMonitoring()
         cameraEnabled = false
         activeVideoUri = uri
-        aiEnabled = true
+        aiEnabled = vehicleRecognitionEnabled && modelReady
         refreshAiButton()
         val video = VideoView(this).apply {
             setVideoURI(uri)

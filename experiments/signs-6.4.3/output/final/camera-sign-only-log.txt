@@ -1,0 +1,343 @@
+﻿--------- beginning of main
+12-11 13:03:16.691 14279 14279 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10242/pid_14279
+12-11 13:03:16.702 14279 14279 I Zygote  : Process 14279 created for com.aidrive.assist.internal
+12-11 13:03:16.702 14279 14279 I assist.internal: Late-enabling -Xcheck:jni
+12-11 13:03:16.714 14279 14279 I assist.internal: Using generational CollectorTypeCMC GC.
+12-11 13:03:16.715 14279 14279 W assist.internal: Unexpected CPU variant for x86: x86_64.
+12-11 13:03:16.715 14279 14279 W assist.internal: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 13:03:16.723 14279 14279 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 13:03:16.991 14279 14279 D nativeloader: Configuring clns-9 for other apk /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64:/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.assist.internal
+12-11 13:03:16.992 14279 14279 D CompatChangeReporter: Compat change id reported: 202956589; UID 10242; state: ENABLED
+12-11 13:03:17.017 14279 14279 V GraphicsEnvironment: Currently set values for:
+12-11 13:03:17.017 14279 14279 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 13:03:17.017 14279 14279 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 13:03:17.018 14279 14279 V GraphicsEnvironment: com.aidrive.assist.internal is not listed in per-application setting
+12-11 13:03:17.018 14279 14279 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 13:03:17.020 14279 14279 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 13:03:17.040 14279 14279 D nativeloader: Load /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk): ok
+12-11 13:03:17.041 14279 14279 E assist.internal: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: Unable to initialize telemetry
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 13:03:17.042 14279 14279 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 13:03:17.051 14279 14279 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-11 13:03:17.080 14279 14279 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-11 13:03:17.080 14279 14279 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+--------- beginning of system
+12-11 13:03:17.113 14279 14325 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 13:03:17.200 14279 14325 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 13:03:17.201 14279 14325 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 13:03:17.245 14279 14325 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:03:17.253 14279 14325 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 13:03:17.254 14279 14325 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 13:03:17.329 14279 14279 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 13:03:17.333 14279 14279 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-11 13:03:17.342 14279 14279 D CompatChangeReporter: Compat change id reported: 309578419; UID 10242; state: ENABLED
+12-11 13:03:17.559 14279 14342 D nativeloader: Load /data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/lib/x86_64/liblitert_jni.so using class loader ns clns-9 (caller=/data/app/~~wPpP5SBweUa_vyhRg_I5ag==/com.aidrive.assist.internal-hw1Z6yqDY9N_7F3g6e0OLg==/base.apk): ok
+12-11 13:03:17.566 14279 14342 I litert  : [litert_runtime_builtin.cc:63] Loaded runtime library and found kLiteRtRuntimeBuiltin.
+12-11 13:03:17.567 14279 14342 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 13:03:17.567 14279 14342 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 13:03:17.567 14279 14342 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 13:03:17.568 14279 14342 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 13:03:17.571 14279 14342 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b542640fea0, name=LiteRT GPU
+12-11 13:03:17.571 14279 14342 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 13:03:17.571 14279 14342 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b542640da50, name=CpuAccelerator
+12-11 13:03:17.571 14279 14342 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 13:03:17.580 14279 14342 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:03:17.580 14279 14342 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:03:17.580 14279 14342 I tflite  : Initialized TensorFlow Lite runtime.
+12-11 13:03:17.584 14279 14342 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 13:03:17.585 14279 14342 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:03:17.603 14279 14279 D CompatChangeReporter: Compat change id reported: 349153669; UID 10242; state: ENABLED
+12-11 13:03:17.609 14279 14279 W HWUI    : Unknown dataspace 0
+12-11 13:03:17.645 14279 14344 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:03:17.658 14279 14279 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-11 13:03:17.706 14279 14279 D VRI[MainActivity]: WindowInsets changed: 2400x1080 mandatorySystemGestures:[0,63,0,0] 
+12-11 13:03:17.709 14279 14279 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@9e14978
+12-11 13:03:17.712 14279 14279 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 13:03:17.773 14279 14342 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:03:17.774 14279 14279 I Surface : Creating surface for consumer unnamed-14279-0 with slotExpansion=1 for 64 slots
+12-11 13:03:17.776 14279 14279 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 13:03:17.790 14279 14342 I tflite  : Failed to load OpenCL library with dlopen: dlopen failed: library "libvndksupport.so" not found. Trying ICD loader.
+12-11 13:03:17.792 14279 14279 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+12-11 13:03:17.793 14279 14279 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 13:03:17.795 14279 14342 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-11 13:03:17.795 14279 14342 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:03:17.805 14279 14342 I tflite  : Replacing 414 out of 414 node(s) with delegate (LITERT_OPENGL) node, yielding 1 partitions for subgraph 0 (main).
+12-11 13:03:17.824 14279 14342 I native  : I0000 00:00:1796968997.824841   14342 delegate_kernel.cc:984] Initializing OpenGL-based API from graph.
+12-11 13:03:17.965 14279 14292 I HWUI    : Davey! duration=850ms; Flags=1, FrameTimelineVsyncId=121814, IntendedVsync=3312467451514, Vsync=3313017451492, InputEventId=0, HandleInputStart=3313018339406, AnimationStart=3313018345908, PerformTraversalsStart=3313018845582, DrawStart=3313195984645, FrameDeadline=3312484118180, FrameStartTime=3313017925874, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=3313017451492, SyncQueued=3313261769419, SyncStart=3313263104424, IssueDrawCommandsStart=3313263394762, SwapBuffers=3313313287632, FrameCompleted=3313319193875, DequeueBufferDuration=3618, QueueBufferDuration=408182, GpuCompleted=3313319193875, SwapBuffersCompleted=3313316511688, DisplayPresentTime=0, CommandSubmissionCompleted=3313313287632, 
+12-11 13:03:18.435 14279 14342 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 13:03:18.466 14279 14292 I TextToSpeech: Connected to TTS engine
+12-11 13:03:18.471 14279 14342 I YOLO    : MODEL_LOADED asset=yolo26n_w8a32.tflite backend=GPU cameraThreshold=0.35
+12-11 13:03:18.585 14279 14342 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 13:03:18.585 14279 14342 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 13:03:18.585 14279 14342 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 13:03:18.587 14279 14342 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 13:03:18.588 14279 14342 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b5426419f30, name=LiteRT GPU
+12-11 13:03:18.588 14279 14342 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 13:03:18.588 14279 14342 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b542641c8c0, name=CpuAccelerator
+12-11 13:03:18.588 14279 14342 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 13:03:18.591 14279 14342 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:03:18.591 14279 14342 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:03:18.591 14279 14342 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 13:03:18.599 14279 14342 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:03:18.599 14279 14342 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-11 13:03:18.599 14279 14342 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:03:18.599 14279 14342 W tflite  : Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#69 is a dynamic-sized tensor).
+12-11 13:03:18.600 14279 14342 E litert  : [litert_compiled_model_jni.cc:816] Failed to create compiled model: Failed to compile model
+12-11 13:03:18.602 14279 14342 W VietnamSigns: GPU failed; using CPU
+12-11 13:03:18.602 14279 14342 W VietnamSigns: com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromFile(Native Method)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromFile(Model.kt:56)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromFile(Model.kt:0)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile(Model.kt:564)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile$default(Model.kt:544)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:600)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create$load(VietnamTrafficSignDetector.kt:154)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create(VietnamTrafficSignDetector.kt:170)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.aidrive.assist.MainActivity.setVietnamSignsEnabled$lambda$167(MainActivity.kt:1444)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at com.aidrive.assist.MainActivity$$ExternalSyntheticLambda47.run(D8$$SyntheticClass:0)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 13:03:18.602 14279 14342 W VietnamSigns: 	at java.lang.Thread.run(Thread.java:1572)
+12-11 13:03:18.603 14279 14342 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:03:18.603 14279 14342 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:03:18.604 14279 14342 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-11 13:03:18.605 14279 14342 I tflite  : Replacing 341 out of 381 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 29 partitions for subgraph 0 (signs-640).
+12-11 13:03:18.705 14279 14357 I TextToSpeech: Setting up the connection to TTS engine...
+12-11 13:03:19.079 14279 14283 I assist.internal: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 13:03:19.557 14279 14342 I VietnamSigns: MODEL_LOADED sha256=27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734 backend=CPU classes=82
+12-11 13:03:19.558 14279 14342 I VietnamSigns: TOGGLE ON ready=true
+12-11 13:03:19.589 14279 14286 E System  : Uncaught exception thrown by finalizer
+12-11 13:03:19.589 14279 14286 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-11 13:03:19.589 14279 14286 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-11 13:03:19.589 14279 14286 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-11 13:03:19.589 14279 14286 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-11 13:03:19.589 14279 14286 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-11 13:03:19.589 14279 14286 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-11 13:03:19.589 14279 14286 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-11 13:03:19.589 14279 14286 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-11 13:03:19.589 14279 14286 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-11 13:03:19.589 14279 14286 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 13:03:19.621 14279 14279 D InsetsController: Setting requestedVisibleTypes to 496 (was 503)
+12-11 13:03:19.647 14279 14279 I assist.internal: hiddenapi: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app, TargetSdkVersion=35) using reflection: allowed
+12-11 13:03:19.693 14279 14279 I GpsSpeed: GPS updates started; provider=gps
+12-11 13:03:19.693 14279 14279 D GpsSpeed: GPS sample source=start issue=null accuracy_m=5.0 age_ms=3713
+12-11 13:03:19.703 14279 14279 D QuirkSettingsLoader: QuirkSettings$MetadataHolderService is not found.
+12-11 13:03:19.703 14279 14279 D CameraX : QuirkSettings from app metadata: null
+12-11 13:03:19.703 14279 14279 D CameraX : QuirkSettings by default: QuirkSettings{enabledWhenDeviceHasQuirk=true, forceEnabledQuirks=[], forceDisabledQuirks=[]}
+12-11 13:03:19.725 14279 14362 D DeviceQuirks: camera2 DeviceQuirks = CaptureSessionShouldUseMrirQuirk
+12-11 13:03:19.725 14279 14362 I CameraManagerGlobal: Connecting to camera service
+12-11 13:03:19.727 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=3747
+12-11 13:03:19.728 14279 14279 D VRI[MainActivity]: WindowInsets changed: 2400x1080 statusBars:null navigationBars:null 
+12-11 13:03:19.783 14279 14362 D CameraRepository: Added camera: 1
+12-11 13:03:19.790 14279 14362 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:03:19.799 14279 14362 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_FULL
+12-11 13:03:19.803 14279 14362 D CameraRepository: Added camera: 10
+12-11 13:03:19.804 14279 14362 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:03:19.804 14279 14362 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-11 13:03:19.805 14279 14362 D CameraValidator: Verifying camera lens facing on emu64xa, lensFacingInteger: null
+12-11 13:03:19.884 14279 14279 D DynamicRangeResolver: Resolved dynamic range for use case androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c21377 to no compatible HDR dynamic ranges.
+12-11 13:03:19.884 14279 14279 D DynamicRangeResolver: DynamicRange@76ef991{encoding=UNSPECIFIED, bitDepth=0}
+12-11 13:03:19.884 14279 14279 D DynamicRangeResolver: ->
+12-11 13:03:19.884 14279 14279 D DynamicRangeResolver: DynamicRange@22137b8{encoding=SDR, bitDepth=8}
+12-11 13:03:19.885 14279 14279 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:03:19.886 14279 14279 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:03:19.892 14279 14279 D DeferrableSurface: Surface created[total_surfaces=1, used_surfaces=0](androidx.camera.core.processing.SurfaceEdge$SettableSurface@38e1764}
+12-11 13:03:19.894 14279 14279 D DeferrableSurface: Surface created[total_surfaces=2, used_surfaces=0](androidx.camera.core.SurfaceRequest$2@4c745d0}
+12-11 13:03:19.895 14279 14279 D DeferrableSurface: New surface in use[total_surfaces=2, used_surfaces=1](androidx.camera.core.SurfaceRequest$2@4c745d0}
+12-11 13:03:19.896 14279 14279 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.SurfaceRequest$2@4c745d0
+12-11 13:03:19.899 14279 14279 I Surface : Creating surface for consumer unnamed-14279-1 with slotExpansion=1 for 64 slots
+12-11 13:03:19.899 14279 14279 I Surface : Creating surface for consumer ImageReader-640x480f23m4-14279-0 with slotExpansion=1 for 64 slots
+12-11 13:03:19.900 14279 14279 D DeferrableSurface: Surface created[total_surfaces=3, used_surfaces=1](androidx.camera.core.impl.ImmediateSurface@498b985}
+12-11 13:03:19.905 14279 14279 D PreviewView: Surface requested by Preview.
+12-11 13:03:19.906 14279 14279 D DeviceQuirks: view DeviceQuirks = 
+12-11 13:03:19.908 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Use case androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412 ACTIVE
+12-11 13:03:19.910 14279 14362 D DeviceQuirks: core DeviceQuirks = SurfaceOrderQuirk
+12-11 13:03:19.912 14279 14362 D UseCaseAttachState: Active and attached use case: [] for camera: 10
+12-11 13:03:19.912 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Use case androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765 ACTIVE
+12-11 13:03:19.912 14279 14362 D UseCaseAttachState: Active and attached use case: [] for camera: 10
+12-11 13:03:19.912 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Use cases [androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412, androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765] now ATTACHED
+12-11 13:03:19.912 14279 14362 D Camera2CameraControlImp: setActive: isActive = true
+12-11 13:03:19.913 14279 14362 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412, androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765] for camera: 10
+12-11 13:03:19.913 14279 14362 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412, androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765] for camera: 10
+12-11 13:03:19.914 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Resetting Capture Session
+12-11 13:03:19.915 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Skipping Capture Session state check due to current camera state: INITIALIZED and previous session status: false
+12-11 13:03:19.916 14279 14279 I Surface : Creating surface for consumer unnamed-14279-2 with slotExpansion=1 for 64 slots
+12-11 13:03:19.916 14279 14279 I Surface : Creating surface for consumer SurfaceTexture-0-14279-0 with slotExpansion=0 for 64 slots
+12-11 13:03:19.916 14279 14279 D TextureViewImpl: SurfaceTexture available. Size: 1280x960
+12-11 13:03:19.916 14279 14279 I Surface : Creating surface for consumer SurfaceTexture-0-14279-0 with slotExpansion=0 for 64 slots
+12-11 13:03:19.916 14279 14279 D TextureViewImpl: Surface set on Preview.
+12-11 13:03:19.918 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Releasing session in state INITIALIZED
+12-11 13:03:19.919 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Attempting to force open the camera.
+12-11 13:03:19.919 14279 14362 D CameraStateRegistry: tryOpenCamera(Camera@ac4a435[id=10]) [Available Cameras: 1, Already Open: false (Previous state: null)] --> SUCCESS
+12-11 13:03:19.919 14279 14362 D CameraStateRegistry: Recalculating open cameras:
+12-11 13:03:19.919 14279 14362 D CameraStateRegistry: Camera                                       State                 
+12-11 13:03:19.919 14279 14362 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:03:19.919 14279 14362 D CameraStateRegistry: Camera@ac4a435[id=10]                        OPENING               
+12-11 13:03:19.919 14279 14362 D CameraStateRegistry: Camera@d49d640[id=1]                         UNKNOWN               
+12-11 13:03:19.919 14279 14362 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:03:19.919 14279 14362 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-11 13:03:19.919 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Opening camera.
+12-11 13:03:19.919 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Transitioning camera internal state: INITIALIZED --> OPENING
+12-11 13:03:19.919 14279 14362 D CameraStateMachine: New public camera state CameraState{type=OPENING, error=null} from OPENING and null
+12-11 13:03:19.919 14279 14362 D CameraStateMachine: Publishing new public camera state CameraState{type=OPENING, error=null}
+12-11 13:03:19.920 14279 14362 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412, androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765] for camera: 10
+12-11 13:03:19.920 14279 14279 D PreviewView: Preview transformation info updated. TransformationInfo{getCropRect=Rect(0, 192 - 1280, 768), getRotationDegrees=0, getTargetRotation=1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, isMirroring=false}
+12-11 13:03:19.921 14279 14279 D PreviewTransform: Transformation info set: TransformationInfo{getCropRect=Rect(0, 192 - 1280, 768), getRotationDegrees=0, getTargetRotation=1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, isMirroring=false} 1280x960 false
+12-11 13:03:19.950 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Use case androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412 ACTIVE
+12-11 13:03:19.950 14279 14362 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412, androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765] for camera: 10
+12-11 13:03:19.951 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Use case androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765 ACTIVE
+12-11 13:03:19.951 14279 14362 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412, androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765] for camera: 10
+12-11 13:03:19.953 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} CameraDevice.onOpened()
+12-11 13:03:19.953 14279 14362 D Camera2CameraImpl: {Camera@ac4a435[id=10]} Transitioning camera internal state: OPENING --> OPENED
+12-11 13:03:19.953 14279 14362 D CameraStateRegistry: Recalculating open cameras:
+12-11 13:03:19.953 14279 14362 D CameraStateRegistry: Camera                                       State                 
+12-11 13:03:19.953 14279 14362 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:03:19.953 14279 14362 D CameraStateRegistry: Camera@ac4a435[id=10]                        OPEN                  
+12-11 13:03:19.953 14279 14362 D CameraStateRegistry: Camera@d49d640[id=1]                         UNKNOWN               
+12-11 13:03:19.953 14279 14362 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:03:19.953 14279 14362 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-11 13:03:19.953 14279 14362 D CameraStateMachine: New public camera state CameraState{type=OPEN, error=null} from OPEN and null
+12-11 13:03:19.953 14279 14362 D CameraStateMachine: Publishing new public camera state CameraState{type=OPEN, error=null}
+12-11 13:03:19.955 14279 14279 I CameraX : Back camera opened; preview=2400x1080
+12-11 13:03:19.955 14279 14362 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412, androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765] for camera: 10
+12-11 13:03:19.957 14279 14362 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-4d39604f-2a33-4f28-b1fb-e10fb0c2137758014412, androidx.camera.core.ImageAnalysis-9e75d644-d599-42a6-9465-10ccfae34097110911765] for camera: 10
+12-11 13:03:19.958 14279 14362 D SyncCaptureSessionBase: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@4837d06] getSurface done with results: [Surface(name=android.graphics.SurfaceTexture@f5fc300 mNativeObject=135600007270016)/@0x371117e, Surface(name=null mNativeObject=135600007322752)/@0x5727be1]
+12-11 13:03:19.960 14279 14362 D CaptureSession: Opening capture session.
+12-11 13:03:19.962 14279 14362 D Camera2CaptureRequestBuilder: template type = 1
+12-11 13:03:19.964 14279 14362 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@4837d06] start openCaptureSession
+12-11 13:03:19.964 14279 14362 D DeferrableSurface: use count+1, useCount=2 androidx.camera.core.SurfaceRequest$2@4c745d0
+12-11 13:03:19.964 14279 14362 D DeferrableSurface: New surface in use[total_surfaces=3, used_surfaces=2](androidx.camera.core.impl.ImmediateSurface@498b985}
+12-11 13:03:19.964 14279 14362 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.impl.ImmediateSurface@498b985
+12-11 13:03:19.999 14279 14362 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@4837d06] Session onConfigured()
+12-11 13:03:19.999 14279 14362 D CaptureSession: Attempting to send capture request onConfigured
+12-11 13:03:19.999 14279 14362 D CaptureSession: Issuing request for session.
+12-11 13:03:19.999 14279 14362 D Camera2CaptureRequestBuilder: createCaptureRequest
+12-11 13:03:20.012 14279 14362 D CaptureSession: CameraCaptureSession.onConfigured() mState=OPENED
+12-11 13:03:20.012 14279 14362 D CaptureSession: CameraCaptureSession.onReady() OPENED
+12-11 13:03:20.076 14279 14279 D StreamStateObserver: Update Preview stream state to STREAMING
+12-11 13:03:20.720 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3315383035378,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":270.937433,"inference_ms":274.660698,"postprocess_ms":118.173709,"pipeline_ms":664,"completed_elapsed_ms":3316079,"count":0,"published":true,"publication_age_ms":664}
+12-11 13:03:20.728 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=4748
+12-11 13:03:21.444 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3316416368701,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":43.474223,"inference_ms":284.210786,"postprocess_ms":53.033685,"pipeline_ms":381,"completed_elapsed_ms":3316803,"count":0,"published":true,"publication_age_ms":381}
+12-11 13:03:21.729 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=5750
+12-11 13:03:22.516 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3317416368691,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":47.548252,"inference_ms":336.596603,"postprocess_ms":65.670757,"pipeline_ms":450,"completed_elapsed_ms":3317873,"count":0,"published":true,"publication_age_ms":453}
+12-11 13:03:22.637 14279 14377 I assist.internal: Explicit concurrent mark compact GC freed 2451KB AllocSpace bytes, 3(8472KB) LOS objects, 50% free, 15MB/30MB, paused 77us,4.103ms total 23.981ms
+12-11 13:03:22.733 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=6753
+12-11 13:03:22.815 14279 14401 D ProfileInstaller: Installing profile for com.aidrive.assist.internal
+12-11 13:03:23.440 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3318416368681,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":41.171402,"inference_ms":274.963514,"postprocess_ms":51.49613,"pipeline_ms":368,"completed_elapsed_ms":3318795,"count":0,"published":true,"publication_age_ms":373}
+12-11 13:03:23.734 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=7754
+12-11 13:03:23.732 14279 14381 W libbinder.Binder: Binder transaction to android.gui.IGraphicBufferProducer, function: UNKNOWN_FUNCTION_NAME, code: 2, took 18446744073709551614ms. Data bytes: 112 Reply bytes: 28 Flags: 16
+12-11 13:03:23.993 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=5
+12-11 13:03:24.476 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3319449702004,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":41.347012,"inference_ms":273.852613,"postprocess_ms":48.938224,"pipeline_ms":364,"completed_elapsed_ms":3319823,"count":0,"published":true,"publication_age_ms":377}
+12-11 13:03:24.742 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=753
+12-11 13:03:24.904 14279 14381 I assist.internal: Explicit concurrent mark compact GC freed 1134KB AllocSpace bytes, 3(5668KB) LOS objects, 50% free, 15MB/30MB, paused 79us,3.261ms total 17.288ms
+12-11 13:03:25.478 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3320449701994,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":47.903705,"inference_ms":278.571361,"postprocess_ms":52.757853,"pipeline_ms":379,"completed_elapsed_ms":3320838,"count":0,"published":true,"publication_age_ms":379}
+12-11 13:03:25.743 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1755
+12-11 13:03:26.000 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=14
+12-11 13:03:26.482 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3321449701984,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":50.684494,"inference_ms":271.261061,"postprocess_ms":52.373799,"pipeline_ms":375,"completed_elapsed_ms":3321839,"count":0,"published":true,"publication_age_ms":378}
+12-11 13:03:26.757 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=771
+12-11 13:03:26.812 14279 14290 W libbinder.Binder: Binder transaction to android.gui.ITransactionComposerListener, function: UNKNOWN_FUNCTION_NAME, code: 1, took 18446744073709551614ms. Data bytes: 444 Reply bytes: 0 Flags: 17
+12-11 13:03:26.995 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=8
+12-11 13:03:27.173 14279 14377 I assist.internal: Explicit concurrent mark compact GC freed 926KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 15MB/30MB, paused 2.801ms,1.264ms total 16.855ms
+12-11 13:03:27.521 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3322483035307,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":58.56425,"inference_ms":277.844624,"postprocess_ms":51.232963,"pipeline_ms":388,"completed_elapsed_ms":3322881,"count":0,"published":true,"publication_age_ms":388}
+12-11 13:03:27.759 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=772
+12-11 13:03:28.494 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3323483035297,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":38.919844,"inference_ms":265.321763,"postprocess_ms":51.610191,"pipeline_ms":355,"completed_elapsed_ms":3323849,"count":0,"published":true,"publication_age_ms":360}
+12-11 13:03:28.666 14279 14290 W libbinder.Binder: Binder transaction to android.hardware.camera2.ICameraDeviceCallbacks, function: UNKNOWN_FUNCTION_NAME, code: 3, took 18446744073709551615ms. Data bytes: 200 Reply bytes: 0 Flags: 17
+12-11 13:03:28.760 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1772
+12-11 13:03:28.864 14279 14291 W libbinder.Binder: Binder transaction to android.gui.ITransactionComposerListener, function: UNKNOWN_FUNCTION_NAME, code: 1, took 18446744073709551614ms. Data bytes: 444 Reply bytes: 0 Flags: 17
+12-11 13:03:28.998 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=13
+12-11 13:03:29.060 14279 14377 W libbinder.Binder: Binder transaction to android.hardware.camera2.ICameraDeviceCallbacks, function: UNKNOWN_FUNCTION_NAME, code: 4, took 18446744073709551615ms. Data bytes: 212 Reply bytes: 0 Flags: 17
+12-11 13:03:29.099 14279 14381 W libbinder.Binder: Binder transaction to android.hardware.camera2.ICameraDeviceCallbacks, function: UNKNOWN_FUNCTION_NAME, code: 4, took 18446744073709551615ms. Data bytes: 212 Reply bytes: 0 Flags: 17
+12-11 13:03:29.403 14279 14381 I assist.internal: Explicit concurrent mark compact GC freed 938KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 15MB/30MB, paused 224us,4ms total 19.635ms
+12-11 13:03:29.547 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3324516368620,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":38.213301,"inference_ms":289.897447,"postprocess_ms":51.315081,"pipeline_ms":380,"completed_elapsed_ms":3324906,"count":0,"published":true,"publication_age_ms":381}
+12-11 13:03:29.761 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=776
+12-11 13:03:30.131 14279 14376 W libbinder.Binder: Binder transaction to android.gui.ITransactionComposerListener, function: UNKNOWN_FUNCTION_NAME, code: 1, took 18446744073709551615ms. Data bytes: 444 Reply bytes: 0 Flags: 17
+12-11 13:03:30.165 14279 14374 W libbinder.Binder: Binder transaction to android.gui.ITransactionComposerListener, function: UNKNOWN_FUNCTION_NAME, code: 1, took 18446744073709551615ms. Data bytes: 444 Reply bytes: 0 Flags: 17
+12-11 13:03:30.535 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3325516368610,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":36.681582,"inference_ms":277.278684,"postprocess_ms":51.522844,"pipeline_ms":365,"completed_elapsed_ms":3325894,"count":0,"published":true,"publication_age_ms":366}
+12-11 13:03:30.764 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1779
+12-11 13:03:30.996 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=7
+12-11 13:03:31.595 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3326549701933,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":36.717718,"inference_ms":303.162465,"postprocess_ms":59.355403,"pipeline_ms":400,"completed_elapsed_ms":3326954,"count":0,"published":true,"publication_age_ms":401}
+12-11 13:03:31.664 14279 14374 I assist.internal: Explicit concurrent mark compact GC freed 958KB AllocSpace bytes, 4(8492KB) LOS objects, 49% free, 14MB/29MB, paused 67us,1.154ms total 12.003ms
+12-11 13:03:31.765 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=776
+12-11 13:03:31.995 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=5
+12-11 13:03:32.587 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3327549701923,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":53.748468,"inference_ms":279.257721,"postprocess_ms":53.087865,"pipeline_ms":387,"completed_elapsed_ms":3327945,"count":0,"published":true,"publication_age_ms":389}
+12-11 13:03:32.775 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=785
+12-11 13:03:32.993 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=3
+12-11 13:03:33.566 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3328549701913,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":41.661154,"inference_ms":268.076466,"postprocess_ms":51.848091,"pipeline_ms":361,"completed_elapsed_ms":3328923,"count":0,"published":true,"publication_age_ms":364}
+12-11 13:03:33.775 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=785
+12-11 13:03:33.944 14279 14376 I assist.internal: Explicit concurrent mark compact GC freed 962KB AllocSpace bytes, 3(5668KB) LOS objects, 50% free, 15MB/30MB, paused 112us,3.436ms total 23.418ms
+12-11 13:03:33.996 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=4
+12-11 13:03:34.645 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3329583035236,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":47.930652,"inference_ms":295.813159,"postprocess_ms":55.523288,"pipeline_ms":399,"completed_elapsed_ms":3329990,"count":0,"published":true,"publication_age_ms":414}
+12-11 13:03:34.779 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=787
+12-11 13:03:34.996 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=4
+12-11 13:03:35.644 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3330616368559,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":39.671019,"inference_ms":275.92714,"postprocess_ms":53.279622,"pipeline_ms":369,"completed_elapsed_ms":3330989,"count":0,"published":true,"publication_age_ms":384}
+12-11 13:03:35.792 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=800
+12-11 13:03:36.181 14279 14446 I assist.internal: Explicit concurrent mark compact GC freed 962KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 83us,1.553ms total 13.676ms
+12-11 13:03:36.651 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3331616368549,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":46.211075,"inference_ms":280.723252,"postprocess_ms":53.958294,"pipeline_ms":381,"completed_elapsed_ms":3332009,"count":0,"published":true,"publication_age_ms":383}
+12-11 13:03:36.793 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1801
+12-11 13:03:36.983 14279 14377 W libbinder.Binder: Binder transaction to android.gui.ITransactionComposerListener, function: UNKNOWN_FUNCTION_NAME, code: 1, took 18446744073709551615ms. Data bytes: 444 Reply bytes: 0 Flags: 17
+12-11 13:03:36.997 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=6
+12-11 13:03:37.283 14279 14381 W libbinder.Binder: Binder transaction to android.gui.ITransactionComposerListener, function: UNKNOWN_FUNCTION_NAME, code: 1, took 18446744073709551615ms. Data bytes: 444 Reply bytes: 0 Flags: 17
+12-11 13:03:37.677 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3332649701872,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":38.738498,"inference_ms":265.078237,"postprocess_ms":49.761801,"pipeline_ms":354,"completed_elapsed_ms":3333021,"count":0,"published":true,"publication_age_ms":370}
+12-11 13:03:37.761 14279 14446 W libbinder.Binder: Binder transaction to android.gui.IGraphicBufferProducer, function: UNKNOWN_FUNCTION_NAME, code: 6, took 18446744073709551615ms. Data bytes: 180 Reply bytes: 84 Flags: 16
+12-11 13:03:37.793 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=803
+12-11 13:03:38.009 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=16
+12-11 13:03:38.419 14279 14446 I assist.internal: Explicit concurrent mark compact GC freed 962KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 71us,1.678ms total 18ms
+12-11 13:03:38.710 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3333683035195,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":39.210002,"inference_ms":279.306912,"postprocess_ms":52.964954,"pipeline_ms":372,"completed_elapsed_ms":3334063,"count":0,"published":true,"publication_age_ms":378}
+12-11 13:03:38.795 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=802
+12-11 13:03:39.009 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=16
+12-11 13:03:39.743 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3334716368518,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":41.874328,"inference_ms":277.262652,"postprocess_ms":54.551294,"pipeline_ms":374,"completed_elapsed_ms":3335098,"count":0,"published":true,"publication_age_ms":379}
+12-11 13:03:39.798 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=804
+12-11 13:03:40.012 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=15
+12-11 13:03:40.099 14279 14446 W libbinder.Binder: Binder transaction to android.gui.IGraphicBufferProducer, function: UNKNOWN_FUNCTION_NAME, code: 6, took 18446744073709551615ms. Data bytes: 180 Reply bytes: 84 Flags: 16
+12-11 13:03:40.677 14279 14291 I assist.internal: Explicit concurrent mark compact GC freed 1038KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 15MB/30MB, paused 92us,18446744073.708s total 20.997ms
+12-11 13:03:40.776 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3335716368508,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":43.399566,"inference_ms":309.360881,"postprocess_ms":51.682238,"pipeline_ms":405,"completed_elapsed_ms":3336132,"count":0,"published":true,"publication_age_ms":409}
+12-11 13:03:40.808 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=811
+12-11 13:03:41.010 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=12
+12-11 13:03:41.742 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3336716368498,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":37.511117,"inference_ms":280.936885,"postprocess_ms":52.801739,"pipeline_ms":371,"completed_elapsed_ms":3337099,"count":0,"published":true,"publication_age_ms":373}
+12-11 13:03:41.810 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=812
+12-11 13:03:42.787 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3337749701821,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":38.925353,"inference_ms":290.522119,"postprocess_ms":59.337059,"pipeline_ms":389,"completed_elapsed_ms":3338145,"count":0,"published":true,"publication_age_ms":391}
+12-11 13:03:42.831 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1834
+12-11 13:03:42.905 14279 14288 I assist.internal: Explicit concurrent mark compact GC freed 930KB AllocSpace bytes, 4(8492KB) LOS objects, 50% free, 15MB/30MB, paused 101us,1.294ms total 13.266ms
+12-11 13:03:42.998 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=2
+12-11 13:03:43.783 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3338749701811,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":42.843229,"inference_ms":287.591327,"postprocess_ms":51.303269,"pipeline_ms":382,"completed_elapsed_ms":3339141,"count":0,"published":true,"publication_age_ms":384}
+12-11 13:03:43.843 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=847
+12-11 13:03:44.011 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=8
+12-11 13:03:44.808 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3339783035134,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":38.755733,"inference_ms":282.812017,"postprocess_ms":50.231544,"pipeline_ms":372,"completed_elapsed_ms":3340165,"count":0,"published":true,"publication_age_ms":375}
+12-11 13:03:44.843 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=840
+12-11 13:03:45.145 14279 14291 I assist.internal: Explicit concurrent mark compact GC freed 986KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 15MB/30MB, paused 82us,1.502ms total 13.768ms
+12-11 13:03:45.504 14279 14374 W libbinder.Binder: Binder transaction to android.hardware.camera2.ICameraDeviceCallbacks, function: UNKNOWN_FUNCTION_NAME, code: 3, took 18446744073709551615ms. Data bytes: 200 Reply bytes: 0 Flags: 17
+12-11 13:03:45.504 14279 14291 W libbinder.Binder: Binder transaction to android.gui.IGraphicBufferProducer, function: UNKNOWN_FUNCTION_NAME, code: 6, took 18446744073709551615ms. Data bytes: 180 Reply bytes: 84 Flags: 16
+12-11 13:03:45.843 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3340816368457,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":43.672482,"inference_ms":279.120762,"postprocess_ms":50.577459,"pipeline_ms":374,"completed_elapsed_ms":3341197,"count":0,"published":true,"publication_age_ms":379}
+12-11 13:03:45.843 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1839
+12-11 13:03:46.007 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=8
+12-11 13:03:46.844 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=845
+12-11 13:03:46.859 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3341816368447,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":39.080385,"inference_ms":288.433202,"postprocess_ms":54.65517,"pipeline_ms":382,"completed_elapsed_ms":3342206,"count":0,"published":true,"publication_age_ms":395}
+12-11 13:03:46.894 14279 14291 W libbinder.Binder: Binder transaction to android.hardware.camera2.ICameraDeviceCallbacks, function: UNKNOWN_FUNCTION_NAME, code: 4, took 18446744073709551615ms. Data bytes: 212 Reply bytes: 0 Flags: 17
+12-11 13:03:46.995 14279 14288 W libbinder.Binder: Binder transaction to android.hardware.camera2.ICameraDeviceCallbacks, function: UNKNOWN_FUNCTION_NAME, code: 3, took 18446744073709551615ms. Data bytes: 200 Reply bytes: 0 Flags: 17
+12-11 13:03:47.011 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=11
+12-11 13:03:47.365 14279 14374 W libbinder.Binder: Binder transaction to android.hardware.camera2.ICameraDeviceCallbacks, function: UNKNOWN_FUNCTION_NAME, code: 4, took 18446744073709551614ms. Data bytes: 212 Reply bytes: 0 Flags: 17
+12-11 13:03:47.367 14279 14291 I assist.internal: Explicit concurrent mark compact GC freed 942KB AllocSpace bytes, 3(5668KB) LOS objects, 50% free, 15MB/30MB, paused 56us,1.039ms total 17.651ms
+12-11 13:03:47.844 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=844
+12-11 13:03:47.920 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3342816368437,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":45.340549,"inference_ms":344.979975,"postprocess_ms":61.319528,"pipeline_ms":453,"completed_elapsed_ms":3343279,"count":0,"published":true,"publication_age_ms":453}
+12-11 13:03:48.010 14279 14279 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=8
+12-11 13:03:48.847 14279 14279 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=845
+12-11 13:03:48.926 14279 14279 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":3343849701760,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":46.335277,"inference_ms":325.835151,"postprocess_ms":55.434765,"pipeline_ms":427,"completed_elapsed_ms":3344285,"count":0,"published":true,"publication_age_ms":428}
