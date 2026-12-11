@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aidrive.assist.ai.LeadVehicleMotionMonitorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-11T06:35:02.808Z" hostname="LAPTOP-O254FOMV" time="0.012">
+  <properties/>
+  <testcase name="ignoresPeopleAndVehiclesOutsideForwardRegion" classname="com.aidrive.assist.ai.LeadVehicleMotionMonitorTest" time="0.009"/>
+  <testcase name="needsStableLeadVehicleBeforeReportingMovement" classname="com.aidrive.assist.ai.LeadVehicleMotionMonitorTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

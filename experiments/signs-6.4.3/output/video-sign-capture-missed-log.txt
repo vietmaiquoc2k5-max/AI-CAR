@@ -1,0 +1,177 @@
+﻿--------- beginning of main
+12-11 12:40:53.167  9731  9731 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10241/pid_9731
+12-11 12:40:53.170  9731  9731 I Zygote  : Process 9731 created for com.aidrive.assist.internal
+12-11 12:40:53.170  9731  9731 I assist.internal: Late-enabling -Xcheck:jni
+12-11 12:40:53.201  9731  9731 I assist.internal: Using generational CollectorTypeCMC GC.
+12-11 12:40:53.201  9731  9731 W assist.internal: Unexpected CPU variant for x86: x86_64.
+12-11 12:40:53.201  9731  9731 W assist.internal: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 12:40:53.247  9731  9731 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 12:40:54.065  9731  9731 D nativeloader: Configuring clns-9 for other apk /data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/lib/x86_64:/data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.assist.internal
+12-11 12:40:54.066  9731  9731 D CompatChangeReporter: Compat change id reported: 202956589; UID 10241; state: ENABLED
+12-11 12:40:54.082  9731  9731 V GraphicsEnvironment: Currently set values for:
+12-11 12:40:54.082  9731  9731 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 12:40:54.082  9731  9731 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 12:40:54.082  9731  9731 V GraphicsEnvironment: com.aidrive.assist.internal is not listed in per-application setting
+12-11 12:40:54.083  9731  9731 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 12:40:54.088  9731  9731 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 12:40:54.246  9731  9731 D nativeloader: Load /data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/base.apk): ok
+12-11 12:40:54.253  9731  9731 E assist.internal: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: Unable to initialize telemetry
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 12:40:54.254  9731  9731 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 12:40:54.267  9731  9731 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-11 12:40:54.296  9731  9731 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-11 12:40:54.296  9731  9731 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+--------- beginning of system
+12-11 12:40:54.432  9731  9848 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 12:40:54.563  9731  9848 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 12:40:54.563  9731  9848 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 12:40:54.563  9731  9848 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 12:40:54.589  9731  9848 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 12:40:54.589  9731  9848 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 12:40:54.750  9731  9731 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 12:40:54.764  9731  9731 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-11 12:40:54.827  9731  9731 D CompatChangeReporter: Compat change id reported: 309578419; UID 10241; state: ENABLED
+12-11 12:40:54.847  9731  9764 I TextToSpeech: Connected to TTS engine
+12-11 12:40:55.278  9731  9877 D nativeloader: Load /data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/lib/x86_64/liblitert_jni.so using class loader ns clns-9 (caller=/data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/base.apk): ok
+12-11 12:40:55.316  9731  9877 I litert  : [litert_runtime_builtin.cc:63] Loaded runtime library and found kLiteRtRuntimeBuiltin.
+12-11 12:40:55.321  9731  9877 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 12:40:55.326  9731  9877 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 12:40:55.326  9731  9877 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 12:40:55.340  9731  9877 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 12:40:55.358  9731  9731 D CompatChangeReporter: Compat change id reported: 349153669; UID 10241; state: ENABLED
+12-11 12:40:55.398  9731  9877 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b5426418410, name=LiteRT GPU
+12-11 12:40:55.399  9731  9877 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 12:40:55.399  9731  9877 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b542641a4e0, name=CpuAccelerator
+12-11 12:40:55.399  9731  9877 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 12:40:55.403  9731  9731 W HWUI    : Unknown dataspace 0
+12-11 12:40:55.424  9731  9894 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 12:40:55.491  9731  9877 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 12:40:55.491  9731  9877 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 12:40:55.506  9731  9731 D VRI[MainActivity]: WindowInsets changed: 2400x1080 statusBars:[0,63,0,0] mandatorySystemGestures:[0,63,0,0] 
+12-11 12:40:55.515  9731  9731 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@4d939b7
+12-11 12:40:55.515  9731  9731 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 12:40:55.585  9731  9731 I Surface : Creating surface for consumer unnamed-9731-0 with slotExpansion=1 for 64 slots
+12-11 12:40:55.586  9731  9731 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 12:40:55.594  9731  9731 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+12-11 12:40:55.596  9731  9731 D VRI[MainActivity]: WindowInsets changed: 1080x2400 navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 12:40:55.638  9731  9877 I tflite  : Initialized TensorFlow Lite runtime.
+12-11 12:40:56.065  9731  9877 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 12:40:56.066  9731  9731 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-11 12:40:56.096  9731  9877 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 12:40:56.194  9731  9731 D InsetsController: hide(ime())
+12-11 12:40:56.197  9731  9731 I ImeTracker: com.aidrive.assist.internal:f4b13339: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 12:40:56.291  9731  9877 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 12:40:56.297  9731  9877 I tflite  : Failed to load OpenCL library with dlopen: dlopen failed: library "libvndksupport.so" not found. Trying ICD loader.
+12-11 12:40:56.305  9731  9877 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-11 12:40:56.305  9731  9877 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 12:40:56.347  9731  9877 I tflite  : Replacing 414 out of 414 node(s) with delegate (LITERT_OPENGL) node, yielding 1 partitions for subgraph 0 (main).
+12-11 12:40:56.394  9731  9877 I native  : I0000 00:00:1796967656.394763    9877 delegate_kernel.cc:984] Initializing OpenGL-based API from graph.
+12-11 12:40:57.774  9731  9862 I TextToSpeech: Setting up the connection to TTS engine...
+12-11 12:40:59.100  9731  9877 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 12:40:59.181  9731  9877 I YOLO    : MODEL_LOADED asset=yolo26n_w8a32.tflite backend=GPU cameraThreshold=0.35
+12-11 12:40:59.256  9731  9877 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 12:40:59.256  9731  9877 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 12:40:59.256  9731  9877 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 12:40:59.260  9731  9877 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 12:40:59.261  9731  9877 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b542642c060, name=LiteRT GPU
+12-11 12:40:59.261  9731  9877 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 12:40:59.261  9731  9877 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7b5426427c90, name=CpuAccelerator
+12-11 12:40:59.261  9731  9877 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 12:40:59.266  9731  9750 I assist.internal: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 12:40:59.270  9731  9877 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 12:40:59.270  9731  9877 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 12:40:59.271  9731  9877 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 12:40:59.292  9731  9877 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 12:40:59.292  9731  9877 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-11 12:40:59.292  9731  9877 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 12:40:59.293  9731  9877 W tflite  : Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#69 is a dynamic-sized tensor).
+12-11 12:40:59.294  9731  9877 E litert  : [litert_compiled_model_jni.cc:816] Failed to create compiled model: Failed to compile model
+12-11 12:40:59.295  9731  9877 W VietnamSigns: GPU failed; using CPU
+12-11 12:40:59.295  9731  9877 W VietnamSigns: com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromFile(Native Method)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromFile(Model.kt:56)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromFile(Model.kt:0)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile(Model.kt:564)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile$default(Model.kt:544)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:600)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create$load(VietnamTrafficSignDetector.kt:154)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create(VietnamTrafficSignDetector.kt:170)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.aidrive.assist.MainActivity.setVietnamSignsEnabled$lambda$167(MainActivity.kt:1439)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at com.aidrive.assist.MainActivity$$ExternalSyntheticLambda47.run(D8$$SyntheticClass:0)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 12:40:59.295  9731  9877 W VietnamSigns: 	at java.lang.Thread.run(Thread.java:1572)
+12-11 12:40:59.297  9731  9877 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 12:40:59.297  9731  9877 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 12:40:59.305  9731  9877 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-11 12:40:59.305  9731  9877 I tflite  : Replacing 341 out of 381 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 29 partitions for subgraph 0 (signs-640).
+12-11 12:40:59.805  9731 10336 D ProfileInstaller: Installing profile for com.aidrive.assist.internal
+12-11 12:41:00.756  9731  9877 I VietnamSigns: MODEL_LOADED sha256=27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734 backend=CPU classes=82
+12-11 12:41:00.756  9731  9877 I VietnamSigns: TOGGLE ON ready=true
+12-11 12:41:00.789  9731  9755 E System  : Uncaught exception thrown by finalizer
+12-11 12:41:00.790  9731  9755 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-11 12:41:00.790  9731  9755 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-11 12:41:00.790  9731  9755 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-11 12:41:00.790  9731  9755 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-11 12:41:00.790  9731  9755 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-11 12:41:00.790  9731  9755 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-11 12:41:00.790  9731  9755 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-11 12:41:00.790  9731  9755 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-11 12:41:00.790  9731  9755 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-11 12:41:00.790  9731  9755 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 12:41:00.807  9731  9731 D InsetsController: Setting requestedVisibleTypes to 496 (was 503)
+12-11 12:41:00.832  9731  9731 I assist.internal: hiddenapi: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app, TargetSdkVersion=35) using reflection: allowed
+12-11 12:41:00.905  9731  9731 D VRI[MainActivity]: WindowInsets changed: 2400x1080 statusBars:null navigationBars:null 
+12-11 12:41:00.919  9731  9731 I Surface : Creating surface for consumer unnamed-9731-1 with slotExpansion=1 for 64 slots
+12-11 12:41:00.919  9731  9731 I Surface : Creating surface for consumer bbcd717 SurfaceView[com.aidrive.assist.internal/com.aidrive.assist.MainActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-11 12:41:00.947  9731  9731 D AudioSystem: onNewServiceWithAdapter: media.audio_flinger service obtained 0x7b5376440c10
+12-11 12:41:00.952  9731  9731 D AudioSystem: getService: IAudioFlingerService retrieved: 0x7b5316499490  IAudioFlinger cached: 0x7b5376440c10
+12-11 12:41:01.198  9731 10418 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.aidrive.assist.internal
+12-11 12:41:01.200  9731  9731 D MediaPlayerNative: getMetadata
+12-11 12:41:01.214  9731  9877 I VideoAI : START session=2 source=VideoView-PixelCopy uri=file:///storage/emulated/0/Android/data/com.aidrive.assist.internal/files/phase643.mp4
+12-11 12:41:01.255  9731  9848 W HWUI    : Surface doesn't have any previously queued frames, nothing to readback from
+12-11 12:41:01.255  9731  9731 W VideoAI : PixelCopy failed result=3
+12-11 12:41:01.645  9731  9766 W MediaPlayerNative: info/warning (3, 0)
+12-11 12:41:04.569  9731  9877 D BOX_AUDIT: source=VIDEO ts=130 index=0 class=Person conf=0.6879883 id=1 frame=1920x1080 yolo=RectF(1799.2383, 559.9219, 1920.0, 1063.8281)(2.9% area) tracker=RectF(1799.2383, 559.9219, 1920.0, 1063.8281)(2.9% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:04.570  9731  9877 D BOX_AUDIT: source=VIDEO ts=130 index=1 class=Car conf=0.6513672 id=2 frame=1920x1080 yolo=RectF(481.17188, 469.89258, 656.9531, 546.3574)(0.6% area) tracker=RectF(481.17188, 469.89258, 656.9531, 546.3574)(0.6% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:04.570  9731  9877 D BOX_AUDIT: source=VIDEO ts=130 index=2 class=Car conf=0.46875 id=3 frame=1920x1080 yolo=RectF(190.01953, 463.71094, 421.69922, 576.91406)(1.3% area) tracker=RectF(190.01953, 463.71094, 421.69922, 576.91406)(1.3% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:04.570  9731  9877 D BOX_AUDIT: source=VIDEO ts=130 index=3 class=Car conf=0.4091797 id=4 frame=1920x1080 yolo=RectF(0.76171875, 468.75, 133.41797, 588.75)(0.8% area) tracker=RectF(0.76171875, 468.75, 133.41797, 588.75)(0.8% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:04.571  9731  9877 D VideoAI_TIMING: frame=1 ts=130 size=1920x1080 pre=456.4 inf=50.0 post=251.5 track=0.2 total=944.2 objects=4 tracks=4 lost=0 idCandidates=0 detections=[Person#1:0.69, Car#2:0.65, Car#3:0.47, Car#4:0.41]
+12-11 12:41:04.581  9731  9731 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":130000000,"video_position_ms":130,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":282.774074,"inference_ms":660.736476,"postprocess_ms":940.383099,"pipeline_ms":2829,"count":1,"published":false,"publication_age_ms":2841,"displayed_position_ms":2969}
+12-11 12:41:04.683  9731  9877 I VideoAI : TRACK_RESET from=130 to=3055 loop=0
+12-11 12:41:05.792  9731  9731 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":3055000000,"video_position_ms":3055,"session":19,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":24.150864,"inference_ms":646.420026,"postprocess_ms":168.331447,"pipeline_ms":1123,"count":1,"published":true,"publication_age_ms":1125,"displayed_position_ms":4183}
+12-11 12:41:05.800  9731  9877 D BOX_AUDIT: source=VIDEO ts=3055 index=0 class=Person conf=0.64208984 id=1 frame=1920x1080 yolo=RectF(1798.125, 550.78125, 1918.125, 1059.8438)(2.9% area) tracker=RectF(1798.125, 550.78125, 1918.125, 1059.8438)(2.9% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:05.800  9731  9877 D BOX_AUDIT: source=VIDEO ts=3055 index=1 class=Car conf=0.39990234 id=2 frame=1920x1080 yolo=RectF(1357.1484, 480.55664, 1481.6016, 545.06836)(0.4% area) tracker=RectF(1357.1484, 480.55664, 1481.6016, 545.06836)(0.4% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:05.800  9731  9877 D VideoAI_TIMING: frame=2 ts=3055 size=1920x1080 pre=90.9 inf=171.6 post=5.6 track=0.0 total=284.8 objects=2 tracks=2 lost=0 idCandidates=0 detections=[Person#1:0.64, Car#2:0.40]
+12-11 12:41:05.819  9731  9753 I assist.internal: Background young concurrent mark compact GC freed 1492KB AllocSpace bytes, 5(11MB) LOS objects, 38% free, 17MB/28MB, paused 107us,5.853ms total 195.128ms
+12-11 12:41:05.916  9731  9877 I VideoAI : TRACK_RESET from=3055 to=4259 loop=0
+12-11 12:41:07.135  9731  9877 D BOX_AUDIT: source=VIDEO ts=4259 index=0 class=Person conf=0.6196289 id=1 frame=1920x1080 yolo=RectF(1799.2383, 552.8906, 1920.0, 1061.4844)(3.0% area) tracker=RectF(1799.2383, 552.8906, 1920.0, 1061.4844)(3.0% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:07.135  9731  9731 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":4259000000,"video_position_ms":4259,"session":20,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":19.65663,"inference_ms":929.956817,"postprocess_ms":181.228082,"pipeline_ms":1261,"count":1,"published":true,"publication_age_ms":1265,"displayed_position_ms":5524}
+12-11 12:41:07.149  9731  9877 D VideoAI_TIMING: frame=3 ts=4259 size=1920x1080 pre=43.6 inf=32.7 post=8.2 track=0.1 total=130.8 objects=1 tracks=1 lost=0 idCandidates=0 detections=[Person#1:0.62]
+12-11 12:41:07.164  9731  9877 I VideoAI : TRACK_RESET from=4259 to=5538 loop=0
+12-11 12:41:07.417  9731  9753 I assist.internal: Background concurrent mark compact GC freed 744KB AllocSpace bytes, 6(14MB) LOS objects, 49% free, 14MB/29MB, paused 116us,30.939ms total 172.831ms
+12-11 12:41:08.302  9731  9877 D BOX_AUDIT: source=VIDEO ts=5538 index=0 class=Person conf=0.5385742 id=1 frame=1920x1080 yolo=RectF(1800.7617, 552.8906, 1919.2383, 1063.3594)(2.9% area) tracker=RectF(1800.7617, 552.8906, 1919.2383, 1063.3594)(2.9% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:08.304  9731  9877 D BOX_AUDIT: source=VIDEO ts=5538 index=1 class=Person conf=0.40551758 id=2 frame=1920x1080 yolo=RectF(1231.5088, 463.9746, 1280.9912, 549.4629)(0.2% area) tracker=RectF(1231.5088, 463.9746, 1280.9912, 549.4629)(0.2% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:08.306  9731  9877 D BOX_AUDIT: source=VIDEO ts=5538 index=2 class=Person conf=0.40185547 id=3 frame=1920x1080 yolo=RectF(23.012695, 480.0, 66.92871, 581.25)(0.2% area) tracker=RectF(23.012695, 480.0, 66.92871, 581.25)(0.2% area) yoloCheck=coordinate-valid trackerCheck=coordinate-valid
+12-11 12:41:08.306  9731  9877 D VideoAI_TIMING: frame=4 ts=5538 size=1920x1080 pre=44.8 inf=29.1 post=4.5 track=1.3 total=94.4 objects=3 tracks=3 lost=0 idCandidates=0 detections=[Person#1:0.54, Person#2:0.41, Person#3:0.40]
+12-11 12:41:08.309  9731  9731 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":5538000000,"video_position_ms":5538,"session":21,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":12.439242,"inference_ms":924.956923,"postprocess_ms":119.029368,"pipeline_ms":1149,"count":1,"published":true,"publication_age_ms":1158,"displayed_position_ms":6693}
+12-11 12:41:08.433  9731  9877 I VideoAI : TRACK_RESET from=5538 to=6794 loop=0

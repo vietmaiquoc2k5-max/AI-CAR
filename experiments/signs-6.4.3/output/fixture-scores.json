@@ -1,0 +1,159 @@
+{
+  "litert": {
+    "iou": 0.5,
+    "confidence": 0.25,
+    "per_image": [
+      {
+        "image": "P-102_1010.jpg",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0
+      },
+      {
+        "image": "speed_40_0468.jpg",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image": "speed_50_2914.jpg",
+        "tp": 4,
+        "fp": 1,
+        "fn": 0
+      },
+      {
+        "image": "speed_60_6418.jpg",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image": "speed_80_3715.jpg",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image": "STOP_3478.jpg",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image": "NO_SIGN_1705.jpg",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    ],
+    "total": {
+      "tp": 15,
+      "fp": 3,
+      "fn": 0
+    }
+  },
+  "onnx_reference": {
+    "iou": 0.5,
+    "confidence": 0.25,
+    "per_image": [
+      {
+        "image": "P-102_1010.jpg",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0
+      },
+      {
+        "image": "speed_40_0468.jpg",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image": "speed_50_2914.jpg",
+        "tp": 4,
+        "fp": 1,
+        "fn": 0
+      },
+      {
+        "image": "speed_60_6418.jpg",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image": "speed_80_3715.jpg",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image": "STOP_3478.jpg",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image": "NO_SIGN_1705.jpg",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    ],
+    "total": {
+      "tp": 15,
+      "fp": 3,
+      "fn": 0
+    }
+  },
+  "lighting": [
+    {
+      "image": "synthetic_gain_0.25_NO_SIGN_1705.jpg",
+      "count": 0,
+      "detections": []
+    },
+    {
+      "image": "synthetic_gain_1.75_NO_SIGN_1705.jpg",
+      "count": 0,
+      "detections": []
+    },
+    {
+      "image": "synthetic_gain_0.25_STOP_3478.jpg",
+      "count": 1,
+      "detections": [
+        {
+          "id": 64,
+          "vi": "Dừng lại",
+          "score": 0.9302801,
+          "xyxy_px": [
+            129.40247,
+            130.11638,
+            542.2353,
+            557.8641
+          ]
+        }
+      ]
+    },
+    {
+      "image": "synthetic_gain_1.75_STOP_3478.jpg",
+      "count": 1,
+      "detections": [
+        {
+          "id": 64,
+          "vi": "Dừng lại",
+          "score": 0.92106235,
+          "xyxy_px": [
+            132.69397,
+            142.6718,
+            539.12665,
+            532.1109
+          ]
+        }
+      ]
+    },
+    {
+      "image": "synthetic_black",
+      "count": 0,
+      "detections": []
+    }
+  ]
+}

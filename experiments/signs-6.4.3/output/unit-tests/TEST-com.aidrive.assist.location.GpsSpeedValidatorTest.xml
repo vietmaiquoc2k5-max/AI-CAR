@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aidrive.assist.location.GpsSpeedValidatorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-11T06:35:03.079Z" hostname="LAPTOP-O254FOMV" time="0.004">
+  <properties/>
+  <testcase name="rejectsMissingSpeed" classname="com.aidrive.assist.location.GpsSpeedValidatorTest" time="0.003"/>
+  <testcase name="convertsMetersPerSecondToKilometersPerHour" classname="com.aidrive.assist.location.GpsSpeedValidatorTest" time="0.0"/>
+  <testcase name="rejectsFixWithPoorHorizontalOrSpeedAccuracy" classname="com.aidrive.assist.location.GpsSpeedValidatorTest" time="0.0"/>
+  <testcase name="rejectsStaleFix" classname="com.aidrive.assist.location.GpsSpeedValidatorTest" time="0.001"/>
+  <testcase name="rejectsFutureFixAndMissingSignal" classname="com.aidrive.assist.location.GpsSpeedValidatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

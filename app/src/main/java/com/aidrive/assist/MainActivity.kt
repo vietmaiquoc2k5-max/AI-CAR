@@ -68,6 +68,9 @@ import com.aidrive.assist.ai.TrafficModelLoadResult
 import com.aidrive.assist.ai.TrafficModelState
 import com.aidrive.assist.ai.TrafficModelStatus
 import com.aidrive.assist.ai.VtsrImageSignRecognizer
+import com.aidrive.assist.ai.VietnamTrafficSignDetector
+import com.aidrive.assist.ai.VietnamSignFrame
+import com.aidrive.assist.ai.VietnamSignFreshness
 import com.aidrive.assist.location.GpsSpeedIssue
 import com.aidrive.assist.location.GpsSpeedMonitor
 import com.aidrive.assist.location.GpsSpeedReading
@@ -209,7 +212,22 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     private var showAiMetrics = false
     private var darkTheme = true
     private var vehicleRecognitionEnabled = true
-    private var signExperimentEnabled = false
+    @Volatile private var signExperimentEnabled = false
+    private var vietnamSignDetector: VietnamTrafficSignDetector? = null // cameraExecutor only
+    private val signGeneration = AtomicInteger(0)
+    private var lastSignStartedMs = Long.MIN_VALUE // cameraExecutor only
+    @Volatile private var signReady = false
+    @Volatile private var signStatus = "OFF · internal personal testing"
+    private var latestSignCount = 0 // main thread only
+    private var latestSignCapturedMs = -1L
+    private var latestSignVideoPositionMs: Long? = null
+    private var lastObservedSignVideoPositionMs = -1L
+    private val signFramesSinceUpdate = AtomicInteger(0)
+    private var latestSignMetrics = ""
+    private val internalSignAssetsAvailable by lazy {
+        applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0 &&
+            assets.list("").orEmpty().contains(VietnamTrafficSignDetector.MODEL_ASSET)
+    }
     private var gpsSpeedMonitor: GpsSpeedMonitor? = null
     private var latestGpsStatus = "Tốc độ GPS: chưa xác định"
     private var gpsLocationPermissionLaunched = false
@@ -235,7 +253,8 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             trackingDebugText.text = "Lost ${objectTracker.lostTrackCount} · ID candidates ${objectTracker.suspectedIdSwitchCount}"
             motionDebugText.text = if (motionDebugEnabled) latestMotionSummary else "MOTION DEBUG OFF"
             val trafficCount = trafficAiFramesSinceUpdate.getAndSet(0)
-            trafficMetricsText.text = if (trafficAiEnabled && trafficModelReady) {
+            val signFps = signFramesSinceUpdate.getAndSet(0)
+            trafficMetricsText.text = if (signExperimentEnabled) "Sign FPS $signFps · ${latestSignMetrics.ifEmpty { signStatus }}" else if (trafficAiEnabled && trafficModelReady) {
                 "Traffic AI FPS  $trafficCount · ${latestTrafficInferenceMs.oneDecimal()} ms"
             } else "Traffic AI FPS  N/A · latency N/A"
             if (cameraRequested || videoAnalysisActive) mainHandler.postDelayed(this, 1000)
@@ -245,7 +264,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     private val videoFrameTicker = object : Runnable {
         override fun run() {
             if (!videoAnalysisActive || !demoMode || destroyed) return
-            if ((!aiEnabled || !modelReady) && (!trafficAiEnabled || !trafficModelReady)) {
+            if ((!aiEnabled || !modelReady) && (!trafficAiEnabled || !trafficModelReady) && !signExperimentEnabled) {
                 mainHandler.postDelayed(this, VIDEO_SAMPLE_INTERVAL_MS)
                 return
             }
@@ -255,11 +274,23 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                 return
             }
             val positionMs = video.currentPosition.toLong()
+            if (lastObservedSignVideoPositionMs >= 0 &&
+                (positionMs < lastObservedSignVideoPositionMs || positionMs-lastObservedSignVideoPositionMs > SEEK_RESET_THRESHOLD_MS)) {
+                invalidateVietnamSigns()
+            }
+            lastObservedSignVideoPositionMs = positionMs
+            latestSignVideoPositionMs?.let { sourcePosition ->
+                if (!VietnamSignFreshness.accepts(latestSignCapturedMs, SystemClock.elapsedRealtime(),
+                        signGeneration.get(), signGeneration.get(), sourcePosition, positionMs)) {
+                    overlay.setSignDetections(emptyList())
+                    latestSignCount = 0
+                }
+            }
             val isRewind = lastRequestedVideoPositionMs >= 0 && positionMs < lastRequestedVideoPositionMs
             val isSeek = lastRequestedVideoPositionMs >= 0 && positionMs - lastRequestedVideoPositionMs > SEEK_RESET_THRESHOLD_MS
             if (isRewind || isSeek) {
                 overlay.setDetections(emptyList())
-                objectCountText.text = "Đối tượng: 0"
+                objectCountText.text = "Đối tượng: 0" + if (signExperimentEnabled) " · Biển báo: $latestSignCount" else ""
                 trackingDebugText.text = "Tracking reset · video seek"
             }
             if ((isRewind || isSeek || positionMs > lastRequestedVideoPositionMs) && videoFrameInFlight.compareAndSet(false, true)) {
@@ -394,6 +425,22 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                     setModelStatus("MODEL ERROR")
                     refreshAiButton()
                     dashboardModelText?.text = "Mô hình phương tiện chưa khả dụng"
+                }
+            }
+        }
+        if (debuggable && internalSignAssetsAvailable && intent.getBooleanExtra("debug_vietnam_signs", false)) {
+            setVietnamSignsEnabled(true)
+            cameraExecutor.execute {
+                mainHandler.post {
+                    if (destroyed) return@post
+                    vehicleRecognitionEnabled = intent.getBooleanExtra("debug_signs_with_vehicles", true)
+                    val videoName = intent.getStringExtra("debug_signs_video")
+                    if (videoName == "phase643.mp4") {
+                        recognitionMode = "video"
+                        aiEnabled = vehicleRecognitionEnabled && modelReady
+                        showRecognition()
+                        playDemo(Uri.fromFile(File(getExternalFilesDir(null), videoName)))
+                    } else if (intent.getBooleanExtra("debug_signs_camera", false)) openCameraScreen()
                 }
             }
         }
@@ -550,6 +597,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             addView(aiFpsText)
             addView(latencyText)
             addView(stageTimingText)
+            addView(trafficMetricsText)
         }
         videoFrame.addView(hudDebugPanel, FrameLayout.LayoutParams(-2, -2, Gravity.TOP or Gravity.END).apply {
             setMargins(0, dp(56), dp(12), 0)
@@ -866,15 +914,12 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             latestLeadVehicleStatus = if (enabled) "Xe phía trước: chưa nhận diện" else "Theo dõi xe phía trước đang tắt"
         })
         body.addView(label("Khoảng cách thật tới xe trước chưa khả dụng; cần hiệu chuẩn camera hoặc cảm biến chiều sâu.", 12, Color.rgb(251, 191, 36)).apply { maxLines = 3 })
-        body.addView(preferenceSwitch("Nhận diện biển báo trực tiếp", if (trafficModelReady) "Mô hình camera/video đã tải" else "Chưa khả dụng cho camera/video; có thể kiểm tra ảnh tĩnh ở mục Kiểm tra biển báo", signExperimentEnabled, trafficModelReady) { enabled ->
-            signExperimentEnabled = enabled
-            trafficAiEnabled = enabled && trafficModelReady
-        })
+        body.addView(preferenceSwitch("Nhận diện biển báo trực tiếp", if (internalSignAssetsAvailable) "Thử nghiệm nội bộ · 82 lớp · $signStatus" else "Cần bản debug nội bộ có model riêng", signExperimentEnabled, internalSignAssetsAvailable, ::setVietnamSignsEnabled))
         body.addView(preferenceSwitch("Âm thanh", "Âm thanh giao diện và giọng đọc thử nghiệm", soundEnabled) { soundEnabled = it })
         body.addView(gap(14)); body.addView(label("MÔ HÌNH TRÊN THIẾT BỊ", 12, MUTED, true))
         body.addView(label("YOLO26n · ${if (modelReady) "Đã tải" else "Chưa sẵn sàng"}", 15, Color.WHITE, true))
         body.addView(label("Backend: ${if (modelReady) detector?.accelerator ?: "LiteRT" else "Chưa xác định"}", 13, MUTED))
-        body.addView(label("Mô hình biển báo: ${trafficModelSummary()}", 13, MUTED))
+        body.addView(label("Mô hình biển báo 82 lớp: $signStatus", 13, MUTED))
         body.addView(label("VTSR kiểm tra ảnh: ${if (vtsrImageModelReady) "Đã tải · CPU · 56 lớp" else "Đã đóng gói · tải theo yêu cầu · CPU"}", 13, MUTED))
         body.addView(label("Phiên bản ứng dụng 1.2 · Bản thử nghiệm", 13, MUTED))
         body.addView(gap(12))
@@ -1108,11 +1153,14 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun analyzeFrame(image: androidx.camera.core.ImageProxy) {
+        val signSession = signGeneration.get()
+        val signCapturedMs = SystemClock.elapsedRealtime()
         try {
             framesSinceUpdate.incrementAndGet()
             if (!cameraEnabled || destroyed) return
             val logFrame = aiEnabled && modelReady && applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0 && ++debugFrameLogCount % 10 == 0
             val sourceTransform = transformFactory.getOutputTransform(image)
+            val frameTimestampNs = image.imageInfo.timestamp
             // Keep full 80-class diagnostics off the hot path; they are available on static debug checks.
             val result = if (aiEnabled && modelReady) detector?.detect(image, confidenceThreshold, collectDiagnostics = false) else null
             if (!cameraRequested || !cameraEnabled || destroyed) return
@@ -1165,6 +1213,8 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                 )
             }
             publishDetections(tracked, sourceTransform, image.imageInfo.rotationDegrees, image.width, image.height, trafficResult?.detections.orEmpty(), CocoTrafficDemo.visible(result?.detections.orEmpty(), cocoTrafficDemoEnabled))
+            runVietnamSigns(signCapturedMs, signSession, "camera", frameTimestampNs, image.width, image.height,
+                sourceTransform, null) { it.detect(image) }
         } catch (error: Exception) {
             Log.e("Perception", "Camera frame processing failed", error)
             mainHandler.post {
@@ -1232,9 +1282,9 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                 overlay.clear()
                 return@post
             }
-            objectCountText.text = "Đối tượng: ${detections.size} · Theo dõi: ${objectTracker.activeTrackCount}"
+            objectCountText.text = "Đối tượng: ${detections.size} · Theo dõi: ${objectTracker.activeTrackCount}" + if (signExperimentEnabled) " \u00b7 Bi\u1ec3n b\u00e1o: $latestSignCount" else ""
             val (lights, stops) = CocoTrafficDemo.counts(cocoDetections, cocoTrafficDemoEnabled)
-            objectCountText.text = "Đối tượng: ${detections.size} · Theo dõi: ${objectTracker.activeTrackCount}"
+            objectCountText.text = "Đối tượng: ${detections.size} · Theo dõi: ${objectTracker.activeTrackCount}" + if (signExperimentEnabled) " \u00b7 Bi\u1ec3n b\u00e1o: $latestSignCount" else ""
             val mappingStarted = System.nanoTime()
             val mappedVehicles = if (showBoxes && source != null && preview.outputTransform != null) {
                 val coordinateTransform = CoordinateTransform(source, preview.outputTransform!!)
@@ -1372,6 +1422,120 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         refreshTrafficAiButton()
     }
 
+    private fun invalidateVietnamSigns() {
+        signGeneration.incrementAndGet()
+        latestSignCount = 0
+        latestSignVideoPositionMs = null
+        if (::overlay.isInitialized) overlay.setSignDetections(emptyList())
+    }
+
+    private fun setVietnamSignsEnabled(enabled: Boolean) {
+        signExperimentEnabled = enabled && internalSignAssetsAvailable
+        invalidateVietnamSigns()
+        if (!signExperimentEnabled) {
+            signStatus = "OFF · internal personal testing"
+            Log.i("VietnamSigns", "TOGGLE OFF")
+            return
+        }
+        signStatus = "Loading · 82 lớp"
+        cameraExecutor.execute {
+            try {
+                if (vietnamSignDetector == null && !destroyed) {
+                    vietnamSignDetector = VietnamTrafficSignDetector.create(applicationContext)
+                }
+                signReady = vietnamSignDetector != null
+                signStatus = "LiteRT FP32 · ${vietnamSignDetector?.backend} · 82 lớp"
+                Log.i("VietnamSigns", "TOGGLE ON ready=$signReady")
+            } catch (error: Exception) {
+                signReady = false
+                signExperimentEnabled = false
+                signStatus = "Model unavailable: ${error.message}"
+                Log.e("VietnamSigns", "Model initialization failed", error)
+            }
+        }
+    }
+
+    /** Executes synchronously on cameraExecutor; no frame queue or borrowed bitmap escapes the call. */
+    private fun runVietnamSigns(
+        capturedMs: Long, generation: Int, source: String, sourceTimestampNs: Long,
+        width: Int, height: Int, cameraTransform: androidx.camera.view.transform.OutputTransform?,
+        videoPositionMs: Long?, infer: (VietnamTrafficSignDetector) -> VietnamSignFrame,
+    ) {
+        val model = vietnamSignDetector ?: return
+        if (!signExperimentEnabled || !signReady || destroyed) return
+        val now = SystemClock.elapsedRealtime()
+        if (!VietnamSignFreshness.accepts(capturedMs, now, generation, signGeneration.get())) {
+            Log.i("VietnamSigns", "INPUT_DROPPED source=$source ageMs=${now-capturedMs}")
+            return
+        }
+        if (lastSignStartedMs != Long.MIN_VALUE && now-lastSignStartedMs < 1000) return
+        lastSignStartedMs = now
+        try {
+            val result = infer(model)
+            signFramesSinceUpdate.incrementAndGet()
+            val completedMs = SystemClock.elapsedRealtime()
+            val report = org.json.JSONObject()
+                .put("source", source).put("source_timestamp_ns", sourceTimestampNs)
+                .put("video_position_ms", videoPositionMs).put("session", generation)
+                .put("width", width).put("height", height).put("backend", model.backend)
+                .put("preprocess_ms", result.preprocessingMs).put("inference_ms", result.inferenceMs)
+                .put("postprocess_ms", result.postprocessingMs)
+                .put("pipeline_ms", completedMs-capturedMs).put("completed_elapsed_ms", completedMs)
+                .put("count", result.detections.size)
+            mainHandler.post {
+                val active = if (source == "video") demoMode && videoAnalysisActive else cameraEnabled && cameraRequested && !demoMode
+                val displayedPosition = if (videoPositionMs != null) demoVideo?.currentPosition?.toLong() else null
+                val fresh = active && signExperimentEnabled && !destroyed &&
+                    VietnamSignFreshness.accepts(capturedMs, SystemClock.elapsedRealtime(), generation,
+                        signGeneration.get(), videoPositionMs, displayedPosition)
+                report.put("published", fresh).put("publication_age_ms", SystemClock.elapsedRealtime()-capturedMs)
+                    .put("displayed_position_ms", displayedPosition)
+                Log.i("VietnamSigns", "FRAME $report")
+                if (!fresh) return@post
+                val mapped = if (source == "camera") {
+                    val target = preview.outputTransform
+                    if (cameraTransform == null || target == null) emptyList() else {
+                        val mapping = CoordinateTransform(cameraTransform, target)
+                        result.detections.mapIndexed { index, box ->
+                            val bounds = RectF(box.left,box.top,box.right,box.bottom)
+                            mapping.mapRect(bounds)
+                            OverlayDetection(bounds, model.labels[box.classId].vietnamese, box.confidence,
+                                "sign:$sourceTimestampNs:$index", capturedMs+VietnamSignFreshness.MAX_AGE_MS)
+                        }
+                    }
+                } else {
+                    val video = demoVideo ?: return@post
+                    val fit = min(video.width.toFloat()/width, video.height.toFloat()/height)
+                    val x = video.left+(video.width-width*fit)/2f
+                    val y = video.top+(video.height-height*fit)/2f
+                    result.detections.mapIndexed { index, box ->
+                        OverlayDetection(RectF(box.left*fit+x,box.top*fit+y,box.right*fit+x,box.bottom*fit+y),
+                            model.labels[box.classId].vietnamese,box.confidence,"sign:$sourceTimestampNs:$index",
+                            capturedMs+VietnamSignFreshness.MAX_AGE_MS)
+                    }
+                }
+                latestSignCount = mapped.size
+                latestSignCapturedMs = capturedMs
+                latestSignVideoPositionMs = videoPositionMs
+                overlay.setSignDetections(if(showBoxes) mapped else emptyList())
+                latestSignMetrics = "Biển báo: $latestSignCount · I ${result.inferenceMs.oneDecimal()} ms · P ${completedMs-capturedMs} ms"
+                trafficMetricsText.text = latestSignMetrics
+                objectCountText.text = objectCountText.text.toString().substringBefore(" · Biển báo:") + " · Biển báo: $latestSignCount"
+                mainHandler.postDelayed({
+                    if (!destroyed && signGeneration.get() == generation && latestSignCapturedMs == capturedMs &&
+                        SystemClock.elapsedRealtime() >= capturedMs+VietnamSignFreshness.MAX_AGE_MS &&
+                        ::overlay.isInitialized) {
+                        // Overlay itself applies per-box expiry even if a newer result has arrived.
+                        latestSignCount = overlay.visibleSignCount()
+                        objectCountText.text = objectCountText.text.toString().substringBefore(" · Biển báo:") + " · Biển báo: $latestSignCount"
+                    }
+                }, (capturedMs+VietnamSignFreshness.MAX_AGE_MS-SystemClock.elapsedRealtime()).coerceAtLeast(1))
+            }
+        } catch(error: Exception) {
+            Log.e("VietnamSigns", "Frame failed source=$source ts=$sourceTimestampNs", error)
+        }
+    }
+
     private fun refreshAiButton() {
         if (!::aiButton.isInitialized) return
         aiButton.text = if (aiEnabled) "AI đang bật" else "Bật nhận diện"
@@ -1415,6 +1579,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun stopCamera() {
+        invalidateVietnamSigns()
         stopGpsMonitoring()
         cameraRequested = false
         cameraEnabled = false
@@ -1508,6 +1673,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun startVideoAnalysis(uri: Uri) {
+        lastObservedSignVideoPositionMs = -1L
         val session = ++videoSessionId
         videoAnalysisActive = true
         lastRequestedVideoPositionMs = -1L
@@ -1560,9 +1726,11 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun analyzeVideoFrame(session: Int, positionMs: Long, bitmap: android.graphics.Bitmap, copyStartedAtNs: Long) {
+        val signSession = signGeneration.get()
+        val signCapturedMs = SystemClock.elapsedRealtime() - (System.nanoTime()-copyStartedAtNs)/1_000_000L
         try {
             if (!videoAnalysisActive || session != videoSessionId || destroyed) return
-            if ((!aiEnabled || !modelReady) && (!trafficAiEnabled || !trafficModelReady)) return
+            if ((!aiEnabled || !modelReady) && (!trafficAiEnabled || !trafficModelReady) && !signExperimentEnabled) return
             val previousPosition = lastAnalyzedVideoPositionMs
             if (previousPosition >= 0 && (positionMs < previousPosition || positionMs - previousPosition > SEEK_RESET_THRESHOLD_MS)) {
                 if (positionMs < previousPosition) videoLoopIndex++
@@ -1576,7 +1744,13 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             val trafficResult = if (trafficAiEnabled && trafficModelReady) {
                 trafficInferenceCoordinator.analyzeIfDue(TrafficFrameInput.Video(bitmap), SystemClock.elapsedRealtime())
             } else null
-            if (result == null && trafficResult == null) return
+            runVietnamSigns(signCapturedMs, signSession, "video", positionMs * 1_000_000L,
+                bitmap.width, bitmap.height, null, positionMs) { it.detect(bitmap) }
+            if (result == null && trafficResult == null) {
+                videoFramesSinceUpdate.incrementAndGet()
+                lastAnalyzedVideoPositionMs = positionMs
+                return
+            }
             if (!videoAnalysisActive || session != videoSessionId || destroyed) return
             val uprightWidth = bitmap.width
             val uprightHeight = bitmap.height
@@ -1623,9 +1797,9 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             }
             mainHandler.post {
                 if (!demoMode || session != videoSessionId || destroyed) return@post
-                objectCountText.text = "Đối tượng: ${tracked.size} · Theo dõi: ${objectTracker.activeTrackCount}"
+                objectCountText.text = "Đối tượng: ${tracked.size} · Theo dõi: ${objectTracker.activeTrackCount}" + if (signExperimentEnabled) " \u00b7 Bi\u1ec3n b\u00e1o: $latestSignCount" else ""
                 val (cocoLights, cocoStops) = CocoTrafficDemo.counts(result?.detections.orEmpty(), cocoTrafficDemoEnabled)
-                objectCountText.text = "Đối tượng: ${tracked.size} · Theo dõi: ${objectTracker.activeTrackCount}"
+                objectCountText.text = "Đối tượng: ${tracked.size} · Theo dõi: ${objectTracker.activeTrackCount}" + if (signExperimentEnabled) " \u00b7 Bi\u1ec3n b\u00e1o: $latestSignCount" else ""
                 trackingDebugText.text = "Lost ${objectTracker.lostTrackCount} · ID candidates ${objectTracker.suspectedIdSwitchCount} · ${totalMs.oneDecimal()} ms"
                 motionDebugText.text = if (motionDebugEnabled) latestMotionSummary else "MOTION DEBUG OFF"
                 val displayedVideo = demoVideo ?: return@post
@@ -1714,6 +1888,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun stopVideoAnalysis() {
+        invalidateVietnamSigns()
         videoAnalysisActive = false; videoSessionId++
         mainHandler.removeCallbacks(videoFrameTicker)
         if (Looper.myLooper() == Looper.getMainLooper()) mainHandler.removeCallbacks(fpsTicker)
@@ -1910,6 +2085,8 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         stopVideoAnalysis()
         if (::tts.isInitialized) { tts.stop(); tts.shutdown() }
         cameraExecutor.execute {
+            vietnamSignDetector?.close()
+            vietnamSignDetector = null
             detector?.close()
             detector = null
             trafficInferenceCoordinator.close()
@@ -1928,6 +2105,7 @@ private data class OverlayDetection(
     val label: String,
     val confidence: Float,
     val key: String = label,
+    val expiresAtMs: Long = Long.MAX_VALUE,
 )
 
 private class DetectionOverlayView(context: android.content.Context) : View(context) {
@@ -1945,6 +2123,7 @@ private class DetectionOverlayView(context: android.content.Context) : View(cont
     }
     private val backgroundPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = 0xE6091822.toInt(); style = Paint.Style.FILL }
     private var detections: List<OverlayDetection> = emptyList()
+    private var signDetections: List<OverlayDetection> = emptyList()
     private val displayedBounds = HashMap<String, RectF>()
     private var overlaysVisible = true
     @Volatile var lastDrawMs = 0.0
@@ -1956,7 +2135,15 @@ private class DetectionOverlayView(context: android.content.Context) : View(cont
         if (value.isEmpty()) displayedBounds.clear()
         invalidate()
     }
-    fun clear() = setDetections(emptyList())
+    fun setSignDetections(value: List<OverlayDetection>) {
+        signDetections = value.map { it.copy(bounds = RectF(it.bounds)) }
+        value.minOfOrNull { it.expiresAtMs }?.let { expiry ->
+            postInvalidateDelayed((expiry-SystemClock.elapsedRealtime()).coerceAtLeast(1))
+        }
+        invalidate()
+    }
+    fun visibleSignCount(): Int = signDetections.count { it.expiresAtMs > SystemClock.elapsedRealtime() }
+    fun clear() { setDetections(emptyList()); setSignDetections(emptyList()) }
 
     override fun onDraw(canvas: Canvas) {
         val started = System.nanoTime()
@@ -1967,11 +2154,12 @@ private class DetectionOverlayView(context: android.content.Context) : View(cont
         }
         val density = resources.displayMetrics.density
         val margin = 6f * density
-        val activeKeys = detections.mapTo(HashSet(detections.size)) { it.key }
+        val visible = detections + signDetections.filter { it.expiresAtMs > SystemClock.elapsedRealtime() }
+        val activeKeys = visible.mapTo(HashSet(visible.size)) { it.key }
         displayedBounds.keys.retainAll(activeKeys)
-        val captionRects = ArrayList<RectF>(detections.size)
+        val captionRects = ArrayList<RectF>(visible.size)
         var continueInterpolation = false
-        detections.sortedByDescending { it.confidence }.forEach { detection ->
+        visible.sortedByDescending { it.confidence }.forEach { detection ->
             val target = RectF(detection.bounds)
             val from = displayedBounds[detection.key]
             val rect = if (from == null) {

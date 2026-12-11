@@ -1,0 +1,571 @@
+﻿--------- beginning of main
+12-11 13:38:38.194  7053  7053 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10241/pid_7053
+12-11 13:38:38.197  7053  7053 I Zygote  : Process 7053 created for com.aidrive.assist.internal
+12-11 13:38:38.197  7053  7053 I assist.internal: Late-enabling -Xcheck:jni
+12-11 13:38:38.209  7053  7053 I assist.internal: Using generational CollectorTypeCMC GC.
+12-11 13:38:38.209  7053  7053 W assist.internal: Unexpected CPU variant for x86: x86_64.
+12-11 13:38:38.209  7053  7053 W assist.internal: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 13:38:38.215  7053  7053 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 13:38:38.431  7053  7053 D nativeloader: Configuring clns-9 for other apk /data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/lib/x86_64:/data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.assist.internal
+12-11 13:38:38.434  7053  7053 D CompatChangeReporter: Compat change id reported: 202956589; UID 10241; state: ENABLED
+12-11 13:38:38.441  7053  7053 V GraphicsEnvironment: Currently set values for:
+12-11 13:38:38.443  7053  7053 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 13:38:38.443  7053  7053 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 13:38:38.443  7053  7053 V GraphicsEnvironment: com.aidrive.assist.internal is not listed in per-application setting
+12-11 13:38:38.443  7053  7053 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 13:38:38.443  7053  7053 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 13:38:38.459  7053  7053 D nativeloader: Load /data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/base.apk): ok
+12-11 13:38:38.461  7053  7053 E assist.internal: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: Unable to initialize telemetry
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 13:38:38.463  7053  7053 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 13:38:38.466  7053  7053 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-11 13:38:38.485  7053  7053 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-11 13:38:38.485  7053  7053 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+--------- beginning of system
+12-11 13:38:38.542  7053  7069 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 13:38:38.593  7053  7069 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 13:38:38.593  7053  7069 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 13:38:38.622  7053  7069 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:38:38.627  7053  7069 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 13:38:38.628  7053  7069 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 13:38:38.627  7053  7053 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 13:38:38.667  7053  7053 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-11 13:38:38.684  7053  7053 D CompatChangeReporter: Compat change id reported: 309578419; UID 10241; state: ENABLED
+12-11 13:38:38.767  7053  7082 D nativeloader: Load /data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/lib/x86_64/liblitert_jni.so using class loader ns clns-9 (caller=/data/app/~~Ad4tdkjdFibU21opk2KJyA==/com.aidrive.assist.internal-BZr4763Q56aaupL-PhgLlw==/base.apk): ok
+12-11 13:38:38.777  7053  7082 I litert  : [litert_runtime_builtin.cc:63] Loaded runtime library and found kLiteRtRuntimeBuiltin.
+12-11 13:38:38.777  7053  7082 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 13:38:38.777  7053  7082 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 13:38:38.778  7053  7082 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 13:38:38.779  7053  7082 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 13:38:38.780  7053  7082 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7ea863016fc0, name=LiteRT GPU
+12-11 13:38:38.780  7053  7082 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 13:38:38.780  7053  7082 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7ea863017b90, name=CpuAccelerator
+12-11 13:38:38.780  7053  7082 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 13:38:38.788  7053  7082 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:38:38.789  7053  7082 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:38:38.789  7053  7082 I tflite  : Initialized TensorFlow Lite runtime.
+12-11 13:38:38.788  7053  7053 D CompatChangeReporter: Compat change id reported: 349153669; UID 10241; state: ENABLED
+12-11 13:38:38.798  7053  7053 W HWUI    : Unknown dataspace 0
+12-11 13:38:38.807  7053  7082 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 13:38:38.808  7053  7082 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:38:38.836  7053  7084 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 13:38:38.837  7053  7053 D VRI[MainActivity]: WindowInsets changed: 2400x1080 statusBars:[0,63,0,0] mandatorySystemGestures:[0,63,0,0] 
+12-11 13:38:38.840  7053  7053 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@dcae8a2
+12-11 13:38:38.842  7053  7053 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 13:38:38.867  7053  7053 I Surface : Creating surface for consumer unnamed-7053-0 with slotExpansion=1 for 64 slots
+12-11 13:38:38.868  7053  7053 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 13:38:38.871  7053  7053 D VRI[MainActivity]: WindowInsets changed: 1080x2400 navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 13:38:38.877  7053  7082 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:38:38.881  7053  7082 I tflite  : Failed to load OpenCL library with dlopen: dlopen failed: library "libvndksupport.so" not found. Trying ICD loader.
+12-11 13:38:38.883  7053  7082 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-11 13:38:38.883  7053  7082 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:38:38.885  7053  7082 I tflite  : Replacing 414 out of 414 node(s) with delegate (LITERT_OPENGL) node, yielding 1 partitions for subgraph 0 (main).
+12-11 13:38:38.893  7053  7082 I native  : I0000 00:00:1796971118.892977    7082 delegate_kernel.cc:984] Initializing OpenGL-based API from graph.
+12-11 13:38:39.073  7053  7053 D InsetsController: hide(ime())
+12-11 13:38:39.074  7053  7053 I ImeTracker: com.aidrive.assist.internal:ea385746: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 13:38:39.421  7053  7082 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 13:38:39.451  7053  7082 I YOLO    : MODEL_LOADED asset=yolo26n_w8a32.tflite backend=GPU cameraThreshold=0.35
+12-11 13:38:39.515  7053  7082 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 13:38:39.516  7053  7082 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 13:38:39.516  7053  7082 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 13:38:39.518  7053  7082 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 13:38:39.519  7053  7082 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7ea863032540, name=LiteRT GPU
+12-11 13:38:39.519  7053  7082 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 13:38:39.519  7053  7082 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7ea863023cf0, name=CpuAccelerator
+12-11 13:38:39.519  7053  7082 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 13:38:39.520  7053  7082 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:38:39.520  7053  7082 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:38:39.521  7053  7082 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 13:38:39.536  7053  7082 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:38:39.536  7053  7082 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-11 13:38:39.536  7053  7082 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-11 13:38:39.537  7053  7082 W tflite  : Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#69 is a dynamic-sized tensor).
+12-11 13:38:39.538  7053  7082 E litert  : [litert_compiled_model_jni.cc:816] Failed to create compiled model: Failed to compile model
+12-11 13:38:39.539  7053  7082 W VietnamSigns: GPU failed; using CPU
+12-11 13:38:39.539  7053  7082 W VietnamSigns: com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromFile(Native Method)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromFile(Model.kt:56)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromFile(Model.kt:0)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile(Model.kt:564)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile$default(Model.kt:544)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:600)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create$load(VietnamTrafficSignDetector.kt:154)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create(VietnamTrafficSignDetector.kt:170)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.aidrive.assist.MainActivity.setVietnamSignsEnabled$lambda$167(MainActivity.kt:1439)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at com.aidrive.assist.MainActivity$$ExternalSyntheticLambda47.run(D8$$SyntheticClass:0)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 13:38:39.539  7053  7082 W VietnamSigns: 	at java.lang.Thread.run(Thread.java:1572)
+12-11 13:38:39.542  7053  7082 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-11 13:38:39.542  7053  7082 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 13:38:39.544  7053  7082 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-11 13:38:39.545  7053  7082 I tflite  : Replacing 341 out of 381 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 29 partitions for subgraph 0 (signs-640).
+12-11 13:38:39.649  7053  7063 I TextToSpeech: Connected to TTS engine
+12-11 13:38:39.895  7053  7057 I assist.internal: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 13:38:39.900  7053  7100 I TextToSpeech: Setting up the connection to TTS engine...
+12-11 13:38:40.357  7053  7082 I VietnamSigns: MODEL_LOADED sha256=27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734 backend=CPU classes=82
+12-11 13:38:40.362  7053  7082 I VietnamSigns: TOGGLE ON ready=true
+12-11 13:38:40.373  7053  7060 E System  : Uncaught exception thrown by finalizer
+12-11 13:38:40.376  7053  7060 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-11 13:38:40.376  7053  7060 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-11 13:38:40.376  7053  7060 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-11 13:38:40.376  7053  7060 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-11 13:38:40.376  7053  7060 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-11 13:38:40.376  7053  7060 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-11 13:38:40.376  7053  7060 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-11 13:38:40.376  7053  7060 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-11 13:38:40.376  7053  7060 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-11 13:38:40.376  7053  7060 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 13:38:40.406  7053  7053 D InsetsController: Setting requestedVisibleTypes to 496 (was 503)
+12-11 13:38:40.434  7053  7053 I assist.internal: hiddenapi: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app, TargetSdkVersion=35) using reflection: allowed
+12-11 13:38:40.500  7053  7053 I GpsSpeed: GPS updates started; provider=gps
+12-11 13:38:40.500  7053  7053 D GpsSpeed: GPS sample source=start issue=STALE accuracy_m=5.0 age_ms=1404726
+12-11 13:38:40.516  7053  7053 D QuirkSettingsLoader: QuirkSettings$MetadataHolderService is not found.
+12-11 13:38:40.517  7053  7053 D CameraX : QuirkSettings from app metadata: null
+12-11 13:38:40.517  7053  7053 D CameraX : QuirkSettings by default: QuirkSettings{enabledWhenDeviceHasQuirk=true, forceEnabledQuirks=[], forceDisabledQuirks=[]}
+12-11 13:38:40.524  7053  7053 D VRI[MainActivity]: WindowInsets changed: 2400x1080 statusBars:null navigationBars:null 
+12-11 13:38:40.535  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=1404760
+12-11 13:38:40.536  7053  7105 D DeviceQuirks: camera2 DeviceQuirks = CaptureSessionShouldUseMrirQuirk
+12-11 13:38:40.537  7053  7105 I CameraManagerGlobal: Connecting to camera service
+12-11 13:38:40.694  7053  7105 D CameraRepository: Added camera: 1
+12-11 13:38:40.703  7053  7105 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:38:40.735  7053  7105 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_FULL
+12-11 13:38:40.739  7053  7105 D CameraRepository: Added camera: 10
+12-11 13:38:40.740  7053  7105 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:38:40.740  7053  7105 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-11 13:38:40.741  7053  7105 D CameraValidator: Verifying camera lens facing on emu64xa, lensFacingInteger: null
+12-11 13:38:40.760  7053  7053 D DynamicRangeResolver: Resolved dynamic range for use case androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b to no compatible HDR dynamic ranges.
+12-11 13:38:40.760  7053  7053 D DynamicRangeResolver: DynamicRange@36d9048{encoding=UNSPECIFIED, bitDepth=0}
+12-11 13:38:40.760  7053  7053 D DynamicRangeResolver: ->
+12-11 13:38:40.760  7053  7053 D DynamicRangeResolver: DynamicRange@e2baaeb{encoding=SDR, bitDepth=8}
+12-11 13:38:40.760  7053  7053 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:38:40.760  7053  7053 D CameraQuirks: camera2 CameraQuirks = 
+12-11 13:38:40.765  7053  7053 D DeferrableSurface: Surface created[total_surfaces=1, used_surfaces=0](androidx.camera.core.processing.SurfaceEdge$SettableSurface@c980ac7}
+12-11 13:38:40.766  7053  7053 D DeferrableSurface: Surface created[total_surfaces=2, used_surfaces=0](androidx.camera.core.SurfaceRequest$2@c808c63}
+12-11 13:38:40.766  7053  7053 D DeferrableSurface: New surface in use[total_surfaces=2, used_surfaces=1](androidx.camera.core.SurfaceRequest$2@c808c63}
+12-11 13:38:40.766  7053  7053 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.SurfaceRequest$2@c808c63
+12-11 13:38:40.769  7053  7053 I Surface : Creating surface for consumer unnamed-7053-1 with slotExpansion=1 for 64 slots
+12-11 13:38:40.769  7053  7053 I Surface : Creating surface for consumer ImageReader-640x480f23m4-7053-0 with slotExpansion=1 for 64 slots
+12-11 13:38:40.769  7053  7053 D DeferrableSurface: Surface created[total_surfaces=3, used_surfaces=1](androidx.camera.core.impl.ImmediateSurface@b0ae28c}
+12-11 13:38:40.770  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Use case androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519 ACTIVE
+12-11 13:38:40.772  7053  7108 D DeviceQuirks: core DeviceQuirks = SurfaceOrderQuirk
+12-11 13:38:40.772  7053  7108 D UseCaseAttachState: Active and attached use case: [] for camera: 10
+12-11 13:38:40.772  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Use case androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660 ACTIVE
+12-11 13:38:40.772  7053  7108 D UseCaseAttachState: Active and attached use case: [] for camera: 10
+12-11 13:38:40.772  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Use cases [androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519, androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660] now ATTACHED
+12-11 13:38:40.772  7053  7108 D Camera2CameraControlImp: setActive: isActive = true
+12-11 13:38:40.773  7053  7108 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519, androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660] for camera: 10
+12-11 13:38:40.773  7053  7108 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519, androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660] for camera: 10
+12-11 13:38:40.774  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Resetting Capture Session
+12-11 13:38:40.774  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Skipping Capture Session state check due to current camera state: INITIALIZED and previous session status: false
+12-11 13:38:40.774  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Releasing session in state INITIALIZED
+12-11 13:38:40.774  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Attempting to force open the camera.
+12-11 13:38:40.774  7053  7108 D CameraStateRegistry: tryOpenCamera(Camera@76dcaa6[id=10]) [Available Cameras: 1, Already Open: false (Previous state: null)] --> SUCCESS
+12-11 13:38:40.774  7053  7108 D CameraStateRegistry: Recalculating open cameras:
+12-11 13:38:40.774  7053  7108 D CameraStateRegistry: Camera                                       State                 
+12-11 13:38:40.774  7053  7108 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:38:40.774  7053  7108 D CameraStateRegistry: Camera@692eef[id=1]                          UNKNOWN               
+12-11 13:38:40.774  7053  7108 D CameraStateRegistry: Camera@76dcaa6[id=10]                        OPENING               
+12-11 13:38:40.774  7053  7108 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:38:40.774  7053  7108 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-11 13:38:40.774  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Opening camera.
+12-11 13:38:40.775  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Transitioning camera internal state: INITIALIZED --> OPENING
+12-11 13:38:40.775  7053  7108 D CameraStateMachine: New public camera state CameraState{type=OPENING, error=null} from OPENING and null
+12-11 13:38:40.775  7053  7108 D CameraStateMachine: Publishing new public camera state CameraState{type=OPENING, error=null}
+12-11 13:38:40.775  7053  7108 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519, androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660] for camera: 10
+12-11 13:38:40.775  7053  7053 D PreviewView: Surface requested by Preview.
+12-11 13:38:40.776  7053  7053 D DeviceQuirks: view DeviceQuirks = 
+12-11 13:38:40.781  7053  7053 I Surface : Creating surface for consumer unnamed-7053-2 with slotExpansion=1 for 64 slots
+12-11 13:38:40.782  7053  7053 I Surface : Creating surface for consumer SurfaceTexture-0-7053-0 with slotExpansion=0 for 64 slots
+12-11 13:38:40.783  7053  7053 D TextureViewImpl: SurfaceTexture available. Size: 1280x960
+12-11 13:38:40.783  7053  7053 I Surface : Creating surface for consumer SurfaceTexture-0-7053-0 with slotExpansion=0 for 64 slots
+12-11 13:38:40.783  7053  7053 D TextureViewImpl: Surface set on Preview.
+12-11 13:38:40.785  7053  7053 D PreviewView: Preview transformation info updated. TransformationInfo{getCropRect=Rect(0, 192 - 1280, 768), getRotationDegrees=0, getTargetRotation=1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, isMirroring=false}
+12-11 13:38:40.785  7053  7053 D PreviewTransform: Transformation info set: TransformationInfo{getCropRect=Rect(0, 192 - 1280, 768), getRotationDegrees=0, getTargetRotation=1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, isMirroring=false} 1280x960 false
+12-11 13:38:40.785  7053  7101 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.aidrive.assist.internal
+12-11 13:38:40.851  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Use case androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519 ACTIVE
+12-11 13:38:40.851  7053  7108 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519, androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660] for camera: 10
+12-11 13:38:40.851  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Use case androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660 ACTIVE
+12-11 13:38:40.852  7053  7108 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519, androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660] for camera: 10
+12-11 13:38:40.852  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} CameraDevice.onOpened()
+12-11 13:38:40.852  7053  7108 D Camera2CameraImpl: {Camera@76dcaa6[id=10]} Transitioning camera internal state: OPENING --> OPENED
+12-11 13:38:40.852  7053  7108 D CameraStateRegistry: Recalculating open cameras:
+12-11 13:38:40.852  7053  7108 D CameraStateRegistry: Camera                                       State                 
+12-11 13:38:40.852  7053  7108 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:38:40.852  7053  7108 D CameraStateRegistry: Camera@692eef[id=1]                          UNKNOWN               
+12-11 13:38:40.852  7053  7108 D CameraStateRegistry: Camera@76dcaa6[id=10]                        OPEN                  
+12-11 13:38:40.852  7053  7108 D CameraStateRegistry: -------------------------------------------------------------------
+12-11 13:38:40.852  7053  7108 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-11 13:38:40.852  7053  7108 D CameraStateMachine: New public camera state CameraState{type=OPEN, error=null} from OPEN and null
+12-11 13:38:40.852  7053  7108 D CameraStateMachine: Publishing new public camera state CameraState{type=OPEN, error=null}
+12-11 13:38:40.853  7053  7108 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519, androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660] for camera: 10
+12-11 13:38:40.854  7053  7108 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-93a4dfbc-9443-4217-a32f-07ee6bdfa21b80269519, androidx.camera.core.ImageAnalysis-105fb33a-efcf-4fa3-9205-c95476273027138029660] for camera: 10
+12-11 13:38:40.857  7053  7053 I CameraX : Back camera opened; preview=2400x1080
+12-11 13:38:40.855  7053  7108 D SyncCaptureSessionBase: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@a6ed31] getSurface done with results: [Surface(name=android.graphics.SurfaceTexture@585f19a mNativeObject=139264633691408)/@0x296d2a8, Surface(name=null mNativeObject=139264633686464)/@0x7835d8]
+12-11 13:38:40.855  7053  7108 D CaptureSession: Opening capture session.
+12-11 13:38:40.857  7053  7108 D Camera2CaptureRequestBuilder: template type = 1
+12-11 13:38:40.858  7053  7108 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@a6ed31] start openCaptureSession
+12-11 13:38:40.860  7053  7108 D DeferrableSurface: use count+1, useCount=2 androidx.camera.core.SurfaceRequest$2@c808c63
+12-11 13:38:40.860  7053  7108 D DeferrableSurface: New surface in use[total_surfaces=3, used_surfaces=2](androidx.camera.core.impl.ImmediateSurface@b0ae28c}
+12-11 13:38:40.860  7053  7108 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.impl.ImmediateSurface@b0ae28c
+12-11 13:38:41.391  7053  7108 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@a6ed31] Session onConfigured()
+12-11 13:38:41.391  7053  7108 D CaptureSession: Attempting to send capture request onConfigured
+12-11 13:38:41.391  7053  7108 D CaptureSession: Issuing request for session.
+12-11 13:38:41.391  7053  7108 D Camera2CaptureRequestBuilder: createCaptureRequest
+12-11 13:38:41.405  7053  7108 D CaptureSession: CameraCaptureSession.onConfigured() mState=OPENED
+12-11 13:38:41.406  7053  7108 D CaptureSession: CameraCaptureSession.onReady() OPENED
+12-11 13:38:41.552  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=1405778
+12-11 13:38:41.613  7053  7053 D StreamStateObserver: Update Preview stream state to STREAMING
+12-11 13:38:41.633  7053  7066 W libbinder.Binder: Binder transaction to android.gui.IGraphicBufferProducer, function: UNKNOWN_FUNCTION_NAME, code: 6, took 18446744073709551614ms. Data bytes: 180 Reply bytes: 84 Flags: 16
+12-11 13:38:41.863  7053  7082 D BOX_AUDIT: source=CAMERA ts=1836132 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:42.546  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1836132164453,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":224.770113,"inference_ms":318.311622,"postprocess_ms":130.578578,"pipeline_ms":938,"count":0,"published":true,"publication_age_ms":946}
+12-11 13:38:42.565  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=1406791
+12-11 13:38:42.607  7053  7082 D BOX_AUDIT: source=CAMERA ts=1837221 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:42.676  7053  7082 D BOX_AUDIT: source=CAMERA ts=1837287 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:42.750  7053  7082 D BOX_AUDIT: source=CAMERA ts=1837354 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:42.822  7053  7082 D BOX_AUDIT: source=CAMERA ts=1837421 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:42.892  7053  7082 D BOX_AUDIT: source=CAMERA ts=1837487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:43.258  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1837487840842,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":49.260237,"inference_ms":261.684264,"postprocess_ms":54.469619,"pipeline_ms":435,"count":0,"published":true,"publication_age_ms":436}
+12-11 13:38:43.321  7053  7082 D BOX_AUDIT: source=CAMERA ts=1837921 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:43.389  7053  7082 D BOX_AUDIT: source=CAMERA ts=1837987 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:43.457  7053  7082 D BOX_AUDIT: source=CAMERA ts=1838054 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:43.526  7053  7082 D BOX_AUDIT: source=CAMERA ts=1838121 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:43.526  7053  7082 I YOLO_TIMING: camera pre=40.9ms inference=24.7ms post=3.3ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:43.571  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=1407797
+12-11 13:38:43.621  7053  7082 D BOX_AUDIT: source=CAMERA ts=1838187 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:43.742  7053  7082 D BOX_AUDIT: source=CAMERA ts=1838287 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:43.818  7053  7082 D BOX_AUDIT: source=CAMERA ts=1838387 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:43.853  7053  7133 D ProfileInstaller: Installing profile for com.aidrive.assist.internal
+12-11 13:38:43.888  7053  7123 I assist.internal: Explicit concurrent mark compact GC freed 740KB AllocSpace bytes, 3(8344KB) LOS objects, 49% free, 15MB/30MB, paused 87us,2.159ms total 47.561ms
+12-11 13:38:43.953  7053  7082 D BOX_AUDIT: source=CAMERA ts=1838487 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:44.385  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1838487840832,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":48.008452,"inference_ms":319.663252,"postprocess_ms":55.167481,"pipeline_ms":556,"count":0,"published":true,"publication_age_ms":566}
+12-11 13:38:44.452  7053  7082 D BOX_AUDIT: source=CAMERA ts=1839028 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:44.523  7053  7082 D BOX_AUDIT: source=CAMERA ts=1839128 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:44.571  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=STALE accuracy_m=5.0 age_ms=1408797
+12-11 13:38:44.595  7053  7082 D BOX_AUDIT: source=CAMERA ts=1839195 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:44.595  7053  7063 W libbinder.Binder: Binder transaction to android.gui.ITransactionComposerListener, function: UNKNOWN_FUNCTION_NAME, code: 1, took 18446744073709551615ms. Data bytes: 468 Reply bytes: 0 Flags: 17
+12-11 13:38:44.621  7053  7058 I assist.internal: Background young concurrent mark compact GC freed 1592KB AllocSpace bytes, 4(10MB) LOS objects, 41% free, 17MB/30MB, paused 53us,6.283ms total 24.326ms
+12-11 13:38:44.701  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=13
+12-11 13:38:44.725  7053  7082 D BOX_AUDIT: source=CAMERA ts=1839261 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:44.833  7053  7082 D BOX_AUDIT: source=CAMERA ts=1839395 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:44.921  7053  7082 D BOX_AUDIT: source=CAMERA ts=1839495 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:44.921  7053  7082 I YOLO_TIMING: camera pre=58.4ms inference=25.7ms post=3.4ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:45.026  7053  7082 D BOX_AUDIT: source=CAMERA ts=1839595 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:45.534  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1839595186633,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":64.4024,"inference_ms":373.709843,"postprocess_ms":70.10566,"pipeline_ms":613,"count":0,"published":true,"publication_age_ms":613}
+12-11 13:38:45.573  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=884
+12-11 13:38:45.623  7053  7082 D BOX_AUDIT: source=CAMERA ts=1840195 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:45.692  7053  7082 D BOX_AUDIT: source=CAMERA ts=1840295 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:45.762  7053  7082 D BOX_AUDIT: source=CAMERA ts=1840361 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:45.857  7053  7082 D BOX_AUDIT: source=CAMERA ts=1840428 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:45.925  7053  7082 D BOX_AUDIT: source=CAMERA ts=1840528 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:45.996  7053  7082 D BOX_AUDIT: source=CAMERA ts=1840595 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:46.131  7053  7082 D BOX_AUDIT: source=CAMERA ts=1840628 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:46.500  7053  7091 I assist.internal: Explicit concurrent mark compact GC freed 584KB AllocSpace bytes, 3(8344KB) LOS objects, 49% free, 14MB/29MB, paused 86us,12ms total 32.772ms
+12-11 13:38:46.572  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1884
+12-11 13:38:46.706  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1840628519956,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":49.544779,"inference_ms":436.277907,"postprocess_ms":84.45254,"pipeline_ms":705,"count":0,"published":true,"publication_age_ms":710}
+12-11 13:38:46.707  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=7
+12-11 13:38:46.787  7053  7082 D BOX_AUDIT: source=CAMERA ts=1841346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:46.873  7053  7082 D BOX_AUDIT: source=CAMERA ts=1841446 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:46.873  7053  7082 I YOLO_TIMING: camera pre=47.8ms inference=34.7ms post=2.9ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:46.949  7053  7082 D BOX_AUDIT: source=CAMERA ts=1841546 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:47.039  7053  7082 D BOX_AUDIT: source=CAMERA ts=1841613 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:47.111  7053  7082 D BOX_AUDIT: source=CAMERA ts=1841713 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:47.181  7053  7082 D BOX_AUDIT: source=CAMERA ts=1841779 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:47.578  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=878
+12-11 13:38:47.633  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1841779851591,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":39.959043,"inference_ms":317.443947,"postprocess_ms":70.556391,"pipeline_ms":498,"count":0,"published":true,"publication_age_ms":521}
+12-11 13:38:47.686  7053  7082 D BOX_AUDIT: source=CAMERA ts=1842279 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:47.771  7053  7082 D BOX_AUDIT: source=CAMERA ts=1842346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:47.844  7053  7082 D BOX_AUDIT: source=CAMERA ts=1842413 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:47.913  7053  7082 D BOX_AUDIT: source=CAMERA ts=1842513 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:47.935  7053  7066 W libbinder.Binder: Binder transaction to android.hardware.camera2.ICameraDeviceCallbacks, function: UNKNOWN_FUNCTION_NAME, code: 3, took 18446744073709551615ms. Data bytes: 200 Reply bytes: 0 Flags: 17
+12-11 13:38:47.984  7053  7082 D BOX_AUDIT: source=CAMERA ts=1842579 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:48.055  7053  7082 D BOX_AUDIT: source=CAMERA ts=1842646 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:48.060  7053  7082 I YOLO_TIMING: camera pre=43.8ms inference=23.1ms post=3.4ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:48.142  7053  7082 D BOX_AUDIT: source=CAMERA ts=1842713 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:48.210  7053  7082 D BOX_AUDIT: source=CAMERA ts=1842813 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:48.600  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1899
+12-11 13:38:48.636  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1842813184914,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":44.08888,"inference_ms":299.146789,"postprocess_ms":59.720081,"pipeline_ms":470,"count":0,"published":true,"publication_age_ms":493}
+12-11 13:38:48.699  7053  7082 D BOX_AUDIT: source=CAMERA ts=1843279 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:48.705  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=17
+12-11 13:38:48.810  7053  7082 D BOX_AUDIT: source=CAMERA ts=1843346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:48.876  7053  7123 I assist.internal: Explicit concurrent mark compact GC freed 1108KB AllocSpace bytes, 5(13MB) LOS objects, 49% free, 17MB/35MB, paused 146us,7.667ms total 28.651ms
+12-11 13:38:48.889  7053  7082 D BOX_AUDIT: source=CAMERA ts=1843479 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:48.970  7053  7082 D BOX_AUDIT: source=CAMERA ts=1843546 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.041  7053  7082 D BOX_AUDIT: source=CAMERA ts=1843646 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.106  7053  7082 D BOX_AUDIT: source=CAMERA ts=1843713 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.168  7053  7082 D BOX_AUDIT: source=CAMERA ts=1843779 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.229  7053  7082 D BOX_AUDIT: source=CAMERA ts=1843846 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.229  7053  7082 I YOLO_TIMING: camera pre=35.7ms inference=21.2ms post=3.5ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:49.596  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1843846518237,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":43.480042,"inference_ms":271.111415,"postprocess_ms":49.996433,"pipeline_ms":425,"count":0,"published":true,"publication_age_ms":427}
+12-11 13:38:49.614  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=926
+12-11 13:38:49.657  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844246 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.692  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=3
+12-11 13:38:49.730  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844313 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.799  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844413 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.866  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844479 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.932  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844546 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:49.995  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844613 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:50.061  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844646 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:50.135  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844713 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:50.209  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844813 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:50.283  7053  7082 D BOX_AUDIT: source=CAMERA ts=1844846 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:50.283  7053  7082 I YOLO_TIMING: camera pre=44.8ms inference=24.1ms post=3.6ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:50.432  7053  7062 W libbinder.Binder: Binder transaction to android.gui.IGraphicBufferProducer, function: UNKNOWN_FUNCTION_NAME, code: 6, took 18446744073709551614ms. Data bytes: 180 Reply bytes: 84 Flags: 16
+12-11 13:38:50.615  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=927
+12-11 13:38:50.697  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=7
+12-11 13:38:50.724  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1844846518227,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":55.619837,"inference_ms":321.650442,"postprocess_ms":60.190278,"pipeline_ms":511,"count":0,"published":true,"publication_age_ms":514}
+12-11 13:38:50.784  7053  7082 D BOX_AUDIT: source=CAMERA ts=1845379 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:50.846  7053  7082 D BOX_AUDIT: source=CAMERA ts=1845446 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:50.905  7053  7082 D BOX_AUDIT: source=CAMERA ts=1845513 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:50.972  7053  7082 D BOX_AUDIT: source=CAMERA ts=1845579 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:51.045  7053  7082 D BOX_AUDIT: source=CAMERA ts=1845646 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:51.109  7053  7082 D BOX_AUDIT: source=CAMERA ts=1845713 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:51.151  7053  7091 I assist.internal: Explicit concurrent mark compact GC freed 892KB AllocSpace bytes, 2(5520KB) LOS objects, 49% free, 14MB/29MB, paused 84us,1.558ms total 24.387ms
+12-11 13:38:51.194  7053  7082 D BOX_AUDIT: source=CAMERA ts=1845779 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:51.263  7053  7082 D BOX_AUDIT: source=CAMERA ts=1845879 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:51.323  7053  7082 D BOX_AUDIT: source=CAMERA ts=1845946 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:51.619  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=929
+12-11 13:38:51.679  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1845946518216,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":39.607327,"inference_ms":261.816002,"postprocess_ms":53.942055,"pipeline_ms":414,"count":0,"published":true,"publication_age_ms":415}
+12-11 13:38:51.696  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=3
+12-11 13:38:51.743  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:51.743  7053  7082 I YOLO_TIMING: camera pre=40.1ms inference=21.3ms post=3.2ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:51.816  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846413 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:51.890  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846479 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:51.957  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846546 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.026  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846613 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.093  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846713 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.159  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846746 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.235  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846813 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.306  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846913 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.370  7053  7082 D BOX_AUDIT: source=CAMERA ts=1846979 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.621  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=928
+12-11 13:38:52.692  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=0
+12-11 13:38:52.715  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1846979851539,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":36.374011,"inference_ms":250.732237,"postprocess_ms":55.792216,"pipeline_ms":407,"count":0,"published":true,"publication_age_ms":409}
+12-11 13:38:52.782  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847379 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.783  7053  7082 I YOLO_TIMING: camera pre=43.0ms inference=22.5ms post=3.3ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:52.845  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847446 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.905  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847513 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:52.967  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847579 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.031  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847646 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.097  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847713 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.161  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847779 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.227  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847846 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.298  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847879 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.365  7053  7082 D BOX_AUDIT: source=CAMERA ts=1847979 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.417  7053  7063 I assist.internal: Explicit concurrent mark compact GC freed 576KB AllocSpace bytes, 2(5520KB) LOS objects, 49% free, 14MB/29MB, paused 53us,1.494ms total 13.545ms
+12-11 13:38:53.433  7053  7082 D BOX_AUDIT: source=CAMERA ts=1848046 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.434  7053  7082 I YOLO_TIMING: camera pre=38.2ms inference=26.3ms post=3.2ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:53.833  7053  7082 D BOX_AUDIT: source=CAMERA ts=1848446 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.897  7053  7082 D BOX_AUDIT: source=CAMERA ts=1848513 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.966  7053  7082 D BOX_AUDIT: source=CAMERA ts=1848546 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:53.979  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1287
+12-11 13:38:53.980  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=285
+12-11 13:38:53.980  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1848046518195,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":35.345602,"inference_ms":252.140008,"postprocess_ms":49.954552,"pipeline_ms":406,"count":0,"published":true,"publication_age_ms":615}
+12-11 13:38:54.051  7053  7082 D BOX_AUDIT: source=CAMERA ts=1848646 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:54.137  7053  7082 D BOX_AUDIT: source=CAMERA ts=1848713 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:54.200  7053  7082 D BOX_AUDIT: source=CAMERA ts=1848813 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:54.264  7053  7082 D BOX_AUDIT: source=CAMERA ts=1848879 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:54.331  7053  7082 D BOX_AUDIT: source=CAMERA ts=1848946 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:54.395  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849013 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:54.459  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849079 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:54.459  7053  7082 I YOLO_TIMING: camera pre=37.0ms inference=23.2ms post=4.0ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:54.698  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=2
+12-11 13:38:54.846  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1849079851518,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":38.187028,"inference_ms":287.157979,"postprocess_ms":58.654987,"pipeline_ms":448,"count":0,"published":true,"publication_age_ms":451}
+12-11 13:38:54.905  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849513 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:54.970  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849579 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:54.982  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=286
+12-11 13:38:55.036  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849646 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:55.100  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849713 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:55.166  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849779 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:55.236  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849846 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:55.303  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849913 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:55.371  7053  7082 D BOX_AUDIT: source=CAMERA ts=1849979 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:55.433  7053  7082 D BOX_AUDIT: source=CAMERA ts=1850046 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:55.496  7053  7082 D BOX_AUDIT: source=CAMERA ts=1850113 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:55.496  7053  7082 I YOLO_TIMING: camera pre=36.0ms inference=23.2ms post=3.6ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:55.704  7053  7091 I assist.internal: Explicit concurrent mark compact GC freed 1204KB AllocSpace bytes, 4(10MB) LOS objects, 50% free, 14MB/29MB, paused 935us,1.762ms total 27.086ms
+12-11 13:38:55.884  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1850113184841,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":39.627866,"inference_ms":292.709581,"postprocess_ms":53.050962,"pipeline_ms":449,"count":0,"published":true,"publication_age_ms":451}
+12-11 13:38:55.941  7053  7082 D BOX_AUDIT: source=CAMERA ts=1850546 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:55.984  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1288
+12-11 13:38:56.001  7053  7082 D BOX_AUDIT: source=CAMERA ts=1850613 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:56.071  7053  7082 D BOX_AUDIT: source=CAMERA ts=1850679 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:56.136  7053  7082 D BOX_AUDIT: source=CAMERA ts=1850746 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:56.204  7053  7082 D BOX_AUDIT: source=CAMERA ts=1850813 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:56.273  7053  7082 D BOX_AUDIT: source=CAMERA ts=1850879 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:56.337  7053  7082 D BOX_AUDIT: source=CAMERA ts=1850946 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:56.409  7053  7082 D BOX_AUDIT: source=CAMERA ts=1851013 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:56.485  7053  7082 D BOX_AUDIT: source=CAMERA ts=1851079 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:56.570  7053  7082 D BOX_AUDIT: source=CAMERA ts=1851146 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:56.570  7053  7082 I YOLO_TIMING: camera pre=54.6ms inference=23.1ms post=4.5ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:56.710  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=13
+12-11 13:38:56.961  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1851146518164,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":45.459547,"inference_ms":277.757263,"postprocess_ms":53.481236,"pipeline_ms":460,"count":0,"published":true,"publication_age_ms":474}
+12-11 13:38:56.984  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=287
+12-11 13:38:57.008  7053  7082 D BOX_AUDIT: source=CAMERA ts=1851613 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.074  7053  7082 D BOX_AUDIT: source=CAMERA ts=1851679 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.140  7053  7082 D BOX_AUDIT: source=CAMERA ts=1851746 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.211  7053  7082 D BOX_AUDIT: source=CAMERA ts=1851813 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.280  7053  7082 D BOX_AUDIT: source=CAMERA ts=1851879 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.349  7053  7082 D BOX_AUDIT: source=CAMERA ts=1851946 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.417  7053  7082 D BOX_AUDIT: source=CAMERA ts=1852013 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.484  7053  7082 D BOX_AUDIT: source=CAMERA ts=1852079 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.560  7053  7082 D BOX_AUDIT: source=CAMERA ts=1852146 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.646  7053  7082 D BOX_AUDIT: source=CAMERA ts=1852213 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:57.646  7053  7082 I YOLO_TIMING: camera pre=56.2ms inference=25.2ms post=3.8ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:57.711  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=11
+12-11 13:38:57.987  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=288
+12-11 13:38:58.029  7053  7091 I assist.internal: Explicit concurrent mark compact GC freed 668KB AllocSpace bytes, 2(5520KB) LOS objects, 50% free, 15MB/30MB, paused 84us,1.728ms total 18.266ms
+12-11 13:38:58.119  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1852213184820,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":44.315627,"inference_ms":348.77246,"postprocess_ms":79.881402,"pipeline_ms":559,"count":0,"published":true,"publication_age_ms":559}
+12-11 13:38:58.192  7053  7082 D BOX_AUDIT: source=CAMERA ts=1852779 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:58.262  7053  7082 D BOX_AUDIT: source=CAMERA ts=1852846 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:58.334  7053  7082 D BOX_AUDIT: source=CAMERA ts=1852946 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:58.434  7053  7082 D BOX_AUDIT: source=CAMERA ts=1853013 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:58.511  7053  7082 D BOX_AUDIT: source=CAMERA ts=1853113 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:58.584  7053  7082 D BOX_AUDIT: source=CAMERA ts=1853179 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:58.673  7053  7082 D BOX_AUDIT: source=CAMERA ts=1853246 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:58.713  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=11
+12-11 13:38:58.989  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=287
+12-11 13:38:59.180  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1853246518143,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":57.175579,"inference_ms":367.889661,"postprocess_ms":77.028047,"pipeline_ms":591,"count":0,"published":true,"publication_age_ms":596}
+12-11 13:38:59.264  7053  7082 D BOX_AUDIT: source=CAMERA ts=1853846 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:59.339  7053  7082 D BOX_AUDIT: source=CAMERA ts=1853946 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:59.417  7053  7082 D BOX_AUDIT: source=CAMERA ts=1854013 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:59.417  7053  7082 I YOLO_TIMING: camera pre=47.6ms inference=25.4ms post=3.7ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:38:59.495  7053  7082 D BOX_AUDIT: source=CAMERA ts=1854079 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:59.568  7053  7082 D BOX_AUDIT: source=CAMERA ts=1854179 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:59.639  7053  7082 D BOX_AUDIT: source=CAMERA ts=1854246 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:59.717  7053  7082 D BOX_AUDIT: source=CAMERA ts=1854313 no current detections; tracker returns no boxes for missed tracks
+12-11 13:38:59.992  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1290
+12-11 13:39:00.181  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1854313184799,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":44,"inference_ms":324.226928,"postprocess_ms":84.845743,"pipeline_ms":533,"count":0,"published":true,"publication_age_ms":542}
+12-11 13:39:00.267  7053  7082 D BOX_AUDIT: source=CAMERA ts=1854846 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:00.359  7053  7082 D BOX_AUDIT: source=CAMERA ts=1854946 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:00.408  7053  7065 I assist.internal: Explicit concurrent mark compact GC freed 836KB AllocSpace bytes, 4(10MB) LOS objects, 49% free, 15MB/30MB, paused 117us,1.538ms total 26.054ms
+12-11 13:39:00.451  7053  7082 D BOX_AUDIT: source=CAMERA ts=1855046 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:00.523  7053  7082 D BOX_AUDIT: source=CAMERA ts=1855113 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:00.604  7053  7082 D BOX_AUDIT: source=CAMERA ts=1855179 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:00.674  7053  7082 D BOX_AUDIT: source=CAMERA ts=1855279 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:00.674  7053  7082 I YOLO_TIMING: camera pre=39.3ms inference=25.9ms post=3.7ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:39:00.711  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=12
+12-11 13:39:00.758  7053  7082 D BOX_AUDIT: source=CAMERA ts=1855346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:00.994  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=295
+12-11 13:39:01.224  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1855346518122,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":61.123537,"inference_ms":333.717332,"postprocess_ms":71.800772,"pipeline_ms":550,"count":0,"published":true,"publication_age_ms":550}
+12-11 13:39:01.310  7053  7082 D BOX_AUDIT: source=CAMERA ts=1855879 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:01.392  7053  7082 D BOX_AUDIT: source=CAMERA ts=1855979 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:01.468  7053  7082 D BOX_AUDIT: source=CAMERA ts=1856046 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:01.538  7053  7082 D BOX_AUDIT: source=CAMERA ts=1856146 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:01.620  7053  7082 D BOX_AUDIT: source=CAMERA ts=1856213 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:01.690  7053  7082 D BOX_AUDIT: source=CAMERA ts=1856279 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:01.757  7053  7082 D BOX_AUDIT: source=CAMERA ts=1856346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:01.995  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1297
+12-11 13:39:02.153  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1856346518112,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":40.998232,"inference_ms":296.925442,"postprocess_ms":54.380201,"pipeline_ms":459,"count":0,"published":true,"publication_age_ms":461}
+12-11 13:39:02.210  7053  7082 D BOX_AUDIT: source=CAMERA ts=1856813 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.274  7053  7082 D BOX_AUDIT: source=CAMERA ts=1856879 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.275  7053  7082 I YOLO_TIMING: camera pre=39.6ms inference=20.8ms post=3.6ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:39:02.336  7053  7082 D BOX_AUDIT: source=CAMERA ts=1856946 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.402  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857013 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.466  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857079 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.535  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857146 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.602  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857213 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.679  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857279 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.679  7053  7091 I assist.internal: Explicit concurrent mark compact GC freed 352KB AllocSpace bytes, 1(2760KB) LOS objects, 49% free, 17MB/35MB, paused 2.377ms,1.697ms total 19.913ms
+12-11 13:39:02.710  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=12
+12-11 13:39:02.755  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.821  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857413 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:02.996  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=298
+12-11 13:39:03.176  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1857413184768,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":38.793927,"inference_ms":260.388314,"postprocess_ms":53.783274,"pipeline_ms":419,"count":0,"published":true,"publication_age_ms":419}
+12-11 13:39:03.237  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857846 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.297  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857913 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.297  7053  7082 I YOLO_TIMING: camera pre=34.4ms inference=21.5ms post=2.9ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:39:03.359  7053  7082 D BOX_AUDIT: source=CAMERA ts=1857979 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.424  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858046 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.486  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858079 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.550  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858146 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.611  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858213 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.674  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858279 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.700  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=0
+12-11 13:39:03.741  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.805  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858413 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.873  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858479 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:03.997  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=297
+12-11 13:39:04.250  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1858479851424,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":45.934929,"inference_ms":276.889618,"postprocess_ms":52.090111,"pipeline_ms":441,"count":0,"published":true,"publication_age_ms":444}
+12-11 13:39:04.307  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858913 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.307  7053  7082 I YOLO_TIMING: camera pre=33.2ms inference=21.3ms post=5.0ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:39:04.368  7053  7082 D BOX_AUDIT: source=CAMERA ts=1858979 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.430  7053  7082 D BOX_AUDIT: source=CAMERA ts=1859046 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.494  7053  7082 D BOX_AUDIT: source=CAMERA ts=1859113 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.557  7053  7082 D BOX_AUDIT: source=CAMERA ts=1859179 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.617  7053  7082 D BOX_AUDIT: source=CAMERA ts=1859246 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.679  7053  7082 D BOX_AUDIT: source=CAMERA ts=1859279 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.703  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=2
+12-11 13:39:04.751  7053  7082 D BOX_AUDIT: source=CAMERA ts=1859346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.827  7053  7082 D BOX_AUDIT: source=CAMERA ts=1859413 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.899  7053  7082 D BOX_AUDIT: source=CAMERA ts=1859479 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:04.965  7053  7210 I assist.internal: Explicit concurrent mark compact GC freed 864KB AllocSpace bytes, 3(8280KB) LOS objects, 50% free, 14MB/29MB, paused 104us,1.627ms total 25.716ms
+12-11 13:39:04.999  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=299
+12-11 13:39:05.330  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1859479851414,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":46.608269,"inference_ms":319.543544,"postprocess_ms":53.692868,"pipeline_ms":492,"count":0,"published":true,"publication_age_ms":502}
+12-11 13:39:05.383  7053  7082 D BOX_AUDIT: source=CAMERA ts=1859979 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:05.383  7053  7082 I YOLO_TIMING: camera pre=37.3ms inference=23.3ms post=2.9ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:39:05.457  7053  7082 D BOX_AUDIT: source=CAMERA ts=1860046 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:05.525  7053  7082 D BOX_AUDIT: source=CAMERA ts=1860113 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:05.604  7053  7082 D BOX_AUDIT: source=CAMERA ts=1860179 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:05.679  7053  7082 D BOX_AUDIT: source=CAMERA ts=1860279 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:05.711  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=5
+12-11 13:39:05.753  7053  7082 D BOX_AUDIT: source=CAMERA ts=1860346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:05.820  7053  7082 D BOX_AUDIT: source=CAMERA ts=1860413 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:05.889  7053  7082 D BOX_AUDIT: source=CAMERA ts=1860479 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:05.957  7053  7082 D BOX_AUDIT: source=CAMERA ts=1860546 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:05.999  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=293
+12-11 13:39:06.344  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1860546518070,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":45.670696,"inference_ms":277.812323,"postprocess_ms":53.657223,"pipeline_ms":445,"count":0,"published":true,"publication_age_ms":454}
+12-11 13:39:06.398  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861013 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:06.461  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861079 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:06.461  7053  7082 I YOLO_TIMING: camera pre=36.7ms inference=22.8ms post=2.9ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:39:06.523  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861113 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:06.588  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861179 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:06.652  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861246 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:06.719  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861313 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:06.781  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861379 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:06.845  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861446 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:06.907  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861513 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:06.972  7053  7082 D BOX_AUDIT: source=CAMERA ts=1861579 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:07.013  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1306
+12-11 13:39:07.226  7053  7194 I assist.internal: Explicit concurrent mark compact GC freed 348KB AllocSpace bytes, 1(2760KB) LOS objects, 50% free, 14MB/29MB, paused 89us,1.703ms total 15.641ms
+12-11 13:39:07.377  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1861579851393,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":43.364979,"inference_ms":305.543763,"postprocess_ms":54.732673,"pipeline_ms":469,"count":0,"published":true,"publication_age_ms":470}
+12-11 13:39:07.445  7053  7082 D BOX_AUDIT: source=CAMERA ts=1862046 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:07.518  7053  7082 D BOX_AUDIT: source=CAMERA ts=1862113 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:07.518  7053  7082 I YOLO_TIMING: camera pre=42.2ms inference=26.1ms post=3.4ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:39:07.587  7053  7082 D BOX_AUDIT: source=CAMERA ts=1862179 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:07.668  7053  7082 D BOX_AUDIT: source=CAMERA ts=1862246 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:07.716  7053  7053 D GpsSpeed: GPS sample source=location issue=null accuracy_m=5.0 age_ms=11
+12-11 13:39:07.751  7053  7082 D BOX_AUDIT: source=CAMERA ts=1862346 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:07.835  7053  7082 D BOX_AUDIT: source=CAMERA ts=1862413 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:07.909  7053  7082 D BOX_AUDIT: source=CAMERA ts=1862513 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:07.982  7053  7082 D BOX_AUDIT: source=CAMERA ts=1862579 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:08.013  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=308
+12-11 13:39:08.435  7053  7053 I VietnamSigns: FRAME {"source":"camera","source_timestamp_ns":1862579851383,"session":1,"width":640,"height":480,"backend":"CPU","preprocess_ms":44.702659,"inference_ms":346.897254,"postprocess_ms":61.010055,"pipeline_ms":525,"count":0,"published":true,"publication_age_ms":525}
+12-11 13:39:08.513  7053  7082 D BOX_AUDIT: source=CAMERA ts=1863113 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:08.578  7053  7082 D BOX_AUDIT: source=CAMERA ts=1863179 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:08.643  7053  7082 D BOX_AUDIT: source=CAMERA ts=1863246 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:08.707  7053  7082 D BOX_AUDIT: source=CAMERA ts=1863313 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:08.707  7053  7082 I YOLO_TIMING: camera pre=38.3ms inference=21.9ms post=3.1ms tracking=0.0ms detections=0 tracks=0 []
+12-11 13:39:08.769  7053  7082 D BOX_AUDIT: source=CAMERA ts=1863379 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:08.870  7053  7082 D BOX_AUDIT: source=CAMERA ts=1863446 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:08.945  7053  7082 D BOX_AUDIT: source=CAMERA ts=1863513 no current detections; tracker returns no boxes for missed tracks
+12-11 13:39:09.015  7053  7053 D GpsSpeed: GPS sample source=freshness_check issue=null accuracy_m=5.0 age_ms=1311
+12-11 13:39:09.018  7053  7082 D BOX_AUDIT: source=CAMERA ts=1863617 no current detections; tracker returns no boxes for missed tracks

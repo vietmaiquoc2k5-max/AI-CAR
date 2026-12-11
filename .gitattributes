@@ -7,3 +7,4 @@
 *.jpg binary
 *.jpeg binary
 *.webp binary
+app/src/main/assets/vietnam_sign_classes.json -text

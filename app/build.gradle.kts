@@ -12,7 +12,30 @@ android {
         targetSdk = 35
         versionCode = 3
         versionName = "1.2-experimental"
+        providers.gradleProperty("benchmarkAbi").orNull?.let { abi ->
+            require(abi in setOf("x86_64", "arm64-v8a"))
+            ndk.abiFilters += abi
+        }
     }
+    buildTypes {
+        getByName("debug") {
+            if (providers.gradleProperty("internalVietnamSigns").isPresent) applicationIdSuffix = ".internal"
+        }
+    }
+}
+
+// Explicit local-only opt-in: model weights are never checked in or bundled in release.
+if (providers.gradleProperty("internalVietnamSigns").isPresent) {
+    val privateSignAssets = tasks.register<Copy>("preparePrivateVietnamSignAssets") {
+        from(rootProject.file("experiments/signs-6.4.2/models/tflite-float/signs-640_float32.tflite")) { rename { "vietnam_signs_fp32.tflite" } }
+        from(rootProject.file("experiments/pretrained/yolo11s-vietnam/best.onnx")) { rename { "vietnam_sign_reference.onnx" } }
+        from(rootProject.file("experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/assets/benchmark")) { into("sign_checks") }
+        into(layout.buildDirectory.dir("privateVietnamSignAssets"))
+        doFirst { require(source.files.size >= 9) { "Verified local models and seven fixtures are required" } }
+    }
+    android.sourceSets.getByName("debug").assets.srcDir(layout.buildDirectory.dir("privateVietnamSignAssets").get().asFile)
+    tasks.matching { it.name == "mergeDebugAssets" }.configureEach { dependsOn(privateSignAssets) }
+    android.packaging.jniLibs.useLegacyPackaging = true
 }
 
 dependencies {
@@ -31,6 +54,7 @@ dependencies {
 }
 
 tasks.withType<org.gradle.api.tasks.testing.Test>().configureEach {
+    systemProperty("vietnam.sign.metadata", rootProject.file("app/src/main/assets/vietnam_sign_classes.json").absolutePath)
     systemProperty(
         "traffic.light.output.dir",
         rootProject.file("experiments/traffic-lights-6.4/output").absolutePath

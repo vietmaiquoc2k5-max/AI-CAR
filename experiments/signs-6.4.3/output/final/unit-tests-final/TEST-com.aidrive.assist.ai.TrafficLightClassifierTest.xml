@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aidrive.assist.ai.TrafficLightClassifierTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-11T05:43:58.136Z" hostname="LAPTOP-O254FOMV" time="0.013">
+  <properties/>
+  <testcase name="resetsEvidenceAfterGapsAndExpiresTracksAndSourceState" classname="com.aidrive.assist.ai.TrafficLightClassifierTest" time="0.011"/>
+  <testcase name="classifiesSaturatedLampColorsInHorizontalAndVerticalCrops" classname="com.aidrive.assist.ai.TrafficLightClassifierTest" time="0.001"/>
+  <testcase name="independentTracksStabilizeAndChangeWithoutChangingNeighbor" classname="com.aidrive.assist.ai.TrafficLightClassifierTest" time="0.001"/>
+  <testcase name="rejectsTinyGlaredDarkBlurredAndAmbiguousCrops" classname="com.aidrive.assist.ai.TrafficLightClassifierTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
