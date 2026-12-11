@@ -29,23 +29,24 @@ def digest(path):
 
 
 class Detector:
-    def __init__(self):
+    def __init__(self, model=None, size=640):
+        self.size = size
         options = ort.SessionOptions()
         options.intra_op_num_threads = 4
-        self.session = ort.InferenceSession(str(MODEL), options, providers=["CPUExecutionProvider"])
+        self.session = ort.InferenceSession(str(model or MODEL), options, providers=["CPUExecutionProvider"])
         names = ast.literal_eval(self.session.get_modelmeta().custom_metadata_map["names"])
         if names != {row["id"]: row["name"] for row in CLASSES} or sorted(names) != list(range(82)):
             raise ValueError("ONNX metadata does not match the class table")
         self.input = self.session.get_inputs()[0]
-        if self.input.shape != [1, 3, 640, 640] or self.session.get_outputs()[0].shape != [1, 86, 8400]:
+        if self.input.shape != [1, 3, size, size] or self.session.get_outputs()[0].shape != [1, 86, sum((size//stride)**2 for stride in (8,16,32))]:
             raise ValueError("Unexpected ONNX tensor shape")
 
     def detect(self, image):
         height, width = image.shape[:2]
-        scale = 640 / max(width, height)
+        scale = self.size / max(width, height)
         w, h = max(1, round(width * scale)), max(1, round(height * scale))
-        x, y = (640 - w) // 2, (640 - h) // 2
-        padded = np.full((640, 640, 3), 114, dtype=np.uint8)
+        x, y = (self.size - w) // 2, (self.size - h) // 2
+        padded = np.full((self.size, self.size, 3), 114, dtype=np.uint8)
         padded[y:y+h, x:x+w] = cv2.resize(image, (w, h))
         tensor = cv2.dnn.blobFromImage(padded, 1 / 255, swapRB=True)
         raw = self.session.run(None, {self.input.name: tensor})[0][0].T

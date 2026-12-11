@@ -66,3 +66,7 @@ experiments/pretrained/yolopv2/yolopv2.pt
 experiments/pretrained/yolopv2/yolopv2-drivable-area-fp32.onnx
 experiments/yolopv2/app/src/main/assets/yolopv2-drivable-area-fp32.onnx
 experiments/yolopv2/app/src/main/assets/example.jpg
+
+# Phase 6.4.2 local conversion artifacts.
+experiments/signs-6.4.2/models/
+experiments/signs-6.4.2/.venv/

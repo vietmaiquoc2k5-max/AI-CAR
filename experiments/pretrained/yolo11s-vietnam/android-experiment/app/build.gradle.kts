@@ -1,7 +1,8 @@
 plugins { id("com.android.application") }
 
+val optimizeSigns = providers.gradleProperty("optimizeSigns").isPresent
 val fullSignExperiment = providers.gradleProperty("fullSignExperiment").isPresent
-val fullSignDirectory = rootProject.file("../../../signs-6.4.1")
+val fullSignDirectory = rootProject.file(if (optimizeSigns) "../../../signs-6.4.2" else "../../../signs-6.4.1")
 
 abstract class StageVehicleModelAsset : org.gradle.api.DefaultTask() {
     @get:org.gradle.api.tasks.InputFile
@@ -23,7 +24,7 @@ android {
     namespace = "com.aidrive.yolo11sexperiment"
     compileSdk = 37
     defaultConfig {
-        applicationId = if (fullSignExperiment) "com.aidrive.signs641" else "com.aidrive.yolo11stest"
+        applicationId = if (optimizeSigns) "com.aidrive.signs642" else if (fullSignExperiment) "com.aidrive.signs641" else "com.aidrive.yolo11stest"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
@@ -35,7 +36,7 @@ android {
         packaging.jniLibs.useLegacyPackaging = true
         sourceSets.getByName("main").apply {
             kotlin.srcDir(fullSignDirectory.resolve("android"))
-            assets.srcDir(fullSignDirectory.resolve("assets"))
+            assets.srcDir(rootProject.file("../../../signs-6.4.1/assets"))
             manifest.srcFile(fullSignDirectory.resolve("android/AndroidManifest.xml"))
         }
     }
