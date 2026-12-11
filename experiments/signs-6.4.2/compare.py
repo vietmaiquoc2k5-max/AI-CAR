@@ -45,4 +45,7 @@ if __name__ == "__main__":
     base.MODEL = args.model
     original_detector = base.Detector
     base.Detector = lambda: original_detector(model=args.model, size=args.size)
-    base.evaluate(args.output)
+    base.evaluate(args.output, runtime_metadata={
+        "runtime": "ONNX Runtime", "runtime_version": ort.__version__, "threads": 4,
+        "independent_split_sha256": base.digest(manifest_path)
+    })

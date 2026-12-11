@@ -1,0 +1,109 @@
+﻿uv.exe : Using Python 3.12.16 environment at: experiments\signs-6.4.2\.convert
+At line:2 char:1
++ & experiments/signs-6.4.2/.tools/bin/uv.exe pip install --python expe ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using Python 3....-6.4.2\.convert:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Resolved 60 packages in 1.93s
+Downloading pygments (1.2MiB)
+Downloading grpcio (5.1MiB)
+Downloading sympy (6.0MiB)
+Downloading onnx (15.6MiB)
+Downloading pillow (6.9MiB)
+Downloading onnx2tf (2.5MiB)
+Downloading keras (1.7MiB)
+Downloading tf-keras (1.6MiB)
+Downloading onnxruntime (12.4MiB)
+Downloading tensorflow (316.5MiB)
+Downloading h5py (2.7MiB)
+Downloading setuptools (1.0MiB)
+Downloading opencv-python (38.3MiB)
+Downloading onnxsim (1.6MiB)
+Downloading tensorboard (5.3MiB)
+Downloading ai-edge-litert (5.8MiB)
+Downloading libclang (25.2MiB)
+Downloading numpy (12.0MiB)
+ Downloaded setuptools
+ Downloaded pygments
+ Downloaded onnxsim
+ Downloaded tf-keras
+ Downloaded keras
+ Downloaded onnx2tf
+ Downloaded h5py
+ Downloaded grpcio
+ Downloaded tensorboard
+ Downloaded ai-edge-litert
+ Downloaded sympy
+ Downloaded pillow
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded onnx
+ Downloaded libclang
+ Downloaded opencv-python
+ Downloaded tensorflow
+Prepared 60 packages in 6m 10s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 60 packages in 2m 09s
+ + absl-py==2.5.1
+ + ai-edge-litert==2.1.2
+ + astunparse==1.6.3
+ + backports-strenum==1.3.1
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + colorama==0.4.6
+ + flatbuffers==25.12.19
+ + gast==0.7.0
+ + google-pasta==0.2.0
+ + grpcio==1.86.0
+ + h5py==3.14.0
+ + idna==3.22
+ + iniconfig==2.3.1
+ + keras==3.16.0
+ + libclang==18.1.1
+ + markdown==3.11.4
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + mdurl==0.1.2
+ + ml-dtypes==0.5.4
+ + mpmath==1.3.0
+ + namex==0.1.0
+ + numpy==2.2.6
+ + onnx==1.20.1
+ + onnx-graphsurgeon==0.6.1
+ + onnx-ir==1.2.0
+ + onnx2tf==2.6.9
+ + onnxoptimizer==0.4.2
+ + onnxruntime==1.26.0
+ + onnxscript==0.6.2
+ + onnxsim==0.6.5
+ + opencv-python==4.13.0.92
+ + opt-einsum==3.4.0
+ + optree==0.20.0
+ + packaging==26.4
+ + pillow==13.0.0
+ + pluggy==1.7.0
+ + protobuf==7.35.1
+ + psutil==5.9.5
+ + pygments==2.21.0
+ + pytest==9.0.2
+ + requests==2.34.2
+ + rich==15.0.0
+ + setuptools==81.0.0
+ + six==1.17.0
+ + sne4onnx==2.0.1
+ + sng4onnx==2.0.1
+ + sympy==1.14.0
+ + tensorboard==2.20.0
+ + tensorboard-data-server==0.7.2
+ + tensorflow==2.20.0
+ + termcolor==3.4.0
+ + tf-keras==2.20.1
+ + tqdm==4.67.1
+ + typing-extensions==4.16.0
+ + urllib3==2.8.0
+ + werkzeug==3.1.9
+ + wheel==0.48.0
+ + wrapt==2.5.2

@@ -7,6 +7,7 @@ import onnxruntime as ort
 from ultralytics import YOLO
 P = Path(__file__).resolve().parent
 report = {}
+assert (P/"models/source.pt").is_file(), "Missing original checkpoint"
 model = YOLO(P/"models/source.pt")
 assert len(model.names) == 82
 for size in (640, 512, 416):
@@ -23,4 +24,5 @@ for size in (640, 512, 416):
 options = ort.SessionOptions()
 options.optimized_model_filepath = str(P/"models/optimized-640.onnx")
 options.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_EXTENDED
-ort.InferenceSession(str(P.parent/"pretrained/yolo11s-vietnam/best.onnx"), options)
+if not (P/"models/optimized-640.onnx").exists():
+    ort.InferenceSession(str(P.parent/"pretrained/yolo11s-vietnam/best.onnx"), options)

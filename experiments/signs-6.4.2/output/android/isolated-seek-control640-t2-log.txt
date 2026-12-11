@@ -1,0 +1,216 @@
+﻿--------- beginning of main
+12-11 11:47:47.077 13884 13884 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10241/pid_13884
+12-11 11:47:47.083 13884 13884 I Zygote  : Process 13884 created for com.aidrive.signs642
+12-11 11:47:47.083 13884 13884 I idrive.signs642: Late-enabling -Xcheck:jni
+12-11 11:47:47.130 13884 13884 I idrive.signs642: Using generational CollectorTypeCMC GC.
+12-11 11:47:47.131 13884 13884 W idrive.signs642: Unexpected CPU variant for x86: x86_64.
+12-11 11:47:47.131 13884 13884 W idrive.signs642: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 11:47:47.144 13884 13884 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 11:47:47.596 13884 13884 D nativeloader: Configuring clns-9 for other apk /data/app/~~vQN8ippXSaTwEjUZnZBtSg==/com.aidrive.signs642-tC0FGAqfTPvg0TwZkLTDdA==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~vQN8ippXSaTwEjUZnZBtSg==/com.aidrive.signs642-tC0FGAqfTPvg0TwZkLTDdA==/lib/x86_64:/data/app/~~vQN8ippXSaTwEjUZnZBtSg==/com.aidrive.signs642-tC0FGAqfTPvg0TwZkLTDdA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.signs642
+12-11 11:47:47.598 13884 13884 D CompatChangeReporter: Compat change id reported: 202956589; UID 10241; state: ENABLED
+12-11 11:47:47.619 13884 13884 V GraphicsEnvironment: Currently set values for:
+12-11 11:47:47.619 13884 13884 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 11:47:47.619 13884 13884 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 11:47:47.619 13884 13884 V GraphicsEnvironment: com.aidrive.signs642 is not listed in per-application setting
+12-11 11:47:47.620 13884 13884 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 11:47:47.621 13884 13884 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 11:47:47.663 13884 13884 D nativeloader: Load /data/app/~~vQN8ippXSaTwEjUZnZBtSg==/com.aidrive.signs642-tC0FGAqfTPvg0TwZkLTDdA==/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~vQN8ippXSaTwEjUZnZBtSg==/com.aidrive.signs642-tC0FGAqfTPvg0TwZkLTDdA==/base.apk): ok
+12-11 11:47:47.665 13884 13884 E idrive.signs642: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: Unable to initialize telemetry
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 11:47:47.666 13884 13884 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 11:47:47.669 13884 13884 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-11 11:47:47.710 13884 13884 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-11 11:47:47.710 13884 13884 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+--------- beginning of system
+12-11 11:47:47.760 13884 13914 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 11:47:47.825 13884 13884 D CompatChangeReporter: Compat change id reported: 309578419; UID 10241; state: ENABLED
+12-11 11:47:47.852 13884 13914 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 11:47:47.852 13884 13914 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 11:47:47.852 13884 13914 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 11:47:47.870 13884 13914 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 11:47:47.876 13884 13884 D CompatChangeReporter: Compat change id reported: 349153669; UID 10241; state: ENABLED
+12-11 11:47:47.883 13884 13884 W HWUI    : Unknown dataspace 0
+12-11 11:47:47.900 13884 13922 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 11:47:47.907 13884 13884 D VRI[OptimizedSignBenchmark]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 11:47:47.907 13884 13884 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@b4668b9
+12-11 11:47:47.908 13884 13884 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 11:47:47.918 13884 13884 I Surface : Creating surface for consumer unnamed-13884-0 with slotExpansion=1 for 64 slots
+12-11 11:47:47.918 13884 13884 I Surface : Creating surface for consumer VRI[OptimizedSignBenchmark]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 11:47:48.164 13884 13884 D InsetsController: hide(ime())
+12-11 11:47:48.165 13884 13884 I ImeTracker: com.aidrive.signs642:325cdf5d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 11:47:48.930 13884 13919 I idrive.signs642: Using smaps_rollup for pss collection
+12-11 11:47:48.947 13884 13919 D nativeloader: Load /data/app/~~vQN8ippXSaTwEjUZnZBtSg==/com.aidrive.signs642-tC0FGAqfTPvg0TwZkLTDdA==/lib/x86_64/libonnxruntime4j_jni.so using class loader ns clns-9 (caller=/data/app/~~vQN8ippXSaTwEjUZnZBtSg==/com.aidrive.signs642-tC0FGAqfTPvg0TwZkLTDdA==/base.apk): ok
+12-11 11:47:48.993 13884 13919 W onnxruntime:  [W:onnxruntime:ort-java, telemetry_1ds.cc:414 Initialize] Android telemetry is unavailable because the 1DS Java HttpClient was not initialized
+12-11 11:47:49.227 13884 13898 E System  : Uncaught exception thrown by finalizer
+12-11 11:47:49.228 13884 13898 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-11 11:47:49.228 13884 13898 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-11 11:47:49.228 13884 13898 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-11 11:47:49.228 13884 13898 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-11 11:47:49.228 13884 13898 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-11 11:47:49.228 13884 13898 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-11 11:47:49.228 13884 13898 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-11 11:47:49.228 13884 13898 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-11 11:47:49.228 13884 13898 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-11 11:47:49.228 13884 13898 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 11:47:49.722 13884 13895 I idrive.signs642: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 11:47:51.845 13884 13974 D nativeloader: Load /data/app/~~vQN8ippXSaTwEjUZnZBtSg==/com.aidrive.signs642-tC0FGAqfTPvg0TwZkLTDdA==/lib/x86_64/liblitert_jni.so using class loader ns clns-9 (caller=/data/app/~~vQN8ippXSaTwEjUZnZBtSg==/com.aidrive.signs642-tC0FGAqfTPvg0TwZkLTDdA==/base.apk): ok
+12-11 11:47:51.858 13884 13974 I litert  : [litert_runtime_builtin.cc:63] Loaded runtime library and found kLiteRtRuntimeBuiltin.
+12-11 11:47:51.858 13884 13974 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 11:47:51.859 13884 13974 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 11:47:51.859 13884 13974 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 11:47:51.860 13884 13974 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 11:47:51.870 13884 13974 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e535f0, name=LiteRT GPU
+12-11 11:47:51.871 13884 13974 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 11:47:51.871 13884 13974 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e55a40, name=CpuAccelerator
+12-11 11:47:51.871 13884 13974 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 11:47:51.886 13884 13974 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 11:47:51.886 13884 13974 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 11:47:51.898 13884 13974 I tflite  : Initialized TensorFlow Lite runtime.
+12-11 11:47:51.905 13884 13974 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 11:47:51.906 13884 13974 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 11:47:51.927 13884 13974 E native  : E0000 00:00:1796964471.927158   13974 delegate_opengl.cc:442] Failed to get or create delegate OpenGL environment: INTERNAL: [GL_INVALID_ENUM]: An unacceptable value is specified for an enumerated argument.
+12-11 11:47:51.927 13884 13974 E native  : === Source Location Trace: === 
+12-11 11:47:51.927 13884 13974 E native  : third_party/ml_drift/pelong/gl_errors.cc:71
+12-11 11:47:51.927 13884 13974 E native  : third_party/ml_drift/pelong/request_gpu_info.cc:173
+12-11 11:47:51.927 13884 13974 E native  : third_party/ml_drift/pelong/egl_environment.cc:110
+12-11 11:47:51.927 13884 13974 E native  : third_party/ml_drift/pelong/egl_environment.cc:65
+12-11 11:47:51.927 13884 13974 E native  : third_party/odml/litert/ml_drift/delegate/delegate_opengl.cc:171
+12-11 11:47:51.927 13884 13974 E litert  : [litert_compiled_model_jni.cc:778] Failed to create compiled model: Failed to compile model
+12-11 11:47:51.928 13884 13974 W YOLO    : GPU initialization or warmup failed; falling back to CPU
+12-11 11:47:51.928 13884 13974 W YOLO    : com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromAsset(Native Method)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromAsset(Model.kt:56)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromAsset(Model.kt:0)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset(Model.kt:527)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset$default(Model.kt:506)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:589)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.createWithAccelerator(Yolo26nDetector.kt:428)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.create(Yolo26nDetector.kt:386)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$lambda$21(OptimizedSignBenchmark.kt:216)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$worker$lambda$14(OptimizedSignBenchmark.kt:187)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda9.run(D8$$SyntheticClass:0)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 11:47:51.928 13884 13974 W YOLO    : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 11:47:51.933 13884 13974 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 11:47:51.933 13884 13974 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 11:47:51.935 13884 13974 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-11 11:47:51.936 13884 13974 I tflite  : Replacing 404 out of 414 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 13 partitions for subgraph 0 (main).
+12-11 11:47:51.950 13884 13974 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 11:47:52.868 13884 13995 D ProfileInstaller: Installing profile for com.aidrive.signs642
+12-11 11:48:12.118 13884 13974 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e55a40, name=CpuAccelerator
+12-11 11:48:12.118 13884 13974 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e535f0, name=LiteRT GPU
+12-11 11:48:12.907 13884 14341 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 11:48:12.909 13884 14341 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 11:48:12.909 13884 14341 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 11:48:12.910 13884 14341 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 11:48:12.912 13884 14341 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e57640, name=LiteRT GPU
+12-11 11:48:12.912 13884 14341 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 11:48:12.912 13884 14341 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e518a0, name=CpuAccelerator
+12-11 11:48:12.912 13884 14341 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 11:48:12.916 13884 14341 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 11:48:12.917 13884 14341 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 11:48:12.920 13884 14341 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 11:48:12.922 13884 14341 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 11:48:12.971 13884 14341 E native  : E0000 00:00:1796964492.971955   14341 delegate_opengl.cc:442] Failed to get or create delegate OpenGL environment: INTERNAL: [GL_INVALID_ENUM]: An unacceptable value is specified for an enumerated argument.
+12-11 11:48:12.971 13884 14341 E native  : === Source Location Trace: ===
+12-11 11:48:12.971 13884 14341 E native  : third_party/ml_drift/pelong/gl_errors.cc:71
+12-11 11:48:12.971 13884 14341 E native  : third_party/ml_drift/pelong/request_gpu_info.cc:173
+12-11 11:48:12.971 13884 14341 E native  : third_party/ml_drift/pelong/egl_environment.cc:110
+12-11 11:48:12.971 13884 14341 E native  : third_party/ml_drift/pelong/egl_environment.cc:65
+12-11 11:48:12.971 13884 14341 E native  : third_party/odml/litert/ml_drift/delegate/delegate_opengl.cc:171
+12-11 11:48:12.972 13884 14341 E litert  : [litert_compiled_model_jni.cc:778] Failed to create compiled model: Failed to compile model
+12-11 11:48:12.973 13884 14341 W YOLO    : GPU initialization or warmup failed; falling back to CPU
+12-11 11:48:12.973 13884 14341 W YOLO    : com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromAsset(Native Method)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromAsset(Model.kt:56)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromAsset(Model.kt:0)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset(Model.kt:527)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset$default(Model.kt:506)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:589)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.createWithAccelerator(Yolo26nDetector.kt:428)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.create(Yolo26nDetector.kt:386)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$lambda$21(OptimizedSignBenchmark.kt:216)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$worker$lambda$14(OptimizedSignBenchmark.kt:187)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda9.run(D8$$SyntheticClass:0)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 11:48:12.973 13884 14341 W YOLO    : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 11:48:12.983 13884 14341 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 11:48:12.984 13884 14341 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 11:48:12.984 13884 14341 I tflite  : Replacing 404 out of 414 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 13 partitions for subgraph 0 (main).
+12-11 11:48:12.992 13884 14341 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 11:48:33.174 13884 14341 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e518a0, name=CpuAccelerator
+12-11 11:48:33.175 13884 14341 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e57640, name=LiteRT GPU
+12-11 11:48:34.175 13884 14492 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 11:48:34.176 13884 14492 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 11:48:34.176 13884 14492 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 11:48:34.177 13884 14492 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 11:48:34.179 13884 14492 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e518a0, name=LiteRT GPU
+12-11 11:48:34.179 13884 14492 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 11:48:34.179 13884 14492 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e563e0, name=CpuAccelerator
+12-11 11:48:34.179 13884 14492 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 11:48:34.183 13884 14492 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 11:48:34.183 13884 14492 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 11:48:34.185 13884 14492 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 11:48:34.186 13884 14492 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 11:48:34.204 13884 14492 E native  : E0000 00:00:1796964514.204359   14492 delegate_opengl.cc:442] Failed to get or create delegate OpenGL environment: INTERNAL: [GL_INVALID_ENUM]: An unacceptable value is specified for an enumerated argument.
+12-11 11:48:34.204 13884 14492 E native  : === Source Location Trace: ===
+12-11 11:48:34.204 13884 14492 E native  : third_party/ml_drift/pelong/gl_errors.cc:71
+12-11 11:48:34.204 13884 14492 E native  : third_party/ml_drift/pelong/request_gpu_info.cc:173
+12-11 11:48:34.204 13884 14492 E native  : third_party/ml_drift/pelong/egl_environment.cc:110
+12-11 11:48:34.204 13884 14492 E native  : third_party/ml_drift/pelong/egl_environment.cc:65
+12-11 11:48:34.204 13884 14492 E native  : third_party/odml/litert/ml_drift/delegate/delegate_opengl.cc:171
+12-11 11:48:34.205 13884 14492 E litert  : [litert_compiled_model_jni.cc:778] Failed to create compiled model: Failed to compile model
+12-11 11:48:34.206 13884 14492 W YOLO    : GPU initialization or warmup failed; falling back to CPU
+12-11 11:48:34.206 13884 14492 W YOLO    : com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromAsset(Native Method)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromAsset(Model.kt:56)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromAsset(Model.kt:0)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset(Model.kt:527)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset$default(Model.kt:506)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:589)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.createWithAccelerator(Yolo26nDetector.kt:428)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.create(Yolo26nDetector.kt:386)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$lambda$21(OptimizedSignBenchmark.kt:216)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$worker$lambda$14(OptimizedSignBenchmark.kt:187)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda9.run(D8$$SyntheticClass:0)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 11:48:34.206 13884 14492 W YOLO    : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 11:48:34.208 13884 14492 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 11:48:34.208 13884 14492 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 11:48:34.209 13884 14492 I tflite  : Replacing 404 out of 414 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 13 partitions for subgraph 0 (main).
+12-11 11:48:34.214 13884 14492 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 11:48:42.685 13884 13896 I idrive.signs642: Background young concurrent mark compact GC freed 1468KB AllocSpace bytes, 9(19MB) LOS objects, 50% free, 20MB/41MB, paused 34us,6.491ms total 51.663ms
+12-11 11:48:54.359 13884 14492 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e563e0, name=CpuAccelerator
+12-11 11:48:54.359 13884 14492 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e518a0, name=LiteRT GPU
+12-11 11:48:55.050 13884 13919 I Signs642: COMPLETE report-1796964535044.json

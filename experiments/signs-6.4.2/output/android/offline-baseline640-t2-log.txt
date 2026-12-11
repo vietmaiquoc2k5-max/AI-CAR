@@ -1,0 +1,641 @@
+﻿--------- beginning of main
+12-11 12:32:07.782 18336 18336 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10241/pid_18336
+12-11 12:32:07.808 18336 18336 I Zygote  : Process 18336 created for com.aidrive.signs642
+12-11 12:32:07.808 18336 18336 I idrive.signs642: Late-enabling -Xcheck:jni
+12-11 12:32:07.858 18336 18336 I idrive.signs642: Using generational CollectorTypeCMC GC.
+12-11 12:32:07.859 18336 18336 W idrive.signs642: Unexpected CPU variant for x86: x86_64.
+12-11 12:32:07.859 18336 18336 W idrive.signs642: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 12:32:07.912 18336 18336 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 12:32:08.188 18336 18336 D nativeloader: Configuring clns-9 for other apk /data/app/~~IFBC14Lv7YoKxrdVzUeeLQ==/com.aidrive.signs642-3A70O9wVNxfNfMhBWGydJw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~IFBC14Lv7YoKxrdVzUeeLQ==/com.aidrive.signs642-3A70O9wVNxfNfMhBWGydJw==/lib/x86_64:/data/app/~~IFBC14Lv7YoKxrdVzUeeLQ==/com.aidrive.signs642-3A70O9wVNxfNfMhBWGydJw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.signs642
+12-11 12:32:08.208 18336 18336 D CompatChangeReporter: Compat change id reported: 202956589; UID 10241; state: ENABLED
+12-11 12:32:08.237 18336 18336 V GraphicsEnvironment: Currently set values for:
+12-11 12:32:08.238 18336 18336 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 12:32:08.239 18336 18336 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 12:32:08.239 18336 18336 V GraphicsEnvironment: com.aidrive.signs642 is not listed in per-application setting
+12-11 12:32:08.239 18336 18336 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 12:32:08.243 18336 18336 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 12:32:08.353 18336 18336 D nativeloader: Load /data/app/~~IFBC14Lv7YoKxrdVzUeeLQ==/com.aidrive.signs642-3A70O9wVNxfNfMhBWGydJw==/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~IFBC14Lv7YoKxrdVzUeeLQ==/com.aidrive.signs642-3A70O9wVNxfNfMhBWGydJw==/base.apk): ok
+12-11 12:32:08.358 18336 18336 E idrive.signs642: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: Unable to initialize telemetry
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 12:32:08.364 18336 18336 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 12:32:08.379 18336 18336 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-11 12:32:08.514 18336 18336 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-11 12:32:08.515 18336 18336 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+--------- beginning of system
+12-11 12:32:08.602 18336 18351 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 12:32:08.759 18336 18351 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 12:32:08.761 18336 18351 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 12:32:08.769 18336 18351 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 12:32:08.833 18336 18336 D CompatChangeReporter: Compat change id reported: 309578419; UID 10241; state: ENABLED
+12-11 12:32:08.834 18336 18351 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 12:32:08.938 18336 18336 D CompatChangeReporter: Compat change id reported: 349153669; UID 10241; state: ENABLED
+12-11 12:32:08.940 18336 18336 W HWUI    : Unknown dataspace 0
+12-11 12:32:09.023 18336 18336 D VRI[OptimizedSignBenchmark]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 12:32:09.024 18336 18336 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@b4668b9
+12-11 12:32:09.027 18336 18336 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 12:32:09.053 18336 18358 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 12:32:09.147 18336 18336 I Surface : Creating surface for consumer unnamed-18336-0 with slotExpansion=1 for 64 slots
+12-11 12:32:09.150 18336 18336 I Surface : Creating surface for consumer VRI[OptimizedSignBenchmark]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 12:32:09.651 18336 18346 I HWUI    : Davey! duration=1066ms; Flags=1, FrameTimelineVsyncId=155779, IntendedVsync=8722018671724, Vsync=8722452005040, InputEventId=0, HandleInputStart=8722459472974, AnimationStart=8722459481947, PerformTraversalsStart=8722459637150, DrawStart=8722671458890, FrameDeadline=8722035338390, FrameStartTime=8722459238861, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=8722452005040, SyncQueued=8722679258522, SyncStart=8722681541436, IssueDrawCommandsStart=8722681803333, SwapBuffers=8722782108534, FrameCompleted=8723087680084, DequeueBufferDuration=6787, QueueBufferDuration=312714, GpuCompleted=8723087680084, SwapBuffersCompleted=8723066859227, DisplayPresentTime=0, CommandSubmissionCompleted=8722782108534, 
+12-11 12:32:09.727 18336 18336 D InsetsController: hide(ime())
+12-11 12:32:09.729 18336 18336 I ImeTracker: com.aidrive.signs642:b043eb3e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 12:32:11.440 18336 18341 I idrive.signs642: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 12:32:11.559 18336 18355 I idrive.signs642: Using smaps_rollup for pss collection
+12-11 12:32:11.600 18336 18355 D nativeloader: Load /data/app/~~IFBC14Lv7YoKxrdVzUeeLQ==/com.aidrive.signs642-3A70O9wVNxfNfMhBWGydJw==/lib/x86_64/libonnxruntime4j_jni.so using class loader ns clns-9 (caller=/data/app/~~IFBC14Lv7YoKxrdVzUeeLQ==/com.aidrive.signs642-3A70O9wVNxfNfMhBWGydJw==/base.apk): ok
+12-11 12:32:11.723 18336 18355 W onnxruntime:  [W:onnxruntime:ort-java, telemetry_1ds.cc:414 Initialize] Android telemetry is unavailable because the 1DS Java HttpClient was not initialized
+12-11 12:32:11.796 18336 18344 E System  : Uncaught exception thrown by finalizer
+12-11 12:32:11.799 18336 18344 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-11 12:32:11.799 18336 18344 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-11 12:32:11.799 18336 18344 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-11 12:32:11.799 18336 18344 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-11 12:32:11.799 18336 18344 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-11 12:32:11.799 18336 18344 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-11 12:32:11.799 18336 18344 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-11 12:32:11.799 18336 18344 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-11 12:32:11.799 18336 18344 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-11 12:32:11.799 18336 18344 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 12:32:12.029 18336 18342 I idrive.signs642: Background young concurrent mark compact GC freed 124KB AllocSpace bytes, 0(0B) LOS objects, 0% free, 86MB/86MB, paused 1.160ms,3.016ms total 143.212ms
+12-11 12:32:12.070 18336 18342 I idrive.signs642: Background concurrent mark compact GC freed 56KB AllocSpace bytes, 1(36MB) LOS objects, 32% free, 50MB/74MB, paused 752us,5.207ms total 41.468ms
+12-11 12:32:14.969 18336 18375 D ProfileInstaller: Installing profile for com.aidrive.signs642
+12-11 12:32:15.719 18336 18377 D nativeloader: Load /data/app/~~IFBC14Lv7YoKxrdVzUeeLQ==/com.aidrive.signs642-3A70O9wVNxfNfMhBWGydJw==/lib/x86_64/liblitert_jni.so using class loader ns clns-9 (caller=/data/app/~~IFBC14Lv7YoKxrdVzUeeLQ==/com.aidrive.signs642-3A70O9wVNxfNfMhBWGydJw==/base.apk): ok
+12-11 12:32:15.727 18336 18377 I litert  : [litert_runtime_builtin.cc:63] Loaded runtime library and found kLiteRtRuntimeBuiltin.
+12-11 12:32:15.727 18336 18377 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 12:32:15.727 18336 18377 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 12:32:15.727 18336 18377 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 12:32:15.729 18336 18377 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 12:32:15.730 18336 18377 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e53660, name=LiteRT GPU
+12-11 12:32:15.730 18336 18377 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 12:32:15.730 18336 18377 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e571e0, name=CpuAccelerator
+12-11 12:32:15.730 18336 18377 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 12:32:15.739 18336 18377 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 12:32:15.739 18336 18377 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 12:32:15.739 18336 18377 I tflite  : Initialized TensorFlow Lite runtime.
+12-11 12:32:15.745 18336 18377 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 12:32:15.746 18336 18377 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 12:32:15.750 18336 18376 I Signs642: decoder color_standard=1 full_range=false
+12-11 12:32:15.755 18336 18376 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-11 12:32:15.756 18336 18376 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-11 12:32:15.757 18336 18376 I MediaCodec: Retry enabled for HDCP failure
+12-11 12:32:15.764 18336 18377 E native  : E0000 00:00:1796967135.764838   18377 delegate_opengl.cc:442] Failed to get or create delegate OpenGL environment: INTERNAL: [GL_INVALID_ENUM]: An unacceptable value is specified for an enumerated argument.
+12-11 12:32:15.764 18336 18377 E native  : === Source Location Trace: ===
+12-11 12:32:15.764 18336 18377 E native  : third_party/ml_drift/pelong/gl_errors.cc:71
+12-11 12:32:15.764 18336 18377 E native  : third_party/ml_drift/pelong/request_gpu_info.cc:173
+12-11 12:32:15.764 18336 18377 E native  : third_party/ml_drift/pelong/egl_environment.cc:110
+12-11 12:32:15.764 18336 18377 E native  : third_party/ml_drift/pelong/egl_environment.cc:65
+12-11 12:32:15.764 18336 18377 E native  : third_party/odml/litert/ml_drift/delegate/delegate_opengl.cc:171
+12-11 12:32:15.766 18336 18377 E litert  : [litert_compiled_model_jni.cc:778] Failed to create compiled model: Failed to compile model
+12-11 12:32:15.768 18336 18377 W YOLO    : GPU initialization or warmup failed; falling back to CPU
+12-11 12:32:15.768 18336 18377 W YOLO    : com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromAsset(Native Method)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromAsset(Model.kt:56)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromAsset(Model.kt:0)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset(Model.kt:527)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset$default(Model.kt:506)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:589)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.createWithAccelerator(Yolo26nDetector.kt:428)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.create(Yolo26nDetector.kt:386)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$lambda$22(OptimizedSignBenchmark.kt:221)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda10.invoke(D8$$SyntheticClass:0)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$worker$lambda$15(OptimizedSignBenchmark.kt:192)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda12.run(D8$$SyntheticClass:0)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 12:32:15.768 18336 18377 W YOLO    : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 12:32:15.775 18336 18377 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 12:32:15.775 18336 18377 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 12:32:15.777 18336 18377 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-11 12:32:15.778 18336 18377 I tflite  : Replacing 404 out of 414 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 13 partitions for subgraph 0 (main).
+12-11 12:32:15.794 18336 18376 I ApexCodecsLazy: ApexCodecs loaded
+12-11 12:32:15.794 18336 18376 I Codec2Client: Available Codec2 services: "default" "software" "__ApexCodecs__"
+12-11 12:32:15.798 18336 18377 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 12:32:15.799 18336 18376 W idrive.signs642: Failed to query component store for system resources: 6
+12-11 12:32:15.802 18336 18379 D CCodec  : allocate(c2.goldfish.h264.decoder)
+12-11 12:32:15.806 18336 18379 I CCodec  : setting up 'default' as default (vendor) store
+12-11 12:32:15.813 18336 18379 I CCodec  : Created component [c2.goldfish.h264.decoder] for [c2.goldfish.h264.decoder]
+12-11 12:32:15.814 18336 18379 D CCodecConfig: read media type: video/avc
+12-11 12:32:15.814 18336 18379 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+12-11 12:32:15.814 18336 18379 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-11 12:32:15.814 18336 18379 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-11 12:32:15.814 18336 18379 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-11 12:32:15.814 18336 18379 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-11 12:32:15.814 18336 18379 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-11 12:32:15.814 18336 18379 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-11 12:32:15.814 18336 18379 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-11 12:32:15.814 18336 18379 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-11 12:32:15.815 18336 18379 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+12-11 12:32:15.815 18336 18379 D ReflectedParamUpdater: ignored struct field raw.hdr-static-info.mastering
+12-11 12:32:15.815 18336 18379 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+12-11 12:32:15.815 18336 18379 D CCodecConfig: c2 config diff is Dict {
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 coded.pl.level = 20496
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 default.color.matrix = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 default.color.primaries = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 default.color.range = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 default.color.transfer = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 6291456
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   Buffer input.hdr10-plus-info.value = {
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   }
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   string input.media-type.value = "video/avc"
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 output.delay.value = 8
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   Buffer output.hdr10-plus-info.value = {
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   }
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   string output.media-type.value = "video/raw"
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 raw.color.range = 2
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 raw.max-size.height = 240
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 raw.max-size.width = 320
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 raw.pixel-format.value = 35
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::i32 raw.rotation.flip = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::i32 raw.rotation.value = 0
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2::u32 raw.sar.height = 1
+12-11 12:32:15.815 18336 18379 D CCodecConfig:   c2:
+12-11 12:32:15.815 18336 18379 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-11 12:32:15.822 18336 18376 I MediaCodec: media_quality service unavailable, skipping updatePictureProfile
+12-11 12:32:15.822 18336 18379 D CCodec  : [c2.goldfish.h264.decoder] buffers are bound to CCodec for this session
+12-11 12:32:15.822 18336 18379 D CCodecConfig: no c2 equivalents for color-format
+12-11 12:32:15.822 18336 18379 D CCodecConfig: no c2 equivalents for track-id
+12-11 12:32:15.822 18336 18379 D CCodecConfig: no c2 equivalents for frame-count
+12-11 12:32:15.822 18336 18379 D CCodecConfig: no c2 equivalents for language
+12-11 12:32:15.822 18336 18379 D CCodecConfig: no c2 equivalents for color-standard
+12-11 12:32:15.823 18336 18379 D CCodecConfig: no c2 equivalents for display-width
+12-11 12:32:15.823 18336 18379 D CCodecConfig: no c2 equivalents for csd-1
+12-11 12:32:15.823 18336 18379 D CCodecConfig: no c2 equivalents for durationUs
+12-11 12:32:15.823 18336 18379 D CCodecConfig: no c2 equivalents for display-height
+12-11 12:32:15.823 18336 18379 D CCodecConfig: no c2 equivalents for flags
+12-11 12:32:15.823 18336 18379 D CCodecConfig: c2 config diff is   c2::u32 coded.pl.level = 20491
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 coded.pl.profile = 20484
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 default.color.matrix = 1
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 default.color.primaries = 1
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 default.color.range = 2
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 default.color.transfer = 3
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 raw.size.height = 1080
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 raw.size.width = 1920
+12-11 12:32:15.823 18336 18379 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-11 12:32:15.823 18336 18379 D CCodec  : client requested max input size 203391, which is smaller than what component recommended (6291456); overriding with component recommendation.
+12-11 12:32:15.823 18336 18379 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-11 12:32:15.823 18336 18379 D CCodec  : encoding statistics level = 0
+12-11 12:32:15.823 18336 18379 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t height = 1080
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t level = 2048
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t max-input-size = 6291456
+12-11 12:32:15.823 18336 18379 D CCodec  :   string mime = "video/avc"
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t profile = 8
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t width = 1920
+12-11 12:32:15.823 18336 18379 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-11 12:32:15.823 18336 18379 D CCodec  : }
+12-11 12:32:15.823 18336 18379 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t android._color-format = 2135033992
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t android._video-scaling = 1
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t rotation-degrees = 0
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t color-standard = 0
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t color-range = 2
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t color-transfer = 0
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t sar-height = 1
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t sar-width = 1
+12-11 12:32:15.823 18336 18379 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t width = 1920
+12-11 12:32:15.823 18336 18379 D CCodec  :   Buffer hdr10-plus-info = {
+12-11 12:32:15.823 18336 18379 D CCodec  :   }
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t height = 1080
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t max-height = 240
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t max-width = 320
+12-11 12:32:15.823 18336 18379 D CCodec  :   string mime = "video/raw"
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t android._dataspace = 268435456
+12-11 12:32:15.823 18336 18379 D CCodec  :   int32_t color-format = 2135033992
+12-11 12:32:15.823 18336 18379 D CCodec  : }
+12-11 12:32:15.823 18336 18379 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+12-11 12:32:15.823 18336 18379 D CCodecConfig: c2 config diff is   c2::u32 raw.color.matrix = 1
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 raw.color.primaries = 1
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 raw.color.transfer = 3
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 raw.max-size.height = 1080
+12-11 12:32:15.823 18336 18379 D CCodecConfig:   c2::u32 raw.max-size.width = 1920
+12-11 12:32:15.823 18336 18379 E idrive.signs642: Failed to query component interface for required system resources: 6
+12-11 12:32:15.825 18336 18379 D C2Store : Using DMABUF Heaps
+12-11 12:32:15.827 18336 18379 D CCodecBufferChannel: [c2.goldfish.h264.decoder#822] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+12-11 12:32:15.829 18336 18379 D CCodecBufferChannel: [c2.goldfish.h264.decoder#822] Configured output block pool ids 1 => OK
+12-11 12:32:15.856 18336 18378 W idrive.signs642: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+12-11 12:32:16.029 18336 18379 D CCodecConfig: c2 config diff is   c2::u32 raw.crop.height = 1080
+12-11 12:32:16.029 18336 18379 D CCodecConfig:   c2::u32 raw.crop.left = 0
+12-11 12:32:16.029 18336 18379 D CCodecConfig:   c2::u32 raw.crop.top = 0
+12-11 12:32:16.029 18336 18379 D CCodecConfig:   c2::u32 raw.crop.width = 1920
+12-11 12:32:16.030 18336 18379 D CCodecBuffers: [c2.goldfish.h264.decoder#822:2D-BB-Output] updating image-data
+12-11 12:32:16.030 18336 18379 D CCodecBuffers: [c2.goldfish.h264.decoder#822:2D-BB-Output] updating stride = 1920, width: 1920, height: 1080
+12-11 12:32:16.030 18336 18379 D CCodecBuffers: [c2.goldfish.h264.decoder#822:2D-BB-Output] updating vstride = 1080
+12-11 12:32:21.015 18336 18378 D AidlBufferPool: bufferpool2 0x77ecb7e599a8 : 5(31457280 size) total buffers - 4(25165824 size) used buffers - 154/159 (recycle/alloc) - 5/156 (fetch/transfer)
+12-11 12:32:26.136 18336 18367 D AidlBufferPool: bufferpool2 0x77ecb7e599a8 : 5(31457280 size) total buffers - 5(31457280 size) used buffers - 309/314 (recycle/alloc) - 5/310 (fetch/transfer)
+12-11 12:32:31.256 18336 18378 D AidlBufferPool: bufferpool2 0x77ecb7e599a8 : 5(31457280 size) total buffers - 4(25165824 size) used buffers - 463/468 (recycle/alloc) - 5/465 (fetch/transfer)
+12-11 12:32:35.959 18336 18378 D CCodecBufferChannel: [c2.goldfish.h264.decoder#822] MediaCodec discarded an unknown buffer
+12-11 12:32:35.959 18336 18378 D CCodecBufferChannel: [c2.goldfish.h264.decoder#822] MediaCodec discarded an unknown buffer
+12-11 12:32:35.959 18336 18378 D CCodecBufferChannel: [c2.goldfish.h264.decoder#822] MediaCodec discarded an unknown buffer
+12-11 12:32:35.960 18336 18378 D CCodecBufferChannel: [c2.goldfish.h264.decoder#822] MediaCodec discarded an unknown buffer
+12-11 12:32:35.960 18336 18378 D CCodecBufferChannel: [c2.goldfish.h264.decoder#822] MediaCodec discarded an unknown buffer
+12-11 12:32:35.961 18336 18378 D CCodecBufferChannel: [c2.goldfish.h264.decoder#822] MediaCodec discarded an unknown buffer
+12-11 12:32:35.971 18336 18410 D CCodec  : hold CodecLooper(1) until release
+12-11 12:32:35.984 18336 18377 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e571e0, name=CpuAccelerator
+12-11 12:32:35.985 18336 18377 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e53660, name=LiteRT GPU
+12-11 12:32:36.000 18336 18413 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 12:32:36.000 18336 18413 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 12:32:36.000 18336 18413 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 12:32:36.003 18336 18413 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 12:32:36.005 18336 18413 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e571e0, name=LiteRT GPU
+12-11 12:32:36.005 18336 18413 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 12:32:36.005 18336 18413 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e58e50, name=CpuAccelerator
+12-11 12:32:36.005 18336 18413 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 12:32:36.012 18336 18413 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 12:32:36.012 18336 18413 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 12:32:36.022 18336 18413 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 12:32:36.023 18336 18413 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 12:32:36.036 18336 18412 I Signs642: decoder color_standard=1 full_range=false
+12-11 12:32:36.038 18336 18412 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-11 12:32:36.039 18336 18412 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-11 12:32:36.040 18336 18412 I MediaCodec: Retry enabled for HDCP failure
+12-11 12:32:36.041 18336 18413 E native  : E0000 00:00:1796967156.040975   18413 delegate_opengl.cc:442] Failed to get or create delegate OpenGL environment: INTERNAL: [GL_INVALID_ENUM]: An unacceptable value is specified for an enumerated argument.
+12-11 12:32:36.041 18336 18413 E native  : === Source Location Trace: ===
+12-11 12:32:36.041 18336 18413 E native  : third_party/ml_drift/pelong/gl_errors.cc:71
+12-11 12:32:36.041 18336 18413 E native  : third_party/ml_drift/pelong/request_gpu_info.cc:173
+12-11 12:32:36.041 18336 18413 E native  : third_party/ml_drift/pelong/egl_environment.cc:110
+12-11 12:32:36.041 18336 18413 E native  : third_party/ml_drift/pelong/egl_environment.cc:65
+12-11 12:32:36.041 18336 18413 E native  : third_party/odml/litert/ml_drift/delegate/delegate_opengl.cc:171
+12-11 12:32:36.041 18336 18413 E litert  : [litert_compiled_model_jni.cc:778] Failed to create compiled model: Failed to compile model
+12-11 12:32:36.042 18336 18413 W YOLO    : GPU initialization or warmup failed; falling back to CPU
+12-11 12:32:36.042 18336 18413 W YOLO    : com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromAsset(Native Method)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromAsset(Model.kt:56)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromAsset(Model.kt:0)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset(Model.kt:527)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset$default(Model.kt:506)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:589)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.createWithAccelerator(Yolo26nDetector.kt:428)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.create(Yolo26nDetector.kt:386)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$lambda$22(OptimizedSignBenchmark.kt:221)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda10.invoke(D8$$SyntheticClass:0)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$worker$lambda$15(OptimizedSignBenchmark.kt:192)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda12.run(D8$$SyntheticClass:0)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 12:32:36.042 18336 18413 W YOLO    : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 12:32:36.044 18336 18412 W idrive.signs642: Failed to query component store for system resources: 6
+12-11 12:32:36.047 18336 18413 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 12:32:36.047 18336 18413 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 12:32:36.047 18336 18415 D CCodec  : allocate(c2.goldfish.h264.decoder)
+12-11 12:32:36.048 18336 18413 I tflite  : Replacing 404 out of 414 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 13 partitions for subgraph 0 (main).
+12-11 12:32:36.053 18336 18413 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 12:32:36.054 18336 18415 I CCodec  : setting up 'default' as default (vendor) store
+12-11 12:32:36.059 18336 18415 W idrive.signs642: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+12-11 12:32:36.059 18336 18415 I CCodec  : Created component [c2.goldfish.h264.decoder] for [c2.goldfish.h264.decoder]
+12-11 12:32:36.061 18336 18415 D CCodecConfig: read media type: video/avc
+12-11 12:32:36.065 18336 18415 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+12-11 12:32:36.071 18336 18415 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-11 12:32:36.072 18336 18415 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-11 12:32:36.072 18336 18415 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-11 12:32:36.073 18336 18415 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-11 12:32:36.073 18336 18415 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-11 12:32:36.073 18336 18415 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-11 12:32:36.074 18336 18415 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-11 12:32:36.076 18336 18415 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-11 12:32:36.076 18336 18415 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+12-11 12:32:36.076 18336 18415 D ReflectedParamUpdater: ignored struct field raw.hdr-static-info.mastering
+12-11 12:32:36.078 18336 18415 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+12-11 12:32:36.078 18336 18415 D CCodecConfig: c2 config diff is Dict {
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 coded.pl.level = 20496
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 default.color.matrix = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 default.color.primaries = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 default.color.range = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 default.color.transfer = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 6291456
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   Buffer input.hdr10-plus-info.value = {
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   }
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   string input.media-type.value = "video/avc"
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 output.delay.value = 8
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   Buffer output.hdr10-plus-info.value = {
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   }
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   string output.media-type.value = "video/raw"
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 raw.color.range = 2
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 raw.max-size.height = 240
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 raw.max-size.width = 320
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 raw.pixel-format.value = 35
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::i32 raw.rotation.flip = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::i32 raw.rotation.value = 0
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2::u32 raw.sar.height = 1
+12-11 12:32:36.078 18336 18415 D CCodecConfig:   c2:
+12-11 12:32:36.078 18336 18415 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-11 12:32:36.080 18336 18412 I MediaCodec: media_quality service unavailable, skipping updatePictureProfile
+12-11 12:32:36.080 18336 18415 D CCodec  : [c2.goldfish.h264.decoder] buffers are bound to CCodec for this session
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for color-format
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for track-id
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for frame-count
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for language
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for color-standard
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for display-width
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for csd-1
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for durationUs
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for display-height
+12-11 12:32:36.081 18336 18415 D CCodecConfig: no c2 equivalents for flags
+12-11 12:32:36.083 18336 18415 D CCodecConfig: c2 config diff is   c2::u32 coded.pl.level = 20491
+12-11 12:32:36.083 18336 18415 D CCodecConfig:   c2::u32 coded.pl.profile = 20484
+12-11 12:32:36.083 18336 18415 D CCodecConfig:   c2::u32 default.color.matrix = 1
+12-11 12:32:36.083 18336 18415 D CCodecConfig:   c2::u32 default.color.primaries = 1
+12-11 12:32:36.083 18336 18415 D CCodecConfig:   c2::u32 default.color.range = 2
+12-11 12:32:36.083 18336 18415 D CCodecConfig:   c2::u32 default.color.transfer = 3
+12-11 12:32:36.083 18336 18415 D CCodecConfig:   c2::u32 raw.size.height = 1080
+12-11 12:32:36.083 18336 18415 D CCodecConfig:   c2::u32 raw.size.width = 1920
+12-11 12:32:36.084 18336 18415 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-11 12:32:36.085 18336 18415 D CCodec  : client requested max input size 203391, which is smaller than what component recommended (6291456); overriding with component recommendation.
+12-11 12:32:36.086 18336 18415 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-11 12:32:36.086 18336 18415 D CCodec  : encoding statistics level = 0
+12-11 12:32:36.086 18336 18415 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t height = 1080
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t level = 2048
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t max-input-size = 6291456
+12-11 12:32:36.086 18336 18415 D CCodec  :   string mime = "video/avc"
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t profile = 8
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t width = 1920
+12-11 12:32:36.086 18336 18415 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-11 12:32:36.086 18336 18415 D CCodec  : }
+12-11 12:32:36.086 18336 18415 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t android._color-format = 2135033992
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t android._video-scaling = 1
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t rotation-degrees = 0
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t color-standard = 0
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t color-range = 2
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t color-transfer = 0
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t sar-height = 1
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t sar-width = 1
+12-11 12:32:36.086 18336 18415 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t width = 1920
+12-11 12:32:36.086 18336 18415 D CCodec  :   Buffer hdr10-plus-info = {
+12-11 12:32:36.086 18336 18415 D CCodec  :   }
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t height = 1080
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t max-height = 240
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t max-width = 320
+12-11 12:32:36.086 18336 18415 D CCodec  :   string mime = "video/raw"
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t android._dataspace = 268435456
+12-11 12:32:36.086 18336 18415 D CCodec  :   int32_t color-format = 2135033992
+12-11 12:32:36.086 18336 18415 D CCodec  : }
+12-11 12:32:36.087 18336 18415 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+12-11 12:32:36.087 18336 18415 D CCodecConfig: c2 config diff is   c2::u32 raw.color.matrix = 1
+12-11 12:32:36.087 18336 18415 D CCodecConfig:   c2::u32 raw.color.primaries = 1
+12-11 12:32:36.087 18336 18415 D CCodecConfig:   c2::u32 raw.color.transfer = 3
+12-11 12:32:36.087 18336 18415 D CCodecConfig:   c2::u32 raw.max-size.height = 1080
+12-11 12:32:36.087 18336 18415 D CCodecConfig:   c2::u32 raw.max-size.width = 1920
+12-11 12:32:36.087 18336 18415 E idrive.signs642: Failed to query component interface for required system resources: 6
+12-11 12:32:36.090 18336 18415 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+12-11 12:32:36.091 18336 18415 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] Configured output block pool ids 1 => OK
+12-11 12:32:36.101 18336 18414 W idrive.signs642: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+12-11 12:32:36.112 18336 18361 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] Ignoring stale input buffer done callback: last flush index = 0, frameIndex = 0
+12-11 12:32:36.304 18336 18415 D CCodecConfig: c2 config diff is   c2::u32 raw.crop.height = 1080
+12-11 12:32:36.304 18336 18415 D CCodecConfig:   c2::u32 raw.crop.left = 0
+12-11 12:32:36.304 18336 18415 D CCodecConfig:   c2::u32 raw.crop.top = 0
+12-11 12:32:36.304 18336 18415 D CCodecConfig:   c2::u32 raw.crop.width = 1920
+12-11 12:32:36.305 18336 18415 D CCodecBuffers: [c2.goldfish.h264.decoder#708:2D-BB-Output] updating image-data
+12-11 12:32:36.305 18336 18415 D CCodecBuffers: [c2.goldfish.h264.decoder#708:2D-BB-Output] updating stride = 1920, width: 1920, height: 1080
+12-11 12:32:36.305 18336 18415 D CCodecBuffers: [c2.goldfish.h264.decoder#708:2D-BB-Output] updating vstride = 1080
+12-11 12:32:40.948 18336 18382 D AidlBufferPool: bufferpool2 0x77ecb7e599a8 : 0(0 size) total buffers - 0(0 size) used buffers - 604/609 (recycle/alloc) - 5/605 (fetch/transfer)
+12-11 12:32:40.948 18336 18382 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+12-11 12:32:41.240 18336 18414 D AidlBufferPool: bufferpool2 0x77ecb7e89e08 : 5(31457280 size) total buffers - 4(25165824 size) used buffers - 154/159 (recycle/alloc) - 5/156 (fetch/transfer)
+12-11 12:32:42.990 18336 18342 I idrive.signs642: Background concurrent mark compact GC freed 1376KB AllocSpace bytes, 10(20MB) LOS objects, 49% free, 24MB/48MB, paused 100us,17.640ms total 91.538ms
+12-11 12:32:46.136 18336 18342 W idrive.signs642: Suspending all threads took: 8.819ms
+12-11 12:32:46.161 18336 18342 I idrive.signs642: Background young concurrent mark compact GC freed 1440KB AllocSpace bytes, 10(21MB) LOS objects, 49% free, 24MB/48MB, paused 9.315ms,3.294ms total 40.857ms
+12-11 12:32:46.426 18336 18347 D AidlBufferPool: bufferpool2 0x77ecb7e89e08 : 5(31457280 size) total buffers - 5(31457280 size) used buffers - 310/315 (recycle/alloc) - 5/311 (fetch/transfer)
+12-11 12:32:49.319 18336 18342 I idrive.signs642: Background concurrent mark compact GC freed 1284KB AllocSpace bytes, 11(24MB) LOS objects, 49% free, 19MB/39MB, paused 383us,6.139ms total 102.549ms
+12-11 12:32:51.602 18336 18414 D AidlBufferPool: bufferpool2 0x77ecb7e89e08 : 5(31457280 size) total buffers - 4(25165824 size) used buffers - 464/469 (recycle/alloc) - 5/467 (fetch/transfer)
+12-11 12:32:51.952 18336 18342 I idrive.signs642: Background concurrent mark compact GC freed 1156KB AllocSpace bytes, 9(18MB) LOS objects, 49% free, 19MB/39MB, paused 83us,10.316ms total 47.145ms
+12-11 12:32:56.236 18336 18414 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] MediaCodec discarded an unknown buffer
+12-11 12:32:56.238 18336 18414 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] MediaCodec discarded an unknown buffer
+12-11 12:32:56.239 18336 18414 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] MediaCodec discarded an unknown buffer
+12-11 12:32:56.239 18336 18414 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] MediaCodec discarded an unknown buffer
+12-11 12:32:56.239 18336 18414 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] MediaCodec discarded an unknown buffer
+12-11 12:32:56.239 18336 18414 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] MediaCodec discarded an unknown buffer
+12-11 12:32:56.240 18336 18414 D CCodecBufferChannel: [c2.goldfish.h264.decoder#708] MediaCodec discarded an unknown buffer
+12-11 12:32:56.244 18336 18435 D CCodec  : hold CodecLooper(1) until release
+12-11 12:32:56.252 18336 18413 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e58e50, name=CpuAccelerator
+12-11 12:32:56.252 18336 18413 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e571e0, name=LiteRT GPU
+12-11 12:32:56.256 18336 18437 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-11 12:32:56.256 18336 18437 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-11 12:32:56.256 18336 18437 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-11 12:32:56.260 18336 18437 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-11 12:32:56.261 18336 18437 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e52a90, name=LiteRT GPU
+12-11 12:32:56.261 18336 18437 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-11 12:32:56.261 18336 18437 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77eca7e55b20, name=CpuAccelerator
+12-11 12:32:56.261 18336 18437 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-11 12:32:56.266 18336 18437 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 12:32:56.266 18336 18437 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 12:32:56.272 18336 18437 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-11 12:32:56.273 18336 18437 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 12:32:56.284 18336 18436 I Signs642: decoder color_standard=1 full_range=false
+12-11 12:32:56.292 18336 18437 E native  : E0000 00:00:1796967176.292830   18437 delegate_opengl.cc:442] Failed to get or create delegate OpenGL environment: INTERNAL: [GL_INVALID_ENUM]: An unacceptable value is specified for an enumerated argument.
+12-11 12:32:56.292 18336 18437 E native  : === Source Location Trace: ===
+12-11 12:32:56.292 18336 18437 E native  : third_party/ml_drift/pelong/gl_errors.cc:71
+12-11 12:32:56.292 18336 18437 E native  : third_party/ml_drift/pelong/request_gpu_info.cc:173
+12-11 12:32:56.292 18336 18437 E native  : third_party/ml_drift/pelong/egl_environment.cc:110
+12-11 12:32:56.292 18336 18437 E native  : third_party/ml_drift/pelong/egl_environment.cc:65
+12-11 12:32:56.292 18336 18437 E native  : third_party/odml/litert/ml_drift/delegate/delegate_opengl.cc:171
+12-11 12:32:56.293 18336 18437 E litert  : [litert_compiled_model_jni.cc:778] Failed to create compiled model: Failed to compile model
+12-11 12:32:56.294 18336 18437 W YOLO    : GPU initialization or warmup failed; falling back to CPU
+12-11 12:32:56.294 18336 18437 W YOLO    : com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromAsset(Native Method)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromAsset(Model.kt:56)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromAsset(Model.kt:0)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset(Model.kt:527)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromAsset$default(Model.kt:506)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:589)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.createWithAccelerator(Yolo26nDetector.kt:428)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.aidrive.assist.ai.Yolo26nDetector$Companion.create(Yolo26nDetector.kt:386)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$lambda$22(OptimizedSignBenchmark.kt:221)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda10.invoke(D8$$SyntheticClass:0)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent$worker$lambda$15(OptimizedSignBenchmark.kt:192)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda12.run(D8$$SyntheticClass:0)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-11 12:32:56.294 18336 18437 W YOLO    : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 12:32:56.295 18336 18436 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-11 12:32:56.296 18336 18436 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-11 12:32:56.296 18336 18436 I MediaCodec: Retry enabled for HDCP failure
+12-11 12:32:56.301 18336 18437 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.signs642/cache
+12-11 12:32:56.301 18336 18437 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-11 12:32:56.302 18336 18436 W idrive.signs642: Failed to query component store for system resources: 6
+12-11 12:32:56.303 18336 18437 I tflite  : Replacing 404 out of 414 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 13 partitions for subgraph 0 (main).
+12-11 12:32:56.304 18336 18439 D CCodec  : allocate(c2.goldfish.h264.decoder)
+12-11 12:32:56.307 18336 18437 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-11 12:32:56.309 18336 18439 I CCodec  : setting up 'default' as default (vendor) store
+12-11 12:32:56.311 18336 18439 W idrive.signs642: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+12-11 12:32:56.311 18336 18439 I CCodec  : Created component [c2.goldfish.h264.decoder] for [c2.goldfish.h264.decoder]
+12-11 12:32:56.311 18336 18439 D CCodecConfig: read media type: video/avc
+12-11 12:32:56.314 18336 18439 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+12-11 12:32:56.322 18336 18439 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-11 12:32:56.323 18336 18439 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-11 12:32:56.323 18336 18439 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-11 12:32:56.324 18336 18439 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-11 12:32:56.324 18336 18439 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-11 12:32:56.324 18336 18439 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-11 12:32:56.324 18336 18439 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-11 12:32:56.325 18336 18439 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-11 12:32:56.325 18336 18439 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+12-11 12:32:56.325 18336 18439 D ReflectedParamUpdater: ignored struct field raw.hdr-static-info.mastering
+12-11 12:32:56.327 18336 18439 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+12-11 12:32:56.327 18336 18439 D CCodecConfig: c2 config diff is Dict {
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 coded.pl.level = 20496
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 default.color.matrix = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 default.color.primaries = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 default.color.range = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 default.color.transfer = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 6291456
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   Buffer input.hdr10-plus-info.value = {
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   }
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   string input.media-type.value = "video/avc"
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 output.delay.value = 8
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   Buffer output.hdr10-plus-info.value = {
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   }
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   string output.media-type.value = "video/raw"
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 raw.color.range = 2
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 raw.max-size.height = 240
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 raw.max-size.width = 320
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 raw.pixel-format.value = 35
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::i32 raw.rotation.flip = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::i32 raw.rotation.value = 0
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2::u32 raw.sar.height = 1
+12-11 12:32:56.327 18336 18439 D CCodecConfig:   c2:
+12-11 12:32:56.327 18336 18439 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-11 12:32:56.331 18336 18436 I MediaCodec: media_quality service unavailable, skipping updatePictureProfile
+12-11 12:32:56.332 18336 18439 D CCodec  : [c2.goldfish.h264.decoder] buffers are bound to CCodec for this session
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for color-format
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for track-id
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for frame-count
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for language
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for color-standard
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for display-width
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for csd-1
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for durationUs
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for display-height
+12-11 12:32:56.332 18336 18439 D CCodecConfig: no c2 equivalents for flags
+12-11 12:32:56.333 18336 18439 D CCodecConfig: c2 config diff is   c2::u32 coded.pl.level = 20491
+12-11 12:32:56.333 18336 18439 D CCodecConfig:   c2::u32 coded.pl.profile = 20484
+12-11 12:32:56.333 18336 18439 D CCodecConfig:   c2::u32 default.color.matrix = 1
+12-11 12:32:56.333 18336 18439 D CCodecConfig:   c2::u32 default.color.primaries = 1
+12-11 12:32:56.333 18336 18439 D CCodecConfig:   c2::u32 default.color.range = 2
+12-11 12:32:56.333 18336 18439 D CCodecConfig:   c2::u32 default.color.transfer = 3
+12-11 12:32:56.333 18336 18439 D CCodecConfig:   c2::u32 raw.size.height = 1080
+12-11 12:32:56.333 18336 18439 D CCodecConfig:   c2::u32 raw.size.width = 1920
+12-11 12:32:56.333 18336 18439 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-11 12:32:56.335 18336 18439 D CCodec  : client requested max input size 203391, which is smaller than what component recommended (6291456); overriding with component recommendation.
+12-11 12:32:56.335 18336 18439 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-11 12:32:56.335 18336 18439 D CCodec  : encoding statistics level = 0
+12-11 12:32:56.335 18336 18439 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t height = 1080
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t level = 2048
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t max-input-size = 6291456
+12-11 12:32:56.335 18336 18439 D CCodec  :   string mime = "video/avc"
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t profile = 8
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t width = 1920
+12-11 12:32:56.335 18336 18439 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-11 12:32:56.335 18336 18439 D CCodec  : }
+12-11 12:32:56.335 18336 18439 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t android._color-format = 2135033992
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t android._video-scaling = 1
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t rotation-degrees = 0
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t color-standard = 0
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t color-range = 2
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t color-transfer = 0
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t sar-height = 1
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t sar-width = 1
+12-11 12:32:56.335 18336 18439 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t width = 1920
+12-11 12:32:56.335 18336 18439 D CCodec  :   Buffer hdr10-plus-info = {
+12-11 12:32:56.335 18336 18439 D CCodec  :   }
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t height = 1080
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t max-height = 240
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t max-width = 320
+12-11 12:32:56.335 18336 18439 D CCodec  :   string mime = "video/raw"
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t android._dataspace = 268435456
+12-11 12:32:56.335 18336 18439 D CCodec  :   int32_t color-format = 2135033992
+12-11 12:32:56.335 18336 18439 D CCodec  : }
+12-11 12:32:56.336 18336 18439 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+12-11 12:32:56.336 18336 18439 D CCodecConfig: c2 config diff is   c2::u32 raw.color.matrix = 1
+12-11 12:32:56.336 18336 18439 D CCodecConfig:   c2::u32 raw.color.primaries = 1
+12-11 12:32:56.336 18336 18439 D CCodecConfig:   c2::u32 raw.color.transfer = 3
+12-11 12:32:56.336 18336 18439 D CCodecConfig:   c2::u32 raw.max-size.height = 1080
+12-11 12:32:56.336 18336 18439 D CCodecConfig:   c2::u32 raw.max-size.width = 1920
+12-11 12:32:56.337 18336 18439 E idrive.signs642: Failed to query component interface for required system resources: 6
+12-11 12:32:56.340 18336 18439 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+12-11 12:32:56.341 18336 18439 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] Configured output block pool ids 1 => OK
+12-11 12:32:56.353 18336 18361 D AidlBufferPool: bufferpool2 0x77ecb7e599a8 : 0(0 size) total buffers - 0(0 size) used buffers - 604/609 (recycle/alloc) - 5/605 (fetch/transfer)
+12-11 12:32:56.353 18336 18361 D AidlBufferPool: Destruction - bufferpool2 0x77ecb7e599a8 cached: 0/0M, 0/0% in use; allocs: 609, 99% recycled; transfers: 605, 99% unfetched
+12-11 12:32:56.354 18336 18438 W idrive.signs642: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+12-11 12:32:56.364 18336 18361 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] Ignoring stale input buffer done callback: last flush index = 0, frameIndex = 0
+12-11 12:32:56.512 18336 18439 D CCodecConfig: c2 config diff is   c2::u32 raw.crop.height = 1080
+12-11 12:32:56.512 18336 18439 D CCodecConfig:   c2::u32 raw.crop.left = 0
+12-11 12:32:56.512 18336 18439 D CCodecConfig:   c2::u32 raw.crop.top = 0
+12-11 12:32:56.512 18336 18439 D CCodecConfig:   c2::u32 raw.crop.width = 1920
+12-11 12:32:56.512 18336 18439 D CCodecBuffers: [c2.goldfish.h264.decoder#888:2D-BB-Output] updating image-data
+12-11 12:32:56.512 18336 18439 D CCodecBuffers: [c2.goldfish.h264.decoder#888:2D-BB-Output] updating stride = 1920, width: 1920, height: 1080
+12-11 12:32:56.512 18336 18439 D CCodecBuffers: [c2.goldfish.h264.decoder#888:2D-BB-Output] updating vstride = 1080
+12-11 12:33:01.009 18336 18382 D AidlBufferPool: bufferpool2 0x77ecb7e89e08 : 0(0 size) total buffers - 0(0 size) used buffers - 605/610 (recycle/alloc) - 5/606 (fetch/transfer)
+12-11 12:33:01.010 18336 18382 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+12-11 12:33:01.480 18336 18411 D AidlBufferPool: bufferpool2 0x77ecb7e84188 : 5(31457280 size) total buffers - 5(31457280 size) used buffers - 155/160 (recycle/alloc) - 5/156 (fetch/transfer)
+12-11 12:33:02.012 18336 18382 D AidlBufferPoolAcc: evictor expired: 1, evicted: 0
+12-11 12:33:03.180 18336 18367 D PipelineWatcher: onInputBufferReleased: frameIndex not found (206); ignored
+12-11 12:33:06.575 18336 18439 D AidlBufferPool: bufferpool2 0x77ecb7e84188 : 5(31457280 size) total buffers - 4(25165824 size) used buffers - 307/312 (recycle/alloc) - 5/308 (fetch/transfer)
+12-11 12:33:07.159 18336 18342 I idrive.signs642: Background young concurrent mark compact GC freed 1464KB AllocSpace bytes, 9(19MB) LOS objects, 46% free, 23MB/43MB, paused 86us,4.236ms total 150.180ms
+12-11 12:33:09.902 18336 18342 I idrive.signs642: Background concurrent mark compact GC freed 1184KB AllocSpace bytes, 10(21MB) LOS objects, 49% free, 21MB/43MB, paused 115us,3.461ms total 155.306ms
+12-11 12:33:11.737 18336 18438 D AidlBufferPool: bufferpool2 0x77ecb7e84188 : 5(31457280 size) total buffers - 4(25165824 size) used buffers - 462/467 (recycle/alloc) - 5/464 (fetch/transfer)
+12-11 12:33:16.452 18336 18438 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] MediaCodec discarded an unknown buffer
+12-11 12:33:16.456 18336 18438 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] MediaCodec discarded an unknown buffer
+12-11 12:33:16.456 18336 18438 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] MediaCodec discarded an unknown buffer
+12-11 12:33:16.456 18336 18438 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] MediaCodec discarded an unknown buffer
+12-11 12:33:16.456 18336 18438 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] MediaCodec discarded an unknown buffer
+12-11 12:33:16.457 18336 18438 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] MediaCodec discarded an unknown buffer
+12-11 12:33:16.457 18336 18438 D CCodecBufferChannel: [c2.goldfish.h264.decoder#888] MediaCodec discarded an unknown buffer
+12-11 12:33:16.459 18336 18459 D CCodec  : hold CodecLooper(1) until release
+12-11 12:33:16.512 18336 18437 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e55b20, name=CpuAccelerator
+12-11 12:33:16.512 18336 18437 I litert  : [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x77eca7e52a90, name=LiteRT GPU
+12-11 12:33:16.556 18336 18355 I Signs642: COMPLETE report-1796967196540.json

@@ -169,7 +169,7 @@ def summarize(rows, support):
     return result
 
 
-def evaluate(output, video=None, annotations=None, period=30):
+def evaluate(output, video=None, annotations=None, period=30, runtime_metadata=None):
     if annotations and not video or period < 1:
         raise ValueError("Provide video for frame annotations and a positive period")
     output.mkdir(parents=True, exist_ok=False)
@@ -222,6 +222,7 @@ def evaluate(output, video=None, annotations=None, period=30):
         for metric, key in [("ap50", "map50"), ("ap50_95", "map50_95")]:
             report[key] = float(np.mean([m[metric] for m in metrics if m["support"]]))
         report["total"] = {k: sum(m[k] for m in metrics) for k in ["support","tp","fp","fn"]}
+    report.update(runtime_metadata or {})
     (output / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print({k:v for k,v in report.items() if k != "per_class"}, flush=True)
 

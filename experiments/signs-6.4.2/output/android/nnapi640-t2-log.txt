@@ -1,0 +1,90 @@
+﻿--------- beginning of main
+12-11 11:12:20.149 11023 11023 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10241/pid_11023
+12-11 11:12:20.206 11023 11023 I Zygote  : Process 11023 created for com.aidrive.signs642
+12-11 11:12:20.206 11023 11023 I idrive.signs642: Late-enabling -Xcheck:jni
+12-11 11:12:20.472 11023 11023 I idrive.signs642: Using generational CollectorTypeCMC GC.
+12-11 11:12:20.476 11023 11023 W idrive.signs642: Unexpected CPU variant for x86: x86_64.
+12-11 11:12:20.476 11023 11023 W idrive.signs642: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 11:12:20.516 11023 11023 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 11:12:21.296 11023 11023 D nativeloader: Configuring clns-9 for other apk /data/app/~~P8RPTPMuaIdGQ5y3HufWqw==/com.aidrive.signs642-yatZTvG11RhhqCwsap9I1Q==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~P8RPTPMuaIdGQ5y3HufWqw==/com.aidrive.signs642-yatZTvG11RhhqCwsap9I1Q==/lib/x86_64:/data/app/~~P8RPTPMuaIdGQ5y3HufWqw==/com.aidrive.signs642-yatZTvG11RhhqCwsap9I1Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.signs642
+12-11 11:12:21.303 11023 11023 D CompatChangeReporter: Compat change id reported: 202956589; UID 10241; state: ENABLED
+12-11 11:12:21.486 11023 11023 V GraphicsEnvironment: Currently set values for:
+12-11 11:12:21.486 11023 11023 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 11:12:21.486 11023 11023 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 11:12:21.486 11023 11023 V GraphicsEnvironment: com.aidrive.signs642 is not listed in per-application setting
+12-11 11:12:21.486 11023 11023 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 11:12:21.505 11023 11023 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 11:12:21.602 11023 11023 D nativeloader: Load /data/app/~~P8RPTPMuaIdGQ5y3HufWqw==/com.aidrive.signs642-yatZTvG11RhhqCwsap9I1Q==/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~P8RPTPMuaIdGQ5y3HufWqw==/com.aidrive.signs642-yatZTvG11RhhqCwsap9I1Q==/base.apk): ok
+12-11 11:12:21.606 11023 11023 E idrive.signs642: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: Unable to initialize telemetry
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 11:12:21.636 11023 11023 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 11:12:21.672 11023 11023 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-11 11:12:21.827 11023 11023 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-11 11:12:21.827 11023 11023 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+--------- beginning of system
+12-11 11:12:22.074 11023 11044 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 11:12:22.672 11023 11044 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 11:12:22.672 11023 11044 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 11:12:22.690 11023 11044 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 11:12:22.747 11023 11023 D CompatChangeReporter: Compat change id reported: 309578419; UID 10241; state: ENABLED
+12-11 11:12:22.765 11023 11044 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 11:12:22.866 11023 11023 D CompatChangeReporter: Compat change id reported: 349153669; UID 10241; state: ENABLED
+12-11 11:12:22.879 11023 11023 W HWUI    : Unknown dataspace 0
+12-11 11:12:23.098 11023 11023 I Choreographer: Skipped 74 frames!  The application may be doing too much work on its main thread.
+12-11 11:12:23.132 11023 11051 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 11:12:23.142 11023 11023 D VRI[OptimizedSignBenchmark]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 11:12:23.149 11023 11023 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@b4668b9
+12-11 11:12:23.159 11023 11023 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 11:12:23.267 11023 11023 I Surface : Creating surface for consumer unnamed-11023-0 with slotExpansion=1 for 64 slots
+12-11 11:12:23.272 11023 11023 I Surface : Creating surface for consumer VRI[OptimizedSignBenchmark]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 11:12:24.203 11023 11052 I HWUI    : Davey! duration=2302ms; Flags=1, FrameTimelineVsyncId=77249, IntendedVsync=3935302202073, Vsync=3936535535283, InputEventId=0, HandleInputStart=3936584589271, AnimationStart=3936584599732, PerformTraversalsStart=3936584763511, DrawStart=3936783994741, FrameDeadline=3935318868739, FrameStartTime=3936549679590, FrameInterval=16666665, WorkloadTarget=16666666, AnimationTime=3936535535283, SyncQueued=3936785081023, SyncStart=3936791743318, IssueDrawCommandsStart=3936791778383, SwapBuffers=3936937983320, FrameCompleted=3937611608068, DequeueBufferDuration=7725, QueueBufferDuration=201281, GpuCompleted=3937611608068, SwapBuffersCompleted=3937586443460, DisplayPresentTime=0, CommandSubmissionCompleted=3936937983320, 
+12-11 11:12:24.443 11023 11023 D InsetsController: hide(ime())
+12-11 11:12:24.464 11023 11023 I ImeTracker: com.aidrive.signs642:73607c7a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 11:12:27.600 11023 11028 I idrive.signs642: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 11:12:28.199 11023 11048 I idrive.signs642: Using smaps_rollup for pss collection
+12-11 11:12:28.262 11023 11048 D nativeloader: Load /data/app/~~P8RPTPMuaIdGQ5y3HufWqw==/com.aidrive.signs642-yatZTvG11RhhqCwsap9I1Q==/lib/x86_64/libonnxruntime4j_jni.so using class loader ns clns-9 (caller=/data/app/~~P8RPTPMuaIdGQ5y3HufWqw==/com.aidrive.signs642-yatZTvG11RhhqCwsap9I1Q==/base.apk): ok
+12-11 11:12:28.403 11023 11048 W onnxruntime:  [W:onnxruntime:ort-java, telemetry_1ds.cc:414 Initialize] Android telemetry is unavailable because the 1DS Java HttpClient was not initialized
+12-11 11:12:28.601 11023 11029 I idrive.signs642: Background concurrent mark compact GC freed 1673KB AllocSpace bytes, 4(72KB) LOS objects, 34% free, 44MB/68MB, paused 5.508ms,3.984ms total 144.170ms
+12-11 11:12:28.602 11023 11031 E System  : Uncaught exception thrown by finalizer
+12-11 11:12:28.609 11023 11031 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-11 11:12:28.609 11023 11031 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-11 11:12:28.609 11023 11031 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-11 11:12:28.609 11023 11031 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-11 11:12:28.609 11023 11031 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-11 11:12:28.609 11023 11031 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-11 11:12:28.609 11023 11031 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-11 11:12:28.609 11023 11031 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-11 11:12:28.609 11023 11031 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-11 11:12:28.609 11023 11031 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-11 11:12:28.783 11023 11029 W idrive.signs642: Suspending all threads took: 41.505ms
+12-11 11:12:28.824 11023 11029 I idrive.signs642: Background young concurrent mark compact GC freed 124KB AllocSpace bytes, 0(0B) LOS objects, 0% free, 81MB/81MB, paused 45.513ms,9.206ms total 162.659ms
+12-11 11:12:28.885 11023 11029 W idrive.signs642: Suspending all threads took: 6.676ms
+12-11 11:12:28.942 11023 11029 I idrive.signs642: Background concurrent mark compact GC freed 88KB AllocSpace bytes, 1(36MB) LOS objects, 34% free, 44MB/68MB, paused 6.929ms,20.134ms total 111.259ms
+12-11 11:12:28.987 11023 11074 D ProfileInstaller: Installing profile for com.aidrive.signs642
+12-11 11:12:29.263 11023 11048 I Manager : DeviceManager::DeviceManager
+12-11 11:12:29.264 11023 11048 W ServerFlag: Failed to parse result of GetServerConfigurableFlag, errno=34
+12-11 11:12:29.264 11023 11048 I Manager : findAvailableDevices
+12-11 11:12:29.379 11023 11048 W onnxruntime:  [W:onnxruntime:, nnapi_execution_provider.cc:230 GetCapability] NnapiExecutionProvider::GetCapability, number of partitions supported by NNAPI: 2 number of nodes in the graph: 318 number of nodes supported by NNAPI: 317
+12-11 11:12:29.416 11023 11048 W onnxruntime:  [W:onnxruntime:, nnapi_execution_provider.cc:230 GetCapability] NnapiExecutionProvider::GetCapability, number of partitions supported by NNAPI: 2 number of nodes in the graph: 329 number of nodes supported by NNAPI: 328
+12-11 11:12:29.427 11023 11048 I TypeManager: Failed to read /vendor/etc/nnapi_extensions_app_allowlist ; No app allowlisted for vendor extensions use.
+--------- beginning of crash
+12-11 11:12:29.455 11023 11048 F libc    : Fatal signal 8 (SIGFPE), code 1 (FPE_INTDIV), fault addr 0x77eb3307c9c8 in tid 11048 (signs641-ort), pid 11023 (idrive.signs642)

@@ -1,0 +1,16 @@
+﻿artifact,model,bytes,sha256,status
+../pretrained/yolo11s-vietnam/best.onnx,baseline,38055211,9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063,evaluated on independent split
+models/optimized-640.onnx,optimized-640,38028657,575026d7b1dab493fb3426d5afcaa2faf0800cc95be33c8012c91f794bca7acd,evaluated on independent split
+models/signs-416.onnx,signs-416,37918789,fd32589ea0917b503e42211f76fb326386f3dab7d89eb0e4b1754d35dabe08f5,evaluated on independent split
+models/signs-512.onnx,signs-512,37955333,f5931a3bca34c1b8784b0ebdb18e32adefa908c3b24dc97828e038340a819ef3,evaluated on independent split
+models/signs-640-weights-fp16.tflite,tflite-weights-fp16,19092352,9a55d960c4f3334448cebd35cee00d6ac1e0fa7596bdad7c71d1bc3bfba16e00,evaluated on independent split
+models/signs-640.onnx,signs-640,38039217,9f3123f9427b389ae784c9b7fc129f1236d14025f9cc213012cd9a30041a14c4,evaluated on independent split
+models/source.pt,,19241946,ce1450d86d0c36bcf39890684221046e8010aefd55f23b36f9d670413370f52f,original checkpoint used for export
+models/tflite/signs-640_float32.tflite,,38041528,f37e844b40421cc864f3d36462402e1f96b181d47e8c16ea6d78d7194f703aa5,"intermediate, not adopted"
+models/tflite-float/signs-640_float16.tflite,,19069132,77b906b9d09bf44bf6a2411c772a3c4f334542264a57fdeeb73cca32c65077f7,"rejected, runtime failure (direct FP16 or FlexSplitV)"
+models/tflite-float/signs-640_float32.tflite,tflite-float32,38040040,27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734,evaluated on independent split
+models/tflite-tf-patched/signs-640_float16.tflite,,19040040,f73ac5c22c18bfca789ce2341ab450cb1a49243bead19298bc52de6cd17c33b9,"rejected, standalone runtime requires FlexSplitV"
+models/tflite-tf-patched/signs-640_float32.tflite,,37959008,f6bb8ff4f4d758047ebaa0a96cf838ec738f73eeded6711e938912e72e3d8d32,"rejected, standalone runtime requires FlexSplitV"
+models/tflite-v2/signs-640_float16.tflite,,19070620,3cdd7b21895e4344a0ec2e5ffbef80dcb5ce472c9a76dfb5cfcb7e41729fda81,"intermediate, not adopted"
+models/tflite-v2/signs-640_float32.tflite,,38041528,f37e844b40421cc864f3d36462402e1f96b181d47e8c16ea6d78d7194f703aa5,"intermediate, not adopted"
+TFLite strict INT8,,,,"conversion failed, dynamic attention MatMul operand is not constant"

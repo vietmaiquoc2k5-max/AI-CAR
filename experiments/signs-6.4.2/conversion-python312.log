@@ -1,0 +1,12 @@
+﻿uv.exe : Using Python 3.12.16 environment at: experiments\signs-6.4.2\.convert
+At line:4 char:1
++ & experiments/signs-6.4.2/.tools/bin/uv.exe pip install --python expe ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using Python 3....-6.4.2\.convert:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+error: No solution found when resolving dependencies
+  cause: Because tensorflow==2.19.0 depends on numpy>=1.26.0,<2.2.0 and onnx2tf>=2.6.9 depends on numpy==2.2.6, we can 
+conclude that onnx2tf>=2.6.9 and tensorflow==2.19.0 are incompatible.
+         And because you require onnx2tf==2.6.9 and tensorflow==2.19.0, we can conclude that your requirements are 
+unsatisfiable.

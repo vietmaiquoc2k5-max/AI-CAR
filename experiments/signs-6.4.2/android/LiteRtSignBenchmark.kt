@@ -19,6 +19,11 @@ import java.io.File
 import kotlin.math.roundToInt
 
 class LiteRtSignBenchmark : Activity() {
+    @Volatile private var active = true
+    override fun onStop() {
+        active = false
+        super.onStop()
+    }
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
         val status = TextView(this).apply { text = "6.4.2 LiteRT benchmark" }
@@ -32,6 +37,8 @@ class LiteRtSignBenchmark : Activity() {
                 val environment = Environment.create(applicationContext)
                 try {
                     val report = JSONObject().put("format",kind)
+                        .put("model_sha256", java.security.MessageDigest.getInstance("SHA-256")
+                            .digest(file.readBytes()).joinToString("") { "%02x".format(it) })
                     val model = try {
                         val gpu = CompiledModel.create(file.path,CompiledModel.Options(Accelerator.GPU),environment)
                         try {
@@ -65,6 +72,7 @@ class LiteRtSignBenchmark : Activity() {
                             val paint = Paint(Paint.FILTER_BITMAP_FLAG)
                             val rows = JSONArray()
                             for (i in 0 until manifest.length()) {
+                                check(active)
                                 val name = manifest.getJSONObject(i).getString("image")
                                 val image = assets.open("benchmark/$name").use { BitmapFactory.decodeStream(it) }
                                 try {
@@ -100,6 +108,7 @@ class LiteRtSignBenchmark : Activity() {
                                         .put("postprocess_ms",(System.nanoTime()-inferred)/1e6))
                                 } finally { image.recycle() }
                             }
+                            check(active)
                             report.put("labeled_images",rows)
                             File(filesDir,"litert-$kind.json").writeText(report.toString(2))
                             Log.i("Signs642","LITERT COMPLETE $kind")

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aidrive.assist.ai.TrafficModelLoaderContractTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-11T04:01:46.285Z" hostname="LAPTOP-O254FOMV" time="0.113">
+  <properties/>
+  <testcase name="provenanceTensorContractAndClassIdsAreValidated" classname="com.aidrive.assist.ai.TrafficModelLoaderContractTest" time="0.099"/>
+  <testcase name="missingSpeedOrYellowClassMakesBundleInvalid" classname="com.aidrive.assist.ai.TrafficModelLoaderContractTest" time="0.002"/>
+  <testcase name="completeManifestMustDeclareEveryRequestedSignAndSignalClass" classname="com.aidrive.assist.ai.TrafficModelLoaderContractTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

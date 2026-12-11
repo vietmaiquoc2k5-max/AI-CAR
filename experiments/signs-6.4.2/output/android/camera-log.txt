@@ -1,0 +1,2 @@
+﻿--------- beginning of main
+12-11 11:32:28.340  5306  5306 I CameraX : Back camera opened; preview=2400x1080

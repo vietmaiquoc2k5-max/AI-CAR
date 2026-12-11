@@ -1,0 +1,275 @@
+{
+  "format": "float32",
+  "model_sha256": "27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734",
+  "gpu_failure": "com.google.ai.edge.litert.LiteRtException: Failed to compile model",
+  "backend": "CPU",
+  "labeled_images": [
+    {
+      "image": "P-102_1010.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 0,
+          "vi": "Cấm đi ngược chiều",
+          "score": 0.825142502784729,
+          "xyxy_px": [
+            57.92678,
+            401.23163,
+            64.49128,
+            407.3247
+          ]
+        },
+        {
+          "id": 1,
+          "vi": "Chỉ được rẽ phải",
+          "score": 0.7225193381309509,
+          "xyxy_px": [
+            59.02437,
+            406.9324,
+            64.50658,
+            412.2427
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.4227643311023712,
+          "xyxy_px": [
+            120.58865,
+            376.32092,
+            129.42773,
+            384.84326
+          ]
+        },
+        {
+          "id": 10,
+          "vi": "Chướng ngại vật trên đường",
+          "score": 0.2694019079208374,
+          "xyxy_px": [
+            279.66302,
+            182.6423,
+            338.44342,
+            228.32169
+          ]
+        }
+      ],
+      "preprocess_ms": 1359.374531,
+      "inference_ms": 2546.469652,
+      "postprocess_ms": 321.411709
+    },
+    {
+      "image": "speed_40_0468.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 2,
+          "vi": "Giới hạn tốc độ 40 km\/h",
+          "score": 0.906067967414856,
+          "xyxy_px": [
+            110.2449,
+            205.74606,
+            132.25296,
+            227.03195
+          ]
+        },
+        {
+          "id": 47,
+          "vi": "Người đi bộ qua đường",
+          "score": 0.8230284452438354,
+          "xyxy_px": [
+            109.427216,
+            227.25351,
+            131.19568,
+            244.15121
+          ]
+        }
+      ],
+      "preprocess_ms": 607.761085,
+      "inference_ms": 2014.443535,
+      "postprocess_ms": 364.774316
+    },
+    {
+      "image": "speed_50_2914.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 28,
+          "vi": "Chỗ ngoặt nguy hiểm bên phải",
+          "score": 0.9430886507034302,
+          "xyxy_px": [
+            125.81192,
+            232.0715,
+            150.28006,
+            254.52475
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.8822954297065735,
+          "xyxy_px": [
+            101.05293,
+            160.89682,
+            115.96181,
+            176.40555
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.8000668287277222,
+          "xyxy_px": [
+            218.02615,
+            172.49423,
+            232.52719,
+            187.79971
+          ]
+        },
+        {
+          "id": 69,
+          "vi": "Điểm dừng xe buýt",
+          "score": 0.7657990455627441,
+          "xyxy_px": [
+            124.39366,
+            252.6795,
+            149.1327,
+            286.36334
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.7371087074279785,
+          "xyxy_px": [
+            0,
+            166.84183,
+            6.2774324,
+            187.28116
+          ]
+        }
+      ],
+      "preprocess_ms": 600.689014,
+      "inference_ms": 1842.689934,
+      "postprocess_ms": 269.825116
+    },
+    {
+      "image": "speed_60_6418.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 15,
+          "vi": "Hạn chế chiều cao",
+          "score": 0.9355653524398804,
+          "xyxy_px": [
+            20.274582,
+            147.77496,
+            32.39171,
+            169.57391
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.9030720591545105,
+          "xyxy_px": [
+            366.6052,
+            260.21573,
+            384.09775,
+            291.3627
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.8583707809448242,
+          "xyxy_px": [
+            196.94824,
+            257.9792,
+            218.88959,
+            295.84576
+          ]
+        },
+        {
+          "id": 29,
+          "vi": "Giao nhau với đường không ưu tiên",
+          "score": 0.810136079788208,
+          "xyxy_px": [
+            367.71753,
+            227.4089,
+            386.16833,
+            259.5943
+          ]
+        },
+        {
+          "id": 5,
+          "vi": "Cảnh báo tĩnh không thấp",
+          "score": 0.7282940149307251,
+          "xyxy_px": [
+            45.99437,
+            153.7041,
+            57.25093,
+            173.20303
+          ]
+        }
+      ],
+      "preprocess_ms": 50.256545,
+      "inference_ms": 1627.478181,
+      "postprocess_ms": 13.935834
+    },
+    {
+      "image": "speed_80_3715.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 41,
+          "vi": "Giới hạn tốc độ 80 km\/h",
+          "score": 0.9320695400238037,
+          "xyxy_px": [
+            258.94733,
+            140.031,
+            435.15118,
+            469.99792
+          ]
+        }
+      ],
+      "preprocess_ms": 23.26754,
+      "inference_ms": 1478.977254,
+      "postprocess_ms": 14.162749
+    },
+    {
+      "image": "STOP_3478.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 64,
+          "vi": "Dừng lại",
+          "score": 0.9196767807006836,
+          "xyxy_px": [
+            118.256165,
+            129.59328,
+            546.28815,
+            560.00256
+          ]
+        }
+      ],
+      "preprocess_ms": 18.997928,
+      "inference_ms": 1454.469314,
+      "postprocess_ms": 15.929886
+    },
+    {
+      "image": "NO_SIGN_1705.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [],
+      "preprocess_ms": 16.321481,
+      "inference_ms": 1495.714484,
+      "postprocess_ms": 12.062676
+    }
+  ]
+}

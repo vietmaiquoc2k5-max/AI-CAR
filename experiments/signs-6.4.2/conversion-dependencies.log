@@ -1,0 +1,4 @@
+﻿Collecting tensorflow
+  Downloading tensorflow-2.22.0-cp314-cp314-win_amd64.whl.metadata (4.6 kB)
+Collecting onnx2tf
+  Downloading onnx2tf-2.6.9-py3-none-any.whl.metadata (223 kB)

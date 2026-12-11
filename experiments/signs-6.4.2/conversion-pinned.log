@@ -1,0 +1,70 @@
+﻿Collecting onnx2tf==2.6.9
+  Using cached onnx2tf-2.6.9-py3-none-any.whl.metadata (223 kB)
+Collecting tensorflow==2.22.0
+  Using cached tensorflow-2.22.0-cp314-cp314-win_amd64.whl.metadata (4.6 kB)
+Collecting numpy==2.2.6 (from onnx2tf==2.6.9)
+  Downloading numpy-2.2.6.tar.gz (20.3 MB)
+     ---------------------------------------- 20.3/20.3 MB 2.9 MB/s  0:00:07
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+python.exe :   error: subprocess-exited-with-error
+At line:2 char:1
++ & experiments/signs-6.4.2/.venv/Scripts/python.exe -m pip install --t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  error: subprocess-exited-with-error:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  
+  Preparing metadata (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [21 lines of output]
+  + F:\D? �n c� nh�n\AI Drive Assist\experiments\signs-6.4.2\.venv\Scripts\python.exe C:\Users\vietm\AppData\Local\Temp
+\pip-install-i6r4wd_g\numpy_51fbf1f8f70c489c86d172be92c48358\vendored-meson\meson\meson.py setup 
+C:\Users\vietm\AppData\Local\Temp\pip-install-i6r4wd_g\numpy_51fbf1f8f70c489c86d172be92c48358 
+C:\Users\vietm\AppData\Local\Temp\pip-install-i6r4wd_g\numpy_51fbf1f8f70c489c86d172be92c48358\.mesonpy-d6m0ygpa 
+-Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md --native-file=C:\Users\vietm\AppData\Local\Temp\pip-install-i6r4
+wd_g\numpy_51fbf1f8f70c489c86d172be92c48358\.mesonpy-d6m0ygpa\meson-python-native-file.ini
+  The Meson build system
+  Version: 1.5.2
+  Source dir: C:\Users\vietm\AppData\Local\Temp\pip-install-i6r4wd_g\numpy_51fbf1f8f70c489c86d172be92c48358
+  Build dir: 
+C:\Users\vietm\AppData\Local\Temp\pip-install-i6r4wd_g\numpy_51fbf1f8f70c489c86d172be92c48358\.mesonpy-d6m0ygpa
+  Build type: native build
+  Project name: NumPy
+  Project version: 2.2.6
+  WARNING: Failed to activate VS environment: Could not parse vswhere.exe output
+  
+  ..\meson.build:1:0: ERROR: Unknown compiler(s): [['icl'], ['cl'], ['cc'], ['gcc'], ['clang'], ['clang-cl'], ['pgcc']]
+  The following exception(s) were encountered:
+  Running `icl ""` gave "[WinError 2] The system cannot find the file specified"
+  Running `cl /?` gave "[WinError 2] The system cannot find the file specified"
+  Running `cc --version` gave "[WinError 2] The system cannot find the file specified"
+  Running `gcc --version` gave "[WinError 2] The system cannot find the file specified"
+  Running `clang --version` gave "[WinError 2] The system cannot find the file specified"
+  Running `clang-cl /?` gave "[WinError 2] The system cannot find the file specified"
+  Running `pgcc --version` gave "[WinError 2] The system cannot find the file specified"
+  
+  A full log can be found at C:\Users\vietm\AppData\Local\Temp\pip-install-i6r4wd_g\numpy_51fbf1f8f70c489c86d172be92c48
+358\.mesonpy-d6m0ygpa\meson-logs\meson-log.txt
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 25.3 -> 26.3.1
+[notice] To update, run: F:\D\u1ef1 �n c� nh�n\AI Drive Assist\experiments\signs-6.4.2\.venv\Scripts\python.exe -m pip 
+install --upgrade pip
+error: metadata-generation-failed
+
+Encountered error while generating package metadata.
+
+numpy
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.

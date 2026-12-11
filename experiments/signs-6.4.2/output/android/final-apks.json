@@ -1,0 +1,18 @@
+[
+  {
+    "artifact": "benchmark-offline-x86_64.apk",
+    "abi": "x86_64",
+    "bytes": 69831943,
+    "sha256": "980251314c07956fd4781b7273107e81a527b26f3169ef2909830146d9fdd8b1",
+    "internet_permission": false,
+    "validation": "emulator pending"
+  },
+  {
+    "artifact": "benchmark-offline-arm64-v8a.apk",
+    "abi": "arm64-v8a",
+    "bytes": 65222700,
+    "sha256": "9955e89572a7e8f180e846f62bcd90153acb7f79942e4cb418bf11942b35ba52",
+    "internet_permission": false,
+    "validation": "build and archive inspected"
+  }
+]

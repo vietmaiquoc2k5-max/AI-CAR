@@ -1,0 +1,10 @@
+{
+  "tensorflow": "2.20.0",
+  "onnx2tf": "2.6.9",
+  "onnx": "1.20.1",
+  "numpy": "2.2.6",
+  "opencv-python": "4.13.0.92",
+  "ai-edge-litert": "2.1.2",
+  "flatbuffers": "25.12.19",
+  "python": "3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]"
+}

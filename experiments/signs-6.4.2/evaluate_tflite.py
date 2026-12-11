@@ -1,5 +1,6 @@
 """Evaluate an executable TFLite artifact with the same independent split and NMS."""
 import argparse
+from importlib.metadata import version
 import json
 import sys
 from pathlib import Path
@@ -49,4 +50,7 @@ if __name__=="__main__":
     base.test_frames=lambda:(r for r in frames() if r[0] in selected)
     base.Detector=lambda:Detector(args.model)
     base.MODEL=args.model
-    base.evaluate(args.output)
+    base.evaluate(args.output, runtime_metadata={
+        "runtime": "LiteRT Interpreter", "runtime_version": version("ai-edge-litert"),
+        "onnxruntime": None, "threads": 4, "independent_split_sha256": base.digest(compare.PHASE/"split.json")
+    })

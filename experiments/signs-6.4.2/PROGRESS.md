@@ -17,3 +17,25 @@ Hoàn tất đánh giá độc lập optimized-640.
 Hoàn tất đánh giá độc lập signs-640.
 - Emulator ho?n t?t final416-t2.
 - Đã hoàn tất baseline, graph-optimized và PT-export 640 trên 1004 ảnh. Cả ba đạt cùng TP/FP/FN và mAP với ngưỡng đang dùng. Đang chấm 512/416. Bốn cấu hình Android 640 t2/t4, 512 t2, 416 t2 đã hoàn tất nhưng toàn bộ kết quả video quá hạn trong tải nền hiện tại. Calibration INT8 đã qua bước thu dải giá trị và đang ghi các biến thể.
+Hoàn tất đánh giá độc lập signs-512.
+Hoàn tất đánh giá độc lập signs-416.
+- ONNX 416 đã chấm đủ 1004 ảnh, mAP50-95 79,85%, FN 132. Recall đèn đỏ giảm từ 82,76% (640) xuống 72,41% (512) và 62,07% (416). STOP giữ 12/12 box. TFLite FP32 emulator đạt 15 TP/3 FP/0 FN, backend CPU. FP16 direct lỗi CONV_2D trên PC và Unsupported element type trên Kotlin, chưa coi là model chạy được. NNAPI đã phân vùng được graph nhưng vượt timeout benchmark. Đang thử tf_converter sau sửa lỗi producer Constant trong công cụ cục bộ.
+- INT8 full-integer bị converter từ chối ở attention MatMul động (wa/model.10/m/m.0/attn/Split_output_1 không phải weights hằng). Đã giữ log và bộ calibration 64 ảnh/82 lớp. Đường tf_converter tạo FP16 nhưng có FlexSplitV, LiteRT standalone không nạp được. Đã tạo phương án FP16 chỉ nén hằng số weights, chèn DEQUANTIZE và giữ activation/I/O FP32. Bản này chạy được tensor trên PC, đang chấm đầy đủ và kiểm tra emulator.
+Hoàn tất chấm TFLite float32.
+- Emulator completed isolated-seek-control640-t2.
+- Emulator completed isolated-baseline640-t2.
+- Emulator completed isolated-baseline640-t4.
+- Emulator completed isolated-optimized640-t2.
+- Emulator completed isolated-pt640-t2.
+- Emulator completed isolated-pt512-t2.
+- Emulator completed isolated-pt416-t2.
+- Emulator completed isolated-litert-fp32.
+- Emulator completed isolated-litert-fp16.
+- Đã hoàn tất 9 case isolated, mỗi case gồm sign_only/vehicle_only/both. Lượt cuối không có chấm ảnh/calibration nền. Seek đối chứng 11/18 stale, ORT640 t2 0/20 stale, t4 2/17. LiteRT FP32 và FP16 đều 0/20 stale, phương tiện xấp xỉ 5 lượt/s. Đang thử XNNPACK có trong API AAR, kiểm tra provider thực lúc chạy, rồi cập nhật APK ARM64 cuối.
+- TEMP tiếp tục thiếu input yolo26n_w8a32.tflite sau khi khôi phục source. Đã hủy lượt XNNPACK dùng APK cũ, giữ APK với tên benchmark-pre-xnnpack-x86.apk. Chuyển build sang C:\AndroidTestHome\signs642-build-20261211, copy source/config và model từ workspace, không tải lại. Chín lượt isolated trước có report hợp lệ và không chạy lại.
+- Emulator completed isolated-xnnpack640-t2.
+- XNNPACK đã thực thi đủ ba chế độ trên emulator. Provider thực gồm CPU/NNAPI/XNNPACK/WEBGPU. Khi chạy đồng thời, sign p50/p95 242/344 ms, 20 calls, 0 stale; phương tiện xấp xỉ 5 lượt/s, PSS đỉnh lấy mẫu 420803 KiB. WebGPU có API trong AAR và đang được probe, có CPU fallback sau kiểm tra warm-up.
+- Emulator completed isolated-webgpu640-t2.
+- Đã hoàn tất 11 case isolated trên emulator. WebGPU có trong runtime nhưng khởi tạo báo No supported adapters, CPU fallback tiếp tục chạy đủ 20 lượt và 0 stale. XNNPACK chạy được với CPU fallback cho node không hỗ trợ. Đã đối chiếu timestamp, gate 1500 ms và chấm 7 ảnh của từng case. Đang build APK ARM64 cuối, hoàn thiện report và commit/push.
+- Emulator completed offline-baseline640-t2.
+- Emulator completed offline-litert-fp16.

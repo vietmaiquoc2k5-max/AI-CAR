@@ -1,0 +1,12 @@
+﻿--------- beginning of main
+12-11 11:17:04.168 11660 11679 E Signs642: LiteRT failed
+12-11 11:17:04.168 11660 11679 E Signs642: com.google.ai.edge.litert.LiteRtException: Unsupported element type in Kotlin
+12-11 11:17:04.168 11660 11679 E Signs642: 	at com.google.ai.edge.litert.CompiledModel.nativeGetInputTensorType(Native Method)
+12-11 11:17:04.168 11660 11679 E Signs642: 	at com.google.ai.edge.litert.CompiledModel.access$nativeGetInputTensorType(Model.kt:56)
+12-11 11:17:04.168 11660 11679 E Signs642: 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeGetInputTensorType(Model.kt:0)
+12-11 11:17:04.168 11660 11679 E Signs642: 	at com.google.ai.edge.litert.CompiledModel$Companion.access$nativeGetInputTensorType(Model.kt:501)
+12-11 11:17:04.168 11660 11679 E Signs642: 	at com.google.ai.edge.litert.CompiledModel.getInputTensorType(Model.kt:485)
+12-11 11:17:04.168 11660 11679 E Signs642: 	at com.google.ai.edge.litert.CompiledModel.getInputTensorType$default(Model.kt:482)
+12-11 11:17:04.168 11660 11679 E Signs642: 	at com.aidrive.yolo11sexperiment.LiteRtSignBenchmark.onCreate$lambda$14(LiteRtSignBenchmark.kt:59)
+12-11 11:17:04.168 11660 11679 E Signs642: 	at com.aidrive.yolo11sexperiment.LiteRtSignBenchmark$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-11 11:17:04.168 11660 11679 E Signs642: 	at java.lang.Thread.run(Thread.java:1572)

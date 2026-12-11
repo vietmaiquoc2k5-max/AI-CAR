@@ -1,0 +1,1036 @@
+{
+  "abi": "x86_64",
+  "api": 37,
+  "sign_model_sha256": "9a55d960c4f3334448cebd35cee00d6ac1e0fa7596bdad7c71d1bc3bfba16e00",
+  "video_bytes": 65578656,
+  "video_frames": 3631,
+  "baseline_pss_kib": 46646,
+  "threads": null,
+  "decoder": "stream",
+  "variant": "baseline",
+  "input_size": 640,
+  "nnapi_requested": false,
+  "engine": "litert-float16",
+  "sign_backend": "CPU",
+  "ort_libraries": [
+    "libonnxruntime.so"
+  ],
+  "offscreen_view_draw_ms": 4.400027,
+  "labeled_images": [
+    {
+      "image": "P-102_1010.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 0,
+          "vi": "Cấm đi ngược chiều",
+          "score": 0.8244316577911377,
+          "xyxy_px": [
+            57.92626,
+            401.23138,
+            64.49297,
+            407.32745
+          ]
+        },
+        {
+          "id": 1,
+          "vi": "Chỉ được rẽ phải",
+          "score": 0.7227951288223267,
+          "xyxy_px": [
+            59.02475,
+            406.93347,
+            64.508934,
+            412.2434
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.424372136592865,
+          "xyxy_px": [
+            120.58923,
+            376.31915,
+            129.42715,
+            384.84015
+          ]
+        },
+        {
+          "id": 10,
+          "vi": "Chướng ngại vật trên đường",
+          "score": 0.2718799412250519,
+          "xyxy_px": [
+            279.68164,
+            182.6619,
+            338.43823,
+            228.29971
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_40_0468.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 2,
+          "vi": "Giới hạn tốc độ 40 km\/h",
+          "score": 0.9063544869422913,
+          "xyxy_px": [
+            110.243225,
+            205.74603,
+            132.25615,
+            227.03177
+          ]
+        },
+        {
+          "id": 47,
+          "vi": "Người đi bộ qua đường",
+          "score": 0.8232336044311523,
+          "xyxy_px": [
+            109.42984,
+            227.2536,
+            131.19391,
+            244.15027
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_50_2914.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 28,
+          "vi": "Chỗ ngoặt nguy hiểm bên phải",
+          "score": 0.9429885149002075,
+          "xyxy_px": [
+            125.81227,
+            232.07135,
+            150.28004,
+            254.52719
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.881965160369873,
+          "xyxy_px": [
+            101.05229,
+            160.89774,
+            115.96138,
+            176.40549
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.7998206615447998,
+          "xyxy_px": [
+            218.02643,
+            172.49411,
+            232.52713,
+            187.79993
+          ]
+        },
+        {
+          "id": 69,
+          "vi": "Điểm dừng xe buýt",
+          "score": 0.7657503485679626,
+          "xyxy_px": [
+            124.39369,
+            252.68494,
+            149.13286,
+            286.3634
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.7367041110992432,
+          "xyxy_px": [
+            0,
+            166.84175,
+            6.2775416,
+            187.28267
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_60_6418.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 15,
+          "vi": "Hạn chế chiều cao",
+          "score": 0.93587327003479,
+          "xyxy_px": [
+            20.275253,
+            147.77502,
+            32.39106,
+            169.57355
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.903169572353363,
+          "xyxy_px": [
+            366.60443,
+            260.21655,
+            384.0971,
+            291.36206
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.8584893941879272,
+          "xyxy_px": [
+            196.94713,
+            257.9778,
+            218.8889,
+            295.84573
+          ]
+        },
+        {
+          "id": 29,
+          "vi": "Giao nhau với đường không ưu tiên",
+          "score": 0.8103485703468323,
+          "xyxy_px": [
+            367.71594,
+            227.40558,
+            386.1693,
+            259.59436
+          ]
+        },
+        {
+          "id": 5,
+          "vi": "Cảnh báo tĩnh không thấp",
+          "score": 0.728962242603302,
+          "xyxy_px": [
+            45.99495,
+            153.70285,
+            57.25003,
+            173.20255
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_80_3715.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 41,
+          "vi": "Giới hạn tốc độ 80 km\/h",
+          "score": 0.932153582572937,
+          "xyxy_px": [
+            258.9486,
+            140.03317,
+            435.14746,
+            470.0009
+          ]
+        }
+      ]
+    },
+    {
+      "image": "STOP_3478.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 64,
+          "vi": "Dừng lại",
+          "score": 0.9196315407752991,
+          "xyxy_px": [
+            118.31201,
+            129.5714,
+            546.2677,
+            560.0453
+          ]
+        }
+      ]
+    },
+    {
+      "image": "NO_SIGN_1705.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": []
+    }
+  ],
+  "sign_only": {
+    "both_models_pss_kib": 300690,
+    "elapsed_ms": 20014,
+    "decoder_frames_published": 100,
+    "sign_period_ms": 1000,
+    "max_age_ms": 1500,
+    "stale_results_discarded": 0,
+    "sign_samples": [
+      {
+        "index": 0,
+        "pts_us": 33000,
+        "age_ms": 448,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 31,
+            "vi": "Cấm xe máy rẽ trái",
+            "score": 0.6282844543457031,
+            "xyxy_px": [
+              554.5162,
+              107.371765,
+              575.3692,
+              133.83868
+            ]
+          }
+        ]
+      },
+      {
+        "index": 30,
+        "pts_us": 1033000,
+        "age_ms": 461,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 60,
+        "pts_us": 2033000,
+        "age_ms": 492,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 90,
+        "pts_us": 3033000,
+        "age_ms": 561,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 69,
+            "vi": "Điểm dừng xe buýt",
+            "score": 0.4359707534313202,
+            "xyxy_px": [
+              252.05115,
+              144.11188,
+              262.35028,
+              156.90485
+            ]
+          }
+        ]
+      },
+      {
+        "index": 120,
+        "pts_us": 4033000,
+        "age_ms": 448,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 150,
+        "pts_us": 5033000,
+        "age_ms": 537,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 180,
+        "pts_us": 6033000,
+        "age_ms": 482,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 210,
+        "pts_us": 7033000,
+        "age_ms": 473,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 240,
+        "pts_us": 8033000,
+        "age_ms": 496,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 69,
+            "vi": "Điểm dừng xe buýt",
+            "score": 0.4215727746486664,
+            "xyxy_px": [
+              240.30548,
+              143.05713,
+              248.86676,
+              155.8136
+            ]
+          }
+        ]
+      },
+      {
+        "index": 270,
+        "pts_us": 9033000,
+        "age_ms": 466,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 23,
+            "vi": "Cấm dừng xe và đỗ xe",
+            "score": 0.6721920967102051,
+            "xyxy_px": [
+              493.95483,
+              118.77374,
+              507.3495,
+              136.67645
+            ]
+          }
+        ]
+      },
+      {
+        "index": 300,
+        "pts_us": 10033000,
+        "age_ms": 461,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 330,
+        "pts_us": 11033000,
+        "age_ms": 519,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 360,
+        "pts_us": 12033000,
+        "age_ms": 468,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 390,
+        "pts_us": 13033000,
+        "age_ms": 499,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 420,
+        "pts_us": 14033000,
+        "age_ms": 533,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 450,
+        "pts_us": 15033000,
+        "age_ms": 476,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 69,
+            "vi": "Điểm dừng xe buýt",
+            "score": 0.4939624071121216,
+            "xyxy_px": [
+              247.06458,
+              147.47348,
+              255.9082,
+              160.02853
+            ]
+          }
+        ]
+      },
+      {
+        "index": 480,
+        "pts_us": 16033000,
+        "age_ms": 479,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 510,
+        "pts_us": 17033000,
+        "age_ms": 558,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 64,
+            "vi": "Dừng lại",
+            "score": 0.8364854454994202,
+            "xyxy_px": [
+              42.146927,
+              62.232727,
+              73.16641,
+              107.209595
+            ]
+          }
+        ]
+      },
+      {
+        "index": 540,
+        "pts_us": 18033000,
+        "age_ms": 486,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 570,
+        "pts_us": 19033000,
+        "age_ms": 515,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      }
+    ],
+    "sign": {
+      "calls": 20,
+      "calls_per_second": 0.9993004896572399,
+      "p50_ms": 298.939145,
+      "p95_ms": 358.088641
+    },
+    "vehicles": null,
+    "decode": {
+      "calls": 100,
+      "calls_per_second": 4.9965024482862,
+      "p50_ms": 23.73864,
+      "p95_ms": 32.852581
+    },
+    "decode_age": {
+      "calls": 100,
+      "calls_per_second": 4.9965024482862,
+      "p50_ms": 19,
+      "p95_ms": 24
+    },
+    "sign_stages": [
+      {
+        "preprocess_ms": 14.041713,
+        "inference_ms": 275.569749,
+        "postprocess_ms": 3.191212
+      },
+      {
+        "preprocess_ms": 6.018935,
+        "inference_ms": 291.616562,
+        "postprocess_ms": 2.964352
+      },
+      {
+        "preprocess_ms": 7.556351,
+        "inference_ms": 316.880416,
+        "postprocess_ms": 2.71886
+      },
+      {
+        "preprocess_ms": 8.381164,
+        "inference_ms": 381.813304,
+        "postprocess_ms": 3.320929
+      },
+      {
+        "preprocess_ms": 6.716273,
+        "inference_ms": 263.465717,
+        "postprocess_ms": 2.360769
+      },
+      {
+        "preprocess_ms": 7.002839,
+        "inference_ms": 348.228467,
+        "postprocess_ms": 2.850645
+      },
+      {
+        "preprocess_ms": 6.641276,
+        "inference_ms": 291.377811,
+        "postprocess_ms": 2.73287
+      },
+      {
+        "preprocess_ms": 6.827402,
+        "inference_ms": 278.070473,
+        "postprocess_ms": 2.456205
+      },
+      {
+        "preprocess_ms": 6.817218,
+        "inference_ms": 297.859493,
+        "postprocess_ms": 3.09834
+      },
+      {
+        "preprocess_ms": 6.174588,
+        "inference_ms": 268.843403,
+        "postprocess_ms": 2.349386
+      },
+      {
+        "preprocess_ms": 6.236544,
+        "inference_ms": 260.300576,
+        "postprocess_ms": 2.657796
+      },
+      {
+        "preprocess_ms": 6.708569,
+        "inference_ms": 316.818342,
+        "postprocess_ms": 3.841883
+      },
+      {
+        "preprocess_ms": 6.202392,
+        "inference_ms": 264.814836,
+        "postprocess_ms": 2.290131
+      },
+      {
+        "preprocess_ms": 6.087202,
+        "inference_ms": 290.112136,
+        "postprocess_ms": 2.733526
+      },
+      {
+        "preprocess_ms": 6.806849,
+        "inference_ms": 319.987748,
+        "postprocess_ms": 2.786342
+      },
+      {
+        "preprocess_ms": 6.407006,
+        "inference_ms": 263.915379,
+        "postprocess_ms": 2.338168
+      },
+      {
+        "preprocess_ms": 5.941355,
+        "inference_ms": 256.005283,
+        "postprocess_ms": 8.798582
+      },
+      {
+        "preprocess_ms": 7.107814,
+        "inference_ms": 337.778619,
+        "postprocess_ms": 3.275242
+      },
+      {
+        "preprocess_ms": 6.959811,
+        "inference_ms": 261.701486,
+        "postprocess_ms": 2.40143
+      },
+      {
+        "preprocess_ms": 7.852915,
+        "inference_ms": 290.241468,
+        "postprocess_ms": 2.639484
+      }
+    ],
+    "render": "disabled during timed video inference",
+    "vehicle_backend": "CPU",
+    "peak_sampled_pss_kib": 351431
+  },
+  "vehicle_only": {
+    "both_models_pss_kib": 330856,
+    "elapsed_ms": 20012,
+    "decoder_frames_published": 100,
+    "sign_period_ms": 1000,
+    "max_age_ms": 1500,
+    "stale_results_discarded": 0,
+    "sign_samples": [],
+    "sign": null,
+    "vehicles": {
+      "calls": 100,
+      "calls_per_second": 4.997001798920648,
+      "p50_ms": 75.115816,
+      "p95_ms": 105.520597
+    },
+    "decode": {
+      "calls": 100,
+      "calls_per_second": 4.997001798920648,
+      "p50_ms": 20.486741,
+      "p95_ms": 32.331499
+    },
+    "decode_age": {
+      "calls": 100,
+      "calls_per_second": 4.997001798920648,
+      "p50_ms": 18,
+      "p95_ms": 26
+    },
+    "sign_stages": [],
+    "render": "disabled during timed video inference",
+    "vehicle_backend": "CPU",
+    "peak_sampled_pss_kib": 330856
+  },
+  "both": {
+    "both_models_pss_kib": 325088,
+    "elapsed_ms": 20011,
+    "decoder_frames_published": 100,
+    "sign_period_ms": 1000,
+    "max_age_ms": 1500,
+    "stale_results_discarded": 0,
+    "sign_samples": [
+      {
+        "index": 0,
+        "pts_us": 33000,
+        "age_ms": 365,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 31,
+            "vi": "Cấm xe máy rẽ trái",
+            "score": 0.6282844543457031,
+            "xyxy_px": [
+              554.5162,
+              107.371765,
+              575.3692,
+              133.83868
+            ]
+          }
+        ]
+      },
+      {
+        "index": 30,
+        "pts_us": 1033000,
+        "age_ms": 360,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 60,
+        "pts_us": 2033000,
+        "age_ms": 358,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 90,
+        "pts_us": 3033000,
+        "age_ms": 369,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 69,
+            "vi": "Điểm dừng xe buýt",
+            "score": 0.4359707534313202,
+            "xyxy_px": [
+              252.05115,
+              144.11188,
+              262.35028,
+              156.90485
+            ]
+          }
+        ]
+      },
+      {
+        "index": 120,
+        "pts_us": 4033000,
+        "age_ms": 402,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 150,
+        "pts_us": 5033000,
+        "age_ms": 418,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 180,
+        "pts_us": 6033000,
+        "age_ms": 421,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 210,
+        "pts_us": 7033000,
+        "age_ms": 423,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 240,
+        "pts_us": 8033000,
+        "age_ms": 392,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 69,
+            "vi": "Điểm dừng xe buýt",
+            "score": 0.4215727746486664,
+            "xyxy_px": [
+              240.30548,
+              143.05713,
+              248.86676,
+              155.8136
+            ]
+          }
+        ]
+      },
+      {
+        "index": 270,
+        "pts_us": 9033000,
+        "age_ms": 523,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 23,
+            "vi": "Cấm dừng xe và đỗ xe",
+            "score": 0.6721920967102051,
+            "xyxy_px": [
+              493.95483,
+              118.77374,
+              507.3495,
+              136.67645
+            ]
+          }
+        ]
+      },
+      {
+        "index": 300,
+        "pts_us": 10033000,
+        "age_ms": 406,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 330,
+        "pts_us": 11033000,
+        "age_ms": 425,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 360,
+        "pts_us": 12033000,
+        "age_ms": 392,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 390,
+        "pts_us": 13033000,
+        "age_ms": 619,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 420,
+        "pts_us": 14033000,
+        "age_ms": 437,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 450,
+        "pts_us": 15033000,
+        "age_ms": 591,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 69,
+            "vi": "Điểm dừng xe buýt",
+            "score": 0.4939624071121216,
+            "xyxy_px": [
+              247.06458,
+              147.47348,
+              255.9082,
+              160.02853
+            ]
+          }
+        ]
+      },
+      {
+        "index": 480,
+        "pts_us": 16033000,
+        "age_ms": 568,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 510,
+        "pts_us": 17033000,
+        "age_ms": 453,
+        "width": 640,
+        "height": 360,
+        "detections": [
+          {
+            "id": 64,
+            "vi": "Dừng lại",
+            "score": 0.8364854454994202,
+            "xyxy_px": [
+              42.146927,
+              62.232727,
+              73.16641,
+              107.209595
+            ]
+          }
+        ]
+      },
+      {
+        "index": 540,
+        "pts_us": 18033000,
+        "age_ms": 459,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      },
+      {
+        "index": 570,
+        "pts_us": 19033000,
+        "age_ms": 481,
+        "width": 640,
+        "height": 360,
+        "detections": []
+      }
+    ],
+    "sign": {
+      "calls": 20,
+      "calls_per_second": 0.9994503023337165,
+      "p50_ms": 350.479225,
+      "p95_ms": 502.075318
+    },
+    "vehicles": {
+      "calls": 100,
+      "calls_per_second": 4.9972515116685825,
+      "p50_ms": 87.798308,
+      "p95_ms": 127.005295
+    },
+    "decode": {
+      "calls": 100,
+      "calls_per_second": 4.9972515116685825,
+      "p50_ms": 25.913273,
+      "p95_ms": 43.756707
+    },
+    "decode_age": {
+      "calls": 100,
+      "calls_per_second": 4.9972515116685825,
+      "p50_ms": 21,
+      "p95_ms": 34
+    },
+    "sign_stages": [
+      {
+        "preprocess_ms": 7.467065,
+        "inference_ms": 310.311157,
+        "postprocess_ms": 2.665189
+      },
+      {
+        "preprocess_ms": 7.262398,
+        "inference_ms": 303.645195,
+        "postprocess_ms": 2.832748
+      },
+      {
+        "preprocess_ms": 6.337951,
+        "inference_ms": 301.034623,
+        "postprocess_ms": 3.349192
+      },
+      {
+        "preprocess_ms": 7.345616,
+        "inference_ms": 308.620214,
+        "postprocess_ms": 3.216791
+      },
+      {
+        "preprocess_ms": 7.203011,
+        "inference_ms": 340.522719,
+        "postprocess_ms": 2.745824
+      },
+      {
+        "preprocess_ms": 6.919902,
+        "inference_ms": 356.128097,
+        "postprocess_ms": 3.89889
+      },
+      {
+        "preprocess_ms": 7.850318,
+        "inference_ms": 353.686972,
+        "postprocess_ms": 4.094766
+      },
+      {
+        "preprocess_ms": 7.906936,
+        "inference_ms": 355.631339,
+        "postprocess_ms": 2.750318
+      },
+      {
+        "preprocess_ms": 8.212971,
+        "inference_ms": 318.49419,
+        "postprocess_ms": 3.240883
+      },
+      {
+        "preprocess_ms": 8.468312,
+        "inference_ms": 446.787584,
+        "postprocess_ms": 2.920473
+      },
+      {
+        "preprocess_ms": 9.153477,
+        "inference_ms": 318.606368,
+        "postprocess_ms": 3.292203
+      },
+      {
+        "preprocess_ms": 7.791698,
+        "inference_ms": 335.779454,
+        "postprocess_ms": 4.87214
+      },
+      {
+        "preprocess_ms": 6.314539,
+        "inference_ms": 303.666371,
+        "postprocess_ms": 2.878342
+      },
+      {
+        "preprocess_ms": 9.652607,
+        "inference_ms": 523.030125,
+        "postprocess_ms": 2.824222
+      },
+      {
+        "preprocess_ms": 7.626519,
+        "inference_ms": 337.85605,
+        "postprocess_ms": 3.686433
+      },
+      {
+        "preprocess_ms": 6.729874,
+        "inference_ms": 491.122394,
+        "postprocess_ms": 4.216417
+      },
+      {
+        "preprocess_ms": 10.088142,
+        "inference_ms": 461.837952,
+        "postprocess_ms": 3.070601
+      },
+      {
+        "preprocess_ms": 13.368681,
+        "inference_ms": 325.111481,
+        "postprocess_ms": 16.074518
+      },
+      {
+        "preprocess_ms": 6.838908,
+        "inference_ms": 350.869393,
+        "postprocess_ms": 3.027745
+      },
+      {
+        "preprocess_ms": 8.490813,
+        "inference_ms": 359.390182,
+        "postprocess_ms": 3.286889
+      }
+    ],
+    "render": "disabled during timed video inference",
+    "vehicle_backend": "CPU",
+    "peak_sampled_pss_kib": 344656
+  }
+}

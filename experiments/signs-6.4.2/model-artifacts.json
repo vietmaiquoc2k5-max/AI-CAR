@@ -1,0 +1,107 @@
+[
+  {
+    "artifact": "../pretrained/yolo11s-vietnam/best.onnx",
+    "model": "baseline",
+    "bytes": 38055211,
+    "sha256": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+    "status": "evaluated on independent split"
+  },
+  {
+    "artifact": "models/optimized-640.onnx",
+    "model": "optimized-640",
+    "bytes": 38028657,
+    "sha256": "575026d7b1dab493fb3426d5afcaa2faf0800cc95be33c8012c91f794bca7acd",
+    "status": "evaluated on independent split"
+  },
+  {
+    "artifact": "models/signs-416.onnx",
+    "model": "signs-416",
+    "bytes": 37918789,
+    "sha256": "fd32589ea0917b503e42211f76fb326386f3dab7d89eb0e4b1754d35dabe08f5",
+    "status": "evaluated on independent split"
+  },
+  {
+    "artifact": "models/signs-512.onnx",
+    "model": "signs-512",
+    "bytes": 37955333,
+    "sha256": "f5931a3bca34c1b8784b0ebdb18e32adefa908c3b24dc97828e038340a819ef3",
+    "status": "evaluated on independent split"
+  },
+  {
+    "artifact": "models/signs-640-weights-fp16.tflite",
+    "model": "tflite-weights-fp16",
+    "bytes": 19092352,
+    "sha256": "9a55d960c4f3334448cebd35cee00d6ac1e0fa7596bdad7c71d1bc3bfba16e00",
+    "status": "evaluated on independent split"
+  },
+  {
+    "artifact": "models/signs-640.onnx",
+    "model": "signs-640",
+    "bytes": 38039217,
+    "sha256": "9f3123f9427b389ae784c9b7fc129f1236d14025f9cc213012cd9a30041a14c4",
+    "status": "evaluated on independent split"
+  },
+  {
+    "artifact": "models/source.pt",
+    "model": null,
+    "bytes": 19241946,
+    "sha256": "ce1450d86d0c36bcf39890684221046e8010aefd55f23b36f9d670413370f52f",
+    "status": "original checkpoint used for export"
+  },
+  {
+    "artifact": "models/tflite/signs-640_float32.tflite",
+    "model": null,
+    "bytes": 38041528,
+    "sha256": "f37e844b40421cc864f3d36462402e1f96b181d47e8c16ea6d78d7194f703aa5",
+    "status": "intermediate, not adopted"
+  },
+  {
+    "artifact": "models/tflite-float/signs-640_float16.tflite",
+    "model": null,
+    "bytes": 19069132,
+    "sha256": "77b906b9d09bf44bf6a2411c772a3c4f334542264a57fdeeb73cca32c65077f7",
+    "status": "rejected, runtime failure (direct FP16 or FlexSplitV)"
+  },
+  {
+    "artifact": "models/tflite-float/signs-640_float32.tflite",
+    "model": "tflite-float32",
+    "bytes": 38040040,
+    "sha256": "27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734",
+    "status": "evaluated on independent split"
+  },
+  {
+    "artifact": "models/tflite-tf-patched/signs-640_float16.tflite",
+    "model": null,
+    "bytes": 19040040,
+    "sha256": "f73ac5c22c18bfca789ce2341ab450cb1a49243bead19298bc52de6cd17c33b9",
+    "status": "rejected, standalone runtime requires FlexSplitV"
+  },
+  {
+    "artifact": "models/tflite-tf-patched/signs-640_float32.tflite",
+    "model": null,
+    "bytes": 37959008,
+    "sha256": "f6bb8ff4f4d758047ebaa0a96cf838ec738f73eeded6711e938912e72e3d8d32",
+    "status": "rejected, standalone runtime requires FlexSplitV"
+  },
+  {
+    "artifact": "models/tflite-v2/signs-640_float16.tflite",
+    "model": null,
+    "bytes": 19070620,
+    "sha256": "3cdd7b21895e4344a0ec2e5ffbef80dcb5ce472c9a76dfb5cfcb7e41729fda81",
+    "status": "intermediate, not adopted"
+  },
+  {
+    "artifact": "models/tflite-v2/signs-640_float32.tflite",
+    "model": null,
+    "bytes": 38041528,
+    "sha256": "f37e844b40421cc864f3d36462402e1f96b181d47e8c16ea6d78d7194f703aa5",
+    "status": "intermediate, not adopted"
+  },
+  {
+    "artifact": "TFLite strict INT8",
+    "model": null,
+    "bytes": null,
+    "sha256": null,
+    "status": "conversion failed, dynamic attention MatMul operand is not constant"
+  }
+]

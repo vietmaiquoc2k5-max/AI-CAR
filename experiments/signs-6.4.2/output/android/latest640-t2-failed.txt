@@ -1,0 +1,10 @@
+﻿--------- beginning of main
+12-11 11:03:32.902  9114  9140 E Signs642: Benchmark failed
+12-11 11:03:32.902  9114  9140 E Signs642: java.lang.IllegalArgumentException: Failed requirement.
+12-11 11:03:32.902  9114  9140 E Signs642: 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmarkKt.timings(OptimizedSignBenchmark.kt:37)
+12-11 11:03:32.902  9114  9140 E Signs642: 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmarkKt.access$timings(OptimizedSignBenchmark.kt:1)
+12-11 11:03:32.902  9114  9140 E Signs642: 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.concurrent(OptimizedSignBenchmark.kt:255)
+12-11 11:03:32.902  9114  9140 E Signs642: 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.runExperiment(OptimizedSignBenchmark.kt:143)
+12-11 11:03:32.902  9114  9140 E Signs642: 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark.onCreate$lambda$3(OptimizedSignBenchmark.kt:85)
+12-11 11:03:32.902  9114  9140 E Signs642: 	at com.aidrive.yolo11sexperiment.OptimizedSignBenchmark$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+12-11 11:03:32.902  9114  9140 E Signs642: 	at java.lang.Thread.run(Thread.java:1572)

@@ -103,16 +103,33 @@ class OptimizedSignBenchmark : Activity() {
             .put("video_bytes", video.length()).put("video_frames", timestamps.size)
             .put("baseline_pss_kib", baseline)
             .put("threads", intent.getIntExtra("threads", 2))
+            .put("decoder", intent.getStringExtra("decoder") ?: "stream")
+            .put("variant", intent.getStringExtra("variant") ?: "baseline")
             .put("input_size", intent.getIntExtra("size",640))
             .put("nnapi_requested", intent.getBooleanExtra("nnapi", false))
         val labeled = JSONArray()
-        OptimizedTrafficSignDetector(this, intent.getIntExtra("threads", 2),
-            intent.getBooleanExtra("nnapi", false), intent.getIntExtra("size",640)).use { sign ->
+        val engine = intent.getStringExtra("engine") ?: "onnx"
+        val detector: SignDetector = when (engine) {
+            "onnx" -> OptimizedTrafficSignDetector(this, intent.getIntExtra("threads", 2),
+                intent.getBooleanExtra("nnapi", false), intent.getIntExtra("size", 640),
+                intent.getStringExtra("variant") ?: "baseline", intent.getBooleanExtra("xnnpack", false), intent.getBooleanExtra("webgpu", false))
+            "litert-float32" -> LiteRtTrafficSignDetector.create(this, "float32")
+            "litert-float16" -> LiteRtTrafficSignDetector.create(this, "float16")
+            else -> error("Unsupported sign engine $engine")
+        }
+        detector.use { sign ->
+            report.put("engine", engine).put("sign_backend", sign.backend)
+            report.put("webgpu_requested", intent.getBooleanExtra("webgpu", false))
+            report.put("xnnpack_requested", intent.getBooleanExtra("xnnpack", false))
+            if (engine == "onnx") {
+                report.put("available_ort_providers", JSONArray(ai.onnxruntime.OrtEnvironment.getAvailableProviders().map { it.name }))
+            }
+            if (engine != "onnx") report.put("threads", JSONObject.NULL)
             report.put("sign_model_sha256", sign.modelSha256)
             val libraries = File("/proc/self/maps").useLines { lines ->
                 lines.filter { "libonnxruntime" in it }.map { it.substringAfterLast('/') }.distinct().toList()
             }
-            require(libraries.isNotEmpty()) { "ORT native libraries missing from process maps" }
+            require(engine != "onnx" || libraries.isNotEmpty()) { "ORT native libraries missing from process maps" }
             report.put("ort_libraries", JSONArray(libraries))
             val images = assets.open("benchmark/manifest.json").bufferedReader().use {
                 JSONObject(it.readText()).getJSONArray("test_images")
@@ -129,7 +146,10 @@ class OptimizedSignBenchmark : Activity() {
                     runOnUiThread {
                         try {
                             detectionView.setResult(bitmap, found)
-                            val target = Bitmap.createBitmap(640, 640, Bitmap.Config.ARGB_8888)
+                            check(detectionView.width > 0 && detectionView.height > 0)
+                            val target = Bitmap.createBitmap(
+                                detectionView.width, detectionView.height, Bitmap.Config.ARGB_8888)
+                            report.put("offscreen_view_size", JSONArray(listOf(target.width, target.height)))
                             val started = System.nanoTime()
                             detectionView.draw(android.graphics.Canvas(target))
                             report.put("offscreen_view_draw_ms", (System.nanoTime()-started)/1e6)
@@ -155,7 +175,7 @@ class OptimizedSignBenchmark : Activity() {
         runOnUiThread { status.text = "6.4.2 · Đã đo xong hai model · 7 ảnh và video" }
     }
 
-    private fun concurrent(sign: OptimizedTrafficSignDetector, video: File, pts: List<Long>, report: JSONObject, mode: String) {
+    private fun concurrent(sign: SignDetector, video: File, pts: List<Long>, report: JSONObject, mode: String) {
         decodeTimes.clear()
         decodeAges.clear()
         frames.set(null)
@@ -186,14 +206,18 @@ class OptimizedSignBenchmark : Activity() {
         }
         try {
             val source = worker {
-                awaitStart()
-                streamVideo(video, ::running, epoch.get()) { ptsUs, bitmap, latency ->
+                val publish: (Long, Bitmap, Double) -> Unit = { ptsUs, bitmap, latency ->
                     val index = pts.binarySearch(ptsUs)
                     check(index >= 0) { "Decoded PTS missing from source timeline" }
                     decodeTimes += latency
                     decodeAges += (now()-epoch.get()-ptsUs/1000).toDouble()
                     frames.set(VideoFrame(index, ptsUs, epoch.get()+ptsUs/1000, bitmap))
                     published++
+                }
+                if (intent.getStringExtra("decoder") == "seek") {
+                    seekVideo(video, pts, ::running, { awaitStart(); epoch.get() }, publish)
+                } else {
+                    streamVideo(video, ::running, { awaitStart(); epoch.get() }, publish)
                 }
             }
             val vehicles = worker {

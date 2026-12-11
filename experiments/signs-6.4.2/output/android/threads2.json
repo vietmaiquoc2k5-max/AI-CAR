@@ -1,0 +1,559 @@
+{
+  "abi": "x86_64",
+  "api": 37,
+  "sign_model_sha256": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+  "video_bytes": 65578656,
+  "video_frames": 3631,
+  "baseline_pss_kib": 51848,
+  "threads": 2,
+  "nnapi_requested": false,
+  "ort_libraries": [
+    "libonnxruntime.so",
+    "libonnxruntime4j_jni.so"
+  ],
+  "labeled_images": [
+    {
+      "image": "P-102_1010.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 0,
+          "vi": "Cấm đi ngược chiều",
+          "score": 0.8251428604125977,
+          "xyxy_px": [
+            57.926773,
+            401.23163,
+            64.49128,
+            407.3247
+          ]
+        },
+        {
+          "id": 1,
+          "vi": "Chỉ được rẽ phải",
+          "score": 0.7225193381309509,
+          "xyxy_px": [
+            59.02436,
+            406.9324,
+            64.506584,
+            412.2427
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.4227650463581085,
+          "xyxy_px": [
+            120.58865,
+            376.32092,
+            129.42773,
+            384.84326
+          ]
+        },
+        {
+          "id": 10,
+          "vi": "Chướng ngại vật trên đường",
+          "score": 0.2694006860256195,
+          "xyxy_px": [
+            279.66302,
+            182.64227,
+            338.44342,
+            228.32172
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_40_0468.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 2,
+          "vi": "Giới hạn tốc độ 40 km\/h",
+          "score": 0.9060674905776978,
+          "xyxy_px": [
+            110.2449,
+            205.74606,
+            132.25296,
+            227.03195
+          ]
+        },
+        {
+          "id": 47,
+          "vi": "Người đi bộ qua đường",
+          "score": 0.8230280876159668,
+          "xyxy_px": [
+            109.427216,
+            227.25351,
+            131.19568,
+            244.15121
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_50_2914.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 28,
+          "vi": "Chỗ ngoặt nguy hiểm bên phải",
+          "score": 0.9430887699127197,
+          "xyxy_px": [
+            125.81192,
+            232.0715,
+            150.28006,
+            254.52475
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.8822960257530212,
+          "xyxy_px": [
+            101.052925,
+            160.89682,
+            115.961815,
+            176.40555
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.8000676035881042,
+          "xyxy_px": [
+            218.02615,
+            172.49423,
+            232.52719,
+            187.79971
+          ]
+        },
+        {
+          "id": 69,
+          "vi": "Điểm dừng xe buýt",
+          "score": 0.765799880027771,
+          "xyxy_px": [
+            124.39366,
+            252.6795,
+            149.1327,
+            286.36334
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.7371090054512024,
+          "xyxy_px": [
+            0,
+            166.84183,
+            6.2774353,
+            187.28116
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_60_6418.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 15,
+          "vi": "Hạn chế chiều cao",
+          "score": 0.9355650544166565,
+          "xyxy_px": [
+            20.274582,
+            147.77498,
+            32.39171,
+            169.5739
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.9030718803405762,
+          "xyxy_px": [
+            366.6052,
+            260.21573,
+            384.09775,
+            291.3627
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.8583705425262451,
+          "xyxy_px": [
+            196.94824,
+            257.9792,
+            218.88959,
+            295.84576
+          ]
+        },
+        {
+          "id": 29,
+          "vi": "Giao nhau với đường không ưu tiên",
+          "score": 0.8101353049278259,
+          "xyxy_px": [
+            367.71753,
+            227.40887,
+            386.16833,
+            259.5943
+          ]
+        },
+        {
+          "id": 5,
+          "vi": "Cảnh báo tĩnh không thấp",
+          "score": 0.7282952666282654,
+          "xyxy_px": [
+            45.99436,
+            153.70413,
+            57.25094,
+            173.20303
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_80_3715.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 41,
+          "vi": "Giới hạn tốc độ 80 km\/h",
+          "score": 0.9320694804191589,
+          "xyxy_px": [
+            258.94733,
+            140.03104,
+            435.15118,
+            469.9979
+          ]
+        }
+      ]
+    },
+    {
+      "image": "STOP_3478.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": [
+        {
+          "id": 64,
+          "vi": "Dừng lại",
+          "score": 0.9196767210960388,
+          "xyxy_px": [
+            118.256226,
+            129.59332,
+            546.28815,
+            560.0025
+          ]
+        }
+      ]
+    },
+    {
+      "image": "NO_SIGN_1705.jpg",
+      "width": 640,
+      "height": 640,
+      "detections": []
+    }
+  ],
+  "sign_only": {
+    "both_models_pss_kib": 346706,
+    "elapsed_ms": 21844,
+    "decoder_frames_published": 11,
+    "sign_period_ms": 1000,
+    "max_age_ms": 1500,
+    "stale_results_discarded": 10,
+    "sign_samples": [
+      {
+        "index": 0,
+        "pts_us": 33000,
+        "age_ms": 2788,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 30,
+        "pts_us": 1033000,
+        "age_ms": 4047,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 99,
+        "pts_us": 3333000,
+        "age_ms": 4387,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 195,
+        "pts_us": 6533000,
+        "age_ms": 2644,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 240,
+        "pts_us": 8033000,
+        "age_ms": 2894,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 301,
+        "pts_us": 10066333,
+        "age_ms": 3513,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 377,
+        "pts_us": 12599666,
+        "age_ms": 2599,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 424,
+        "pts_us": 14166333,
+        "age_ms": 3738,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 503,
+        "pts_us": 16799666,
+        "age_ms": 2415,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 540,
+        "pts_us": 18033000,
+        "age_ms": 2513,
+        "width": 640,
+        "height": 360
+      }
+    ],
+    "sign": {
+      "calls": 10,
+      "calls_per_second": 0.4577916132576451,
+      "p50_ms": 1151.811573,
+      "p95_ms": 1796.82037
+    },
+    "vehicles": null,
+    "decode": {
+      "calls": 11,
+      "calls_per_second": 0.5035707745834096,
+      "p50_ms": 1982.788766,
+      "p95_ms": 3186.772017
+    },
+    "decode_age": {
+      "calls": 11,
+      "calls_per_second": 0.5035707745834096,
+      "p50_ms": 2001,
+      "p95_ms": 3187
+    },
+    "sign_stages": [
+      {
+        "preprocess_ms": 177.032854,
+        "inference_ms": 1582.140632,
+        "postprocess_ms": 37.613489
+      },
+      {
+        "preprocess_ms": 222.127519,
+        "inference_ms": 1550.767244,
+        "postprocess_ms": 12.066655
+      },
+      {
+        "preprocess_ms": 159.614465,
+        "inference_ms": 1029.924231,
+        "postprocess_ms": 9.968731
+      },
+      {
+        "preprocess_ms": 158.25142,
+        "inference_ms": 997.120052,
+        "postprocess_ms": 10.207054
+      },
+      {
+        "preprocess_ms": 106.042484,
+        "inference_ms": 772.341363,
+        "postprocess_ms": 11.083937
+      },
+      {
+        "preprocess_ms": 125.280806,
+        "inference_ms": 861.666274,
+        "postprocess_ms": 19.4423
+      },
+      {
+        "preprocess_ms": 125.939797,
+        "inference_ms": 912.368601,
+        "postprocess_ms": 20.767459
+      },
+      {
+        "preprocess_ms": 111.085827,
+        "inference_ms": 1031.074647,
+        "postprocess_ms": 9.612882
+      },
+      {
+        "preprocess_ms": 221.641367,
+        "inference_ms": 944.672586,
+        "postprocess_ms": 8.61016
+      },
+      {
+        "preprocess_ms": 108.289305,
+        "inference_ms": 795.295486,
+        "postprocess_ms": 9.01413
+      }
+    ],
+    "render": "disabled during timed video inference",
+    "vehicle_backend": "CPU",
+    "peak_sampled_pss_kib": 405297
+  },
+  "vehicle_only": {
+    "both_models_pss_kib": 346758,
+    "elapsed_ms": 22789,
+    "decoder_frames_published": 18,
+    "sign_period_ms": 1000,
+    "max_age_ms": 1500,
+    "stale_results_discarded": 0,
+    "sign_samples": [],
+    "sign": null,
+    "vehicles": {
+      "calls": 17,
+      "calls_per_second": 0.7459739347931019,
+      "p50_ms": 244.803503,
+      "p95_ms": 1795.477163
+    },
+    "decode": {
+      "calls": 18,
+      "calls_per_second": 0.7898547544868139,
+      "p50_ms": 791.031585,
+      "p95_ms": 5336.916666
+    },
+    "decode_age": {
+      "calls": 18,
+      "calls_per_second": 0.7898547544868139,
+      "p50_ms": 816,
+      "p95_ms": 5369
+    },
+    "sign_stages": [],
+    "render": "disabled during timed video inference",
+    "vehicle_backend": "CPU",
+    "peak_sampled_pss_kib": 346758
+  },
+  "both": {
+    "both_models_pss_kib": 367397,
+    "elapsed_ms": 20680,
+    "decoder_frames_published": 7,
+    "sign_period_ms": 1000,
+    "max_age_ms": 1500,
+    "stale_results_discarded": 6,
+    "sign_samples": [
+      {
+        "index": 0,
+        "pts_us": 33000,
+        "age_ms": 2598,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 24,
+        "pts_us": 833000,
+        "age_ms": 4102,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 81,
+        "pts_us": 2733000,
+        "age_ms": 5340,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 192,
+        "pts_us": 6433000,
+        "age_ms": 3945,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 250,
+        "pts_us": 8366333,
+        "age_ms": 5494,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "index": 350,
+        "pts_us": 11699666,
+        "age_ms": 4735,
+        "width": 640,
+        "height": 360
+      }
+    ],
+    "sign": {
+      "calls": 6,
+      "calls_per_second": 0.2901353965183752,
+      "p50_ms": 2062.82562,
+      "p95_ms": 2431.067435
+    },
+    "vehicles": {
+      "calls": 6,
+      "calls_per_second": 0.2901353965183752,
+      "p50_ms": 662.328421,
+      "p95_ms": 1116.522427
+    },
+    "decode": {
+      "calls": 7,
+      "calls_per_second": 0.33849129593810445,
+      "p50_ms": 2263.919116,
+      "p95_ms": 6638.053044
+    },
+    "decode_age": {
+      "calls": 7,
+      "calls_per_second": 0.33849129593810445,
+      "p50_ms": 2289,
+      "p95_ms": 6640
+    },
+    "sign_stages": [
+      {
+        "preprocess_ms": 289.427724,
+        "inference_ms": 1489.277046,
+        "postprocess_ms": 16.809832
+      },
+      {
+        "preprocess_ms": 192.599491,
+        "inference_ms": 2033.401625,
+        "postprocess_ms": 21.882664
+      },
+      {
+        "preprocess_ms": 210.811697,
+        "inference_ms": 1451.854374,
+        "postprocess_ms": 9.710081
+      },
+      {
+        "preprocess_ms": 297.294638,
+        "inference_ms": 1752.923393,
+        "postprocess_ms": 12.577097
+      },
+      {
+        "preprocess_ms": 335.155245,
+        "inference_ms": 1802.126773,
+        "postprocess_ms": 10.895062
+      },
+      {
+        "preprocess_ms": 256.887559,
+        "inference_ms": 2139.908145,
+        "postprocess_ms": 34.240303
+      }
+    ],
+    "render": "disabled during timed video inference",
+    "vehicle_backend": "CPU",
+    "peak_sampled_pss_kib": 385661
+  }
+}

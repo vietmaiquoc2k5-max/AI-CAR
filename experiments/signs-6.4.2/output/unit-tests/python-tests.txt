@@ -1,0 +1,8 @@
+﻿test_average_precision_uses_score_sweep_and_separate_iou_levels (test_evaluate.EvaluationTest.test_average_precision_uses_score_sweep_and_separate_iou_levels) ... ok
+test_missing_ground_truth_differs_from_missing_predictions (test_evaluate.EvaluationTest.test_missing_ground_truth_differs_from_missing_predictions) ... ok
+test_one_truth_cannot_match_two_detections_or_another_class (test_evaluate.EvaluationTest.test_one_truth_cannot_match_two_detections_or_another_class) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+System.Management.Automation.RemoteException
+OK
