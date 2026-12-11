@@ -1,0 +1,20 @@
+[
+  {
+    "artifact": "benchmark-release-x86_64.apk",
+    "abi": "x86_64",
+    "bytes": 69832047,
+    "sha256": "1ac4cf011fa4747b3d982faa6281804bc77bef34ec75b11b9db4648622460b7d",
+    "internet_permission": false,
+    "elf_machine": 62,
+    "validation": "three-mode emulator inference passed"
+  },
+  {
+    "artifact": "benchmark-release-arm64-v8a.apk",
+    "abi": "arm64-v8a",
+    "bytes": 65222804,
+    "sha256": "4525553ba3c9142d68d7919dcbc7082c3b5893be3087d918d6d1fd5a76b1f71e",
+    "internet_permission": false,
+    "elf_machine": 183,
+    "validation": "build/archive only; no device inference"
+  }
+]

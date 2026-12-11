@@ -1,0 +1,299 @@
+{
+  "native_cases": [
+    {
+      "case": "isolated-baseline640-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 20,
+          "stale": 0
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 1.840002
+    },
+    {
+      "case": "isolated-baseline640-t4",
+      "modes": {
+        "sign_only": {
+          "calls": 13,
+          "stale": 7
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 17,
+          "stale": 2
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 1.526713
+    },
+    {
+      "case": "isolated-litert-fp16",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 20,
+          "stale": 0
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 4.400027
+    },
+    {
+      "case": "isolated-litert-fp32",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 20,
+          "stale": 0
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 4.857701
+    },
+    {
+      "case": "isolated-optimized640-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 15,
+          "stale": 6
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 1.861383
+    },
+    {
+      "case": "isolated-pt416-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 20,
+          "stale": 0
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 1.789142
+    },
+    {
+      "case": "isolated-pt512-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 20,
+          "stale": 0
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 4.060708
+    },
+    {
+      "case": "isolated-pt640-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 19,
+          "stale": 3
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 18,
+          "stale": 5
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 1.347078
+    },
+    {
+      "case": "isolated-seek-control640-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 14,
+          "stale": 7
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 18,
+          "stale": 11
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 9.105613
+    },
+    {
+      "case": "isolated-webgpu640-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 20,
+          "stale": 0
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 4.619965
+    },
+    {
+      "case": "isolated-xnnpack640-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 20,
+          "stale": 0
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 2.669882
+    },
+    {
+      "case": "offline-baseline640-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 20,
+          "stale": 0
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 7.944627
+    },
+    {
+      "case": "offline-litert-fp16",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 20,
+          "stale": 0
+        }
+      },
+      "offscreen_view_size": null,
+      "offscreen_view_draw_ms": 2.506834
+    },
+    {
+      "case": "release-baseline640-t2",
+      "modes": {
+        "sign_only": {
+          "calls": 20,
+          "stale": 0
+        },
+        "vehicle_only": {
+          "calls": 0,
+          "stale": 0
+        },
+        "both": {
+          "calls": 19,
+          "stale": 2
+        }
+      },
+      "offscreen_view_size": [
+        1080,
+        2400
+      ],
+      "offscreen_view_draw_ms": 22.820724
+    }
+  ],
+  "apk_artifacts": [
+    {
+      "artifact": "benchmark-release-x86_64.apk",
+      "abi": "x86_64",
+      "bytes": 69832047,
+      "sha256": "1ac4cf011fa4747b3d982faa6281804bc77bef34ec75b11b9db4648622460b7d",
+      "internet_permission": false,
+      "elf_machine": 62,
+      "validation": "three-mode emulator inference passed"
+    },
+    {
+      "artifact": "benchmark-release-arm64-v8a.apk",
+      "abi": "arm64-v8a",
+      "bytes": 65222804,
+      "sha256": "4525553ba3c9142d68d7919dcbc7082c3b5893be3087d918d6d1fd5a76b1f71e",
+      "internet_permission": false,
+      "elf_machine": 183,
+      "validation": "build/archive only; no device inference"
+    }
+  ],
+  "unit_tests": {
+    "tests": 21,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

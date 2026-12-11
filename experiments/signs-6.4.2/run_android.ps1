@@ -5,6 +5,7 @@ $adb=Join-Path $env:LOCALAPPDATA 'Android/Sdk/platform-tools/adb.exe'
 $out=Join-Path $PSScriptRoot 'output/android'
 function dev { & $adb -s emulator-5554 @args; if($LASTEXITCODE){throw "ADB failed $args"} }
 if((dev get-state).Trim() -ne 'device' -or (dev shell getprop ro.product.cpu.abi).Trim() -ne 'x86_64'){throw 'Unexpected emulator'}
+dev shell mkdir -p /sdcard/Android/data/com.aidrive.signs642/files
 foreach($name in 'optimized-640','signs-640','signs-512','signs-416') {
  dev push --sync "$PSScriptRoot/models/$name.onnx" /sdcard/Android/data/com.aidrive.signs642/files/ | Out-Null
 }
@@ -26,6 +27,7 @@ $cases = @(
 if($CaseNames.Count -gt 0) {
  $cases = @($cases | Where-Object { $CaseNames -contains $_.Name })
 }
+$failedCases = @()
 foreach($case in $cases) {
  $name="$Prefix-$($case.Name)"
  if(Test-Path "$out/$name.json"){ Write-Output "Already completed $name"; continue }
@@ -50,6 +52,8 @@ foreach($case in $cases) {
  } else {
   $log | Set-Content -Encoding utf8 "$out/$name-failed.txt"
   Write-Output "FAILED $name"
+  $failedCases += $name
  }
 }
+if($failedCases.Count){throw "Benchmark failed: $($failedCases -join ', ')"}
 
