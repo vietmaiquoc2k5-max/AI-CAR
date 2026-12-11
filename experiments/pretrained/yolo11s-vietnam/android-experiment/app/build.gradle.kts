@@ -1,5 +1,8 @@
 plugins { id("com.android.application") }
 
+val fullSignExperiment = providers.gradleProperty("fullSignExperiment").isPresent
+val fullSignDirectory = rootProject.file("../../../signs-6.4.1")
+
 abstract class StageVehicleModelAsset : org.gradle.api.DefaultTask() {
     @get:org.gradle.api.tasks.InputFile
     abstract val modelSource: org.gradle.api.file.RegularFileProperty
@@ -20,13 +23,20 @@ android {
     namespace = "com.aidrive.yolo11sexperiment"
     compileSdk = 37
     defaultConfig {
-        applicationId = "com.aidrive.yolo11stest"
+        applicationId = if (fullSignExperiment) "com.aidrive.signs641" else "com.aidrive.yolo11stest"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
         versionName = "0.1-yolo11s-experiment"
     }
     androidResources { noCompress += "onnx" }
+    if (fullSignExperiment) {
+        sourceSets.getByName("main").apply {
+            java.srcDir(fullSignDirectory.resolve("android"))
+            assets.srcDir(fullSignDirectory.resolve("assets"))
+            manifest.srcFile(fullSignDirectory.resolve("android/AndroidManifest.xml"))
+        }
+    }
 }
 
 val stageVehicleModelAsset = tasks.register<StageVehicleModelAsset>("stageVehicleModelAsset") {

@@ -685,7 +685,7 @@ class MainActivity : Activity() {
     }
 }
 
-private class DetectionView(context: android.content.Context) : View(context) {
+internal class DetectionView(context: android.content.Context) : View(context) {
     private var bitmap: Bitmap? = null
     private var detections: List<Detection> = emptyList()
     private val boxPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {

@@ -1,0 +1,19 @@
+{
+  "source": ".mp4",
+  "source_sha256": "d967a3ca16e0da46a457c527dc5207242dbd0ea50b6a2ee4b2a18b090314a613",
+  "model_sha256": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+  "onnxruntime": "1.32.0",
+  "opencv": "5.0.0",
+  "samples": 122,
+  "detections": 24,
+  "scored": false,
+  "score": 0.25,
+  "score_floor_ap": 0.001,
+  "nms_iou": 0.45,
+  "latency_ms_p50_p95": [
+    219.4893000000775,
+    1237.7297100002118
+  ],
+  "sample_every_frames": 30,
+  "annotation_sha256": null
+}
