@@ -1,0 +1,91 @@
+{
+  "fixture": "STOP_3478.jpg",
+  "reference_sha256": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+  "output_shape": [
+    1,
+    86,
+    8400
+  ],
+  "operating_confidence": 0.25,
+  "nms_iou": 0.45,
+  "reference_detections": [
+    [
+      64,
+      0.9196768999099731,
+      [
+        0.18477527797222137,
+        0.20248949527740479,
+        0.8535752296447754,
+        0.8750039935112
+      ]
+    ]
+  ],
+  "models": {
+    "float32": {
+      "sha256": "27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734",
+      "input_shape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "input_dtype": "<class 'numpy.float32'>",
+      "output_shape": [
+        1,
+        86,
+        8400
+      ],
+      "max_abs_error": 0.0068359375,
+      "mean_abs_error": 5.4510678637598176e-06,
+      "coordinate_max_abs_error_pixels": 0.0068359375,
+      "score_max_abs_error": 1.8477439880371094e-06,
+      "decoded_box_max_abs_error_normalized": 1.1920928955078125e-07,
+      "decoded_confidence_max_abs_error": 2.980232238769531e-07,
+      "detections": [
+        [
+          64,
+          0.9196766018867493,
+          [
+            0.18477535247802734,
+            0.20248956978321075,
+            0.8535751104354858,
+            0.8750041127204895
+          ]
+        ]
+      ]
+    },
+    "weights-fp16": {
+      "sha256": "9a55d960c4f3334448cebd35cee00d6ac1e0fa7596bdad7c71d1bc3bfba16e00",
+      "input_shape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "input_dtype": "<class 'numpy.float32'>",
+      "output_shape": [
+        1,
+        86,
+        8400
+      ],
+      "max_abs_error": 3.0416259765625,
+      "mean_abs_error": 0.00328057655133307,
+      "coordinate_max_abs_error_pixels": 3.0416259765625,
+      "score_max_abs_error": 0.032375454902648926,
+      "decoded_box_max_abs_error_normalized": 8.724629878997803e-05,
+      "decoded_confidence_max_abs_error": 4.5418739318847656e-05,
+      "detections": [
+        [
+          64,
+          0.9196314811706543,
+          [
+            0.18486252427101135,
+            0.20245523750782013,
+            0.8535432815551758,
+            0.8750707507133484
+          ]
+        ]
+      ]
+    }
+  }
+}
