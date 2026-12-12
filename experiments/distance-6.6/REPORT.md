@@ -1,4 +1,4 @@
-﻿# Phase 6.6 — Realtime Vehicle Distance Estimation
+# Phase 6.6 — Realtime Vehicle Distance Estimation
 
 Ngày: 12/12/2026. Base `e4ec6dca8d1b046b9ed7897d029f373a369c4285`. Implementation checkpoints: `c7069abe`, geometry/source guard `5a798446`. Final validation/report commit Phase 6.6: **`bd939d0a`**, đã push `origin/main` trước khi bắt đầu Phase 6.7.
 
@@ -141,4 +141,3 @@ python experiments/distance-6.6/summarize_android.py --out experiments/distance-
 ```
 
 Trên Windows dùng ASCII subst drive cho wrapper và writable Android user home; ADB dùng `ANDROID_USER_HOME=C:\AndroidTestHome`, luôn `-s emulator-5554`. Để thêm PC run mới, đổi OUT sang thư mục chưa tồn tại; không ghi đè metric cũ. PROGRESS chứa các run hoàn tất và checkpoint; không làm lại phần đã xong khi resume.
-

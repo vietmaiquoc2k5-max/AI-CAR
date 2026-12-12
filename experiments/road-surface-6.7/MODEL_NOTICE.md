@@ -1,4 +1,4 @@
-﻿# Phase 6.7 model/data notice
+# Phase 6.7 model/data notice
 
 - Research scope: **road surface segmentation** and comparison with a **drivable-area** model. Neither output certifies obstacle-free space, ego lane or a driving corridor. No LaneDetector, lane departure, distance, TTC or vehicle-control logic.
 - Reused YOLOPv2 segmentation-only ONNX: 90,981,578 bytes, SHA-256 `dfbe824671123783dc7695ec19337f9d491e2eb46464089671e2c8e5e3c1f5ce`; source [CAIC-AD/YOLOPv2](https://github.com/CAIC-AD/YOLOPv2), MIT code, trained on BDD100K per source. The prior [checkpoint notice](../pretrained/yolopv2/MODEL_NOTICE.md) distinguishes code from weight/data rights. Do not redistribute this local derived ONNX or APK. Only drivable logits `[1,2,384,640]` remain in the extracted graph; the lane/detection outputs are absent.
@@ -12,4 +12,3 @@
 - Follow-up PC-only SegFormer near-aspect input rounds bounded frame dimensions to stride32 (KITTI: 640×192), restores logits to original GT geometry. Same weights; IoU 0.747793, service FPS 14.64 on PC. It improves square preprocessing but remains below YOLO letterbox; it is not an Android mode. No completed baseline was rerun or overwritten.
 
 - Reproduction fallback: if the three prior KITTI demo RGB files are absent, prepare_assets.py uses one real UM/UMM/UU image from this phase's downloaded road ZIP. It never creates synthetic imagery. Current recorded emulator results used the existing demo fixtures; any new fixture selection requires a fresh run/output.
-
