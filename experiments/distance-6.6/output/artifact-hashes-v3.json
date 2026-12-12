@@ -1,0 +1,7 @@
+{
+  "final_lab_apk": {
+    "sha256": "68e50bb2804c34b836198ded433d840a340bd9a40c95686422f42ea664054bba",
+    "bytes": 315174786
+  },
+  "changes": "actual Camera2 source ID + malformed crop guard; inference algorithm unchanged"
+}

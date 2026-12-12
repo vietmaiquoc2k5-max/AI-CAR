@@ -1,0 +1,956 @@
+{
+  "camera-vehicles-v1": {
+    "mode": "vehicles",
+    "source": "camera",
+    "active_camera_id": null,
+    "completed_depth_frames": 6,
+    "duration_ms": 32032,
+    "steady_rows": 5,
+    "cold_load_rows": 1,
+    "pipeline_p50_ms": 3908.7952,
+    "pipeline_p95_ms": 4066.6274,
+    "depth_inference_p50_ms": 3522.5281,
+    "service_fps": 0.2544822829739973,
+    "completion_fps": 0.24951344877488896,
+    "all_rows_pipeline_p95_ms": 8716.103524999999,
+    "pss_peak_during_primary_frames_kib": 506151,
+    "pss_peak_external_samples_kib": 512155,
+    "enabled_disabled_closed_pss_events": [
+      {
+        "event": "METRIC3D_COMPLETE_CLOSED",
+        "elapsed_ms": 4644309,
+        "pss_kib": 135943
+      },
+      {
+        "event": "CAMERAX_BOUND",
+        "elapsed_ms": 4644785,
+        "pss_kib": 137829
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 4645967,
+        "pss_kib": 147833
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 4650809,
+        "pss_kib": 463955
+      },
+      {
+        "event": "CLOSED",
+        "elapsed_ms": 4676340,
+        "pss_kib": 142971
+      }
+    ],
+    "stale_vehicle_results": 0,
+    "vehicle_result_attempts": 0,
+    "stale_vehicle_result_rate": null,
+    "over_1500ms_frame_rate": 1.0,
+    "metric_values_displayed": 0,
+    "valid_research_values": 0,
+    "status_counts": {},
+    "sign_detections": 0,
+    "camera_frames_dropped_by_rate_or_busy_gate": 0,
+    "ort_probe_finite": true,
+    "ort_native_loaded": true,
+    "depth_outputs_all_finite": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "mp4_metric_accuracy": null,
+    "validated_temporal_distance_error": null,
+    "calibration_approved": false,
+    "camera_metadata": [
+      {
+        "camera_id": "1",
+        "intrinsics_raw": [
+          3225.7742,
+          3225.7742,
+          960.5043,
+          540.46704,
+          0
+        ],
+        "focal_lengths_mm": [
+          4.38
+        ],
+        "sensor_size_mm": "5.6448x4.2336",
+        "active_array": "[0,0][1920,1440]",
+        "distortion_raw": [
+          0.08807813,
+          -0.22617353,
+          0.16460505,
+          0,
+          0
+        ],
+        "sensor_orientation": 270,
+        "calibrated_profile_created": false
+      },
+      {
+        "camera_id": "10",
+        "focal_lengths_mm": [
+          1
+        ],
+        "sensor_size_mm": "2.56x1.92",
+        "active_array": "[0,0][1280,960]",
+        "sensor_orientation": 90,
+        "calibrated_profile_created": false
+      }
+    ]
+  },
+  "camera-vehicles-v4-final": {
+    "mode": "vehicles",
+    "source": "camera",
+    "active_camera_id": "10",
+    "completed_depth_frames": 3,
+    "duration_ms": 20212,
+    "steady_rows": 2,
+    "cold_load_rows": 1,
+    "pipeline_p50_ms": 3978.7865,
+    "pipeline_p95_ms": 4012.30853,
+    "depth_inference_p50_ms": 3588.934,
+    "service_fps": 0.25133291268581515,
+    "completion_fps": 0.24458847988259752,
+    "all_rows_pipeline_p95_ms": 10360.051119999998,
+    "pss_peak_during_primary_frames_kib": 516960,
+    "pss_peak_external_samples_kib": 515587,
+    "enabled_disabled_closed_pss_events": [
+      {
+        "event": "METRIC3D_COMPLETE_CLOSED",
+        "elapsed_ms": 5773765,
+        "pss_kib": 136339
+      },
+      {
+        "event": "CAMERAX_BOUND",
+        "elapsed_ms": 5774201,
+        "pss_kib": 138264
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 5774623,
+        "pss_kib": 148983
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 5780385,
+        "pss_kib": 465642
+      },
+      {
+        "event": "CLOSED",
+        "elapsed_ms": 5793981,
+        "pss_kib": 144923
+      }
+    ],
+    "stale_vehicle_results": 0,
+    "vehicle_result_attempts": 0,
+    "stale_vehicle_result_rate": null,
+    "over_1500ms_frame_rate": 1.0,
+    "metric_values_displayed": 0,
+    "valid_research_values": 0,
+    "status_counts": {},
+    "sign_detections": 0,
+    "camera_frames_dropped_by_rate_or_busy_gate": 0,
+    "ort_probe_finite": true,
+    "ort_native_loaded": true,
+    "depth_outputs_all_finite": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "mp4_metric_accuracy": null,
+    "validated_temporal_distance_error": null,
+    "calibration_approved": false,
+    "camera_metadata": [
+      {
+        "camera_id": "1",
+        "intrinsics_raw": [
+          3225.7742,
+          3225.7742,
+          960.5043,
+          540.46704,
+          0
+        ],
+        "focal_lengths_mm": [
+          4.38
+        ],
+        "sensor_size_mm": "5.6448x4.2336",
+        "active_array": "[0,0][1920,1440]",
+        "distortion_raw": [
+          0.08807813,
+          -0.22617353,
+          0.16460505,
+          0,
+          0
+        ],
+        "sensor_orientation": 270,
+        "calibrated_profile_created": false
+      },
+      {
+        "camera_id": "10",
+        "focal_lengths_mm": [
+          1
+        ],
+        "sensor_size_mm": "2.56x1.92",
+        "active_array": "[0,0][1280,960]",
+        "sensor_orientation": 90,
+        "calibrated_profile_created": false
+      }
+    ]
+  },
+  "fixture-depth-v1": {
+    "mode": "depth",
+    "source": "fixtures",
+    "active_camera_id": null,
+    "completed_depth_frames": 4,
+    "duration_ms": 21845,
+    "steady_rows": 3,
+    "cold_load_rows": 1,
+    "pipeline_p50_ms": 3626.71,
+    "pipeline_p95_ms": 4194.05857,
+    "depth_inference_p50_ms": 3300.5833,
+    "service_fps": 0.26084888330332207,
+    "completion_fps": 0.2579535683576956,
+    "all_rows_pipeline_p95_ms": 9260.841514999998,
+    "pss_peak_during_primary_frames_kib": 458910,
+    "pss_peak_external_samples_kib": 454964,
+    "enabled_disabled_closed_pss_events": [
+      {
+        "event": "METRIC3D_COMPLETE_CLOSED",
+        "elapsed_ms": 4469053,
+        "pss_kib": 133228
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 4469073,
+        "pss_kib": 134952
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 4474929,
+        "pss_kib": 454010
+      },
+      {
+        "event": "CLOSED",
+        "elapsed_ms": 4490894,
+        "pss_kib": 127899
+      }
+    ],
+    "stale_vehicle_results": 0,
+    "vehicle_result_attempts": 0,
+    "stale_vehicle_result_rate": null,
+    "over_1500ms_frame_rate": 1.0,
+    "metric_values_displayed": 0,
+    "valid_research_values": 0,
+    "status_counts": {},
+    "sign_detections": 0,
+    "camera_frames_dropped_by_rate_or_busy_gate": 0,
+    "ort_probe_finite": true,
+    "ort_native_loaded": true,
+    "depth_outputs_all_finite": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "mp4_metric_accuracy": null,
+    "validated_temporal_distance_error": null,
+    "calibration_approved": false,
+    "camera_metadata": [
+      {
+        "camera_id": "1",
+        "intrinsics_raw": [
+          3225.7742,
+          3225.7742,
+          960.5043,
+          540.46704,
+          0
+        ],
+        "focal_lengths_mm": [
+          4.38
+        ],
+        "sensor_size_mm": "5.6448x4.2336",
+        "active_array": "[0,0][1920,1440]",
+        "distortion_raw": [
+          0.08807813,
+          -0.22617353,
+          0.16460505,
+          0,
+          0
+        ],
+        "sensor_orientation": 270,
+        "calibrated_profile_created": false
+      },
+      {
+        "camera_id": "10",
+        "focal_lengths_mm": [
+          1
+        ],
+        "sensor_size_mm": "2.56x1.92",
+        "active_array": "[0,0][1280,960]",
+        "sensor_orientation": 90,
+        "calibrated_profile_created": false
+      }
+    ]
+  },
+  "fixture-depth-v4-final": {
+    "mode": "depth",
+    "source": "fixtures",
+    "active_camera_id": null,
+    "completed_depth_frames": 4,
+    "duration_ms": 20243,
+    "steady_rows": 3,
+    "cold_load_rows": 1,
+    "pipeline_p50_ms": 3707.7339,
+    "pipeline_p95_ms": 3831.50415,
+    "depth_inference_p50_ms": 3383.9314,
+    "service_fps": 0.2672955358437968,
+    "completion_fps": 0.2640147848279504,
+    "all_rows_pipeline_p95_ms": 8067.207759999998,
+    "pss_peak_during_primary_frames_kib": 461685,
+    "pss_peak_external_samples_kib": 460358,
+    "enabled_disabled_closed_pss_events": [
+      {
+        "event": "METRIC3D_COMPLETE_CLOSED",
+        "elapsed_ms": 5741782,
+        "pss_kib": 139306
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 5741803,
+        "pss_kib": 141050
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 5746320,
+        "pss_kib": 456705
+      },
+      {
+        "event": "CLOSED",
+        "elapsed_ms": 5762022,
+        "pss_kib": 129106
+      }
+    ],
+    "stale_vehicle_results": 0,
+    "vehicle_result_attempts": 0,
+    "stale_vehicle_result_rate": null,
+    "over_1500ms_frame_rate": 1.0,
+    "metric_values_displayed": 0,
+    "valid_research_values": 0,
+    "status_counts": {},
+    "sign_detections": 0,
+    "camera_frames_dropped_by_rate_or_busy_gate": 0,
+    "ort_probe_finite": true,
+    "ort_native_loaded": true,
+    "depth_outputs_all_finite": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "mp4_metric_accuracy": null,
+    "validated_temporal_distance_error": null,
+    "calibration_approved": false,
+    "camera_metadata": [
+      {
+        "camera_id": "1",
+        "intrinsics_raw": [
+          3225.7742,
+          3225.7742,
+          960.5043,
+          540.46704,
+          0
+        ],
+        "focal_lengths_mm": [
+          4.38
+        ],
+        "sensor_size_mm": "5.6448x4.2336",
+        "active_array": "[0,0][1920,1440]",
+        "distortion_raw": [
+          0.08807813,
+          -0.22617353,
+          0.16460505,
+          0,
+          0
+        ],
+        "sensor_orientation": 270,
+        "calibrated_profile_created": false
+      },
+      {
+        "camera_id": "10",
+        "focal_lengths_mm": [
+          1
+        ],
+        "sensor_size_mm": "2.56x1.92",
+        "active_array": "[0,0][1280,960]",
+        "sensor_orientation": 90,
+        "calibrated_profile_created": false
+      }
+    ]
+  },
+  "soak-15min-v1": {
+    "mode": "vehicles",
+    "source": "video",
+    "active_camera_id": null,
+    "completed_depth_frames": 168,
+    "duration_ms": 901086,
+    "steady_rows": 167,
+    "cold_load_rows": 1,
+    "pipeline_p50_ms": 3792.0171,
+    "pipeline_p95_ms": 4021.38429,
+    "depth_inference_p50_ms": 3407.7644,
+    "service_fps": 0.26116621186205113,
+    "completion_fps": 0.18738106351657033,
+    "all_rows_pipeline_p95_ms": 4040.961295,
+    "pss_peak_during_primary_frames_kib": 506063,
+    "pss_peak_external_samples_kib": 511016,
+    "enabled_disabled_closed_pss_events": [
+      {
+        "event": "METRIC3D_COMPLETE_CLOSED",
+        "elapsed_ms": 4769300,
+        "pss_kib": 136162
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4769430,
+        "pss_kib": 136448
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 4769645,
+        "pss_kib": 144812
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 4774149,
+        "pss_kib": 462309
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4832835,
+        "pss_kib": 490315
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4875504,
+        "pss_kib": 490363
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4891147,
+        "pss_kib": 496599
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4952386,
+        "pss_kib": 490383
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5010209,
+        "pss_kib": 490419
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5054073,
+        "pss_kib": 490423
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5074029,
+        "pss_kib": 490447
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5134011,
+        "pss_kib": 490459
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5192582,
+        "pss_kib": 490483
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5237688,
+        "pss_kib": 490519
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5253126,
+        "pss_kib": 490511
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5310342,
+        "pss_kib": 496911
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5316150,
+        "pss_kib": 496907
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5375952,
+        "pss_kib": 490564
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5417614,
+        "pss_kib": 490288
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5433687,
+        "pss_kib": 490292
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5493731,
+        "pss_kib": 496552
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5500275,
+        "pss_kib": 496552
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5551211,
+        "pss_kib": 490352
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5600024,
+        "pss_kib": 497664
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 5614903,
+        "pss_kib": 490368
+      },
+      {
+        "event": "CLOSED",
+        "elapsed_ms": 5670507,
+        "pss_kib": 144808
+      }
+    ],
+    "stale_vehicle_results": 187,
+    "vehicle_result_attempts": 187,
+    "stale_vehicle_result_rate": 1.0,
+    "over_1500ms_frame_rate": 1.0,
+    "metric_values_displayed": 0,
+    "valid_research_values": 0,
+    "status_counts": {
+      "STALE": 187
+    },
+    "sign_detections": 0,
+    "camera_frames_dropped_by_rate_or_busy_gate": 0,
+    "ort_probe_finite": true,
+    "ort_native_loaded": true,
+    "depth_outputs_all_finite": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "mp4_metric_accuracy": null,
+    "validated_temporal_distance_error": null,
+    "calibration_approved": false,
+    "camera_metadata": [
+      {
+        "camera_id": "1",
+        "intrinsics_raw": [
+          3225.7742,
+          3225.7742,
+          960.5043,
+          540.46704,
+          0
+        ],
+        "focal_lengths_mm": [
+          4.38
+        ],
+        "sensor_size_mm": "5.6448x4.2336",
+        "active_array": "[0,0][1920,1440]",
+        "distortion_raw": [
+          0.08807813,
+          -0.22617353,
+          0.16460505,
+          0,
+          0
+        ],
+        "sensor_orientation": 270,
+        "calibrated_profile_created": false
+      },
+      {
+        "camera_id": "10",
+        "focal_lengths_mm": [
+          1
+        ],
+        "sensor_size_mm": "2.56x1.92",
+        "active_array": "[0,0][1280,960]",
+        "sensor_orientation": 90,
+        "calibrated_profile_created": false
+      }
+    ]
+  },
+  "toggles-seek-v1": {
+    "mode": "vehicles",
+    "source": "video",
+    "active_camera_id": null,
+    "completed_depth_frames": 4,
+    "duration_ms": 70229,
+    "steady_rows": 0,
+    "cold_load_rows": 4,
+    "pipeline_p50_ms": null,
+    "pipeline_p95_ms": null,
+    "depth_inference_p50_ms": null,
+    "service_fps": null,
+    "completion_fps": 0.04980575754557227,
+    "all_rows_pipeline_p95_ms": 9359.817485,
+    "pss_peak_during_primary_frames_kib": 511595,
+    "pss_peak_external_samples_kib": 513232,
+    "enabled_disabled_closed_pss_events": [
+      {
+        "event": "METRIC3D_COMPLETE_CLOSED",
+        "elapsed_ms": 4687761,
+        "pss_kib": 135311
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4687938,
+        "pss_kib": 135621
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 4688412,
+        "pss_kib": 143556
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 4692833,
+        "pss_kib": 459789
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4697884,
+        "pss_kib": 489293
+      },
+      {
+        "event": "DISABLED",
+        "elapsed_ms": 4699072,
+        "pss_kib": 152017
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4702809,
+        "pss_kib": 107617
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 4709299,
+        "pss_kib": 115717
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 4713631,
+        "pss_kib": 461605
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4717996,
+        "pss_kib": 489481
+      },
+      {
+        "event": "DISABLED",
+        "elapsed_ms": 4719226,
+        "pss_kib": 152185
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4723102,
+        "pss_kib": 107393
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 4728942,
+        "pss_kib": 115539
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 4733128,
+        "pss_kib": 461375
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4737632,
+        "pss_kib": 495459
+      },
+      {
+        "event": "DISABLED",
+        "elapsed_ms": 4739256,
+        "pss_kib": 150243
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4745031,
+        "pss_kib": 107731
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 4749243,
+        "pss_kib": 115835
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 4753282,
+        "pss_kib": 461799
+      },
+      {
+        "event": "CLOSED",
+        "elapsed_ms": 4758156,
+        "pss_kib": 144315
+      }
+    ],
+    "stale_vehicle_results": 8,
+    "vehicle_result_attempts": 8,
+    "stale_vehicle_result_rate": 1.0,
+    "over_1500ms_frame_rate": 1.0,
+    "metric_values_displayed": 0,
+    "valid_research_values": 0,
+    "status_counts": {
+      "STALE": 8
+    },
+    "sign_detections": 0,
+    "camera_frames_dropped_by_rate_or_busy_gate": 0,
+    "ort_probe_finite": true,
+    "ort_native_loaded": true,
+    "depth_outputs_all_finite": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "mp4_metric_accuracy": null,
+    "validated_temporal_distance_error": null,
+    "calibration_approved": false,
+    "camera_metadata": [
+      {
+        "camera_id": "1",
+        "intrinsics_raw": [
+          3225.7742,
+          3225.7742,
+          960.5043,
+          540.46704,
+          0
+        ],
+        "focal_lengths_mm": [
+          4.38
+        ],
+        "sensor_size_mm": "5.6448x4.2336",
+        "active_array": "[0,0][1920,1440]",
+        "distortion_raw": [
+          0.08807813,
+          -0.22617353,
+          0.16460505,
+          0,
+          0
+        ],
+        "sensor_orientation": 270,
+        "calibrated_profile_created": false
+      },
+      {
+        "camera_id": "10",
+        "focal_lengths_mm": [
+          1
+        ],
+        "sensor_size_mm": "2.56x1.92",
+        "active_array": "[0,0][1280,960]",
+        "sensor_orientation": 90,
+        "calibrated_profile_created": false
+      }
+    ]
+  },
+  "video-signs-v1": {
+    "mode": "signs",
+    "source": "video",
+    "active_camera_id": null,
+    "completed_depth_frames": 5,
+    "duration_ms": 32184,
+    "steady_rows": 4,
+    "cold_load_rows": 1,
+    "pipeline_p50_ms": 4440.7948,
+    "pipeline_p95_ms": 4568.83698,
+    "depth_inference_p50_ms": 3308.0107,
+    "service_fps": 0.22389762451281348,
+    "completion_fps": 0.19677292404565133,
+    "all_rows_pipeline_p95_ms": 10161.714119999999,
+    "pss_peak_during_primary_frames_kib": 675021,
+    "pss_peak_external_samples_kib": 680657,
+    "enabled_disabled_closed_pss_events": [
+      {
+        "event": "METRIC3D_COMPLETE_CLOSED",
+        "elapsed_ms": 4602254,
+        "pss_kib": 136163
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4602368,
+        "pss_kib": 136446
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 4602578,
+        "pss_kib": 144560
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 4606893,
+        "pss_kib": 462285
+      },
+      {
+        "event": "CLOSED",
+        "elapsed_ms": 4634544,
+        "pss_kib": 156637
+      }
+    ],
+    "stale_vehicle_results": 12,
+    "vehicle_result_attempts": 12,
+    "stale_vehicle_result_rate": 1.0,
+    "over_1500ms_frame_rate": 1.0,
+    "metric_values_displayed": 0,
+    "valid_research_values": 0,
+    "status_counts": {
+      "STALE": 12
+    },
+    "sign_detections": 2,
+    "camera_frames_dropped_by_rate_or_busy_gate": 0,
+    "ort_probe_finite": true,
+    "ort_native_loaded": true,
+    "depth_outputs_all_finite": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "mp4_metric_accuracy": null,
+    "validated_temporal_distance_error": null,
+    "calibration_approved": false,
+    "camera_metadata": [
+      {
+        "camera_id": "1",
+        "intrinsics_raw": [
+          3225.7742,
+          3225.7742,
+          960.5043,
+          540.46704,
+          0
+        ],
+        "focal_lengths_mm": [
+          4.38
+        ],
+        "sensor_size_mm": "5.6448x4.2336",
+        "active_array": "[0,0][1920,1440]",
+        "distortion_raw": [
+          0.08807813,
+          -0.22617353,
+          0.16460505,
+          0,
+          0
+        ],
+        "sensor_orientation": 270,
+        "calibrated_profile_created": false
+      },
+      {
+        "camera_id": "10",
+        "focal_lengths_mm": [
+          1
+        ],
+        "sensor_size_mm": "2.56x1.92",
+        "active_array": "[0,0][1280,960]",
+        "sensor_orientation": 90,
+        "calibrated_profile_created": false
+      }
+    ]
+  },
+  "video-vehicles-v1": {
+    "mode": "vehicles",
+    "source": "video",
+    "active_camera_id": null,
+    "completed_depth_frames": 5,
+    "duration_ms": 31381,
+    "steady_rows": 4,
+    "cold_load_rows": 1,
+    "pipeline_p50_ms": 3775.8594999999996,
+    "pipeline_p95_ms": 3827.95574,
+    "depth_inference_p50_ms": 3392.24595,
+    "service_fps": 0.26558180571287315,
+    "completion_fps": 0.1853911753800519,
+    "all_rows_pipeline_p95_ms": 8072.4110599999985,
+    "pss_peak_during_primary_frames_kib": 498518,
+    "pss_peak_external_samples_kib": 507693,
+    "enabled_disabled_closed_pss_events": [
+      {
+        "event": "METRIC3D_COMPLETE_CLOSED",
+        "elapsed_ms": 4559996,
+        "pss_kib": 136307
+      },
+      {
+        "event": "SEEK_OR_VIDEO_LOOP",
+        "elapsed_ms": 4560150,
+        "pss_kib": 136611
+      },
+      {
+        "event": "ENABLED",
+        "elapsed_ms": 4560756,
+        "pss_kib": 144677
+      },
+      {
+        "event": "DEPTH_LOADED_CPU",
+        "elapsed_ms": 4565008,
+        "pss_kib": 460661
+      },
+      {
+        "event": "CLOSED",
+        "elapsed_ms": 4591524,
+        "pss_kib": 144530
+      }
+    ],
+    "stale_vehicle_results": 10,
+    "vehicle_result_attempts": 10,
+    "stale_vehicle_result_rate": 1.0,
+    "over_1500ms_frame_rate": 1.0,
+    "metric_values_displayed": 0,
+    "valid_research_values": 0,
+    "status_counts": {
+      "STALE": 10
+    },
+    "sign_detections": 0,
+    "camera_frames_dropped_by_rate_or_busy_gate": 0,
+    "ort_probe_finite": true,
+    "ort_native_loaded": true,
+    "depth_outputs_all_finite": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "mp4_metric_accuracy": null,
+    "validated_temporal_distance_error": null,
+    "calibration_approved": false,
+    "camera_metadata": [
+      {
+        "camera_id": "1",
+        "intrinsics_raw": [
+          3225.7742,
+          3225.7742,
+          960.5043,
+          540.46704,
+          0
+        ],
+        "focal_lengths_mm": [
+          4.38
+        ],
+        "sensor_size_mm": "5.6448x4.2336",
+        "active_array": "[0,0][1920,1440]",
+        "distortion_raw": [
+          0.08807813,
+          -0.22617353,
+          0.16460505,
+          0,
+          0
+        ],
+        "sensor_orientation": 270,
+        "calibrated_profile_created": false
+      },
+      {
+        "camera_id": "10",
+        "focal_lengths_mm": [
+          1
+        ],
+        "sensor_size_mm": "2.56x1.92",
+        "active_array": "[0,0][1280,960]",
+        "sensor_orientation": 90,
+        "calibrated_profile_created": false
+      }
+    ]
+  }
+}

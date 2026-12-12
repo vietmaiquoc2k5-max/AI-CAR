@@ -1,0 +1,7 @@
+{
+  "final_lab_apk": {
+    "sha256": "bd873f0f280795467a1c821ce37688810ac79a8ef68b9d0942321b5593f9f6da",
+    "bytes": 315174786
+  },
+  "changes": "actual Camera2 ID, strict finite crop validation, integer crop origin; even-size MP4 soak path unchanged"
+}

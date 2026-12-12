@@ -1,0 +1,37 @@
+[
+  {
+    "name": "midas_v21_small-70d6b9c8.pt",
+    "bytes": 85761505,
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21_small-70d6b9c8.pt"
+  },
+  {
+    "name": "midas_v21_small_256.pt",
+    "bytes": 85761505,
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21_small_256.pt"
+  },
+  {
+    "name": "model-small-70d6b9c8.pt",
+    "bytes": 85761505,
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/model-small-70d6b9c8.pt"
+  },
+  {
+    "name": "model-small-traced.pt",
+    "bytes": 85605215,
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/model-small-traced.pt"
+  },
+  {
+    "name": "model-small.onnx",
+    "bytes": 66764249,
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/model-small.onnx"
+  },
+  {
+    "name": "model-small.pb",
+    "bytes": 70811028,
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/model-small.pb"
+  },
+  {
+    "name": "model_hub_small.tar.gz",
+    "bytes": 124305023,
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/model_hub_small.tar.gz"
+  }
+]

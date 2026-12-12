@@ -1,0 +1,17 @@
+{
+  "suites": [
+    {
+      "name": "com.aidrive.assist.distance.VehicleDistanceEstimatorTest",
+      "tests": "18",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ],
+  "totals": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

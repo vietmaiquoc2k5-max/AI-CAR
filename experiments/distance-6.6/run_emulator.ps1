@@ -1,4 +1,4 @@
-﻿param([ValidateSet('fixtures','video','camera')][string]$Source='fixtures',
+param([ValidateSet('fixtures','video','camera')][string]$Source='fixtures',
       [ValidateSet('depth','vehicles','signs')][string]$Mode='depth',
       [ValidateRange(5,1800)][int]$Seconds=20,
       [ValidatePattern('^[a-zA-Z0-9-]+$')][string]$Run='fixture-depth',
@@ -19,7 +19,14 @@ if($Source -eq 'video') {
  dev push --sync "$PSScriptRoot/../../videotest/.mp4" "/sdcard/Android/data/$package/files/test.mp4"
 }
 dev shell am start -S -W -n "$package/.MainActivity" --es source $Source --es mode $Mode --ei seconds $Seconds --ei toggle_every_seconds $ToggleEvery --ei seek_every_seconds $SeekEvery
-$appPid=(dev shell pidof $package).Trim()
+$appPid=''
+for($attempt=0;$attempt -lt 5;$attempt++) {
+ $probe=& $adb -s emulator-5554 shell pidof $package
+ if($LASTEXITCODE -eq 0 -and $probe){$appPid=($probe -join '').Trim();break}
+ Start-Sleep -Seconds 2
+ dev shell am start -S -W -n "$package/.MainActivity" --es source $Source --es mode $Mode --ei seconds $Seconds --ei toggle_every_seconds $ToggleEvery --ei seek_every_seconds $SeekEvery
+}
+if(!$appPid){throw 'Package did not start after bounded update-screen retry'}
 $watch=[Diagnostics.Stopwatch]::StartNew()
 $ready=$false
 $memory=@()

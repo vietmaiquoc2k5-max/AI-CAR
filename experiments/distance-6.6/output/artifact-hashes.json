@@ -1,0 +1,18 @@
+{
+  "experiments/depth/app/src/main/assets/Depth-Anything-V2-Metric-VKITTI-Small-fp32.tflite": {
+    "bytes": 98906752,
+    "sha256": "b6baf9e88a898350a9c2f517eaf26f638e0f6d53c33775157df51d69dcdba75a"
+  },
+  "experiments/distance-6.6/models/metric3d-small.onnx": {
+    "bytes": 150739433,
+    "sha256": "674a665052f01bb2b64687200182f3380f0a462f4b6ef2e51fefd06c84d8ee75"
+  },
+  "experiments/distance-6.6/android/app/build/outputs/apk/debug/app-debug.apk": {
+    "bytes": 315174392,
+    "sha256": "5bfe34c2e872cf2ba4c86125a451d48f4d53ff8b1332ae7f85372fc3a27ff3ea"
+  },
+  "app/build/outputs/apk/debug/app-debug.apk": {
+    "bytes": 193306359,
+    "sha256": "725e4d2418c69faa86b97642fd240f17660b23594f78b5c374657c8c65c3ef53"
+  }
+}
