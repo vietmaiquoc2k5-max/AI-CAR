@@ -1,0 +1,826 @@
+{
+  "vn_test": {
+    "M1_tinylens_plus_autoware_mv2_g60": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 961.4,
+      "box_tp": 10,
+      "box_fp": 93,
+      "box_fn": 76,
+      "box_precision": 0.0971,
+      "box_recall": 0.1163,
+      "e2e_state_tp": 10,
+      "e2e_state_precision": 0.0971,
+      "e2e_state_recall": 0.1163,
+      "e2e_state_f1": 0.1058,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_tinylens_plus_autoware_mv2_raw": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 58.6,
+      "box_tp": 10,
+      "box_fp": 93,
+      "box_fn": 76,
+      "box_precision": 0.0971,
+      "box_recall": 0.1163,
+      "e2e_state_tp": 10,
+      "e2e_state_precision": 0.0971,
+      "e2e_state_recall": 0.1163,
+      "e2e_state_f1": 0.1058,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_tinylens_plus_uk_cls128": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 49.6,
+      "box_tp": 10,
+      "box_fp": 93,
+      "box_fn": 76,
+      "box_precision": 0.0971,
+      "box_recall": 0.1163,
+      "e2e_state_tp": 10,
+      "e2e_state_precision": 0.0971,
+      "e2e_state_recall": 0.1163,
+      "e2e_state_f1": 0.1058,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M2_openlenda_nano_416": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 89.4,
+      "box_tp": 3,
+      "box_fp": 28,
+      "box_fn": 83,
+      "box_precision": 0.0968,
+      "box_recall": 0.0349,
+      "e2e_state_tp": 2,
+      "e2e_state_precision": 0.0645,
+      "e2e_state_recall": 0.0233,
+      "e2e_state_f1": 0.0342,
+      "matched_state_acc": 0.6667,
+      "matched_cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M2_openlenda_tiny_416": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 208.0,
+      "box_tp": 3,
+      "box_fp": 20,
+      "box_fn": 83,
+      "box_precision": 0.1304,
+      "box_recall": 0.0349,
+      "e2e_state_tp": 2,
+      "e2e_state_precision": 0.087,
+      "e2e_state_recall": 0.0233,
+      "e2e_state_f1": 0.0367,
+      "matched_state_acc": 0.6667,
+      "matched_cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "REF_yolo11s_vn_2cls": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 434.9,
+      "box_tp": 75,
+      "box_fp": 12,
+      "box_fn": 11,
+      "box_precision": 0.8621,
+      "box_recall": 0.8721,
+      "e2e_state_tp": 75,
+      "e2e_state_precision": 0.8621,
+      "e2e_state_recall": 0.8721,
+      "e2e_state_f1": 0.8671,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          51,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M2_uk_lights3_plus_cls128": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 1873.7,
+      "box_tp": 21,
+      "box_fp": 81,
+      "box_fn": 65,
+      "box_precision": 0.2059,
+      "box_recall": 0.2442,
+      "e2e_state_tp": 21,
+      "e2e_state_precision": 0.2059,
+      "e2e_state_recall": 0.2442,
+      "e2e_state_f1": 0.2234,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_yolo26n_plus_autoware_mv2_raw": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 6603.1,
+      "box_tp": 11,
+      "box_fp": 61,
+      "box_fn": 75,
+      "box_precision": 0.1528,
+      "box_recall": 0.1279,
+      "e2e_state_tp": 11,
+      "e2e_state_precision": 0.1528,
+      "e2e_state_recall": 0.1279,
+      "e2e_state_f1": 0.1392,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_yolo26n_plus_autoware_mv2_g60": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 33.7,
+      "box_tp": 11,
+      "box_fp": 61,
+      "box_fn": 75,
+      "box_precision": 0.1528,
+      "box_recall": 0.1279,
+      "e2e_state_tp": 11,
+      "e2e_state_precision": 0.1528,
+      "e2e_state_recall": 0.1279,
+      "e2e_state_f1": 0.1392,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_yolo26n_plus_uk_cls128": {
+      "frames": 67,
+      "gt_boxes": 86,
+      "ms_per_frame": 38.6,
+      "box_tp": 11,
+      "box_fp": 61,
+      "box_fn": 75,
+      "box_precision": 0.1528,
+      "box_recall": 0.1279,
+      "e2e_state_tp": 11,
+      "e2e_state_precision": 0.1528,
+      "e2e_state_recall": 0.1279,
+      "e2e_state_f1": 0.1392,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "s2tld_100": {
+    "M1_tinylens_plus_autoware_mv2_g60": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 898.7,
+      "box_tp": 46,
+      "box_fp": 66,
+      "box_fn": 148,
+      "box_precision": 0.4107,
+      "box_recall": 0.2371,
+      "e2e_state_tp": 46,
+      "e2e_state_precision": 0.4107,
+      "e2e_state_recall": 0.2371,
+      "e2e_state_f1": 0.3007,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          33,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_tinylens_plus_autoware_mv2_raw": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 45.0,
+      "box_tp": 46,
+      "box_fp": 66,
+      "box_fn": 148,
+      "box_precision": 0.4107,
+      "box_recall": 0.2371,
+      "e2e_state_tp": 46,
+      "e2e_state_precision": 0.4107,
+      "e2e_state_recall": 0.2371,
+      "e2e_state_f1": 0.3007,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          33,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_tinylens_plus_uk_cls128": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 36.7,
+      "box_tp": 46,
+      "box_fp": 66,
+      "box_fn": 148,
+      "box_precision": 0.4107,
+      "box_recall": 0.2371,
+      "e2e_state_tp": 35,
+      "e2e_state_precision": 0.3125,
+      "e2e_state_recall": 0.1804,
+      "e2e_state_f1": 0.2288,
+      "matched_state_acc": 0.7609,
+      "matched_cm": [
+        [
+          22,
+          6,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M2_openlenda_nano_416": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 86.3,
+      "box_tp": 2,
+      "box_fp": 50,
+      "box_fn": 192,
+      "box_precision": 0.0385,
+      "box_recall": 0.0103,
+      "e2e_state_tp": 0,
+      "e2e_state_precision": 0.0,
+      "e2e_state_recall": 0.0,
+      "e2e_state_f1": 0.0,
+      "matched_state_acc": 0.0,
+      "matched_cm": [
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M2_openlenda_tiny_416": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 191.6,
+      "box_tp": 6,
+      "box_fp": 28,
+      "box_fn": 188,
+      "box_precision": 0.1765,
+      "box_recall": 0.0309,
+      "e2e_state_tp": 1,
+      "e2e_state_precision": 0.0294,
+      "e2e_state_recall": 0.0052,
+      "e2e_state_f1": 0.0088,
+      "matched_state_acc": 0.1667,
+      "matched_cm": [
+        [
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "REF_yolo11s_vn_2cls": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 506.1,
+      "box_tp": 19,
+      "box_fp": 11,
+      "box_fn": 175,
+      "box_precision": 0.6333,
+      "box_recall": 0.0979,
+      "e2e_state_tp": 19,
+      "e2e_state_precision": 0.6333,
+      "e2e_state_recall": 0.0979,
+      "e2e_state_f1": 0.1696,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M2_uk_lights3_plus_cls128": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 1886.2,
+      "box_tp": 57,
+      "box_fp": 99,
+      "box_fn": 137,
+      "box_precision": 0.3654,
+      "box_recall": 0.2938,
+      "e2e_state_tp": 52,
+      "e2e_state_precision": 0.3333,
+      "e2e_state_recall": 0.268,
+      "e2e_state_f1": 0.2971,
+      "matched_state_acc": 0.9123,
+      "matched_cm": [
+        [
+          31,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          21,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_yolo26n_plus_autoware_mv2_raw": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 6420.4,
+      "box_tp": 41,
+      "box_fp": 33,
+      "box_fn": 153,
+      "box_precision": 0.5541,
+      "box_recall": 0.2113,
+      "e2e_state_tp": 41,
+      "e2e_state_precision": 0.5541,
+      "e2e_state_recall": 0.2113,
+      "e2e_state_f1": 0.306,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          31,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_yolo26n_plus_autoware_mv2_g60": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 23.4,
+      "box_tp": 41,
+      "box_fp": 33,
+      "box_fn": 153,
+      "box_precision": 0.5541,
+      "box_recall": 0.2113,
+      "e2e_state_tp": 41,
+      "e2e_state_precision": 0.5541,
+      "e2e_state_recall": 0.2113,
+      "e2e_state_f1": 0.306,
+      "matched_state_acc": 1.0,
+      "matched_cm": [
+        [
+          31,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "M1_yolo26n_plus_uk_cls128": {
+      "frames": 100,
+      "gt_boxes": 194,
+      "ms_per_frame": 29.4,
+      "box_tp": 41,
+      "box_fp": 33,
+      "box_fn": 153,
+      "box_precision": 0.5541,
+      "box_recall": 0.2113,
+      "e2e_state_tp": 36,
+      "e2e_state_precision": 0.4865,
+      "e2e_state_recall": 0.1856,
+      "e2e_state_f1": 0.2687,
+      "matched_state_acc": 0.878,
+      "matched_cm": [
+        [
+          26,
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

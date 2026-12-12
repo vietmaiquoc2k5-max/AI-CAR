@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aidrive.assist.ai.VietnamSignGeometryTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-12T04:46:10.170Z" hostname="LAPTOP-O254FOMV" time="0.06">
+  <properties/>
+  <testcase name="freshnessRejectsExpiredFutureSeekAndPreviousSessionResults" classname="com.aidrive.assist.ai.VietnamSignGeometryTest" time="0.001"/>
+  <testcase name="emptyNonfiniteAndMalformedCandidatesDoNotBecomeBoxes" classname="com.aidrive.assist.ai.VietnamSignGeometryTest" time="0.013"/>
+  <testcase name="bundledMetadataMatchesReviewed82ClassBytes" classname="com.aidrive.assist.ai.VietnamSignGeometryTest" time="0.012"/>
+  <testcase name="decoderPreservesAll82ClassIdsWithoutObjectnessChannel" classname="com.aidrive.assist.ai.VietnamSignGeometryTest" time="0.007"/>
+  <testcase name="inverseRotationsPreserveSourceCoordinates" classname="com.aidrive.assist.ai.VietnamSignGeometryTest" time="0.0"/>
+  <testcase name="nmsSuppressesOnlySameClassAndConfidenceIsConfigurable" classname="com.aidrive.assist.ai.VietnamSignGeometryTest" time="0.022"/>
+  <testcase name="letterboxRestoresWideFrameCoordinates" classname="com.aidrive.assist.ai.VietnamSignGeometryTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

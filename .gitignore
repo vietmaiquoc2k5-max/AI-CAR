@@ -73,3 +73,8 @@ experiments/signs-6.4.2/.venv/
 experiments/signs-6.4.2/.tools/
 experiments/signs-6.4.2/.python/
 experiments/signs-6.4.2/.convert/
+
+
+# Phase 6.5 local pretrained weights and conversion artifacts.
+experiments/traffic-lights-6.5/models/
+experiments/traffic-lights-6.5/.venv/

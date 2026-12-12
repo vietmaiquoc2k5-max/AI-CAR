@@ -1,0 +1,72 @@
+﻿Applications Memory Usage (in Kilobytes):
+Uptime: 52174 Realtime: 52174
+
+** MEMINFO in pid 3247 [com.aidrive.assist] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    53816    53768        0       68    57636    68988    60341     4417
+  Dalvik Heap     8639     8512        0       36    16676    16166     8083     8083
+ Dalvik Other    15487    12088        0      168    19524                           
+        Stack      704      704        0      148      712                           
+    Other dev      189        0      188        0      488                           
+     .so mmap     2043      312       44        8    43472                           
+    .jar mmap     2474        0      188        0    47372                           
+    .apk mmap    13814      956    11536        0    16960                           
+    .ttf mmap      624        0      304        0     1584                           
+    .dex mmap    18510    18472       28       76    19452                           
+    .oat mmap       28        0        0        0     1784                           
+    .art mmap     3975     3556      172     4124    19992                           
+   Other mmap     1131        4       32        0     3884                           
+        Memfd       10        0        0        0      604                           
+      Unknown      911      900        0        8     2316                           
+        TOTAL   126991    99272    12492     4636   252456    85154    68424    12500
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    12240                          36668
+         Native Heap:    53768                          57636
+                Code:    35000                         140572
+               Stack:      704                            712
+            Graphics:        0                              0
+       Private Other:    10052
+              System:    15227
+             Unknown:                                   16868
+ 
+           TOTAL PSS:   126991            TOTAL RSS:   252456       TOTAL SWAP PSS:     4636
+ 
+ Objects
+               Views:       54         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       18        Proxy Binders:       56
+       Parcel memory:        7         Parcel count:       28
+    Death Recipients:        0             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):      941                             88
+ Other (nonmalloced):       81                             60
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      333
+  PAGECACHE_OVERFLOW:      165          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            112     8    72    10  /data/user/0/com.aidrive.assist/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     2    15     3  /data/user/0/com.aidrive.assist/no_backup/androidx.work.workdb (3)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             10            91            13  /data/user/0/com.aidrive.assist/no_backup/androidx.work.workdb
+ 
