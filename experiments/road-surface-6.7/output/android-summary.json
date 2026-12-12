@@ -1,0 +1,217 @@
+{
+  "segformer-fixtures": {
+    "model": "segformer-b0",
+    "source": "fixtures",
+    "frames": 17,
+    "duration_ms": 20401,
+    "steady_pipeline_p50_ms": 814.62265,
+    "steady_pipeline_p95_ms": 987.6952000000001,
+    "steady_inference_p50_ms": 326.53970000000004,
+    "age_p95_ms": 1631.9999999999977,
+    "completion_fps": 0.9948392712802338,
+    "stale_at_completion_rate": 0.058823529411764705,
+    "accepted_for_publication": 16,
+    "publication_reject_rate": 0.058823529411764705,
+    "peak_frame_pss_kib": 525337,
+    "peak_external_sampled_pss_kib": 523286,
+    "lifecycle_pss_events": [
+      {
+        "event": "BEFORE_LOAD",
+        "pss_kib": 50121
+      },
+      {
+        "event": "AFTER_LOAD",
+        "pss_kib": 113589
+      },
+      {
+        "event": "CLOSED",
+        "pss_kib": 109941
+      }
+    ],
+    "dropped_camera_frames": 0,
+    "native_onnx_loaded": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "camera_id": null,
+    "unlabeled_stream_accuracy": null,
+    "scope": "first row excluded for steady timing; producer completion gate age starts at acquisition, not sensor exposure or UI render acknowledgement",
+    "same_input_runtime_mask_agreement": {
+      "iou": 0.994163288940359,
+      "pixel_disagreement_rate": 0.002040155440414508,
+      "fixture_index": 1,
+      "meaning": "cross-runtime/preprocess agreement only; not measured against ground truth"
+    }
+  },
+  "yolo-legacy-fixtures": {
+    "model": "yolopv2-legacy",
+    "source": "fixtures",
+    "frames": 12,
+    "duration_ms": 20928,
+    "steady_pipeline_p50_ms": 919.16,
+    "steady_pipeline_p95_ms": 4536.78125,
+    "steady_inference_p50_ms": 658.1448,
+    "age_p95_ms": 1660.749999999999,
+    "completion_fps": 0.6006006006006006,
+    "stale_at_completion_rate": 0.08333333333333333,
+    "accepted_for_publication": 11,
+    "publication_reject_rate": 0.08333333333333333,
+    "peak_frame_pss_kib": 324146,
+    "peak_external_sampled_pss_kib": 317946,
+    "lifecycle_pss_events": [
+      {
+        "event": "BEFORE_LOAD",
+        "pss_kib": 50062
+      },
+      {
+        "event": "AFTER_LOAD",
+        "pss_kib": 183087
+      },
+      {
+        "event": "CLOSED",
+        "pss_kib": 111626
+      }
+    ],
+    "dropped_camera_frames": 0,
+    "native_onnx_loaded": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "camera_id": null,
+    "unlabeled_stream_accuracy": null,
+    "scope": "first row excluded for steady timing; producer completion gate age starts at acquisition, not sensor exposure or UI render acknowledgement",
+    "same_input_runtime_mask_agreement": {
+      "iou": 0.9779385407501547,
+      "pixel_disagreement_rate": 0.00548089378238342,
+      "fixture_index": 2,
+      "meaning": "cross-runtime/preprocess agreement only; not measured against ground truth"
+    }
+  },
+  "yolo-letterbox-camera": {
+    "model": "yolopv2-letterbox",
+    "source": "camera",
+    "frames": 25,
+    "duration_ms": 30458,
+    "steady_pipeline_p50_ms": 909.42785,
+    "steady_pipeline_p95_ms": 1335.8991799999997,
+    "steady_inference_p50_ms": 704.07245,
+    "age_p95_ms": 1397.7999999999995,
+    "completion_fps": 0.9149828440716736,
+    "stale_at_completion_rate": 0.04,
+    "accepted_for_publication": 24,
+    "publication_reject_rate": 0.04,
+    "peak_frame_pss_kib": 335603,
+    "peak_external_sampled_pss_kib": 333179,
+    "lifecycle_pss_events": [
+      {
+        "event": "BEFORE_LOAD",
+        "pss_kib": 49776
+      },
+      {
+        "event": "AFTER_LOAD",
+        "pss_kib": 181533
+      },
+      {
+        "event": "CLOSED",
+        "pss_kib": 120079
+      }
+    ],
+    "dropped_camera_frames": 44,
+    "native_onnx_loaded": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "camera_id": "camera:10",
+    "unlabeled_stream_accuracy": null,
+    "scope": "first row excluded for steady timing; producer completion gate age starts at acquisition, not sensor exposure or UI render acknowledgement"
+  },
+  "yolo-letterbox-fixtures": {
+    "model": "yolopv2-letterbox",
+    "source": "fixtures",
+    "frames": 19,
+    "duration_ms": 20620,
+    "steady_pipeline_p50_ms": 829.72955,
+    "steady_pipeline_p95_ms": 1132.2874749999999,
+    "steady_inference_p50_ms": 666.2321,
+    "age_p95_ms": 1156.699999999998,
+    "completion_fps": 0.9772517509093871,
+    "stale_at_completion_rate": 0.05263157894736842,
+    "accepted_for_publication": 18,
+    "publication_reject_rate": 0.05263157894736842,
+    "peak_frame_pss_kib": 323407,
+    "peak_external_sampled_pss_kib": 325277,
+    "lifecycle_pss_events": [
+      {
+        "event": "BEFORE_LOAD",
+        "pss_kib": 45803
+      },
+      {
+        "event": "AFTER_LOAD",
+        "pss_kib": 185935
+      },
+      {
+        "event": "CLOSED",
+        "pss_kib": 105771
+      }
+    ],
+    "dropped_camera_frames": 0,
+    "native_onnx_loaded": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "camera_id": null,
+    "unlabeled_stream_accuracy": null,
+    "scope": "first row excluded for steady timing; producer completion gate age starts at acquisition, not sensor exposure or UI render acknowledgement",
+    "same_input_runtime_mask_agreement": {
+      "iou": 1.0,
+      "pixel_disagreement_rate": 0.0,
+      "fixture_index": 0,
+      "meaning": "cross-runtime/preprocess agreement only; not measured against ground truth"
+    }
+  },
+  "yolo-letterbox-video": {
+    "model": "yolopv2-letterbox",
+    "source": "video",
+    "frames": 13,
+    "duration_ms": 30748,
+    "steady_pipeline_p50_ms": 932.4339500000001,
+    "steady_pipeline_p95_ms": 1028.2883649999999,
+    "steady_inference_p50_ms": 690.4294,
+    "age_p95_ms": 3279.3999999999996,
+    "completion_fps": 0.4247336566028386,
+    "stale_at_completion_rate": 0.7692307692307693,
+    "accepted_for_publication": 3,
+    "publication_reject_rate": 0.7692307692307693,
+    "peak_frame_pss_kib": 328223,
+    "peak_external_sampled_pss_kib": 328815,
+    "lifecycle_pss_events": [
+      {
+        "event": "BEFORE_LOAD",
+        "pss_kib": 50181
+      },
+      {
+        "event": "AFTER_LOAD",
+        "pss_kib": 186002
+      },
+      {
+        "event": "SEEK_RESET",
+        "session": 2
+      },
+      {
+        "event": "SEEK_RESET",
+        "session": 3
+      },
+      {
+        "event": "SEEK_RESET",
+        "session": 4
+      },
+      {
+        "event": "CLOSED",
+        "pss_kib": 110026
+      }
+    ],
+    "dropped_camera_frames": 0,
+    "native_onnx_loaded": true,
+    "fatal_exception_lines": 0,
+    "anr_lines": 0,
+    "camera_id": null,
+    "unlabeled_stream_accuracy": null,
+    "scope": "first row excluded for steady timing; producer completion gate age starts at acquisition, not sensor exposure or UI render acknowledgement"
+  }
+}

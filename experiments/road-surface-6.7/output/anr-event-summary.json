@@ -1,0 +1,8 @@
+﻿{
+    "source":  "available emulator-5554 am_anr event buffer",
+    "packages":  [
+                     "com.aidrive.roadlab",
+                     "com.aidrive.distancelab"
+                 ],
+    "related_anr_events":  0
+}

@@ -1,6 +1,6 @@
-# Phase 6.6 — Realtime Vehicle Distance Estimation
+﻿# Phase 6.6 — Realtime Vehicle Distance Estimation
 
-Ngày: 12/12/2026. Base `e4ec6dca8d1b046b9ed7897d029f373a369c4285`. Implementation checkpoints: **`c7069abe`**, geometry/source guard **`5a798446`**, đã push `origin/main`. Commit hoàn tất tài liệu có thể xác định bằng `git log -1 -- experiments/distance-6.6/REPORT.md`; SHA cuối cùng cũng được báo trong phản hồi bàn giao.
+Ngày: 12/12/2026. Base `e4ec6dca8d1b046b9ed7897d029f373a369c4285`. Implementation checkpoints: `c7069abe`, geometry/source guard `5a798446`. Final validation/report commit Phase 6.6: **`bd939d0a`**, đã push `origin/main` trước khi bắt đầu Phase 6.7.
 
 **Quyết định: GIỮ TRONG EXPERIMENTS, không hiển thị khoảng cách theo mét trong app chính.** Người dùng xác nhận không có hiệu chuẩn camera hoặc khoảng cách đo thực và yêu cầu chủ động hoàn tất, rồi chuyển Phase 6.7. Module có inference thật và kiểm thử hợp đồng; chưa có bằng chứng để biến output metric của model thành khoảng cách phương tiện đáng tin cậy trên camera/video người dùng.
 
@@ -73,7 +73,7 @@ Kết quả dự kiến là **axial depth z đến bề mặt nhìn thấy trong
 ## 6. Kiểm thử và performance
 
 - **18/18 lab unit tests PASS**: profile-source/scale gate, plane math, rotation/letterbox/crop, per-track isolation, median robustness, overlap, malformed depth, stale/future/order, reset/loss, outlier, tiny/duplicate box và rate gate. Synthetic fixture chỉ chứng minh hợp đồng logic, không phải độ chính xác model.
-- **28/28 main Android/JVM unit tests PASS**, 0 failed/error/skipped, gồm S2TLD archive thật. Tổng 45 tests. Main sources không đổi. Kết quả `unit-tests-lab-v4.json`, `unit-tests-main.json`.
+- **28/28 main Android/JVM unit tests PASS**, 0 failed/error/skipped, gồm S2TLD archive thật. Tổng 46 tests. Main sources không đổi. Kết quả `unit-tests-lab-v4.json`, `unit-tests-main.json`.
 - Lab `testDebugUnitTest assembleDebug` **BUILD SUCCESSFUL**; main `testDebugUnitTest assembleDebug` **BUILD SUCCESSFUL**, unit task đã buộc chạy lại. Một init script BOM lỗi được giữ log riêng trước khi sửa; không xóa kết quả cũ.
 - APK riêng `com.aidrive.distancelab`, emulator-5554 **x86_64/API 37**. Thực hiện ORT Metric3D inference trên ba ảnh thật, xác nhận native maps `libonnxruntime.so`, đóng model rồi mới chạy DAV2. GPU DAV2 thử nhưng compile/warmup không hỗ trợ, fallback CPU. Không suy hiệu năng Samsung S24 FE từ emulator.
 - Ca ngắn đã hoàn tất: depth-only fixture, MP4+depth+YOLO, MP4+depth+YOLO+82-class signs, CameraX+depth+YOLO, repeated enable/disable + forward/backward video seek. Camera emulator không có xe được phát hiện; không tạo detection giả để lấp test.
@@ -90,7 +90,32 @@ PC CPU 4 threads (3 ảnh, warmup mỗi ảnh, inference-only):
 
 RSS là sampled process, không phải RAM riêng model; session trước được đóng nhưng allocator có thể giữ memory. Android đo riêng từ ca thực. Cold load tách khỏi steady state; không nâng depth lên 2–5 FPS khi cadence 1Hz còn chưa đáp ứng. Các ca ngắn đều vượt budget TTL ở frame có xe; việc loại stale là hành vi cần thiết, không làm giả tỷ lệ publish thành công.
 
-**Lượt 900 giây đang được thu thập. Bảng Android cuối và kết luận kiểm tra độ bền sẽ bổ sung sau khi kết thúc, không dùng số dự đoán.**
+### Kết quả Android cuối
+
+[Tóm tắt đầy đủ](output/android-summary-final.json). Steady timing loại row nạp/reload model; completion FPS dùng timestamp hoàn tất thật, gồm khoảng trống decode/scheduling. Cold-load p95 vẫn lưu trong JSON.
+
+| Run | Frames | Steady p50/p95 ms | Completion FPS | Peak frame PSS KiB | Stale vehicle attempts |
+|---|---:|---:|---:|---:|---:|
+| camera-vehicles-v1 | 6 | 3909/4067 | 0.250 | 506151 | N/A |
+| camera-vehicles-v4-final | 3 | 3979/4012 | 0.245 | 516960 | N/A |
+| fixture-depth-v1 | 4 | 3627/4194 | 0.258 | 458910 | N/A |
+| fixture-depth-v4-final | 4 | 3708/3832 | 0.264 | 461685 | N/A |
+| soak-15min-v1 | 168 | 3792/4021 | 0.187 | 506063 | 187/187 |
+| toggles-seek-v1 | 4 | N/A | 0.050 | 511595 | 8/8 |
+| video-signs-v1 | 5 | 4441/4569 | 0.197 | 675021 | 12/12 |
+| video-vehicles-v1 | 5 | 3776/3828 | 0.185 | 498518 | 10/10 |
+
+Lượt soak kéo dài **901.086ms**, **168 frame**, **187/187 vehicle-result attempts STALE (100%)**. Tất cả depth outputs hữu hạn, không phát giá trị mét. External sampled peak PSS **511.016 KiB** (~499 MiB); sau close cuối **144.808 KiB**. Không thấy PSS tăng không giới hạn trong cửa sổ này; không tuyên bố mọi memory leak đều vắng mặt.
+
+Tám ca inference thành công có 0 FATAL EXCEPTION / 0 ANR trong log process đã lưu. System event buffer kiểm tra bổ sung trong Phase 6.7 cũng không có am_anr liên quan tới package distance/road. Final CameraX xác nhận camera ID **10**; default OFF không có model/inference log.
+
+Final APK/18 tests ở revision crop/identity mới đã chạy fixture và CameraX thật. Soak dùng APK checkpoint trước; MP4 có kích thước chẵn nên không bị ảnh hưởng bởi sửa crop origin hoặc camera ID. Hash bản soak và bản cuối giữ riêng trong `artifact-hashes.json` / `artifact-hashes-v4.json`. Main tests 28/28, tổng 46 tests. Không dùng 15 phút distance làm bằng chứng kiểm tra độ bền cho road model.
+
+Có main JVM tests và build lab trên host trong một phần soak; đây là timing quan sát có tải nền, không phải benchmark CPU độc quyền hay tốc độ S24 FE. Không nâng lên 2–5Hz. Video metric accuracy và temporal distance accuracy vẫn N/A do thiếu GT/calibration.
+
+Lần mở ngay sau update APK bị SystemUI PackageUpdateActivity chặn trước khi có app PID; giữ failed-start riêng, retry hữu hạn và chạy thành công trong thư mục mới. Không uninstall/xóa dữ liệu hay kết quả cũ. APK badging chỉ x86_64, không INTERNET. Raw report/log/PSS/screenshot giữ local; chỉ aggregate/hash được commit.
+
+**Phase 6.6 đã hoàn tất phần khả thi; integration vẫn BLOCKED.** Calibration, held-out vehicle-distance accuracy, realtime cadence/stale và temporal identity chưa đạt bằng chứng. Final commit `bd939d0a` đã push trước khi chuyển Phase 6.7.
 
 ## 7. Trạng thái tích hợp, blocker và chuyển tiếp
 
@@ -116,3 +141,4 @@ python experiments/distance-6.6/summarize_android.py --out experiments/distance-
 ```
 
 Trên Windows dùng ASCII subst drive cho wrapper và writable Android user home; ADB dùng `ANDROID_USER_HOME=C:\AndroidTestHome`, luôn `-s emulator-5554`. Để thêm PC run mới, đổi OUT sang thư mục chưa tồn tại; không ghi đè metric cũ. PROGRESS chứa các run hoàn tất và checkpoint; không làm lại phần đã xong khi resume.
+

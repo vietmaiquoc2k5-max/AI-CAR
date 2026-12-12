@@ -1,0 +1,24 @@
+{
+  "rgb_frames": 289,
+  "unique_rgb_sha256": 289,
+  "duplicate_rgb_count": 0,
+  "road_labels": 289,
+  "first_gt_bgr_colors": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      255
+    ],
+    [
+      255,
+      0,
+      255
+    ]
+  ],
+  "train_overlap_with_model_training": "not independently audited; sources report Cityscapes / BDD100K, so this is diagnostic rather than guaranteed held-out validation"
+}

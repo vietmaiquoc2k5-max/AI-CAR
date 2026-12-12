@@ -1,0 +1,355 @@
+{
+  "scope": "KITTI road training partition, cross-dataset image-plane diagnostic, not official BEV/AP benchmark",
+  "valid_gt": "red>0; road=blue>0; void ignored; source PNG decoded BGR",
+  "thresholds": "argmax only; no GT threshold fitting",
+  "models": {
+    "yolopv2-legacy": {
+      "frames": 289,
+      "contract": {
+        "input": [
+          [
+            "images",
+            [
+              1,
+              3,
+              384,
+              640
+            ],
+            "tensor(float)"
+          ]
+        ],
+        "output": [
+          [
+            "677",
+            [
+              1,
+              2,
+              384,
+              640
+            ],
+            "tensor(float)"
+          ]
+        ]
+      },
+      "aggregate": {
+        "tp": 21726360,
+        "fp": 2600526,
+        "fn": 2008342,
+        "tn": 105928326,
+        "road_iou": 0.8249922878966531,
+        "road_dice": 0.9041049579968102,
+        "precision": 0.8931007445835855,
+        "recall": 0.9153837280114155,
+        "false_positive_rate": 0.02396160976622143,
+        "binary_miou": 0.8916485548553739
+      },
+      "by_category": {
+        "um": {
+          "tp": 6678816,
+          "fp": 1094820,
+          "fn": 472554,
+          "tn": 35173656,
+          "road_iou": 0.8099274937880403,
+          "road_dice": 0.8949833588006598,
+          "precision": 0.8591624305537332,
+          "recall": 0.9339211927225133,
+          "false_positive_rate": 0.030186545472712996,
+          "binary_miou": 0.8836337243007504
+        },
+        "umm": {
+          "tp": 9273229,
+          "fp": 852600,
+          "fn": 1159792,
+          "tn": 32468484,
+          "road_iou": 0.8216853108925065,
+          "road_dice": 0.9021155366180501,
+          "precision": 0.915799486639563,
+          "recall": 0.8888344996142536,
+          "false_positive_rate": 0.025587402858802552,
+          "binary_miou": 0.8816613782652443
+        },
+        "uu": {
+          "tp": 5774315,
+          "fp": 653106,
+          "fn": 375996,
+          "tn": 38286186,
+          "road_iou": 0.848737480004533,
+          "road_dice": 0.9181806386079779,
+          "precision": 0.8983875492207528,
+          "recall": 0.9388655305398378,
+          "false_positive_rate": 0.016772415892923786,
+          "binary_miou": 0.9112809304967123
+        }
+      },
+      "mean_per_image_road_iou": 0.8354055718276908,
+      "pipeline_p50_ms": 193.41429999985849,
+      "pipeline_p95_ms": 224.0894399998069,
+      "inference_p50_ms": 185.8432000008179,
+      "inference_p95_ms": 214.26367999993087,
+      "service_fps": 5.097416857020025,
+      "peak_sampled_process_rss_mib": 295.8046875
+    },
+    "yolopv2-letterbox": {
+      "frames": 289,
+      "contract": {
+        "input": [
+          [
+            "images",
+            [
+              1,
+              3,
+              384,
+              640
+            ],
+            "tensor(float)"
+          ]
+        ],
+        "output": [
+          [
+            "677",
+            [
+              1,
+              2,
+              384,
+              640
+            ],
+            "tensor(float)"
+          ]
+        ]
+      },
+      "aggregate": {
+        "tp": 21509446,
+        "fp": 1618320,
+        "fn": 2225256,
+        "tn": 106910532,
+        "road_iou": 0.8483977176369744,
+        "road_dice": 0.9179817844847609,
+        "precision": 0.9300269641261504,
+        "recall": 0.906244620218952,
+        "false_positive_rate": 0.014911426502511977,
+        "binary_miou": 0.9068470148579905
+      },
+      "by_category": {
+        "um": {
+          "tp": 6584918,
+          "fp": 549638,
+          "fn": 566452,
+          "tn": 35718838,
+          "road_iou": 0.8550722191172896,
+          "road_dice": 0.9218748578146072,
+          "precision": 0.9229611485283737,
+          "recall": 0.9207911211418232,
+          "false_positive_rate": 0.015154703495123423,
+          "binary_miou": 0.9123862224732133
+        },
+        "umm": {
+          "tp": 9165208,
+          "fp": 515317,
+          "fn": 1267813,
+          "tn": 32805767,
+          "road_iou": 0.8371323574409193,
+          "road_dice": 0.9113468107513215,
+          "precision": 0.9467676598118387,
+          "recall": 0.8784807391837897,
+          "false_positive_rate": 0.01546519314917846,
+          "binary_miou": 0.892790132725122
+        },
+        "uu": {
+          "tp": 5759320,
+          "fp": 553365,
+          "fn": 390991,
+          "tn": 38385927,
+          "road_iou": 0.8591286333050703,
+          "road_dice": 0.9242272082892428,
+          "precision": 0.9123407868442668,
+          "recall": 0.9364274424496583,
+          "false_positive_rate": 0.014210967163963844,
+          "binary_miou": 0.9175588601954839
+        }
+      },
+      "mean_per_image_road_iou": 0.8557206809747964,
+      "pipeline_p50_ms": 187.12450000020908,
+      "pipeline_p95_ms": 209.9039000004268,
+      "inference_p50_ms": 181.41800000012154,
+      "inference_p95_ms": 203.66376000056331,
+      "service_fps": 5.297550885950118,
+      "peak_sampled_process_rss_mib": 300.1875
+    },
+    "segformer-b0": {
+      "frames": 289,
+      "contract": {
+        "input": [
+          [
+            "pixel_values",
+            [
+              "batch_size",
+              "num_channels",
+              "height",
+              "width"
+            ],
+            "tensor(float)"
+          ]
+        ],
+        "output": [
+          [
+            "logits",
+            [
+              "batch_size",
+              "num_labels",
+              "height",
+              "width"
+            ],
+            "tensor(float)"
+          ]
+        ]
+      },
+      "aggregate": {
+        "tp": 23458976,
+        "fp": 10659743,
+        "fn": 275726,
+        "tn": 97869109,
+        "road_iou": 0.6820571170722481,
+        "road_dice": 0.810979734456844,
+        "precision": 0.6875690731530688,
+        "recall": 0.988383001396015,
+        "false_positive_rate": 0.09822036079401264,
+        "binary_miou": 0.7907757603496359
+      },
+      "by_category": {
+        "um": {
+          "tp": 7063829,
+          "fp": 3838001,
+          "fn": 87541,
+          "tn": 32430475,
+          "road_iou": 0.6427873806426228,
+          "road_dice": 0.7825569982053043,
+          "precision": 0.647948922336892,
+          "recall": 0.9877588490037573,
+          "false_positive_rate": 0.10582195402971992,
+          "binary_miou": 0.7674061756824002
+        },
+        "umm": {
+          "tp": 10344080,
+          "fp": 2984492,
+          "fn": 88941,
+          "tn": 30336592,
+          "road_iou": 0.7709386978048763,
+          "road_dice": 0.8706554312246658,
+          "precision": 0.7760831392890402,
+          "recall": 0.9914750483105517,
+          "false_positive_rate": 0.08956767432896241,
+          "binary_miou": 0.8394736784412518
+        },
+        "uu": {
+          "tp": 6051067,
+          "fp": 3837250,
+          "fn": 99244,
+          "tn": 35102042,
+          "road_iou": 0.6058603296640691,
+          "road_dice": 0.754561674477393,
+          "precision": 0.6119410411296482,
+          "recall": 0.983863580231959,
+          "false_positive_rate": 0.09854442140345028,
+          "binary_miou": 0.7525121112451889
+        }
+      },
+      "mean_per_image_road_iou": 0.6937460011871257,
+      "pipeline_p50_ms": 153.47839999958524,
+      "pipeline_p95_ms": 175.0799600005848,
+      "inference_p50_ms": 127.295199999935,
+      "inference_p95_ms": 144.84375999963956,
+      "service_fps": 6.471270700798457,
+      "peak_sampled_process_rss_mib": 466.15234375
+    },
+    "segformer-aspect": {
+      "frames": 289,
+      "contract": {
+        "input": [
+          [
+            "pixel_values",
+            [
+              "batch_size",
+              "num_channels",
+              "height",
+              "width"
+            ],
+            "tensor(float)"
+          ]
+        ],
+        "output": [
+          [
+            "logits",
+            [
+              "batch_size",
+              "num_labels",
+              "height",
+              "width"
+            ],
+            "tensor(float)"
+          ]
+        ]
+      },
+      "aggregate": {
+        "tp": 23484236,
+        "fp": 7670029,
+        "fn": 250466,
+        "tn": 100858823,
+        "road_iou": 0.7477929360388408,
+        "road_dice": 0.8556996891561104,
+        "precision": 0.7538048482286455,
+        "recall": 0.9894472658641343,
+        "false_positive_rate": 0.07067271843988546,
+        "binary_miou": 0.8374902138452583
+      },
+      "by_category": {
+        "um": {
+          "tp": 7077487,
+          "fp": 2759590,
+          "fn": 73883,
+          "tn": 33508886,
+          "road_iou": 0.7141071097048116,
+          "road_dice": 0.8332117703283884,
+          "precision": 0.7194705297112141,
+          "recall": 0.9896686928518591,
+          "false_positive_rate": 0.07608784002945147,
+          "binary_miou": 0.8180704910397347
+        },
+        "umm": {
+          "tp": 10332166,
+          "fp": 2796333,
+          "fn": 100855,
+          "tn": 30524751,
+          "road_iou": 0.7810030633392984,
+          "road_dice": 0.877037304893742,
+          "precision": 0.7870028401571268,
+          "recall": 0.9903330971920788,
+          "false_positive_rate": 0.08392082922632409,
+          "binary_miou": 0.8471589236899026
+        },
+        "uu": {
+          "tp": 6074583,
+          "fp": 2114106,
+          "fn": 75728,
+          "tn": 36825186,
+          "road_iou": 0.7350286172636255,
+          "road_dice": 0.8472812608968547,
+          "precision": 0.7418260725251624,
+          "recall": 0.9876871267160311,
+          "false_positive_rate": 0.05429235847431432,
+          "binary_miou": 0.8394503219928209
+        }
+      },
+      "mean_per_image_road_iou": 0.7610352628964352,
+      "pipeline_p50_ms": 67.13929999932589,
+      "pipeline_p95_ms": 76.46008000010625,
+      "inference_p50_ms": 44.529599999805214,
+      "inference_p95_ms": 51.52888000084203,
+      "service_fps": 14.644554517668446,
+      "peak_sampled_process_rss_mib": 268.70703125
+    }
+  },
+  "per_frame_metric_files_local_only": [
+    "kitti-v1/metrics.json",
+    "kitti-aspect-v1/metrics.json"
+  ]
+}

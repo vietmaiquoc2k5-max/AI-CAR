@@ -1,0 +1,11 @@
+{
+  "sha256": "48c1ef2cf12c7ea072571e507a30c675f9e46ace85f73dd06252522f4fa46946",
+  "bytes": 115493915,
+  "validated_cases": [
+    "optimized-yolo-fixtures",
+    "optimized-segformer-fixtures",
+    "optimized-yolo-video",
+    "optimized-yolo-camera",
+    "default-off-optimized"
+  ]
+}

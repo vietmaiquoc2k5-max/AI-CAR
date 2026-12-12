@@ -1,0 +1,11 @@
+{
+  "sha256": "a7d28e87dfca70a0f534db3c4381b9f4875d424e13dafe27da1c58b81d8381d1",
+  "bytes": 115472449,
+  "validated_cases": [
+    "yolo-legacy-fixtures",
+    "yolo-letterbox-fixtures",
+    "segformer-fixtures",
+    "yolo-letterbox-video",
+    "yolo-letterbox-camera"
+  ]
+}

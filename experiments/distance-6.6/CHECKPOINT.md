@@ -10,3 +10,4 @@
 - Keep all metres UNKNOWN/--m: no real approval/calibration; short runs already show 100% stale vehicle results at 1500ms TTL. Accuracy on user MP4 N/A, temporal metric stability N/A.
 - Finish/review/commit/push Phase 6.6 results before starting Phase 6.7 implementation. User authorized continuing to road-surface segmentation autonomously with pretrained models and current data; no training, paid APIs, fake GT or forced integration. Existing YOLOPv2 report has runtime parity but no GT accuracy/license acceptance; preserve it.
 - Completion: soak and all final v4 fixture/camera/default cases have finished successfully. Android final summary and REPORT are complete. No rerun needed; finish commit/push review, then Phase 6.7.
+- Published handoff: final Phase 6.6 commit bd939d0a was pushed successfully before Phase 6.7 began. All listed pending validation/commit tasks are now complete; use REPORT for blockers rather than rerunning old experiments.

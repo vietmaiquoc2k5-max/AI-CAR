@@ -1,0 +1,32 @@
+{
+  "segformer_repo": "Xenova/segformer-b0-finetuned-cityscapes-1024-1024",
+  "revision": "64e537ca2bf6bf2afc13727ee6bb61cfca9e1048",
+  "files": {
+    "onnx/model.onnx": {
+      "url": "https://huggingface.co/Xenova/segformer-b0-finetuned-cityscapes-1024-1024/resolve/64e537ca2bf6bf2afc13727ee6bb61cfca9e1048/onnx/model.onnx",
+      "bytes": 15200774,
+      "sha256": "142427caa45a47d57d5bd23b62c3bfc852fa7df0c6c2291c5ef34f581fa406bf"
+    },
+    "config.json": {
+      "url": "https://huggingface.co/Xenova/segformer-b0-finetuned-cityscapes-1024-1024/resolve/64e537ca2bf6bf2afc13727ee6bb61cfca9e1048/config.json",
+      "bytes": 1762,
+      "sha256": "dc9a35cf3c86edcb43b840c7f583a7886de6ddd0184e79edeae184f1ff4af9dd"
+    },
+    "preprocessor_config.json": {
+      "url": "https://huggingface.co/Xenova/segformer-b0-finetuned-cityscapes-1024-1024/resolve/64e537ca2bf6bf2afc13727ee6bb61cfca9e1048/preprocessor_config.json",
+      "bytes": 374,
+      "sha256": "e5a25d8fc054bf780be930e161b47d188bec1b0bf0a44fd5fdfb3f3312c0be0b"
+    }
+  },
+  "kitti_road": {
+    "url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_road.zip",
+    "bytes": 470992343,
+    "sha256": "45508c51ba09020235eb714e71c7d3ef15b4551be06d996772ecc8a20fc34a34"
+  },
+  "labeled_images": 289,
+  "license_urls": [
+    "https://www.cvlibs.net/datasets/kitti/",
+    "https://raw.githubusercontent.com/NVlabs/SegFormer/master/LICENSE"
+  ],
+  "terms": "KITTI CC-BY-NC-SA-3.0, SegFormer NVIDIA noncommercial research/evaluation. Keep data/weights/APK local; no redistribution. Original YOLOPv2 checkpoint licensing remains unresolved."
+}

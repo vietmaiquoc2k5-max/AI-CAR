@@ -1,0 +1,17 @@
+{
+  "suites": [
+    {
+      "name": "com.aidrive.assist.road.RoadMaskTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ],
+  "totals": {
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}
