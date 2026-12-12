@@ -1,0 +1,11 @@
+{
+  "package": "com.aidrive.assist",
+  "device": "emulator-5554",
+  "install": "SUCCESS, new build re-signed with existing emulator debug keystore; no uninstall",
+  "fatal_exception_lines": 0,
+  "anr_lines": 0,
+  "total_pss_kib": [
+    "122354"
+  ],
+  "hybrid_model_log_lines": 0
+}

@@ -1,0 +1,14 @@
+{
+  "app/build/outputs/apk/debug/app-debug.apk": {
+    "bytes": 193306359,
+    "sha256": "725e4d2418c69faa86b97642fd240f17660b23594f78b5c374657c8c65c3ef53"
+  },
+  "experiments/traffic-lights-6.5.1/android/app/build/outputs/apk/debug/app-debug.apk": {
+    "bytes": 102784549,
+    "sha256": "39e8afd72a066a9da48b2926cd5b8a9e8efa255ea52db7d6e98d03b7fd0ec5cc"
+  },
+  "experiments/traffic-lights-6.5.1/output/main-emulator.apk": {
+    "bytes": 193387017,
+    "sha256": "81673a877a35525c44859d254d9c0548cdcda120705c6e9aff9fe5b002e5d15f"
+  }
+}

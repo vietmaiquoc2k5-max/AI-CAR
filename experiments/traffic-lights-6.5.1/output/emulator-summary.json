@@ -1,0 +1,186 @@
+{
+  "abi": "x86_64",
+  "api": 37,
+  "native_onnx_loaded": true,
+  "scope": "synchronous fixture inference; not CameraX or MP4",
+  "warmup": "round 0 excluded; round 1 measured, 12 fixtures per pipeline",
+  "camera_mp4_stale_result_rate": null,
+  "pipelines": {
+    "vn": {
+      "frames": 12,
+      "box_tp": 4,
+      "box_fp": 0,
+      "box_fn": 18,
+      "box_precision": 1.0,
+      "box_recall": 0.18181818181818182,
+      "matched_state_accuracy": 1.0,
+      "e2e_f1": 0.3076923076923077,
+      "states": [
+        "RED",
+        "YELLOW",
+        "GREEN",
+        "UNKNOWN"
+      ],
+      "matched_confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "strata": {
+        "GREEN": {
+          "localized": 4,
+          "correct_state": 4,
+          "support": 10,
+          "box_recall": 0.4,
+          "e2e_recall": 0.4
+        },
+        "small_<20px": {
+          "localized": 4,
+          "correct_state": 4,
+          "support": 16,
+          "box_recall": 0.25,
+          "e2e_recall": 0.25
+        },
+        "RED": {
+          "support": 6,
+          "box_recall": 0.0,
+          "e2e_recall": 0.0
+        },
+        "YELLOW": {
+          "support": 4,
+          "box_recall": 0.0,
+          "e2e_recall": 0.0
+        },
+        ">=20px": {
+          "support": 6,
+          "box_recall": 0.0,
+          "e2e_recall": 0.0
+        },
+        "UNKNOWN": {
+          "support": 2,
+          "box_recall": 0.0,
+          "e2e_recall": 0.0
+        }
+      },
+      "latency_ms_p50": 177.54425,
+      "latency_ms_p95": 336.2027349999999,
+      "mean_inference_fps": 4.721612729782693,
+      "offline_over_1500ms_rate": 0.0,
+      "max_sampled_pss_kib": 395375,
+      "synchronous_budget_reject_rate": 0.0
+    },
+    "union": {
+      "frames": 12,
+      "box_tp": 8,
+      "box_fp": 1,
+      "box_fn": 14,
+      "box_precision": 0.8888888888888888,
+      "box_recall": 0.36363636363636365,
+      "matched_state_accuracy": 1.0,
+      "e2e_f1": 0.5161290322580645,
+      "states": [
+        "RED",
+        "YELLOW",
+        "GREEN",
+        "UNKNOWN"
+      ],
+      "matched_confusion_matrix": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "strata": {
+        "GREEN": {
+          "localized": 4,
+          "correct_state": 4,
+          "support": 10,
+          "box_recall": 0.4,
+          "e2e_recall": 0.4
+        },
+        "small_<20px": {
+          "localized": 6,
+          "correct_state": 6,
+          "support": 16,
+          "box_recall": 0.375,
+          "e2e_recall": 0.375
+        },
+        "RED": {
+          "localized": 2,
+          "correct_state": 2,
+          "support": 6,
+          "box_recall": 0.3333333333333333,
+          "e2e_recall": 0.3333333333333333
+        },
+        "YELLOW": {
+          "support": 4,
+          "localized": 2,
+          "correct_state": 2,
+          "box_recall": 0.5,
+          "e2e_recall": 0.5
+        },
+        ">=20px": {
+          "localized": 2,
+          "correct_state": 2,
+          "support": 6,
+          "box_recall": 0.3333333333333333,
+          "e2e_recall": 0.3333333333333333
+        },
+        "UNKNOWN": {
+          "support": 2,
+          "box_recall": 0.0,
+          "e2e_recall": 0.0
+        }
+      },
+      "latency_ms_p50": 262.00829999999996,
+      "latency_ms_p95": 424.3261899999999,
+      "mean_inference_fps": 3.433450754487928,
+      "offline_over_1500ms_rate": 0.0,
+      "max_sampled_pss_kib": 400915,
+      "synchronous_budget_reject_rate": 0.0
+    }
+  },
+  "fatal_exception_lines": 0,
+  "anr_lines": 0
+}

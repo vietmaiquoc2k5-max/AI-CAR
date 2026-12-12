@@ -1,0 +1,668 @@
+{
+  "datasets": {
+    "vn_test": {
+      "vn": {
+        "frames": 67,
+        "box_tp": 75,
+        "box_fp": 12,
+        "box_fn": 11,
+        "box_precision": 0.8620689655172413,
+        "box_recall": 0.872093023255814,
+        "matched_state_accuracy": 0.92,
+        "e2e_f1": 0.7976878612716763,
+        "states": [
+          "RED",
+          "YELLOW",
+          "GREEN",
+          "UNKNOWN"
+        ],
+        "matched_confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "strata": {
+          "GREEN": {
+            "localized": 51,
+            "correct_state": 50,
+            "support": 57,
+            "box_recall": 0.8947368421052632,
+            "e2e_recall": 0.8771929824561403
+          },
+          "small_<20px": {
+            "localized": 59,
+            "correct_state": 53,
+            "support": 69,
+            "box_recall": 0.855072463768116,
+            "e2e_recall": 0.7681159420289855
+          },
+          "single_cluster": {
+            "localized": 49,
+            "correct_state": 48,
+            "support": 51,
+            "box_recall": 0.9607843137254902,
+            "e2e_recall": 0.9411764705882353
+          },
+          "normal_roi_proxy": {
+            "localized": 73,
+            "correct_state": 67,
+            "support": 84,
+            "box_recall": 0.8690476190476191,
+            "e2e_recall": 0.7976190476190477
+          },
+          "RED": {
+            "localized": 24,
+            "correct_state": 19,
+            "support": 29,
+            "box_recall": 0.8275862068965517,
+            "e2e_recall": 0.6551724137931034
+          },
+          ">=20px": {
+            "localized": 16,
+            "correct_state": 16,
+            "support": 17,
+            "box_recall": 0.9411764705882353,
+            "e2e_recall": 0.9411764705882353
+          },
+          "multi_cluster": {
+            "localized": 26,
+            "correct_state": 21,
+            "support": 35,
+            "box_recall": 0.7428571428571429,
+            "e2e_recall": 0.6
+          },
+          "dark_roi_proxy": {
+            "localized": 2,
+            "correct_state": 2,
+            "support": 2,
+            "box_recall": 1.0,
+            "e2e_recall": 1.0
+          }
+        },
+        "latency_ms_p50": 182.91529999987688,
+        "latency_ms_p95": 255.76585000026165,
+        "mean_inference_fps": 5.3757792452745825,
+        "offline_over_1500ms_rate": 0.0
+      },
+      "y26": {
+        "frames": 67,
+        "box_tp": 14,
+        "box_fp": 63,
+        "box_fn": 72,
+        "box_precision": 0.18181818181818182,
+        "box_recall": 0.16279069767441862,
+        "matched_state_accuracy": 1.0,
+        "e2e_f1": 0.17177914110429449,
+        "states": [
+          "RED",
+          "YELLOW",
+          "GREEN",
+          "UNKNOWN"
+        ],
+        "matched_confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "strata": {
+          "GREEN": {
+            "support": 57,
+            "localized": 10,
+            "correct_state": 10,
+            "box_recall": 0.17543859649122806,
+            "e2e_recall": 0.17543859649122806
+          },
+          "small_<20px": {
+            "support": 69,
+            "localized": 7,
+            "correct_state": 7,
+            "box_recall": 0.10144927536231885,
+            "e2e_recall": 0.10144927536231885
+          },
+          "single_cluster": {
+            "support": 51,
+            "localized": 6,
+            "correct_state": 6,
+            "box_recall": 0.11764705882352941,
+            "e2e_recall": 0.11764705882352941
+          },
+          "normal_roi_proxy": {
+            "support": 84,
+            "localized": 14,
+            "correct_state": 14,
+            "box_recall": 0.16666666666666666,
+            "e2e_recall": 0.16666666666666666
+          },
+          "RED": {
+            "support": 29,
+            "localized": 4,
+            "correct_state": 4,
+            "box_recall": 0.13793103448275862,
+            "e2e_recall": 0.13793103448275862
+          },
+          ">=20px": {
+            "support": 17,
+            "localized": 7,
+            "correct_state": 7,
+            "box_recall": 0.4117647058823529,
+            "e2e_recall": 0.4117647058823529
+          },
+          "multi_cluster": {
+            "support": 35,
+            "localized": 8,
+            "correct_state": 8,
+            "box_recall": 0.22857142857142856,
+            "e2e_recall": 0.22857142857142856
+          },
+          "dark_roi_proxy": {
+            "support": 2,
+            "box_recall": 0.0,
+            "e2e_recall": 0.0
+          }
+        },
+        "latency_ms_p50": 135.5468000001565,
+        "latency_ms_p95": 192.88935999975365,
+        "mean_inference_fps": 6.010593141121626,
+        "offline_over_1500ms_rate": 0.014925373134328358
+      },
+      "union": {
+        "frames": 67,
+        "box_tp": 76,
+        "box_fp": 69,
+        "box_fn": 10,
+        "box_precision": 0.5241379310344828,
+        "box_recall": 0.8837209302325582,
+        "matched_state_accuracy": 0.9210526315789473,
+        "e2e_f1": 0.6060606060606061,
+        "states": [
+          "RED",
+          "YELLOW",
+          "GREEN",
+          "UNKNOWN"
+        ],
+        "matched_confusion_matrix": [
+          [
+            20,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "strata": {
+          "GREEN": {
+            "localized": 51,
+            "correct_state": 50,
+            "support": 57,
+            "box_recall": 0.8947368421052632,
+            "e2e_recall": 0.8771929824561403
+          },
+          "small_<20px": {
+            "localized": 60,
+            "correct_state": 54,
+            "support": 69,
+            "box_recall": 0.8695652173913043,
+            "e2e_recall": 0.782608695652174
+          },
+          "single_cluster": {
+            "localized": 49,
+            "correct_state": 48,
+            "support": 51,
+            "box_recall": 0.9607843137254902,
+            "e2e_recall": 0.9411764705882353
+          },
+          "normal_roi_proxy": {
+            "localized": 74,
+            "correct_state": 68,
+            "support": 84,
+            "box_recall": 0.8809523809523809,
+            "e2e_recall": 0.8095238095238095
+          },
+          "RED": {
+            "localized": 25,
+            "correct_state": 20,
+            "support": 29,
+            "box_recall": 0.8620689655172413,
+            "e2e_recall": 0.6896551724137931
+          },
+          ">=20px": {
+            "localized": 16,
+            "correct_state": 16,
+            "support": 17,
+            "box_recall": 0.9411764705882353,
+            "e2e_recall": 0.9411764705882353
+          },
+          "multi_cluster": {
+            "localized": 27,
+            "correct_state": 22,
+            "support": 35,
+            "box_recall": 0.7714285714285715,
+            "e2e_recall": 0.6285714285714286
+          },
+          "dark_roi_proxy": {
+            "localized": 2,
+            "correct_state": 2,
+            "support": 2,
+            "box_recall": 1.0,
+            "e2e_recall": 1.0
+          }
+        },
+        "latency_ms_p50": 318.68540000050416,
+        "latency_ms_p95": 424.17074000068163,
+        "mean_inference_fps": 3.066404668168646,
+        "offline_over_1500ms_rate": 0.0
+      }
+    },
+    "s2tld": {
+      "vn": {
+        "frames": 1222,
+        "box_tp": 192,
+        "box_fp": 134,
+        "box_fn": 2243,
+        "box_precision": 0.588957055214724,
+        "box_recall": 0.07885010266940452,
+        "matched_state_accuracy": 0.9895833333333334,
+        "e2e_f1": 0.13763129300977905,
+        "states": [
+          "RED",
+          "YELLOW",
+          "GREEN",
+          "UNKNOWN"
+        ],
+        "matched_confusion_matrix": [
+          [
+            44,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            144,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "strata": {
+          "GREEN": {
+            "support": 816,
+            "localized": 145,
+            "correct_state": 144,
+            "box_recall": 0.17769607843137256,
+            "e2e_recall": 0.17647058823529413
+          },
+          "small_<20px": {
+            "support": 892,
+            "localized": 28,
+            "correct_state": 27,
+            "box_recall": 0.03139013452914798,
+            "e2e_recall": 0.030269058295964126
+          },
+          "multi_cluster": {
+            "support": 2091,
+            "localized": 171,
+            "correct_state": 170,
+            "box_recall": 0.08177905308464849,
+            "e2e_recall": 0.08130081300813008
+          },
+          "normal_roi_proxy": {
+            "support": 2433,
+            "localized": 192,
+            "correct_state": 190,
+            "box_recall": 0.07891491985203453,
+            "e2e_recall": 0.07809288943690916
+          },
+          "RED": {
+            "support": 1234,
+            "localized": 45,
+            "correct_state": 44,
+            "box_recall": 0.03646677471636953,
+            "e2e_recall": 0.03565640194489465
+          },
+          ">=20px": {
+            "support": 1543,
+            "localized": 164,
+            "correct_state": 163,
+            "box_recall": 0.10628645495787427,
+            "e2e_recall": 0.10563836681788723
+          },
+          "YELLOW": {
+            "support": 75,
+            "localized": 2,
+            "correct_state": 2,
+            "box_recall": 0.02666666666666667,
+            "e2e_recall": 0.02666666666666667
+          },
+          "single_cluster": {
+            "support": 344,
+            "localized": 21,
+            "correct_state": 20,
+            "box_recall": 0.061046511627906974,
+            "e2e_recall": 0.05813953488372093
+          },
+          "UNKNOWN": {
+            "support": 310,
+            "box_recall": 0.0,
+            "e2e_recall": 0.0
+          },
+          "dark_roi_proxy": {
+            "support": 2,
+            "box_recall": 0.0,
+            "e2e_recall": 0.0
+          }
+        },
+        "latency_ms_p50": 179.33099999982005,
+        "latency_ms_p95": 325.52584500008385,
+        "mean_inference_fps": 5.137956654702335,
+        "offline_over_1500ms_rate": 0.0
+      },
+      "y26": {
+        "frames": 1222,
+        "box_tp": 530,
+        "box_fp": 403,
+        "box_fn": 1905,
+        "box_precision": 0.5680600214362272,
+        "box_recall": 0.21765913757700206,
+        "matched_state_accuracy": 0.9924528301886792,
+        "e2e_f1": 0.31235154394299286,
+        "states": [
+          "RED",
+          "YELLOW",
+          "GREEN",
+          "UNKNOWN"
+        ],
+        "matched_confusion_matrix": [
+          [
+            346,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            13,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            167,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "strata": {
+          "GREEN": {
+            "support": 816,
+            "localized": 167,
+            "correct_state": 167,
+            "box_recall": 0.20465686274509803,
+            "e2e_recall": 0.20465686274509803
+          },
+          "small_<20px": {
+            "support": 892,
+            "localized": 110,
+            "correct_state": 110,
+            "box_recall": 0.12331838565022421,
+            "e2e_recall": 0.12331838565022421
+          },
+          "multi_cluster": {
+            "support": 2091,
+            "localized": 451,
+            "correct_state": 447,
+            "box_recall": 0.21568627450980393,
+            "e2e_recall": 0.21377331420373027
+          },
+          "normal_roi_proxy": {
+            "support": 2433,
+            "localized": 530,
+            "correct_state": 526,
+            "box_recall": 0.2178380600082203,
+            "e2e_recall": 0.21619399917796958
+          },
+          "RED": {
+            "localized": 349,
+            "correct_state": 346,
+            "support": 1234,
+            "box_recall": 0.28282009724473256,
+            "e2e_recall": 0.28038897893030795
+          },
+          ">=20px": {
+            "localized": 420,
+            "correct_state": 416,
+            "support": 1543,
+            "box_recall": 0.27219701879455604,
+            "e2e_recall": 0.2696046662346079
+          },
+          "YELLOW": {
+            "support": 75,
+            "localized": 13,
+            "correct_state": 13,
+            "box_recall": 0.17333333333333334,
+            "e2e_recall": 0.17333333333333334
+          },
+          "single_cluster": {
+            "localized": 79,
+            "correct_state": 79,
+            "support": 344,
+            "box_recall": 0.22965116279069767,
+            "e2e_recall": 0.22965116279069767
+          },
+          "UNKNOWN": {
+            "support": 310,
+            "localized": 1,
+            "correct_state": 0,
+            "box_recall": 0.0032258064516129032,
+            "e2e_recall": 0.0
+          },
+          "dark_roi_proxy": {
+            "support": 2,
+            "box_recall": 0.0,
+            "e2e_recall": 0.0
+          }
+        },
+        "latency_ms_p50": 136.9388499992965,
+        "latency_ms_p95": 201.3629500007028,
+        "mean_inference_fps": 7.0669118280548116,
+        "offline_over_1500ms_rate": 0.0
+      },
+      "union": {
+        "frames": 1222,
+        "box_tp": 569,
+        "box_fp": 528,
+        "box_fn": 1866,
+        "box_precision": 0.5186873290793071,
+        "box_recall": 0.23367556468172485,
+        "matched_state_accuracy": 0.9912126537785588,
+        "e2e_f1": 0.319365798414496,
+        "states": [
+          "RED",
+          "YELLOW",
+          "GREEN",
+          "UNKNOWN"
+        ],
+        "matched_confusion_matrix": [
+          [
+            350,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            13,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            201,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "strata": {
+          "GREEN": {
+            "support": 816,
+            "localized": 202,
+            "correct_state": 201,
+            "box_recall": 0.24754901960784315,
+            "e2e_recall": 0.24632352941176472
+          },
+          "small_<20px": {
+            "support": 892,
+            "localized": 128,
+            "correct_state": 127,
+            "box_recall": 0.14349775784753363,
+            "e2e_recall": 0.14237668161434977
+          },
+          "multi_cluster": {
+            "support": 2091,
+            "localized": 484,
+            "correct_state": 480,
+            "box_recall": 0.23146819703491153,
+            "e2e_recall": 0.22955523672883787
+          },
+          "normal_roi_proxy": {
+            "support": 2433,
+            "localized": 569,
+            "correct_state": 564,
+            "box_recall": 0.23386765310316482,
+            "e2e_recall": 0.2318125770653514
+          },
+          "RED": {
+            "localized": 353,
+            "correct_state": 350,
+            "support": 1234,
+            "box_recall": 0.2860615883306321,
+            "e2e_recall": 0.28363047001620745
+          },
+          ">=20px": {
+            "localized": 441,
+            "correct_state": 437,
+            "support": 1543,
+            "box_recall": 0.2858068697342839,
+            "e2e_recall": 0.2832145171743357
+          },
+          "YELLOW": {
+            "support": 75,
+            "localized": 13,
+            "correct_state": 13,
+            "box_recall": 0.17333333333333334,
+            "e2e_recall": 0.17333333333333334
+          },
+          "single_cluster": {
+            "localized": 85,
+            "correct_state": 84,
+            "support": 344,
+            "box_recall": 0.24709302325581395,
+            "e2e_recall": 0.2441860465116279
+          },
+          "UNKNOWN": {
+            "support": 310,
+            "localized": 1,
+            "correct_state": 0,
+            "box_recall": 0.0032258064516129032,
+            "e2e_recall": 0.0
+          },
+          "dark_roi_proxy": {
+            "support": 2,
+            "box_recall": 0.0,
+            "e2e_recall": 0.0
+          }
+        },
+        "latency_ms_p50": 312.78779999956896,
+        "latency_ms_p95": 505.1402949996373,
+        "mean_inference_fps": 2.9816185779058832,
+        "offline_over_1500ms_rate": 0.0
+      }
+    }
+  },
+  "peak_sampled_process_rss_mib": 436.52734375,
+  "video_labeled_evaluation": "BLOCKED: no labeled real video available",
+  "camera_mp4_stale_result_rate": null,
+  "integration": "BLOCKED pending video/night/yellow evidence"
+}

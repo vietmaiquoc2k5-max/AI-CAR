@@ -1,0 +1,10 @@
+android/app/src/main/assets/
+output/*.jsonl
+output/*log*.txt
+output/*memory*.txt
+output/*.xml
+
+output/emulator-report.json
+output/emulator-fixture-manifest.json
+output/video-metrics.json
+output/*.idsig

@@ -1,0 +1,7 @@
+{
+  "C:\\Users\\vietm\\AppData\\Local\\Temp\\S2TLD-1080x1920.zip": "c81b968f8c365415c5f76f2fbfa5503b0bccdcb7926e75abf472cbc52b07a5de",
+  "experiments/vtsr-android-5.5/traffic-sign-detection-vietnam.zip": "d8c8a777c691c15c15d72b1b2c9b0b2abd55090d1505dd3974f5fbab9ca2bbca",
+  "experiments/pretrained/yolo11s-vietnam/best.onnx": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+  "app/src/main/assets/yolo26n_w8a32.tflite": "15c3726c854de95b3b676aa677f7f57727cb61221012aa741a9cc383c1665e50",
+  "experiments/traffic-lights-6.5/models/autoware/traffic_light_classifier_mobilenetv2_batch_1.onnx": "455b71b3b20d3a96aa0e49f32714ba50421f668a2f9b9907c30b1346ac8a3703"
+}
