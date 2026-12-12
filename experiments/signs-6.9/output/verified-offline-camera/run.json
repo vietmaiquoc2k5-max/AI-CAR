@@ -1,0 +1,19 @@
+{
+  "source": "camera",
+  "variant": "fp32",
+  "fps": 1,
+  "seconds": 35,
+  "run": "verified-offline-camera",
+  "install": false,
+  "vehicle_backend": "CPU",
+  "sign_backend": "cpu",
+  "voice": true,
+  "toggle": 0,
+  "seek": 0,
+  "pid": "7825",
+  "device": "emulator-5554",
+  "abi": "x86_64",
+  "api": 37,
+  "measured_window_seconds": 36.527900500001124,
+  "thermal_scope": "emulated sensors; not Samsung device temperature"
+}

@@ -1,0 +1,23 @@
+{
+  "available_post_software_restart_related_am_anr_events": 0,
+  "exit_info_reasons": [
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.assist.internal reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0"
+  ],
+  "phone_present_in_final_adb_list": false,
+  "scope": "Available buffers after software-renderer restart; does not exclude ANR/hang during earlier host-GPU failure. No physical device installed."
+}

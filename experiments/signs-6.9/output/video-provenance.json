@@ -1,0 +1,7 @@
+{
+  "source": "existing user local videotest/.mp4, unchanged; no model/dataset download",
+  "bytes": 65578656,
+  "sha256": "d967a3ca16e0da46a457c527dc5207242dbd0ea50b6a2ee4b2a18b090314a613",
+  "emulator_file_sha256_matches": true,
+  "motion_video_gt_available": false
+}

@@ -1,0 +1,19 @@
+{
+  "source": "speech",
+  "variant": "fp32",
+  "fps": 1,
+  "seconds": 1,
+  "run": "verified-offline-speech",
+  "install": true,
+  "vehicle_backend": "auto",
+  "sign_backend": "auto",
+  "voice": false,
+  "toggle": 0,
+  "seek": 0,
+  "pid": "7430",
+  "device": "emulator-5554",
+  "abi": "x86_64",
+  "api": 37,
+  "measured_window_seconds": 1.2987667999987025,
+  "thermal_scope": "emulated sensors; not Samsung device temperature"
+}

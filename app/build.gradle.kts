@@ -19,7 +19,13 @@ android {
     }
     buildTypes {
         getByName("debug") {
-            if (providers.gradleProperty("internalVietnamSigns").isPresent) applicationIdSuffix = ".internal"
+            if (providers.gradleProperty("internalVietnamSigns").isPresent) {
+                applicationIdSuffix = ".internal"
+                // Reuse an existing local debug certificate to update without uninstalling/data loss.
+                providers.gradleProperty("internalDebugStoreFile").orNull?.let { path ->
+                    signingConfig = signingConfigs.getByName("debug").apply {storeFile = rootProject.file(path)}
+                }
+            }
         }
     }
 }
@@ -28,6 +34,7 @@ android {
 if (providers.gradleProperty("internalVietnamSigns").isPresent) {
     val privateSignAssets = tasks.register<Copy>("preparePrivateVietnamSignAssets") {
         from(rootProject.file("experiments/signs-6.4.2/models/tflite-float/signs-640_float32.tflite")) { rename { "vietnam_signs_fp32.tflite" } }
+        from(rootProject.file("experiments/signs-6.4.2/models/signs-640-weights-fp16.tflite")) { rename { "vietnam_signs_fp16.tflite" } }
         from(rootProject.file("experiments/pretrained/yolo11s-vietnam/best.onnx")) { rename { "vietnam_sign_reference.onnx" } }
         from(rootProject.file("experiments/pretrained/yolo11s-vietnam/android-experiment/app/src/main/assets/benchmark")) { into("sign_checks") }
         into(layout.buildDirectory.dir("privateVietnamSignAssets"))

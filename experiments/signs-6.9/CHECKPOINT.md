@@ -1,0 +1,9 @@
+# Phase6.9 final checkpoint — ready to commit/push
+
+Base9c32a563. Implementation complete for internal opt-in live82 sign tracking and Vietnamese offline speech. Final code captures sign generation at PixelCopy request; native toggle/seek regression passed after this fix. No more source/test changes required. Final x86_64 and arm64-v8a APKs at output/signs69-*.apk, ABI/model-label hashes in final-build-validation.json. All45 tests pass,0fail/error/skip, local S2TLD included. Debug certificate reused locally; no uninstall/data clear.
+
+Actual evidence:3 model variants15TP/3FP/0FN each on7 labeled stills;82mapping audited;12 CPU/SwiftShader rate windows; real offline STOP model sequence + vi-VN TTS START/DONE(~2.121s), no repeated utterance across toggles/session. No default network during offline checks; radios restored. CameraX35s + toggles/seek;15-minute offline emulator902.04s,785sign rows,0.870signFPS,1.530vehicleFPS,852/1172ms pipeline,8stale(1.02%),0published-stale,345581KiB peakPSS. Zero confirmed live-video frames, do not claim video identification/voice accuracy.15min APK hash preserved separately from final small ticket-fix APK; targeted35s regression tested final build.
+
+Host-GPU cleanup failure retained and not PASS; CPU/software combined workaround is not root-cause proof or phone-GPU result. S24 absent in final ADB list. All phone install/CameraX/MP4/GPU/FPS/RAM/thermal/15min/acoustic voice tests pending; guide prepared. Default sign and voice OFF verified. Source ObjectTracker/Yolo26n/GPS unchanged, LaneDetector not called; road/distance/lights/collision deferred. Legacy VTSR56 still-image path unchanged.
+
+REPORT/PROGRESS and final aggregates complete; raw/model/APK/dataset/cache/keys stay local+ignored. Next action only: final staged artifact/whitespace guards, commit and push origin/main, verify remote SHA and update handoff. Do not rerun benchmarks. Keep original dirty YOLOX4files+36/-11 untouched, no git reset.

@@ -1,0 +1,19 @@
+{
+  "source": "video",
+  "variant": "fp16",
+  "fps": 3,
+  "seconds": 20,
+  "run": "cpu-video-fp16-3",
+  "install": false,
+  "vehicle_backend": "CPU",
+  "sign_backend": "cpu",
+  "voice": false,
+  "toggle": 0,
+  "seek": 0,
+  "pid": "5039",
+  "device": "emulator-5554",
+  "abi": "x86_64",
+  "api": 37,
+  "measured_window_seconds": 23.109722100001818,
+  "thermal_scope": "emulated sensors; not Samsung device temperature"
+}

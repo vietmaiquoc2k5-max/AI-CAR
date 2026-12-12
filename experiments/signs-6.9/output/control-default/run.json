@@ -1,0 +1,19 @@
+{
+  "source": "default",
+  "variant": "fp32",
+  "fps": 1,
+  "seconds": 5,
+  "run": "control-default",
+  "install": true,
+  "vehicle_backend": "CPU",
+  "sign_backend": "auto",
+  "voice": false,
+  "toggle": 0,
+  "seek": 0,
+  "pid": "3734",
+  "device": "emulator-5554",
+  "abi": "x86_64",
+  "api": 37,
+  "measured_window_seconds": 5.344152800000302,
+  "thermal_scope": "emulated sensors; not Samsung device temperature"
+}

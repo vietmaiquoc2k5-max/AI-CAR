@@ -1,0 +1,31 @@
+{
+  "radio_during": {
+    "airplane_mode_on": "1",
+    "wifi_on": "0",
+    "mobile_data": "0"
+  },
+  "radio_restored": {
+    "airplane_mode_on": "0",
+    "wifi_on": "1",
+    "mobile_data": "1"
+  },
+  "active_default_network_none": true,
+  "voice_selection": [
+    "name=vi-VN-language locale=vi-VN network_required=false features=[networkTimeoutMs, legacySetLanguageVoice, networkRetriesCount]"
+  ],
+  "actual_sign_utterance_starts": 1,
+  "actual_sign_utterance_completions": 1,
+  "real_fixture_report": {
+    "source": "real STOP_3478.jpg repeated inference, not motion-video GT",
+    "observations": 57,
+    "confirmed_frames": 53,
+    "sessions": 2,
+    "duration_ms": 30117,
+    "backend": "CPU",
+    "voice_status": "Giọng vi-VN không yêu cầu mạng; tổng hợp cục bộ thành công"
+  },
+  "native_missing_voice_pack_tested": false,
+  "human_speaker_quality_tested": false,
+  "s24_fe_tested": false,
+  "scope": "Actual model+Android TTS while emulator default network was none. Engine callbacks, not a human listening test; repeated real STOP fixture, not road-motion GT."
+}

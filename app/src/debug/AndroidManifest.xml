@@ -1,5 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application>
+        <activity android:name=".Signs69CheckActivity" android:exported="true" />
+        <activity android:name=".Signs69SpeechCheckActivity" android:exported="true" />
         <activity android:name=".SignIntegrationCheckActivity" android:exported="true" />
     </application>
 </manifest>

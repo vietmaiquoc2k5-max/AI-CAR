@@ -17,7 +17,6 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
-import android.speech.tts.TextToSpeech
 import android.util.Log
 import android.view.Gravity
 import android.view.View
@@ -92,7 +91,7 @@ private val ACCENT = Color.rgb(56, 189, 248)
 private val MUTED = Color.rgb(157, 174, 187)
 private val SUCCESS = Color.rgb(74, 222, 128)
 
-class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
+class MainActivity : ComponentActivity() {
     private lateinit var root: LinearLayout
     private lateinit var videoFrame: FrameLayout
     private lateinit var preview: PreviewView
@@ -106,7 +105,13 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     private lateinit var trackingDebugText: TextView
     private lateinit var motionDebugText: TextView
     private lateinit var modelStatusText: TextView
-    private lateinit var tts: TextToSpeech
+    private lateinit var signSpeech: com.aidrive.assist.ai.OfflineSignSpeech
+    private var signVoiceStatusView: TextView?=null
+    private val signTracks=com.aidrive.assist.ai.VietnamSignTracks()
+    @Volatile private var signTargetFps=1
+    private var signVariant="fp32"
+    private var signBackend="auto"
+    private var lastVehicleWorkMs=Long.MIN_VALUE
     private lateinit var cameraButton: Button
     private lateinit var aiButton: Button
     private lateinit var soundButton: Button
@@ -184,7 +189,6 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     @Volatile private var lastTrafficInferenceWallMs = 0L
     @Volatile private var videoAnalysisActive = false
     @Volatile private var videoSessionId = 0
-    private var offlineVietnameseVoiceAvailable = false
     private var cameraProvider: ProcessCameraProvider? = null
     private var previewUseCase: Preview? = null
     private var analysisUseCase: ImageAnalysis? = null
@@ -213,7 +217,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     private var darkTheme = true
     private var vehicleRecognitionEnabled = true
     @Volatile private var signExperimentEnabled = false
-    private var vietnamSignDetector: VietnamTrafficSignDetector? = null // cameraExecutor only
+    private var vietnamSignDetector: com.aidrive.assist.ai.VietnamSignModel? = null // cameraExecutor only
     private val signGeneration = AtomicInteger(0)
     private var lastSignStartedMs = Long.MIN_VALUE // cameraExecutor only
     @Volatile private var signReady = false
@@ -299,13 +303,14 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                 val bitmap = videoFrameBitmap?.takeIf { it.width == video.width && it.height == video.height }
                     ?: android.graphics.Bitmap.createBitmap(video.width, video.height, android.graphics.Bitmap.Config.ARGB_8888).also { videoFrameBitmap = it }
                 val copyStartedAtNs = System.nanoTime()
+                val requestedSignGeneration = signGeneration.get()
                 try {
                     PixelCopy.request(video, bitmap, { copyResult ->
                         if (copyResult != PixelCopy.SUCCESS || !videoAnalysisActive || session != videoSessionId) {
                             if (copyResult != PixelCopy.SUCCESS) Log.w("VideoAI", "PixelCopy failed result=$copyResult")
                             videoFrameInFlight.set(false)
                         } else {
-                            runCatching { cameraExecutor.execute { analyzeVideoFrame(session, positionMs, bitmap, copyStartedAtNs) } }
+                            runCatching { cameraExecutor.execute { analyzeVideoFrame(session, requestedSignGeneration, positionMs, bitmap, copyStartedAtNs) } }
                                 .onFailure { videoFrameInFlight.set(false); Log.e("VideoAI", "Could not enqueue copied video frame", it) }
                         }
                     }, mainHandler)
@@ -367,7 +372,18 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         WindowCompat.setDecorFitsSystemWindows(window, false)
         window.statusBarColor = BG
         window.navigationBarColor = BG
-        tts = TextToSpeech(this, this)
+        signSpeech = com.aidrive.assist.ai.OfflineSignSpeech(this) { message ->
+            signVoiceStatusView?.text=message
+            if(::signSpeech.isInitialized && signSpeech.enabled) android.widget.Toast.makeText(this,message,android.widget.Toast.LENGTH_LONG).show()
+        }
+        val speechPrefs=getSharedPreferences("sign_voice",MODE_PRIVATE)
+        signSpeech.volume=speechPrefs.getFloat("volume",0.7f)
+        signSpeech.rate=speechPrefs.getFloat("rate",1f)
+        if(applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) {
+            signTargetFps=intent.getIntExtra("debug_sign_fps",1).takeIf {it in listOf(1,2,3,5)} ?: 1
+            signVariant=intent.getStringExtra("debug_sign_variant")?.takeIf {it in listOf("fp32","fp16","onnx")} ?: "fp32"
+            signBackend=intent.getStringExtra("debug_sign_backend")?.takeIf {it in listOf("auto","cpu","gpu")} ?: "auto"
+        }
         val debuggable = applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0
         if (debuggable) {
             debugStaticTestRequested = intent.getBooleanExtra("debug_static_yolo_test", false)
@@ -406,7 +422,8 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         }
         cameraExecutor.execute {
             try {
-                val loaded = Yolo26nDetector.create(applicationContext)
+                val loaded = if(debuggable && intent.getStringExtra("debug_yolo_backend")=="CPU")
+                    Yolo26nDetector.createForDebug(applicationContext,"CPU") else Yolo26nDetector.create(applicationContext)
                 if (destroyed) loaded.close() else {
                     detector = loaded
                     modelReady = true
@@ -434,6 +451,8 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                 mainHandler.post {
                     if (destroyed) return@post
                     vehicleRecognitionEnabled = intent.getBooleanExtra("debug_signs_with_vehicles", true)
+                    signSpeech.setEnabled(intent.getBooleanExtra("debug_sign_voice",false))
+                    startSignDebugActions()
                     val videoName = intent.getStringExtra("debug_signs_video")
                     if (videoName == "phase643.mp4") {
                         recognitionMode = "video"
@@ -444,17 +463,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                 }
             }
         }
-    }
-
-    override fun onInit(statusCode: Int) {
-        if (statusCode == TextToSpeech.SUCCESS) {
-            val voice = tts.voices?.filter { it.locale.language == "vi" && !it.isNetworkConnectionRequired }
-                ?.maxByOrNull { it.quality }
-            if (voice != null) {
-                tts.voice = voice
-                offlineVietnameseVoiceAvailable = true
-            }
-        }
+        if(debuggable && intent.getBooleanExtra("debug_sign_settings",false)) showSettings()
     }
 
     private fun showDashboard() {
@@ -915,7 +924,47 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         })
         body.addView(label("Khoảng cách thật tới xe trước chưa khả dụng; cần hiệu chuẩn camera hoặc cảm biến chiều sâu.", 12, Color.rgb(251, 191, 36)).apply { maxLines = 3 })
         body.addView(preferenceSwitch("Nhận diện biển báo trực tiếp", if (internalSignAssetsAvailable) "Thử nghiệm nội bộ · 82 lớp · $signStatus" else "Cần bản debug nội bộ có model riêng", signExperimentEnabled, internalSignAssetsAvailable, ::setVietnamSignsEnabled))
-        body.addView(preferenceSwitch("Âm thanh", "Âm thanh giao diện và giọng đọc thử nghiệm", soundEnabled) { soundEnabled = it })
+        body.addView(preferenceSwitch("Đọc tên biển báo tiếng Việt", "Chỉ đọc biển đã xác nhận · giọng trên thiết bị", signSpeech.enabled, internalSignAssetsAvailable) { enabled ->
+            signSpeech.setEnabled(enabled)
+        })
+        signVoiceStatusView=label(signSpeech.status,12,MUTED).also {body.addView(it)}
+        val voiceVolume=label("Âm lượng giọng đọc: ${(signSpeech.volume*100).roundToInt()}%",13,MUTED)
+        body.addView(voiceVolume)
+        body.addView(android.widget.SeekBar(this).apply {
+            max=100;progress=(signSpeech.volume*100).roundToInt()
+            setOnSeekBarChangeListener(object:android.widget.SeekBar.OnSeekBarChangeListener {
+                override fun onProgressChanged(bar:android.widget.SeekBar?, value:Int, fromUser:Boolean) {
+                    if(fromUser){signSpeech.volume=value/100f;getSharedPreferences("sign_voice",MODE_PRIVATE).edit().putFloat("volume",signSpeech.volume).apply();voiceVolume.text="Âm lượng giọng đọc: $value%"}
+                }
+                override fun onStartTrackingTouch(bar:android.widget.SeekBar?) {}
+                override fun onStopTrackingTouch(bar:android.widget.SeekBar?) {}
+            })
+        })
+        val voiceRate=label("Tốc độ đọc: ${signSpeech.rate}×",13,MUTED)
+        body.addView(voiceRate)
+        body.addView(android.widget.SeekBar(this).apply {
+            max=100;progress=((signSpeech.rate-0.5f)*100).roundToInt()
+            setOnSeekBarChangeListener(object:android.widget.SeekBar.OnSeekBarChangeListener {
+                override fun onProgressChanged(bar:android.widget.SeekBar?, value:Int, fromUser:Boolean) {
+                    if(fromUser){signSpeech.rate=0.5f+value/100f;getSharedPreferences("sign_voice",MODE_PRIVATE).edit().putFloat("rate",signSpeech.rate).apply();voiceRate.text="Tốc độ đọc: ${signSpeech.rate}×"}
+                }
+                override fun onStartTrackingTouch(bar:android.widget.SeekBar?) {}
+                override fun onStopTrackingTouch(bar:android.widget.SeekBar?) {}
+            })
+        })
+        body.addView(MaterialButton(this).apply {
+            text="Cài đặt giọng nói Android"
+            setOnClickListener {runCatching {startActivity(Intent("com.android.settings.TTS_SETTINGS"))}
+                .onFailure {android.widget.Toast.makeText(this@MainActivity,"Mở cài đặt Android để cài giọng tiếng Việt trên thiết bị",android.widget.Toast.LENGTH_LONG).show()}}
+        })
+        body.addView(MaterialButton(this).apply {
+            text="Tần suất biển báo: $signTargetFps FPS"
+            setOnClickListener {
+                val values=listOf(1,2,3,5);signTargetFps=values[(values.indexOf(signTargetFps)+1)%values.size]
+                invalidateVietnamSigns();text="Tần suất biển báo: $signTargetFps FPS"
+            }
+        })
+        body.addView(preferenceSwitch("Âm thanh video", "Giọng đọc biển báo có công tắc riêng ở trên", soundEnabled) { soundEnabled = it })
         body.addView(gap(14)); body.addView(label("MÔ HÌNH TRÊN THIẾT BỊ", 12, MUTED, true))
         body.addView(label("YOLO26n · ${if (modelReady) "Đã tải" else "Chưa sẵn sàng"}", 15, Color.WHITE, true))
         body.addView(label("Backend: ${if (modelReady) detector?.accelerator ?: "LiteRT" else "Chưa xác định"}", 13, MUTED))
@@ -1157,7 +1206,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         val signCapturedMs = SystemClock.elapsedRealtime()
         try {
             framesSinceUpdate.incrementAndGet()
-            if (!cameraEnabled || destroyed) return
+            if (!cameraEnabled || destroyed || !admitPerceptionWork(signCapturedMs)) return
             val logFrame = aiEnabled && modelReady && applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0 && ++debugFrameLogCount % 10 == 0
             val sourceTransform = transformFactory.getOutputTransform(image)
             val frameTimestampNs = image.imageInfo.timestamp
@@ -1376,9 +1425,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             if (!::leadVehicleStatusText.isInitialized || currentScreen != "camera") return@post
             leadVehicleStatusText.text = message
             leadVehicleStatusText.setTextColor(if (announceMovement) Color.rgb(251, 191, 36) else Color.WHITE)
-            if (announceMovement && soundEnabled && offlineVietnameseVoiceAvailable && ::tts.isInitialized) {
-                tts.speak("Có thể xe phía trước đang di chuyển.", TextToSpeech.QUEUE_FLUSH, null, "lead_vehicle_movement")
-            }
+
         }
     }
 
@@ -1423,7 +1470,9 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     private fun invalidateVietnamSigns() {
-        signGeneration.incrementAndGet()
+        val generation=signGeneration.incrementAndGet()
+        signTracks.reset(generation)
+        if(::signSpeech.isInitialized) signSpeech.reset(generation)
         latestSignCount = 0
         latestSignVideoPositionMs = null
         if (::overlay.isInitialized) overlay.setSignDetections(emptyList())
@@ -1441,10 +1490,11 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         cameraExecutor.execute {
             try {
                 if (vietnamSignDetector == null && !destroyed) {
-                    vietnamSignDetector = VietnamTrafficSignDetector.create(applicationContext)
+                    vietnamSignDetector = if(signVariant=="onnx") com.aidrive.assist.ai.OnnxVietnamSignDetector(applicationContext)
+                    else VietnamTrafficSignDetector.create(applicationContext,signVariant,signBackend)
                 }
                 signReady = vietnamSignDetector != null
-                signStatus = "LiteRT FP32 · ${vietnamSignDetector?.backend} · 82 lớp"
+                signStatus = "$signVariant 640 · ${vietnamSignDetector?.backend} · 82 lớp"
                 Log.i("VietnamSigns", "TOGGLE ON ready=$signReady")
             } catch (error: Exception) {
                 signReady = false
@@ -1456,10 +1506,42 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     /** Executes synchronously on cameraExecutor; no frame queue or borrowed bitmap escapes the call. */
+    private fun startSignDebugActions() {
+        val interval=intent.getIntExtra("debug_sign_toggle_seconds",0)
+        val seek=intent.getIntExtra("debug_sign_seek_seconds",0)
+        if(interval>0) mainHandler.postDelayed(object:Runnable {
+            override fun run() {
+                if(destroyed)return
+                setVietnamSignsEnabled(!signExperimentEnabled)
+                signSpeech.setEnabled(signExperimentEnabled && intent.getBooleanExtra("debug_sign_voice",false))
+                mainHandler.postDelayed(this,interval.coerceAtLeast(3)*1000L)
+            }
+        },interval.coerceAtLeast(3)*1000L)
+        if(seek>0) mainHandler.postDelayed(object:Runnable {
+            override fun run() {
+                if(destroyed)return
+                demoVideo?.let {video->if(video.duration>0) {
+                    invalidateVietnamSigns()
+                    video.seekTo((video.currentPosition+15000)%video.duration)
+                    Log.i("VietnamSigns","DEBUG_SEEK session=${signGeneration.get()}")
+                }}
+                mainHandler.postDelayed(this,seek.coerceAtLeast(3)*1000L)
+            }
+        },seek.coerceAtLeast(3)*1000L)
+    }
+
+    private fun admitPerceptionWork(nowMs: Long): Boolean {
+        val vehicleDue=aiEnabled && modelReady && (lastVehicleWorkMs==Long.MIN_VALUE || nowMs-lastVehicleWorkMs>=200)
+        val signDue=signExperimentEnabled && signReady && (lastSignStartedMs==Long.MIN_VALUE || nowMs-lastSignStartedMs>=1000L/signTargetFps)
+        if(!vehicleDue && !signDue && !trafficAiEnabled) return false
+        if(aiEnabled && modelReady) lastVehicleWorkMs=nowMs
+        return true
+    }
+
     private fun runVietnamSigns(
         capturedMs: Long, generation: Int, source: String, sourceTimestampNs: Long,
         width: Int, height: Int, cameraTransform: androidx.camera.view.transform.OutputTransform?,
-        videoPositionMs: Long?, infer: (VietnamTrafficSignDetector) -> VietnamSignFrame,
+        videoPositionMs: Long?, infer: (com.aidrive.assist.ai.VietnamSignModel) -> VietnamSignFrame,
     ) {
         val model = vietnamSignDetector ?: return
         if (!signExperimentEnabled || !signReady || destroyed) return
@@ -1468,7 +1550,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             Log.i("VietnamSigns", "INPUT_DROPPED source=$source ageMs=${now-capturedMs}")
             return
         }
-        if (lastSignStartedMs != Long.MIN_VALUE && now-lastSignStartedMs < 1000) return
+        if (lastSignStartedMs != Long.MIN_VALUE && now-lastSignStartedMs < 1000L/signTargetFps) return
         lastSignStartedMs = now
         try {
             val result = infer(model)
@@ -1481,7 +1563,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                 .put("preprocess_ms", result.preprocessingMs).put("inference_ms", result.inferenceMs)
                 .put("postprocess_ms", result.postprocessingMs)
                 .put("pipeline_ms", completedMs-capturedMs).put("completed_elapsed_ms", completedMs)
-                .put("count", result.detections.size)
+                .put("count", result.detections.size).put("requested_fps",signTargetFps).put("variant",signVariant)
             mainHandler.post {
                 val active = if (source == "video") demoMode && videoAnalysisActive else cameraEnabled && cameraRequested && !demoMode
                 val displayedPosition = if (videoPositionMs != null) demoVideo?.currentPosition?.toLong() else null
@@ -1490,17 +1572,21 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                         signGeneration.get(), videoPositionMs, displayedPosition)
                 report.put("published", fresh).put("publication_age_ms", SystemClock.elapsedRealtime()-capturedMs)
                     .put("displayed_position_ms", displayedPosition)
+                if (!fresh) {report.put("confirmed_count",0);Log.i("VietnamSigns", "FRAME $report");return@post}
+                val confirmed=signTracks.update(result.detections,capturedMs,SystemClock.elapsedRealtime(),generation,sourceTimestampNs)
+                report.put("confirmed_count",confirmed.size).put("track_ids",org.json.JSONArray(confirmed.map {it.trackId}))
                 Log.i("VietnamSigns", "FRAME $report")
-                if (!fresh) return@post
+                signSpeech.update(confirmed,model.labels,generation)
                 val mapped = if (source == "camera") {
                     val target = preview.outputTransform
                     if (cameraTransform == null || target == null) emptyList() else {
                         val mapping = CoordinateTransform(cameraTransform, target)
-                        result.detections.mapIndexed { index, box ->
+                        confirmed.map { track ->
+                            val box=track.box
                             val bounds = RectF(box.left,box.top,box.right,box.bottom)
                             mapping.mapRect(bounds)
                             OverlayDetection(bounds, model.labels[box.classId].vietnamese, box.confidence,
-                                "sign:$sourceTimestampNs:$index", capturedMs+VietnamSignFreshness.MAX_AGE_MS)
+                                "sign:${track.trackId}", capturedMs+VietnamSignFreshness.MAX_AGE_MS)
                         }
                     }
                 } else {
@@ -1508,9 +1594,10 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                     val fit = min(video.width.toFloat()/width, video.height.toFloat()/height)
                     val x = video.left+(video.width-width*fit)/2f
                     val y = video.top+(video.height-height*fit)/2f
-                    result.detections.mapIndexed { index, box ->
+                    confirmed.map { track ->
+                            val box=track.box
                         OverlayDetection(RectF(box.left*fit+x,box.top*fit+y,box.right*fit+x,box.bottom*fit+y),
-                            model.labels[box.classId].vietnamese,box.confidence,"sign:$sourceTimestampNs:$index",
+                            model.labels[box.classId].vietnamese,box.confidence,"sign:${track.trackId}",
                             capturedMs+VietnamSignFreshness.MAX_AGE_MS)
                     }
                 }
@@ -1532,7 +1619,19 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                 }, (capturedMs+VietnamSignFreshness.MAX_AGE_MS-SystemClock.elapsedRealtime()).coerceAtLeast(1))
             }
         } catch(error: Exception) {
-            Log.e("VietnamSigns", "Frame failed source=$source ts=$sourceTimestampNs", error)
+            if(model is VietnamTrafficSignDetector && model.backend=="GPU") {
+                Log.w("VietnamSigns","GPU frame failed; switching sign model to CPU",error)
+                runCatching {model.close()}
+                signReady=false
+                vietnamSignDetector=null
+                mainHandler.post {invalidateVietnamSigns()}
+                runCatching {VietnamTrafficSignDetector.create(applicationContext,signVariant,"cpu")}
+                    .onSuccess {vietnamSignDetector=it;signReady=true;signStatus="$signVariant 640 · CPU fallback · 82 lớp"}
+                    .onFailure {failure->Log.e("VietnamSigns","CPU recovery failed",failure)}
+            } else {
+                Log.e("VietnamSigns", "Frame failed source=$source ts=$sourceTimestampNs", error)
+                mainHandler.post {invalidateVietnamSigns()}
+            }
         }
     }
 
@@ -1652,7 +1751,12 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
                 start()
                 startVideoAnalysis(uri)
             }
-            setOnCompletionListener { finishVideoPlayback() }
+            setOnCompletionListener {
+                finishVideoPlayback()
+                if(applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0 && internalSignAssetsAvailable && intent.getBooleanExtra("debug_sign_loop",false)) {
+                    mainHandler.postDelayed({if(!destroyed && demoMode) replaySelectedVideo()},100)
+                }
+            }
             setOnErrorListener { _, what, extra ->
                 Log.e("VideoAI", "Video playback failed what=$what extra=$extra uri=$uri")
                 stopVideoAnalysis()
@@ -1725,11 +1829,11 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         setStatus("VIDEO REPLAY")
     }
 
-    private fun analyzeVideoFrame(session: Int, positionMs: Long, bitmap: android.graphics.Bitmap, copyStartedAtNs: Long) {
-        val signSession = signGeneration.get()
+    private fun analyzeVideoFrame(session: Int, signSession: Int, positionMs: Long, bitmap: android.graphics.Bitmap, copyStartedAtNs: Long) {
         val signCapturedMs = SystemClock.elapsedRealtime() - (System.nanoTime()-copyStartedAtNs)/1_000_000L
         try {
             if (!videoAnalysisActive || session != videoSessionId || destroyed) return
+            if(!admitPerceptionWork(SystemClock.elapsedRealtime())) return
             if ((!aiEnabled || !modelReady) && (!trafficAiEnabled || !trafficModelReady) && !signExperimentEnabled) return
             val previousPosition = lastAnalyzedVideoPositionMs
             if (previousPosition >= 0 && (positionMs < previousPosition || positionMs - previousPosition > SEEK_RESET_THRESHOLD_MS)) {
@@ -2049,6 +2153,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
     }
 
     override fun onPause() {
+        invalidateVietnamSigns()
         stopGpsMonitoring()
         resumeCameraAfterPause = cameraRequested
         if (cameraRequested) stopCamera()
@@ -2062,6 +2167,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
 
     override fun onResume() {
         super.onResume()
+        if(::signSpeech.isInitialized) signSpeech.refreshIfUnavailable()
         if (resumeCameraAfterPause && !demoMode) {
             resumeCameraAfterPause = false
             if (ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED) startCamera()
@@ -2083,7 +2189,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         stopCamera()
         stopGpsMonitoring()
         stopVideoAnalysis()
-        if (::tts.isInitialized) { tts.stop(); tts.shutdown() }
+        if (::signSpeech.isInitialized) signSpeech.close()
         cameraExecutor.execute {
             vietnamSignDetector?.close()
             vietnamSignDetector = null

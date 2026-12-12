@@ -1,0 +1,45 @@
+{
+  "tests": {
+    "tests": 45,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "apks": {
+    "x86_64": {
+      "sha256": "93a959f1255d55129b04238904bb676394a7b899160ace3530065a50a64793e1",
+      "bytes": 128575936,
+      "abis": [
+        "x86_64"
+      ],
+      "local_only": true,
+      "models": {
+        "vietnam_signs_fp32.tflite": "27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734",
+        "vietnam_signs_fp16.tflite": "9a55d960c4f3334448cebd35cee00d6ac1e0fa7596bdad7c71d1bc3bfba16e00",
+        "vietnam_sign_reference.onnx": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+        "vietnam_sign_classes.json": "f3c073d88d6c8845a8c797cedb1197f129cf1bb114e8d710f6f9d39d74a219ae"
+      }
+    },
+    "arm64-v8a": {
+      "sha256": "e1a9cb28b859133e1a8ec3cbffa749841ece5585191ba8a043b1ff87cc95a360",
+      "bytes": 123966693,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "local_only": true,
+      "models": {
+        "vietnam_signs_fp32.tflite": "27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734",
+        "vietnam_signs_fp16.tflite": "9a55d960c4f3334448cebd35cee00d6ac1e0fa7596bdad7c71d1bc3bfba16e00",
+        "vietnam_sign_reference.onnx": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+        "vietnam_sign_classes.json": "f3c073d88d6c8845a8c797cedb1197f129cf1bb114e8d710f6f9d39d74a219ae"
+      }
+    }
+  },
+  "signing_scope": "Same local debug certificate as Phase6.4.3, no key redistribution",
+  "final_delta": "Sign generation captured at PixelCopy request time; no change to model, tensor, confidence or cadence",
+  "soak_apk": {
+    "sha256": "c4811254a6c71d22964184906b6774e3544215edbcf45d439dbbba33863b45a4",
+    "bytes": 128576248,
+    "scope": "15-minute native test before final immutable PixelCopy ticket delta; final APK gets targeted toggle/seek/default/settings regression, not relabeled as same soak APK"
+  }
+}

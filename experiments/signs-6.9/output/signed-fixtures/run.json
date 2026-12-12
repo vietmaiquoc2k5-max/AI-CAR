@@ -1,0 +1,17 @@
+{
+  "source": "fixtures",
+  "variant": "fp32",
+  "fps": 1,
+  "seconds": 1,
+  "run": "signed-fixtures",
+  "install": true,
+  "voice": false,
+  "toggle": 0,
+  "seek": 0,
+  "pid": "7813",
+  "device": "emulator-5554",
+  "abi": "x86_64",
+  "api": 37,
+  "measured_window_seconds": 2.2624059000008856,
+  "thermal_scope": "emulated sensors; not Samsung device temperature"
+}

@@ -1,0 +1,10 @@
+{
+  "x86_64": {
+    "sha256": "0b62544f3b9a2d132ca17a29abbae71c4959faed17358786d3b883b479f6c8ac",
+    "bytes": 128572152
+  },
+  "arm64-v8a": {
+    "sha256": "9d380e78df1e55cbdcb4425edd30eb9af4cf5b1cb49f4f1908eef422de013c62",
+    "bytes": 123962909
+  }
+}

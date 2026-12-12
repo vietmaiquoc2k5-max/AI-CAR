@@ -26,10 +26,10 @@ data class VietnamSignFrame(
 
 /** Thread-confined, synchronous, offline 82-class detector. Never sends driving alerts. */
 class VietnamTrafficSignDetector private constructor(
-    val labels: List<VietnamSignLabel>, val backend: String,
+    override val labels: List<VietnamSignLabel>, override val backend: String,
     private val environment: Environment, private val model: CompiledModel,
     private val inputs: List<TensorBuffer>, private val outputs: List<TensorBuffer>,
-) : Closeable {
+) : VietnamSignModel {
     private val owner = Thread.currentThread().id
     private var closed = false
     private val input = FloatArray(640*640*3)
@@ -40,7 +40,7 @@ class VietnamTrafficSignDetector private constructor(
 
     private fun checkOwner() { check(!closed && Thread.currentThread().id == owner) }
 
-    fun detect(source: Bitmap, confidence: Float = 0.25f, nms: Float = 0.45f): VietnamSignFrame {
+    override fun detect(source: Bitmap, confidence: Float, nms: Float): VietnamSignFrame {
         checkOwner()
         val start = System.nanoTime()
         val t = SignLetterbox(source.width, source.height)
@@ -56,7 +56,7 @@ class VietnamTrafficSignDetector private constructor(
     }
 
     /** CameraX YUV_420_888: downsample into reusable letterbox, consume before ImageProxy.close. */
-    fun detect(image: ImageProxy, confidence: Float = 0.25f, nms: Float = 0.45f): VietnamSignFrame {
+    override fun detect(image: ImageProxy, confidence: Float, nms: Float): VietnamSignFrame {
         checkOwner()
         require(image.format == android.graphics.ImageFormat.YUV_420_888 && image.planes.size == 3)
         val start = System.nanoTime()
@@ -136,14 +136,17 @@ class VietnamTrafficSignDetector private constructor(
                 VietnamSignLabel(i,r.getString("name"),r.getString("vi"))
             }.also { require(it.map {r->r.name}.toSet().size==82) }
         }
-        fun create(context: Context): VietnamTrafficSignDetector {
+        fun create(context: Context, variant: String="fp32", backend: String="auto"): VietnamTrafficSignDetector {
+            require(variant in listOf("fp32","fp16") && backend in listOf("auto","cpu","gpu"))
+            val asset=if(variant=="fp16") "vietnam_signs_fp16.tflite" else MODEL_ASSET
+            val expectedSha=if(variant=="fp16") "9a55d960c4f3334448cebd35cee00d6ac1e0fa7596bdad7c71d1bc3bfba16e00" else MODEL_SHA256
             check(context.applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE != 0) {"Internal debug only"}
             val labels=verifiedLabels(context)
-            val file=File(context.filesDir,MODEL_ASSET)
-            if(!file.exists() || sha(file)!=MODEL_SHA256) {
-                val temporary=File(context.filesDir,"$MODEL_ASSET.pending")
-                context.assets.open(MODEL_ASSET).use {src -> temporary.outputStream().use {src.copyTo(it)}}
-                require(sha(temporary)==MODEL_SHA256) {"Sign model hash mismatch"}
+            val file=File(context.filesDir,asset)
+            if(!file.exists() || sha(file)!=expectedSha) {
+                val temporary=File(context.filesDir,"$asset.pending")
+                context.assets.open(asset).use {src -> temporary.outputStream().use {src.copyTo(it)}}
+                require(sha(temporary)==expectedSha) {"Sign model hash mismatch"}
                 check(temporary.renameTo(file)) {"Cannot install private sign weights"}
             }
             val env=Environment.create(context.applicationContext)
@@ -160,14 +163,15 @@ class VietnamTrafficSignDetector private constructor(
                     require(ins.size==1 && outs.size==1)
                     ins.single().writeFloat(FloatArray(640*640*3)); m.run(ins,outs)
                     require(outs.single().readFloat().let {it.size==86*8400 && it.all {v->v.isFinite()}})
-                    Log.i("VietnamSigns","MODEL_LOADED sha256=$MODEL_SHA256 backend=$accelerator classes=${labels.size}")
+                    Log.i("VietnamSigns","MODEL_LOADED sha256=$expectedSha variant=$variant backend=$accelerator classes=${labels.size}")
                     return VietnamTrafficSignDetector(labels,accelerator.toString(),env,m,ins,outs)
                 } catch(e: Exception) {
                     outs.forEach {runCatching {it.close()}}; ins.forEach {runCatching {it.close()}}
                     runCatching {compiled?.close()}; throw e
                 }
             }
-            try { return try {load(Accelerator.GPU)} catch(e: Exception) {
+            try { return if(backend=="cpu") load(Accelerator.CPU) else try {load(Accelerator.GPU)} catch(e: Exception) {
+                if(backend=="gpu") throw e
                 Log.w("VietnamSigns","GPU failed; using CPU",e); load(Accelerator.CPU)
             } } catch(e: Exception) {env.close(); throw e}
         }
