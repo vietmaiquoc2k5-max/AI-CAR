@@ -1,0 +1,42 @@
+{
+  "scope": "YOLO-predicted class/box ROI against sparse metric GT; not verified GT vehicle instances, no instance/class accuracy claim",
+  "rows": [
+    {
+      "image": "data/kitti_demo/rgb/0000000100.png",
+      "predicted_class": 2,
+      "measured_gt_pixels": 17,
+      "gt_roi_median_m": 67.29296875,
+      "prediction_on_gt_support_m": 55.547306060791016,
+      "full_roi_prediction_m": 55.871482849121094,
+      "absolute_error_m": 11.745662689208984
+    },
+    {
+      "image": "data/kitti_demo/rgb/0000000005.png",
+      "predicted_class": 2,
+      "measured_gt_pixels": 87,
+      "gt_roi_median_m": 34.4453125,
+      "prediction_on_gt_support_m": 35.024959564208984,
+      "full_roi_prediction_m": 35.342803955078125,
+      "absolute_error_m": 0.5796470642089844
+    },
+    {
+      "image": "data/kitti_demo/rgb/0000000005.png",
+      "predicted_class": 2,
+      "measured_gt_pixels": 33,
+      "gt_roi_median_m": 41.31640625,
+      "prediction_on_gt_support_m": 40.45901107788086,
+      "full_roi_prediction_m": 40.50904846191406,
+      "absolute_error_m": 0.8573951721191406
+    }
+  ],
+  "rejected_rois": {
+    "outside_depth_crop": 5
+  },
+  "matched_rois": 3,
+  "aggregate": {
+    "mae_m": 4.394234975179036,
+    "rmse_m": 6.807635644600244,
+    "abs_rel": 0.07070837979496641,
+    "median_absolute_error_m": 0.8573951721191406
+  }
+}

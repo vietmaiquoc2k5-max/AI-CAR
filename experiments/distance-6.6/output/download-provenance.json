@@ -1,0 +1,48 @@
+{
+  "metric3d_revision": "ee63b95d92d2f629b3e019e88f57eea7c1e97d4b",
+  "metric3d": {
+    "url": "https://huggingface.co/onnx-community/metric3d-vit-small/resolve/ee63b95d92d2f629b3e019e88f57eea7c1e97d4b/onnx/model.onnx",
+    "bytes": 150739433,
+    "sha256": "674a665052f01bb2b64687200182f3380f0a462f4b6ef2e51fefd06c84d8ee75"
+  },
+  "metric3d_expected_sha256": "674a665052f01bb2b64687200182f3380f0a462f4b6ef2e51fefd06c84d8ee75",
+  "kitti_demo_repository_revision": "eb5b6fac0dc155e4e52f576e304fbf11655ff339",
+  "demo_files": {
+    "data/kitti_demo/test_annotations.json": {
+      "url": "https://raw.githubusercontent.com/YvanYin/Metric3D/eb5b6fac0dc155e4e52f576e304fbf11655ff339/data/kitti_demo/test_annotations.json",
+      "bytes": 521,
+      "sha256": "7ef457a02d2ba4b5daab8738b4229ea1736c43858eec0eadbc0f705694e6dc71"
+    },
+    "data/kitti_demo/rgb/0000000005.png": {
+      "url": "https://raw.githubusercontent.com/YvanYin/Metric3D/eb5b6fac0dc155e4e52f576e304fbf11655ff339/data/kitti_demo/rgb/0000000005.png",
+      "bytes": 872928,
+      "sha256": "a9754dcadc8b3ace31a368500af3e382e2c0763242a7b054d424650cec67646a"
+    },
+    "data/kitti_demo/rgb/0000000050.png": {
+      "url": "https://raw.githubusercontent.com/YvanYin/Metric3D/eb5b6fac0dc155e4e52f576e304fbf11655ff339/data/kitti_demo/rgb/0000000050.png",
+      "bytes": 873924,
+      "sha256": "19e4f8f377521c8e28aca9addf2b695f9e374e5f44ee38d58970d12a21fbc4bf"
+    },
+    "data/kitti_demo/rgb/0000000100.png": {
+      "url": "https://raw.githubusercontent.com/YvanYin/Metric3D/eb5b6fac0dc155e4e52f576e304fbf11655ff339/data/kitti_demo/rgb/0000000100.png",
+      "bytes": 916166,
+      "sha256": "1f216c6fa51fb640c6cfb8a16cc91f60b20b1d2775def3d86c52c2bba1388365"
+    },
+    "data/kitti_demo/depth/0000000005.png": {
+      "url": "https://raw.githubusercontent.com/YvanYin/Metric3D/eb5b6fac0dc155e4e52f576e304fbf11655ff339/data/kitti_demo/depth/0000000005.png",
+      "bytes": 191967,
+      "sha256": "eb0d83fc93bcf235384c690ae405e0b24b3bfc6a05e1220a4c902bed3b5ba113"
+    },
+    "data/kitti_demo/depth/0000000050.png": {
+      "url": "https://raw.githubusercontent.com/YvanYin/Metric3D/eb5b6fac0dc155e4e52f576e304fbf11655ff339/data/kitti_demo/depth/0000000050.png",
+      "bytes": 200646,
+      "sha256": "3eef554b3b312829e7d1e76a1acd13e7261024eb3c4d6e176328be377ff9216e"
+    },
+    "data/kitti_demo/depth/0000000100.png": {
+      "url": "https://raw.githubusercontent.com/YvanYin/Metric3D/eb5b6fac0dc155e4e52f576e304fbf11655ff339/data/kitti_demo/depth/0000000100.png",
+      "bytes": 181743,
+      "sha256": "4b7e9c85e2b4f8131019fe93e0c1cf36f5058b30d040998a8199c4bb2d97e9b1"
+    }
+  },
+  "note": "KITTI-derived demo for internal research; demo is not an independent held-out validation set. Dataset license must be retained; no images/weights redistributed."
+}

@@ -1,0 +1,13 @@
+﻿models/
+android/app/src/main/assets/
+output/**/*log*.txt
+output/*log*.txt
+output/**/*memory*.txt
+output/*memory*.txt
+output/**/*.png
+output/**/*.xml
+output/**/*.npy
+output/**/*.f32
+output/**/raw*.json
+output/*.idsig
+output/*.gradle

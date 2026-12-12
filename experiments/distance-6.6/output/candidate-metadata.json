@@ -1,0 +1,33 @@
+{
+  "unidepth": {
+    "revision": "038c238f06c87b6c2f5b3749fd51fbf442b1f218",
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size": 1519
+      },
+      {
+        "name": "README.md",
+        "size": 397
+      },
+      {
+        "name": "config.json",
+        "size": 3483
+      },
+      {
+        "name": "model.safetensors",
+        "size": 136777580
+      },
+      {
+        "name": "pytorch_model.bin",
+        "size": 136853458
+      }
+    ]
+  },
+  "depth_pro": {
+    "url": "https://ml-site.cdn-apple.com/models/depth-pro/depth_pro.pt",
+    "bytes_header": "1904446787",
+    "etag": "\"a14502d9660c58e321600be8343a4b50-111\"",
+    "downloaded": false
+  }
+}
