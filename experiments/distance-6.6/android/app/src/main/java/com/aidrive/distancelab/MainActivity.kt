@@ -49,7 +49,7 @@ class MainActivity : ComponentActivity() {
     private var acquired=0
     private var dropped=0
     private var lastEnabled: Boolean?=null
-    private lateinit var sourceIdentity: String
+    @Volatile private lateinit var sourceIdentity: String
     private val mode get()=intent.getStringExtra("mode") ?: "off"
     private val source get()=intent.getStringExtra("source") ?: "fixtures"
 
@@ -157,6 +157,7 @@ class MainActivity : ComponentActivity() {
         if(!stopped) worker.schedule({tick()},max(1,1000-(SystemClock.elapsedRealtime()-now)),TimeUnit.MILLISECONDS)
     }
 
+    @androidx.annotation.OptIn(markerClass=[androidx.camera.camera2.interop.ExperimentalCamera2Interop::class])
     private fun startCamera() {
         try {
             check(ContextCompat.checkSelfPermission(this,Manifest.permission.CAMERA)==PackageManager.PERMISSION_GRANTED)
@@ -176,7 +177,9 @@ class MainActivity : ComponentActivity() {
                             try {process(oriented,image.imageInfo.timestamp/1000000,now)} finally {if(oriented!==raw) oriented.recycle();raw.recycle()}
                         } catch(e: Throwable) {fail(e)} finally {image.close();gate.release()}
                     }
-                    provider!!.bindToLifecycle(this,CameraSelector.DEFAULT_BACK_CAMERA,analysis)
+                    val bound=provider!!.bindToLifecycle(this,CameraSelector.DEFAULT_BACK_CAMERA,analysis)
+                    sourceIdentity=androidx.camera.camera2.interop.Camera2CameraInfo.from(bound.cameraInfo).cameraId
+                    report.put("active_camera_id",sourceIdentity)
                     event("CAMERAX_BOUND")
                 } catch(e: Throwable) {fail(e)}
             },ContextCompat.getMainExecutor(this))

@@ -1,4 +1,4 @@
-﻿package com.aidrive.assist.distance
+package com.aidrive.assist.distance
 
 import org.junit.Assert.*
 import org.junit.Test
@@ -73,6 +73,7 @@ class VehicleDistanceEstimatorTest {
     }
     @Test fun cropMarginsAreNotExtrapolated() {
         val g=DepthGeometry.centerSquare(200,100,100)
+        assertEquals(0f,DepthGeometry.centerSquare(101,100,100).crop.left,0f)
         assertEquals(Pair(0f,0f),g.point(50f,0f)); assertEquals(Pair(100f,100f),g.point(150f,100f))
         val f=frame().copy(geometry=g)
         assertEquals("OUTSIDE_DEPTH_CROP",VehicleDistanceEstimator().estimate(f,listOf(vehicle()),1).single().status)
@@ -86,6 +87,10 @@ class VehicleDistanceEstimatorTest {
     @Test fun tinyAndDuplicateTrackBoxesAreRejected() {
         assertNull(VehicleDistanceEstimator().estimate(frame(),listOf(vehicle(b=Box(1f,1f,3f,3f))),1).single().researchRawDepth)
         assertTrue(VehicleDistanceEstimator().estimate(frame(),listOf(vehicle(),vehicle()),1).all {it.axialMeters==null && it.researchRawDepth==null})
+    }
+    @Test fun malformedGeometryFailsBeforeSampling() {
+        assertThrows(IllegalArgumentException::class.java) { DepthGeometry(100,100,Box(-1f,0f,100f,100f),100,100) }
+        assertThrows(IllegalArgumentException::class.java) { DepthGeometry(100,100,Box(0f,0f,Float.POSITIVE_INFINITY,100f),100,100) }
     }
     @Test fun latestFrameOnlyBoundsWorkAndRate() {
         val gate=LatestFrameGate(); assertTrue(gate.tryAcquire(0)); assertFalse(gate.tryAcquire(1000))

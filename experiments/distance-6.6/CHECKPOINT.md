@@ -1,0 +1,11 @@
+﻿# Resume checkpoint — Phase 6.6
+
+- Base e4ec6dca; implementation checkpoint c7069abe already pushed. Existing dirty YOLOX must remain untouched.
+- PC diagnostic complete under output/pc-v1; do not rerun into that directory. Three KITTI demo GT/intrinsic pairs; no independent validation or user calibration. Primary runner DAV2; no main integration.
+- Completed emulator cases: fixture-depth-v1, video-vehicles-v1, video-signs-v1, camera-vehicles-v1, toggles-seek-v1. Each has raw-report/log/PSS/screenshot locally. All real ORT/depth inference passed. Existing raw outputs must not be overwritten.
+- 900-second video soak running as soak-15min-v1. Check for output/soak-15min-v1/raw-report.json and PROGRESS completion line. If still running, inspect emulator-5554 PID/log rather than restart. The long command's execution-session ID is session-local, not a persistent resume identifier.
+- Final APK source adds actual Camera2 source ID, strict crop bounds/finite validation, integer crop origin for odd dimensions. MP4 soak source dimensions have even differences, so that inference path is unchanged. Build-v4 passed; final lab unit count 18/18. Main tests rerun 28/28 with S2TLD property; main sources unchanged.
+- After soak completes: install final APK and run fresh fixture-depth-v4 and camera-vehicles-v4 via run_emulator.ps1, then check_default.ps1. Never install before the running soak report has been exported.
+- Summarize using summarize_android.py --out output/android-summary-final.json (must be fresh), update final lab hashes/unit summary, remove the pending-soak paragraph in REPORT with actual results. Report test total 46. Distinguish old soak APK hash in artifact-hashes.json from final APK hash, record final camera ID and odd-crop regression.
+- Keep all metres UNKNOWN/--m: no real approval/calibration; short runs already show 100% stale vehicle results at 1500ms TTL. Accuracy on user MP4 N/A, temporal metric stability N/A.
+- Finish/review/commit/push Phase 6.6 results before starting Phase 6.7 implementation. User authorized continuing to road-surface segmentation autonomously with pretrained models and current data; no training, paid APIs, fake GT or forced integration. Existing YOLOPv2 report has runtime parity but no GT accuracy/license acceptance; preserve it.

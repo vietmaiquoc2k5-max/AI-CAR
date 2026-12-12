@@ -37,7 +37,11 @@ data class MetricApproval(val profileId: String, val modelSha256: String, val ev
 
 /** Crop in upright/source pixel coordinates; no extrapolation into discarded margins. */
 data class DepthGeometry(val sourceWidth: Int,val sourceHeight: Int,val crop: Box,val mapWidth: Int,val mapHeight: Int) {
-    init { require(sourceWidth>0 && sourceHeight>0 && mapWidth>0 && mapHeight>0 && crop.width>0 && crop.height>0) }
+    init {
+        require(sourceWidth>0 && sourceHeight>0 && mapWidth>0 && mapHeight>0)
+        require(listOf(crop.left,crop.top,crop.right,crop.bottom).all {it.isFinite()})
+        require(crop.width>0 && crop.height>0 && crop.left>=0 && crop.top>=0 && crop.right<=sourceWidth && crop.bottom<=sourceHeight)
+    }
     fun point(x: Float,y: Float): Pair<Float,Float> = Pair((x-crop.left)*mapWidth/crop.width,(y-crop.top)*mapHeight/crop.height)
     companion object {
         fun centerSquare(w: Int,h: Int,size: Int): DepthGeometry {

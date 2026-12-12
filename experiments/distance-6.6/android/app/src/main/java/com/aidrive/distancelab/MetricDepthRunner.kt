@@ -64,8 +64,8 @@ internal class MetricDepthRunner private constructor(
         val width = bitmap.width
         val height = bitmap.height
         val side = min(width, height)
-        val left = (width - side) / 2f
-        val top = (height - side) / 2f
+        val left = ((width - side) / 2).toFloat()
+        val top = ((height - side) / 2).toFloat()
         if(reusablePixels.size!=width*height) reusablePixels=IntArray(width*height)
         val pixels=reusablePixels
         bitmap.getPixels(pixels, 0, width, 0, 0, width, height)
