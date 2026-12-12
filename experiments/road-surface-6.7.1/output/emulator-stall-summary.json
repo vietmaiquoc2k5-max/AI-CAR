@@ -1,0 +1,23 @@
+{
+  "status": "failed_incomplete_not_pass",
+  "run": "final-camera-cpu",
+  "action": "am start CameraX after final-co-gt0",
+  "observed": "Emulator-wide shell/Logcat/console nonresponse; ADB get-state still device",
+  "bounded_probes": {
+    "shell_echo_timeout_seconds": 12,
+    "logcat_timeout_seconds": 12,
+    "shell_pidof_timeout_seconds": 12,
+    "emulator_console_timeout_seconds": 10
+  },
+  "scoped_adb_reconnect_recovered_guest": false,
+  "causality": "unknown; insufficient evidence to attribute to app, NNAPI, LiteRT GPU, camera, or host driver",
+  "recovery": "Restart only validated Medium_Phone port5554 process, preserve userdata, no wipe; same GPU settings",
+  "post_recovery_case": "final-camera-recovered completed actual inference",
+  "raw_evidence_local_ignored": [
+    "adb-shell-probe-log.txt",
+    "emulator-host-command-log.txt",
+    "emulator-stall-process-log.txt",
+    "emulator-restart-stdout-log.txt",
+    "emulator-restart-stderr-log.txt"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "scope": "6 predetermined KITTI manual-road-label regression cases, 2 per category, at bounded native input resolution; not full-resolution 289-image baseline or independent held-out acceptance",
+  "gt_resize": "nearest neighbor labels, red validity/blue road; prediction classes never bilinear resized",
+  "native_aggregate": {
+    "tp": 107091,
+    "fp": 15137,
+    "fn": 18302,
+    "tn": 596813,
+    "road_iou": 0.7620508076567281,
+    "road_dice": 0.86495894936213,
+    "precision": 0.8761576725463888,
+    "recall": 0.854042889156492,
+    "false_positive_rate": 0.02473568101969115,
+    "binary_miou": 0.8544971262505063
+  },
+  "pc_same_inputs_aggregate": {
+    "tp": 107091,
+    "fp": 15137,
+    "fn": 18302,
+    "tn": 596813,
+    "road_iou": 0.7620508076567281,
+    "road_dice": 0.86495894936213,
+    "precision": 0.8761576725463888,
+    "recall": 0.854042889156492,
+    "false_positive_rate": 0.02473568101969115,
+    "binary_miou": 0.8544971262505063
+  },
+  "cases": [
+    {
+      "index": 0,
+      "rgb": "data_road/training/image_2/um_000000.png",
+      "gt": "data_road/training/gt_image_2/um_road_000000.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "892f4ddc27d2029bc8e404f10ee6df5b9730ea276c8d563926854131f599b600",
+      "native_gt": {
+        "tp": 15921,
+        "fp": 12677,
+        "fn": 276,
+        "tn": 93180,
+        "road_iou": 0.5513957193322713,
+        "road_dice": 0.7108382631990178,
+        "precision": 0.556717252954752,
+        "recall": 0.9829598073717355,
+        "false_positive_rate": 0.11975589710647383,
+        "binary_miou": 0.7146753690176098
+      },
+      "pc_gt": {
+        "tp": 15921,
+        "fp": 12677,
+        "fn": 276,
+        "tn": 93180,
+        "road_iou": 0.5513957193322713,
+        "road_dice": 0.7108382631990178,
+        "precision": 0.556717252954752,
+        "recall": 0.9829598073717355,
+        "false_positive_rate": 0.11975589710647383,
+        "binary_miou": 0.7146753690176098
+      },
+      "native_pc_agreement_iou": 1.0,
+      "pixel_disagreement": 0.0
+    },
+    {
+      "index": 1,
+      "rgb": "data_road/training/image_2/um_000047.png",
+      "gt": "data_road/training/gt_image_2/um_road_000047.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "b4af1110ac159acedd54528ec003688e4ab68336fed3b10cd6d6c288e2d3af2a",
+      "native_gt": {
+        "tp": 13946,
+        "fp": 841,
+        "fn": 558,
+        "tn": 105864,
+        "road_iou": 0.908830237862496,
+        "road_dice": 0.9522378887712949,
+        "precision": 0.9431257185365524,
+        "recall": 0.9615278543849972,
+        "false_positive_rate": 0.007881542570638677,
+        "binary_miou": 0.9478937648762616
+      },
+      "pc_gt": {
+        "tp": 13946,
+        "fp": 841,
+        "fn": 558,
+        "tn": 105864,
+        "road_iou": 0.908830237862496,
+        "road_dice": 0.9522378887712949,
+        "precision": 0.9431257185365524,
+        "recall": 0.9615278543849972,
+        "false_positive_rate": 0.007881542570638677,
+        "binary_miou": 0.9478937648762616
+      },
+      "native_pc_agreement_iou": 1.0,
+      "pixel_disagreement": 0.0
+    },
+    {
+      "index": 2,
+      "rgb": "data_road/training/image_2/umm_000000.png",
+      "gt": "data_road/training/gt_image_2/umm_road_000000.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "e10bf1e3cf47e21ce4507a738837131eb6f83175ec0803673459f39fdbe7983b",
+      "native_gt": {
+        "tp": 18363,
+        "fp": 270,
+        "fn": 8578,
+        "tn": 96309,
+        "road_iou": 0.6748373819411267,
+        "road_dice": 0.8058542151226576,
+        "precision": 0.9855095797778135,
+        "recall": 0.6816005345013177,
+        "false_positive_rate": 0.0027956388034665923,
+        "binary_miou": 0.7953482629438985
+      },
+      "pc_gt": {
+        "tp": 18363,
+        "fp": 270,
+        "fn": 8578,
+        "tn": 96309,
+        "road_iou": 0.6748373819411267,
+        "road_dice": 0.8058542151226576,
+        "precision": 0.9855095797778135,
+        "recall": 0.6816005345013177,
+        "false_positive_rate": 0.0027956388034665923,
+        "binary_miou": 0.7953482629438985
+      },
+      "native_pc_agreement_iou": 1.0,
+      "pixel_disagreement": 0.0
+    },
+    {
+      "index": 3,
+      "rgb": "data_road/training/image_2/umm_000048.png",
+      "gt": "data_road/training/gt_image_2/umm_road_000048.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "b2bb190a36495c712052dbc1f2444496f9715a16eaf0719411f567c2063e6174",
+      "native_gt": {
+        "tp": 21834,
+        "fp": 168,
+        "fn": 8121,
+        "tn": 93397,
+        "road_iou": 0.7248282043621154,
+        "road_dice": 0.8404642300363763,
+        "precision": 0.9923643305154077,
+        "recall": 0.728893340010015,
+        "false_positive_rate": 0.0017955432052583766,
+        "binary_miou": 0.8216562790785658
+      },
+      "pc_gt": {
+        "tp": 21834,
+        "fp": 168,
+        "fn": 8121,
+        "tn": 93397,
+        "road_iou": 0.7248282043621154,
+        "road_dice": 0.8404642300363763,
+        "precision": 0.9923643305154077,
+        "recall": 0.728893340010015,
+        "false_positive_rate": 0.0017955432052583766,
+        "binary_miou": 0.8216562790785658
+      },
+      "native_pc_agreement_iou": 1.0,
+      "pixel_disagreement": 0.0
+    },
+    {
+      "index": 4,
+      "rgb": "data_road/training/image_2/uu_000000.png",
+      "gt": "data_road/training/gt_image_2/uu_road_000000.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "8dd1251e0751ad6f7e651a192e51f881c2d40a5b2cb4a051c9a89a057a99a92c",
+      "native_gt": {
+        "tp": 18824,
+        "fp": 237,
+        "fn": 84,
+        "tn": 104375,
+        "road_iou": 0.9832332201619222,
+        "road_dice": 0.9915457346782902,
+        "precision": 0.9875662347201091,
+        "recall": 0.9955574360059234,
+        "false_positive_rate": 0.0022655144725270524,
+        "binary_miou": 0.9900836002238509
+      },
+      "pc_gt": {
+        "tp": 18824,
+        "fp": 237,
+        "fn": 84,
+        "tn": 104375,
+        "road_iou": 0.9832332201619222,
+        "road_dice": 0.9915457346782902,
+        "precision": 0.9875662347201091,
+        "recall": 0.9955574360059234,
+        "false_positive_rate": 0.0022655144725270524,
+        "binary_miou": 0.9900836002238509
+      },
+      "native_pc_agreement_iou": 1.0,
+      "pixel_disagreement": 0.0
+    },
+    {
+      "index": 5,
+      "rgb": "data_road/training/image_2/uu_000049.png",
+      "gt": "data_road/training/gt_image_2/uu_road_000049.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "1cf56f95a2682f7e8ef016e634e3c89f816323e7a974aaada93934048a75f048",
+      "native_gt": {
+        "tp": 18203,
+        "fp": 944,
+        "fn": 685,
+        "tn": 103688,
+        "road_iou": 0.9178600242033078,
+        "road_dice": 0.9571710266859471,
+        "precision": 0.9506972371650911,
+        "recall": 0.9637335874629395,
+        "false_positive_rate": 0.009022096490557381,
+        "binary_miou": 0.951196217937369
+      },
+      "pc_gt": {
+        "tp": 18203,
+        "fp": 944,
+        "fn": 685,
+        "tn": 103688,
+        "road_iou": 0.9178600242033078,
+        "road_dice": 0.9571710266859471,
+        "precision": 0.9506972371650911,
+        "recall": 0.9637335874629395,
+        "false_positive_rate": 0.009022096490557381,
+        "binary_miou": 0.951196217937369
+      },
+      "native_pc_agreement_iou": 1.0,
+      "pixel_disagreement": 0.0
+    }
+  ],
+  "backend_co_run_parity": {
+    "final-nnapi-gt0": {
+      "agreement_with_cpu_iou": 1.0,
+      "pixel_disagreement": 0.0
+    },
+    "final-co-gt0": {
+      "agreement_with_cpu_iou": 1.0,
+      "pixel_disagreement": 0.0
+    }
+  },
+  "unlabeled_camera_video_accuracy": null
+}

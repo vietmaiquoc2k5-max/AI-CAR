@@ -1,5 +1,7 @@
 ﻿# Phase 6.7 — Phân vùng mặt đường
 
+> Historical Phase 6.7 snapshot (commit 57fb9011). The standalone implementation has since been upgraded for [Phase 6.7.1](../road-surface-6.7.1/REPORT.md); the results below describe the earlier APK, not the current code.
+
 Ngày: 12/12/2026. Bắt đầu sau khi Phase 6.6 hoàn tất và push **`bd939d0a`**. Không train model, paid API, fake GT hoặc cài điện thoại thật.
 
 **Kết quả: hoàn thành module thử nghiệm, chấm GT và kiểm tra emulator; chưa tích hợp app chính.** YOLOPv2 giữ tỷ lệ đạt road IoU **84,84%** trên 289 ảnh KITTI. CameraX gần 1 FPS nhưng MP4 còn stale cao. Thiếu GT Việt Nam/đêm/mưa/video và quyền triển khai checkpoint chưa được làm rõ. Mask không chứng nhận đường an toàn hoặc ego lane.

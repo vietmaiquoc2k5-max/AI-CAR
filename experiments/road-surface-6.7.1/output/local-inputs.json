@@ -1,0 +1,81 @@
+{
+  "models": {
+    "yolopv2.onnx": {
+      "bytes": 90981578,
+      "sha256": "dfbe824671123783dc7695ec19337f9d491e2eb46464089671e2c8e5e3c1f5ce",
+      "source": "experiments/pretrained/yolopv2/yolopv2-drivable-area-fp32.onnx"
+    },
+    "yolo26n_w8a32.tflite": {
+      "bytes": 2875561,
+      "sha256": "15c3726c854de95b3b676aa677f7f57727cb61221012aa741a9cc383c1665e50",
+      "source": "app/src/main/assets/yolo26n_w8a32.tflite"
+    },
+    "vietnam_signs_fp32.tflite": {
+      "bytes": 38040040,
+      "sha256": "27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734",
+      "source": "experiments/signs-6.4.2/models/tflite-float/signs-640_float32.tflite"
+    },
+    "vietnam_sign_classes.json": {
+      "bytes": 8141,
+      "sha256": "f3c073d88d6c8845a8c797cedb1197f129cf1bb114e8d710f6f9d39d74a219ae",
+      "source": "app/src/main/assets/vietnam_sign_classes.json"
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "rgb": "data_road/training/image_2/um_000000.png",
+      "gt": "data_road/training/gt_image_2/um_road_000000.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "892f4ddc27d2029bc8e404f10ee6df5b9730ea276c8d563926854131f599b600"
+    },
+    {
+      "index": 1,
+      "rgb": "data_road/training/image_2/um_000047.png",
+      "gt": "data_road/training/gt_image_2/um_road_000047.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "b4af1110ac159acedd54528ec003688e4ab68336fed3b10cd6d6c288e2d3af2a"
+    },
+    {
+      "index": 2,
+      "rgb": "data_road/training/image_2/umm_000000.png",
+      "gt": "data_road/training/gt_image_2/umm_road_000000.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "e10bf1e3cf47e21ce4507a738837131eb6f83175ec0803673459f39fdbe7983b"
+    },
+    {
+      "index": 3,
+      "rgb": "data_road/training/image_2/umm_000048.png",
+      "gt": "data_road/training/gt_image_2/umm_road_000048.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "b2bb190a36495c712052dbc1f2444496f9715a16eaf0719411f567c2063e6174"
+    },
+    {
+      "index": 4,
+      "rgb": "data_road/training/image_2/uu_000000.png",
+      "gt": "data_road/training/gt_image_2/uu_road_000000.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "8dd1251e0751ad6f7e651a192e51f881c2d40a5b2cb4a051c9a89a057a99a92c"
+    },
+    {
+      "index": 5,
+      "rgb": "data_road/training/image_2/uu_000049.png",
+      "gt": "data_road/training/gt_image_2/uu_road_000049.png",
+      "width": 640,
+      "height": 193,
+      "rgb_sha256": "1cf56f95a2682f7e8ef016e634e3c89f816323e7a974aaada93934048a75f048"
+    }
+  ],
+  "policy": "deterministic small regression only; no downloads/training",
+  "video": {
+    "local_path": "videotest/.mp4",
+    "bytes": 65578656,
+    "sha256": "d967a3ca16e0da46a457c527dc5207242dbd0ea50b6a2ee4b2a18b090314a613",
+    "manual_road_ground_truth": false
+  }
+}

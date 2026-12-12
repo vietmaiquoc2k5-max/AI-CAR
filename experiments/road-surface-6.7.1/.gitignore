@@ -1,0 +1,20 @@
+models/
+android/app/src/main/assets/
+output/*log*.txt
+output/**/*log*.txt
+output/*memory*.txt
+output/**/*memory*.txt
+output/**/raw*.json
+output/**/*.png
+output/**/*.npy
+output/**/*.xml
+output/*.idsig
+
+output/**/metrics.json
+
+output/*.jar
+output/**/ort*profile*.json
+# Intermediate analysis checkpoints stay local; publish the final aggregate only.
+output/android-summary-interim.json
+output/android-summary-pre-soak.json
+output/android-summary-soak.json

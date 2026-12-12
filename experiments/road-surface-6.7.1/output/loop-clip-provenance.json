@@ -1,0 +1,7 @@
+{
+  "derivation": "First four seconds of existing user local MP4, video stream remux only, no reencode/training/generated footage or ground truth",
+  "command": "ffmpeg -v error -n -i videotest/.mp4 -t 4 -map 0:v:0 -c copy output/loop-4s.mp4",
+  "bytes": 2088553,
+  "sha256": "70a6a739e99ce3b54a36cb291dd5042fe8e67a2961d2670d4f8670cc3d111e64",
+  "purpose": "native EOS loop/session lifecycle validation only, not video accuracy"
+}

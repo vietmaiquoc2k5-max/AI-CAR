@@ -1,0 +1,11 @@
+{
+  "phase": "6.7.1",
+  "package": "com.aidrive.roadlab",
+  "abi": "x86_64",
+  "api": 37,
+  "apk_local_only": true,
+  "apk_bytes": 164129504,
+  "apk_sha256": "4372c453f4b1e57427f13da21676a6a26a36f82f9ee0649f7948f80df7d3020c",
+  "commit_base": "c7254af",
+  "pipeline": "MediaCodec sequential decode; demand driven latest RGB; fixed TTL1500ms; default CPU/OFF"
+}

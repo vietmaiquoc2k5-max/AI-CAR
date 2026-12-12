@@ -1,0 +1,22 @@
+{
+  "lab": {
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 15
+  },
+  "main": {
+    "tests": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 27
+  },
+  "python_metric": {
+    "tests": 3,
+    "passed": 3,
+    "failures": 0
+  },
+  "main_skip_reason": "S2TLD dataset evaluator intentionally not supplied: traffic lights deferred and old dataset benchmark not repeated; unchanged main tests otherwise pass."
+}

@@ -1,0 +1,22 @@
+{
+  "available_post_recovery_am_anr_events_for_roadlab": 0,
+  "exit_info_reason_lines": [
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0",
+    "process=com.aidrive.roadlab reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0"
+  ],
+  "scope": "Available buffers after emulator recovery only. Does not establish no ANR during the earlier emulator-wide stall; that failed case remains unresolved."
+}

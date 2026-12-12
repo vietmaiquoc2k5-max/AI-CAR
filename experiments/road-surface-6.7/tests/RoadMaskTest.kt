@@ -5,6 +5,17 @@ import org.junit.Test
 
 /** Synthetic logic contracts, never segmentation accuracy evidence. */
 class RoadMaskTest {
+    @Test fun reusableMaskIsCompletelyOverwrittenAndWrongSizeRejected() {
+        val g=MaskGeometry(2,1,MaskCrop(0,0,2,1),2,1)
+        val reuse=byteArrayOf(9,9)
+        assertSame(reuse,RoadMaskDecoder.decode(floatArrayOf(2f,0f,0f,3f),2,1,g,reuse))
+        assertArrayEquals(byteArrayOf(0,1),reuse)
+        RoadMaskDecoder.decode(floatArrayOf(0f,4f,1f,0f),2,1,g,reuse)
+        assertArrayEquals(byteArrayOf(1,0),reuse)
+        assertThrows(IllegalArgumentException::class.java) {
+            RoadMaskDecoder.decode(floatArrayOf(0f,0f,0f,0f),2,1,g,ByteArray(1))
+        }
+    }
     @Test fun binaryRoadAndBackgroundRemainDistinct() {
         val raw=floatArrayOf(2f,0f,2f,0f,0f,3f,0f,3f)
         assertArrayEquals(byteArrayOf(0,1,0,1),RoadMaskDecoder.decode(raw,2,1,MaskGeometry(2,2,MaskCrop(0,0,2,2),2,2)))

@@ -12,9 +12,9 @@ data class MaskGeometry(val inputWidth: Int,val inputHeight: Int,val crop: MaskC
 
 /** Bilinear resize logits before argmax, matching semantic segmentation semantics. No lane inference. */
 object RoadMaskDecoder {
-    fun decode(logits: FloatArray,classes: Int,roadClass: Int,g: MaskGeometry): ByteArray? {
+    fun decode(logits: FloatArray,classes: Int,roadClass: Int,g: MaskGeometry,reuse: ByteArray?=null): ByteArray? {
         if(classes<2 || roadClass !in 0 until classes || logits.size!=classes*g.inputWidth*g.inputHeight || logits.any {!it.isFinite()}) return null
-        val mask=ByteArray(g.outputWidth*g.outputHeight)
+        val mask=reuse?.also {require(it.size==g.outputWidth*g.outputHeight)} ?: ByteArray(g.outputWidth*g.outputHeight)
         val plane=g.inputWidth*g.inputHeight
         for(y in 0 until g.outputHeight) {
             val sy=(y+.5f)*g.crop.height/g.outputHeight-.5f
@@ -53,8 +53,9 @@ class MaskPublicationGate(private val ttlMs: Long=1500) {
 }
 class RoadFrameGate(private val periodMs: Long=1000) {
     private var busy=false;private var last=Long.MIN_VALUE
+    @Synchronized fun ready(nowMs: Long): Boolean = !busy && (last==Long.MIN_VALUE || nowMs-last>=periodMs)
     @Synchronized fun acquire(nowMs: Long): Boolean {
-        if(busy || (last!=Long.MIN_VALUE && nowMs-last<periodMs)) return false
+        if(!ready(nowMs)) return false
         busy=true;last=nowMs;return true
     }
     @Synchronized fun release() {busy=false}
