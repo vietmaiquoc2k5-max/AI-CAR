@@ -1,0 +1,803 @@
+﻿Applications Memory Usage (in Kilobytes):
+Uptime: 191279 Realtime: 191279
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170475   170424        0        0   174304   195432   187131     2825
+  Dalvik Heap    15232    15100        0        0    23180    30839    15420    15419
+ Dalvik Other     8937     3176        0        0    15300                           
+        Stack     1144     1144        0        0     1152                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    19007     1288    15732        0    63940                           
+    .jar mmap     2928        0      232        0    49760                           
+    .apk mmap      461        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       36        0        0        0     1936                           
+    .art mmap     8214     7952        0        0    24236                           
+   Other mmap    40256       32    37184        0    44916                           
+        Memfd       53        0        0        0      700                           
+      Unknown      975      964        0        0     2372                           
+        TOTAL   287862   218656    54480        0   426608   226271   202551    18244
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    23052                          47416
+         Native Heap:   170424                         174304
+                Code:    37216                         151716
+               Stack:     1144                           1152
+            Graphics:        0                              0
+       Private Other:    41300
+              System:    14726
+             Unknown:                                   52020
+ 
+           TOTAL PSS:   287862            TOTAL RSS:   426608      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       46
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     1525                            144
+ Other (nonmalloced):       89                             66
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      311
+  PAGECACHE_OVERFLOW:      101          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    41    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    15     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13            60            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 193589 Realtime: 193589
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170391   170340        0        0   174220   195432   186669     3308
+  Dalvik Heap    13980    13848        0        0    21928    30687    15504    15183
+ Dalvik Other     8999     3184        0        0    15416                           
+        Stack     1168     1168        0        0     1176                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    19007     1288    15732        0    63940                           
+    .jar mmap     2939        0      232        0    49824                           
+    .apk mmap      461        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8240     7956        0        0    24324                           
+   Other mmap    40310       32    37184        0    45024                           
+        Memfd       97        0        0        0      788                           
+      Unknown      983      972        0        0     2376                           
+        TOTAL   286756   217364    54480        0   425828   226119   202173    18491
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    21804                          46252
+         Native Heap:   170340                         174220
+                Code:    37176                         151912
+               Stack:     1168                           1176
+            Graphics:        0                              0
+       Private Other:    41356
+              System:    14912
+             Unknown:                                   52268
+ 
+           TOTAL PSS:   286756            TOTAL RSS:   425828      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       47
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     1519                            143
+ Other (nonmalloced):       89                             66
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    46    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    18     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13            68            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 195891 Realtime: 195891
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170363   170312        0        0   174192   195432   186505     3472
+  Dalvik Heap    16748    16616        0        0    24696    30695    15348    15347
+ Dalvik Other     8819     2988        0        0    15252                           
+        Stack     1168     1168        0        0     1176                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    19007     1288    15732        0    63940                           
+    .jar mmap     2939        0      232        0    49824                           
+    .apk mmap      461        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8240     7956        0        0    24324                           
+   Other mmap    40326       32    37184        0    45056                           
+        Memfd      139        0        0        0      872                           
+      Unknown      987      976        0        0     2380                           
+        TOTAL   289378   219912    54480        0   428524   226127   201853    18819
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    24572                          49020
+         Native Heap:   170312                         174192
+                Code:    37156                         151924
+               Stack:     1168                           1176
+            Graphics:        0                              0
+       Private Other:    41184
+              System:    14986
+             Unknown:                                   52212
+ 
+           TOTAL PSS:   289378            TOTAL RSS:   428524      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       47
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     2300                            218
+ Other (nonmalloced):       90                             67
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    51    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    21     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13            76            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 198157 Realtime: 198157
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170363   170312        0        0   174192   195432   186509     3468
+  Dalvik Heap    13936    13804        0        0    21884    30639    15320    15319
+ Dalvik Other     8835     2996        0        0    15276                           
+        Stack     1168     1168        0        0     1176                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    19007     1288    15732        0    63940                           
+    .jar mmap     2939        0      232        0    49824                           
+    .apk mmap      461        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8240     7956        0        0    24324                           
+   Other mmap    40334       32    37184        0    45072                           
+        Memfd      139        0        0        0      872                           
+      Unknown      987      976        0        0     2380                           
+        TOTAL   286590   217108    54480        0   425752   226071   201829    18787
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    21760                          46208
+         Native Heap:   170312                         174192
+                Code:    37160                         151944
+               Stack:     1168                           1176
+            Graphics:        0                              0
+       Private Other:    41188
+              System:    15002
+             Unknown:                                   52232
+ 
+           TOTAL PSS:   286590            TOTAL RSS:   425752      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       48
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     2406                            228
+ Other (nonmalloced):       90                             67
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    56    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    24     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13            84            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 200459 Realtime: 200459
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170367   170316        0        0   174196   195432   186522     3454
+  Dalvik Heap    13932    13800        0        0    21880    30639    15320    15319
+ Dalvik Other     8835     2996        0        0    15276                           
+        Stack     1168     1168        0        0     1176                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    19007     1288    15732        0    63940                           
+    .jar mmap     2939        0      232        0    49824                           
+    .apk mmap      461        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8240     7956        0        0    24324                           
+   Other mmap    40334       32    37184        0    45072                           
+        Memfd      139        0        0        0      872                           
+      Unknown      987      976        0        0     2380                           
+        TOTAL   286590   217108    54480        0   425752   226071   201842    18773
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    21756                          46204
+         Native Heap:   170316                         174196
+                Code:    37160                         151944
+               Stack:     1168                           1176
+            Graphics:        0                              0
+       Private Other:    41188
+              System:    15002
+             Unknown:                                   52232
+ 
+           TOTAL PSS:   286590            TOTAL RSS:   425752      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       47
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     1518                            143
+ Other (nonmalloced):       89                             66
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    61    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    27     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13            92            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 202861 Realtime: 202861
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170387   170336        0        0   174216   195432   186518     3484
+  Dalvik Heap    16740    16608        0        0    24688    31071    15536    15535
+ Dalvik Other     8835     2996        0        0    15276                           
+        Stack     1168     1168        0        0     1176                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    19007     1288    15732        0    63940                           
+    .jar mmap     2939        0      232        0    49824                           
+    .apk mmap      461        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8240     7956        0        0    24324                           
+   Other mmap    40334        4    37212        0    45072                           
+        Memfd      139        0        0        0      872                           
+      Unknown      995      984        0        0     2388                           
+        TOTAL   289426   219916    54508        0   428588   226503   202054    19019
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    24564                          49012
+         Native Heap:   170336                         174216
+                Code:    37160                         151944
+               Stack:     1168                           1176
+            Graphics:        0                              0
+       Private Other:    41196
+              System:    15002
+             Unknown:                                   52240
+ 
+           TOTAL PSS:   289426            TOTAL RSS:   428588      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       48
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     1533                            145
+ Other (nonmalloced):       89                             66
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    66    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    30     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13           100            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 205184 Realtime: 205184
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170231   170180        0        0   174060   195432   186516     3485
+  Dalvik Heap    13928    13796        0        0    21876    30631    15316    15315
+ Dalvik Other     8833     2992        0        0    15276                           
+        Stack     1168     1168        0        0     1176                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    19007     1288    15732        0    63940                           
+    .jar mmap     2939        0      232        0    49824                           
+    .apk mmap      461        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8240     7956        0        0    24324                           
+   Other mmap    40336        4    37212        0    45076                           
+        Memfd      139        0        0        0      872                           
+      Unknown     1015     1004        0        0     2408                           
+        TOTAL   286478   216964    54508        0   425644   226063   201832    18800
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    21752                          46200
+         Native Heap:   170180                         174060
+                Code:    37156                         151944
+               Stack:     1168                           1176
+            Graphics:        0                              0
+       Private Other:    41216
+              System:    15006
+             Unknown:                                   52264
+ 
+           TOTAL PSS:   286478            TOTAL RSS:   425644      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       47
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     1533                            145
+ Other (nonmalloced):       89                             66
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    71    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    33     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13           108            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 207452 Realtime: 207452
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170235   170184        0        0   174064   195432   186521     3481
+  Dalvik Heap    13908    13776        0        0    21856    31015    15540    15475
+ Dalvik Other     8837     2980        0        0    15296                           
+        Stack     1168     1168        0        0     1176                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    19007     1288    15732        0    63940                           
+    .jar mmap     2939        0      232        0    49824                           
+    .apk mmap      461        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8240     7956        0        0    24324                           
+   Other mmap    40340        4    37212        0    45084                           
+        Memfd      139        0        0        0      872                           
+      Unknown     1015     1004        0        0     2408                           
+        TOTAL   286470   216936    54508        0   425656   226447   202061    18956
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    21732                          46180
+         Native Heap:   170184                         174064
+                Code:    37144                         151964
+               Stack:     1168                           1176
+            Graphics:        0                              0
+       Private Other:    41216
+              System:    15026
+             Unknown:                                   52272
+ 
+           TOTAL PSS:   286470            TOTAL RSS:   425656      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       47
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     1519                            143
+ Other (nonmalloced):       89                             66
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    76    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    36     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13           116            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 209776 Realtime: 209776
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170239   170188        0        0   174064   195432   186506     3495
+  Dalvik Heap    13872    13740        0        0    21820    31127    15564    15563
+ Dalvik Other     8837     2980        0        0    15296                           
+        Stack     1168     1168        0        0     1176                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    19007     1288    15732        0    63940                           
+    .jar mmap     2939        0      232        0    49824                           
+    .apk mmap      461        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8240     7956        0        0    24324                           
+   Other mmap    40340        4    37212        0    45084                           
+        Memfd      139        0        0        0      872                           
+      Unknown     1019     1008        0        0     2412                           
+        TOTAL   286442   216908    54508        0   425624   226559   202070    19058
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    21696                          46144
+         Native Heap:   170188                         174064
+                Code:    37144                         151964
+               Stack:     1168                           1176
+            Graphics:        0                              0
+       Private Other:    41220
+              System:    15026
+             Unknown:                                   52276
+ 
+           TOTAL PSS:   286442            TOTAL RSS:   425624      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       47
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     2089                            198
+ Other (nonmalloced):       90                             67
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    81    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    39     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13           124            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 212072 Realtime: 212072
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170239   170188        0        0   174064   195432   186518     3483
+  Dalvik Heap    16767    16636        0        0    24716    30639    15320    15319
+ Dalvik Other     8845     2988        0        0    15304                           
+        Stack     1172     1172        0        0     1180                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    18986     1288    15732        0    63940                           
+    .jar mmap     2894        0      188        0    49824                           
+    .apk mmap      456        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8235     7956        0        0    24324                           
+   Other mmap    40340        4    37212        0    45084                           
+        Memfd      139        0        0        0      872                           
+      Unknown     1019     1008        0        0     2412                           
+        TOTAL   289273   219816    54464        0   428532   226071   201838    18802
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    24592                          49040
+         Native Heap:   170188                         174064
+                Code:    37108                         151972
+               Stack:     1172                           1180
+            Graphics:        0                              0
+       Private Other:    41220
+              System:    14993
+             Unknown:                                   52276
+ 
+           TOTAL PSS:   289273            TOTAL RSS:   428532      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       47
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     1514                            143
+ Other (nonmalloced):       89                             66
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    86    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    42     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13           132            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 214393 Realtime: 214393
+
+** MEMINFO in pid 4923 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   170243   170192        0        0   174068   195432   186540     3461
+  Dalvik Heap    13995    13864        0        0    21944    30719    15360    15359
+ Dalvik Other     8851     2980        0        0    15324                           
+        Stack     1172     1172        0        0     1180                           
+    Other dev      189        0      188        0      488                           
+     .so mmap    18986     1288    15732        0    63940                           
+    .jar mmap     2894        0      188        0    49824                           
+    .apk mmap      456        0      120        0     2848                           
+    .ttf mmap     1369        0     1024        0     2020                           
+    .dex mmap    18586    18576        0        0    19456                           
+    .oat mmap       37        0        0        0     2000                           
+    .art mmap     8235     7956        0        0    24324                           
+   Other mmap    40346        4    37212        0    45096                           
+        Memfd      139        0        0        0      872                           
+      Unknown     1019     1008        0        0     2412                           
+        TOTAL   286517   217040    54464        0   425796   226151   201900    18820
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    21820                          46268
+         Native Heap:   170192                         174068
+                Code:    37100                         151992
+               Stack:     1172                           1180
+            Graphics:        0                              0
+       Private Other:    41220
+              System:    15013
+             Unknown:                                   52288
+ 
+           TOTAL PSS:   286517            TOTAL RSS:   425796      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       84         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       64
+       Parcel memory:       11         Parcel count:       48
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):     1514                            143
+ Other (nonmalloced):       89                             66
+   Bitmap (malloced):        2                           1600
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      285
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    91    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    45     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13           140            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+ 

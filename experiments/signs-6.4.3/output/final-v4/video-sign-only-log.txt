@@ -1,0 +1,192 @@
+﻿--------- beginning of main
+12-12 08:53:59.664  4465  4465 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10243/pid_4465
+12-12 08:53:59.666  4465  4465 I Zygote  : Process 4465 created for com.aidrive.assist.internal
+12-12 08:53:59.666  4465  4465 I assist.internal: Late-enabling -Xcheck:jni
+12-12 08:53:59.680  4465  4465 I assist.internal: Using generational CollectorTypeCMC GC.
+12-12 08:53:59.681  4465  4465 W assist.internal: Unexpected CPU variant for x86: x86_64.
+12-12 08:53:59.681  4465  4465 W assist.internal: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-12 08:53:59.689  4465  4465 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-12 08:53:59.991  4465  4465 D nativeloader: Configuring clns-9 for other apk /data/app/~~kxtc4PRB-W1FCkTNSzZhIw==/com.aidrive.assist.internal-EmPnVFqlfFwzDiR1SV4ozA==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~kxtc4PRB-W1FCkTNSzZhIw==/com.aidrive.assist.internal-EmPnVFqlfFwzDiR1SV4ozA==/lib/x86_64:/data/app/~~kxtc4PRB-W1FCkTNSzZhIw==/com.aidrive.assist.internal-EmPnVFqlfFwzDiR1SV4ozA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.aidrive.assist.internal
+12-12 08:53:59.994  4465  4465 D CompatChangeReporter: Compat change id reported: 202956589; UID 10243; state: ENABLED
+12-12 08:54:00.002  4465  4465 V GraphicsEnvironment: Currently set values for:
+12-12 08:54:00.002  4465  4465 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-12 08:54:00.002  4465  4465 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-12 08:54:00.002  4465  4465 V GraphicsEnvironment: com.aidrive.assist.internal is not listed in per-application setting
+12-12 08:54:00.002  4465  4465 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-12 08:54:00.003  4465  4465 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-12 08:54:00.015  4465  4465 D nativeloader: Load /data/app/~~kxtc4PRB-W1FCkTNSzZhIw==/com.aidrive.assist.internal-EmPnVFqlfFwzDiR1SV4ozA==/lib/x86_64/libonnxruntime.so using class loader ns clns-9 (caller=/data/app/~~kxtc4PRB-W1FCkTNSzZhIw==/com.aidrive.assist.internal-EmPnVFqlfFwzDiR1SV4ozA==/base.apk): ok
+12-12 08:54:00.016  4465  4465 E assist.internal: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: Unable to initialize telemetry
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: java.lang.UnsatisfiedLinkError: No implementation found for boolean ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled() (tried Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled and Java_ai_onnxruntime_telemetry_HttpClient_isDeviceIdCollectionEnabled__) - is the library loaded, e.g. System.loadLibrary?
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.isDeviceIdCollectionEnabled(Native Method)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:244)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at ai.onnxruntime.telemetry.HttpClient.<init>(HttpClient.java:231)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at ai.onnxruntime.TelemetryInitializer.onCreate(TelemetryInitializer.java:32)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.os.Looper.loop(Looper.java:397)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at java.lang.reflect.Method.invoke(Native Method)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-12 08:54:00.016  4465  4465 W ORTTelemetry: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-12 08:54:00.030  4465  4465 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-12 08:54:00.047  4465  4465 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-12 08:54:00.047  4465  4465 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+--------- beginning of system
+12-12 08:54:00.061  4465  4482 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-12 08:54:00.147  4465  4482 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-12 08:54:00.147  4465  4482 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-12 08:54:00.180  4465  4482 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-12 08:54:00.191  4465  4482 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-12 08:54:00.193  4465  4482 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 08:54:00.267  4465  4465 D DesktopExperienceFlags: Toggle override initialized to: false
+12-12 08:54:00.271  4465  4465 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-12 08:54:00.281  4465  4465 D CompatChangeReporter: Compat change id reported: 309578419; UID 10243; state: ENABLED
+12-12 08:54:00.385  4465  4491 D nativeloader: Load /data/app/~~kxtc4PRB-W1FCkTNSzZhIw==/com.aidrive.assist.internal-EmPnVFqlfFwzDiR1SV4ozA==/lib/x86_64/liblitert_jni.so using class loader ns clns-9 (caller=/data/app/~~kxtc4PRB-W1FCkTNSzZhIw==/com.aidrive.assist.internal-EmPnVFqlfFwzDiR1SV4ozA==/base.apk): ok
+12-12 08:54:00.390  4465  4491 I litert  : [litert_runtime_builtin.cc:63] Loaded runtime library and found kLiteRtRuntimeBuiltin.
+12-12 08:54:00.390  4465  4491 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-12 08:54:00.390  4465  4491 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-12 08:54:00.390  4465  4491 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-12 08:54:00.391  4465  4491 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-12 08:54:00.391  4465  4491 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7c0017613ce0, name=LiteRT GPU
+12-12 08:54:00.391  4465  4491 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-12 08:54:00.391  4465  4491 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7c0017613ab0, name=CpuAccelerator
+12-12 08:54:00.391  4465  4491 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-12 08:54:00.402  4465  4491 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-12 08:54:00.402  4465  4491 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-12 08:54:00.402  4465  4491 I tflite  : Initialized TensorFlow Lite runtime.
+12-12 08:54:00.418  4465  4465 D CompatChangeReporter: Compat change id reported: 349153669; UID 10243; state: ENABLED
+12-12 08:54:00.424  4465  4465 W HWUI    : Unknown dataspace 0
+12-12 08:54:00.427  4465  4491 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-12 08:54:00.428  4465  4491 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-12 08:54:00.461  4465  4465 D VRI[MainActivity]: WindowInsets changed: 2400x1080 statusBars:[0,63,0,0] mandatorySystemGestures:[0,63,0,0] 
+12-12 08:54:00.465  4465  4465 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@2ab75e4
+12-12 08:54:00.466  4465  4465 I HWUI    : Using FreeType backend (prop=Auto)
+12-12 08:54:00.484  4465  4491 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-12 08:54:00.488  4465  4493 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-12 08:54:00.496  4465  4465 I Surface : Creating surface for consumer unnamed-4465-0 with slotExpansion=1 for 64 slots
+12-12 08:54:00.497  4465  4465 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-12 08:54:00.498  4465  4491 I tflite  : Failed to load OpenCL library with dlopen: dlopen failed: library "libvndksupport.so" not found. Trying ICD loader.
+12-12 08:54:00.501  4465  4491 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-12 08:54:00.501  4465  4491 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-12 08:54:00.503  4465  4491 I tflite  : Replacing 414 out of 414 node(s) with delegate (LITERT_OPENGL) node, yielding 1 partitions for subgraph 0 (main).
+12-12 08:54:00.503  4465  4465 D VRI[MainActivity]: WindowInsets changed: 1080x2400 navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-12 08:54:00.513  4465  4491 I native  : I0000 00:00:1797040440.513486    4491 delegate_kernel.cc:984] Initializing OpenGL-based API from graph.
+12-12 08:54:00.697  4465  4465 D InsetsController: hide(ime())
+12-12 08:54:00.697  4465  4465 I ImeTracker: com.aidrive.assist.internal:6485a4d3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-12 08:54:01.209  4465  4491 I YOLO_TENSOR: input=args_0 type=FLOAT shape=[1, 3, 640, 640] layout=Layout(dimensions=[1, 3, 640, 640], strides=[]) output=output_0 type=FLOAT shape=[1, 84, 8400] layout=Layout(dimensions=[1, 84, 8400], strides=[])
+12-12 08:54:01.245  4465  4491 I YOLO    : MODEL_LOADED asset=yolo26n_w8a32.tflite backend=GPU cameraThreshold=0.35
+12-12 08:54:01.324  4465  4491 I litert  : [environment.cc:36] Creating LiteRT environment with options
+12-12 08:54:01.324  4465  4491 W litert  : [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+12-12 08:54:01.324  4465  4491 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+12-12 08:54:01.329  4465  4491 I litert  : [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+12-12 08:54:01.333  4465  4491 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7c001762d890, name=LiteRT GPU
+12-12 08:54:01.333  4465  4491 I litert  : [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+12-12 08:54:01.333  4465  4491 I litert  : [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7c001762d510, name=CpuAccelerator
+12-12 08:54:01.333  4465  4491 I litert  : [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+12-12 08:54:01.338  4465  4491 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-12 08:54:01.338  4465  4491 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-12 08:54:01.339  4465  4491 I litert  : [ml_drift_cl_gl_accelerator.cc:118] OpenCL not supported on this platform. Using OpenGL instead.
+12-12 08:54:01.344  4465  4491 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-12 08:54:01.344  4465  4491 I litert  : [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+12-12 08:54:01.344  4465  4491 I litert  : [environment.cc:47] Adding options to the existing LiteRT environment
+12-12 08:54:01.344  4465  4491 W tflite  : Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#69 is a dynamic-sized tensor).
+12-12 08:54:01.345  4465  4491 E litert  : [litert_compiled_model_jni.cc:816] Failed to create compiled model: Failed to compile model
+12-12 08:54:01.346  4465  4491 W VietnamSigns: GPU failed; using CPU
+12-12 08:54:01.346  4465  4491 W VietnamSigns: com.google.ai.edge.litert.LiteRtException: Failed to compile model
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.nativeCreateFromFile(Native Method)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel.access$nativeCreateFromFile(Model.kt:56)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.nativeCreateFromFile(Model.kt:0)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile(Model.kt:564)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.createFromFile$default(Model.kt:544)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.google.ai.edge.litert.CompiledModel$Companion.create(Model.kt:600)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create$load(VietnamTrafficSignDetector.kt:154)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.aidrive.assist.ai.VietnamTrafficSignDetector$Companion.create(VietnamTrafficSignDetector.kt:170)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.aidrive.assist.MainActivity.setVietnamSignsEnabled$lambda$167(MainActivity.kt:1444)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at com.aidrive.assist.MainActivity$$ExternalSyntheticLambda47.run(D8$$SyntheticClass:0)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-12 08:54:01.346  4465  4491 W VietnamSigns: 	at java.lang.Thread.run(Thread.java:1572)
+12-12 08:54:01.348  4465  4491 I litert  : [compiled_model.cc:750] NPU JIT compilation caching enabled with cache dir: /data/user/0/com.aidrive.assist.internal/cache
+12-12 08:54:01.348  4465  4491 I litert  : [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+12-12 08:54:01.349  4465  4491 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-12 08:54:01.350  4465  4491 I tflite  : Replacing 341 out of 381 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 29 partitions for subgraph 0 (signs-640).
+12-12 08:54:01.413  4465  4475 I TextToSpeech: Connected to TTS engine
+12-12 08:54:01.631  4465  4508 I TextToSpeech: Setting up the connection to TTS engine...
+12-12 08:54:01.752  4465  4469 I assist.internal: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-12 08:54:02.357  4465  4491 I VietnamSigns: MODEL_LOADED sha256=27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734 backend=CPU classes=82
+12-12 08:54:02.358  4465  4491 I VietnamSigns: TOGGLE ON ready=true
+12-12 08:54:02.382  4465  4472 E System  : Uncaught exception thrown by finalizer
+12-12 08:54:02.382  4465  4472 E System  : java.lang.IllegalArgumentException: Receiver not registered: null
+12-12 08:54:02.382  4465  4472 E System  : 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1902)
+12-12 08:54:02.382  4465  4472 E System  : 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:2034)
+12-12 08:54:02.382  4465  4472 E System  : 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:858)
+12-12 08:54:02.382  4465  4472 E System  : 	at ai.onnxruntime.telemetry.HttpClient.finalize(HttpClient.java:377)
+12-12 08:54:02.382  4465  4472 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-12 08:54:02.382  4465  4472 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-12 08:54:02.382  4465  4472 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-12 08:54:02.382  4465  4472 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-12 08:54:02.382  4465  4472 E System  : 	at java.lang.Thread.run(Thread.java:1572)
+12-12 08:54:02.404  4465  4465 D InsetsController: Setting requestedVisibleTypes to 496 (was 503)
+12-12 08:54:02.441  4465  4465 I assist.internal: hiddenapi: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app, TargetSdkVersion=35) using reflection: allowed
+12-12 08:54:02.482  4465  4465 D VRI[MainActivity]: WindowInsets changed: 2400x1080 statusBars:null navigationBars:null 
+12-12 08:54:02.489  4465  4465 I Surface : Creating surface for consumer unnamed-4465-1 with slotExpansion=1 for 64 slots
+12-12 08:54:02.489  4465  4465 I Surface : Creating surface for consumer 1c972d7 SurfaceView[com.aidrive.assist.internal/com.aidrive.assist.MainActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-12 08:54:02.492  4465  4465 D AudioSystem: onNewServiceWithAdapter: media.audio_flinger service obtained 0x7c00d763e790
+12-12 08:54:02.493  4465  4465 D AudioSystem: getService: IAudioFlingerService retrieved: 0x7c003762d730  IAudioFlinger cached: 0x7c00d763e790
+12-12 08:54:02.585  4465  4465 D MediaPlayerNative: getMetadata
+12-12 08:54:02.611  4465  4491 I VideoAI : START session=2 source=VideoView-PixelCopy uri=file:///storage/emulated/0/Android/data/com.aidrive.assist.internal/files/phase643.mp4
+12-12 08:54:02.638  4465  4482 W HWUI    : Surface doesn't have any previously queued frames, nothing to readback from
+12-12 08:54:02.641  4465  4465 W VideoAI : PixelCopy failed result=3
+12-12 08:54:02.761  4465  4499 W MediaPlayerNative: info/warning (3, 0)
+12-12 08:54:02.805  4465  4509 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.aidrive.assist.internal
+12-12 08:54:03.401  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":122000000,"video_position_ms":122,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":81.285114,"inference_ms":303.324221,"postprocess_ms":129.869192,"pipeline_ms":560,"completed_elapsed_ms":119775,"count":1,"published":true,"publication_age_ms":561,"displayed_position_ms":683}
+12-12 08:54:04.282  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":1236000000,"video_position_ms":1236,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":6.917305,"inference_ms":267.606266,"postprocess_ms":50.317038,"pipeline_ms":330,"completed_elapsed_ms":120659,"count":0,"published":true,"publication_age_ms":331,"displayed_position_ms":1567}
+12-12 08:54:05.275  4465  4497 I assist.internal: Explicit concurrent mark compact GC freed 948KB AllocSpace bytes, 2(5648KB) LOS objects, 49% free, 14MB/29MB, paused 2.354ms,1.256ms total 20.089ms
+12-12 08:54:05.450  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":2253000000,"video_position_ms":2253,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":8.184447,"inference_ms":404.384113,"postprocess_ms":57.284408,"pipeline_ms":481,"completed_elapsed_ms":121827,"count":0,"published":true,"publication_age_ms":482,"displayed_position_ms":2735}
+12-12 08:54:06.357  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":3272000000,"video_position_ms":3272,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":10.518138,"inference_ms":303.873819,"postprocess_ms":50.056885,"pipeline_ms":370,"completed_elapsed_ms":122735,"count":0,"published":true,"publication_age_ms":370,"displayed_position_ms":3643}
+12-12 08:54:06.395  4465  4539 D ProfileInstaller: Installing profile for com.aidrive.assist.internal
+12-12 08:54:07.404  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":4287000000,"video_position_ms":4287,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.409091,"inference_ms":311.034295,"postprocess_ms":75.342047,"pipeline_ms":398,"completed_elapsed_ms":123778,"count":1,"published":true,"publication_age_ms":402,"displayed_position_ms":4688}
+12-12 08:54:07.564  4465  4497 I assist.internal: Explicit concurrent mark compact GC freed 492KB AllocSpace bytes, 4(8492KB) LOS objects, 49% free, 14MB/29MB, paused 45us,1.210ms total 15.359ms
+12-12 08:54:08.366  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":5325000000,"video_position_ms":5325,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.391593,"inference_ms":263.908278,"postprocess_ms":50.183838,"pipeline_ms":327,"completed_elapsed_ms":124744,"count":0,"published":true,"publication_age_ms":327,"displayed_position_ms":5651}
+12-12 08:54:09.393  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":6347000000,"video_position_ms":6347,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":6.8247,"inference_ms":264.439448,"postprocess_ms":50.267488,"pipeline_ms":328,"completed_elapsed_ms":125768,"count":0,"published":true,"publication_age_ms":331,"displayed_position_ms":6679}
+12-12 08:54:09.784  4465  4521 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 55us,1.051ms total 11.017ms
+12-12 08:54:10.405  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":7361000000,"video_position_ms":7361,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.00482,"inference_ms":266.178039,"postprocess_ms":51.1572,"pipeline_ms":328,"completed_elapsed_ms":126783,"count":1,"published":true,"publication_age_ms":328,"displayed_position_ms":7691}
+12-12 08:54:11.493  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":8379000000,"video_position_ms":8379,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":8.290759,"inference_ms":332.329415,"postprocess_ms":50.036952,"pipeline_ms":399,"completed_elapsed_ms":127871,"count":1,"published":true,"publication_age_ms":399,"displayed_position_ms":8779}
+12-12 08:54:12.006  4465  4477 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 50us,1.081ms total 10.631ms
+12-12 08:54:12.473  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":9416000000,"video_position_ms":9416,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":6.742275,"inference_ms":279.066431,"postprocess_ms":51.186421,"pipeline_ms":342,"completed_elapsed_ms":128851,"count":1,"published":true,"publication_age_ms":342,"displayed_position_ms":9759}
+12-12 08:54:13.474  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":10429000000,"video_position_ms":10429,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":10.777998,"inference_ms":264.747708,"postprocess_ms":49.163802,"pipeline_ms":329,"completed_elapsed_ms":129851,"count":0,"published":true,"publication_age_ms":330,"displayed_position_ms":10759}
+12-12 08:54:14.237  4465  4497 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 49us,8.456ms total 20.445ms
+12-12 08:54:14.560  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":11451000000,"video_position_ms":11451,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.33328,"inference_ms":319.176459,"postprocess_ms":61.573486,"pipeline_ms":392,"completed_elapsed_ms":130937,"count":0,"published":true,"publication_age_ms":393,"displayed_position_ms":11845}
+12-12 08:54:15.528  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":12480000000,"video_position_ms":12480,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":6.656528,"inference_ms":266.431801,"postprocess_ms":54.08633,"pipeline_ms":333,"completed_elapsed_ms":131906,"count":0,"published":true,"publication_age_ms":333,"displayed_position_ms":12814}
+12-12 08:54:16.514  4465  4475 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 46us,1.396ms total 16.107ms
+12-12 08:54:16.612  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":13496000000,"video_position_ms":13496,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":13.481006,"inference_ms":328.482982,"postprocess_ms":53.330437,"pipeline_ms":401,"completed_elapsed_ms":132990,"count":0,"published":true,"publication_age_ms":401,"displayed_position_ms":13898}
+12-12 08:54:17.576  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":14530000000,"video_position_ms":14530,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":8.585286,"inference_ms":268.998007,"postprocess_ms":48.240949,"pipeline_ms":331,"completed_elapsed_ms":133953,"count":0,"published":true,"publication_age_ms":332,"displayed_position_ms":14861}
+12-12 08:54:18.636  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":15558000000,"video_position_ms":15558,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":8.150865,"inference_ms":280.041832,"postprocess_ms":68.919559,"pipeline_ms":362,"completed_elapsed_ms":135013,"count":1,"published":true,"publication_age_ms":363,"displayed_position_ms":15921}
+12-12 08:54:18.813  4465  4474 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 4(8492KB) LOS objects, 49% free, 14MB/29MB, paused 49us,1.190ms total 8.509ms
+12-12 08:54:19.633  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":16581000000,"video_position_ms":16581,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":6.357053,"inference_ms":273.130555,"postprocess_ms":51.655872,"pipeline_ms":337,"completed_elapsed_ms":136011,"count":2,"published":true,"publication_age_ms":337,"displayed_position_ms":16919}
+12-12 08:54:20.642  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":17590000000,"video_position_ms":17590,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.686407,"inference_ms":273.186093,"postprocess_ms":50.637856,"pipeline_ms":337,"completed_elapsed_ms":137020,"count":1,"published":true,"publication_age_ms":337,"displayed_position_ms":17928}
+12-12 08:54:21.020  4465  4499 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 69us,4.121ms total 11.589ms
+12-12 08:54:21.667  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":18622000000,"video_position_ms":18622,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":6.800695,"inference_ms":267.72124,"postprocess_ms":50.971202,"pipeline_ms":331,"completed_elapsed_ms":138045,"count":0,"published":true,"publication_age_ms":331,"displayed_position_ms":18953}
+12-12 08:54:22.703  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":19643000000,"video_position_ms":19643,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.483523,"inference_ms":273.17868,"postprocess_ms":56.234794,"pipeline_ms":345,"completed_elapsed_ms":139081,"count":0,"published":true,"publication_age_ms":345,"displayed_position_ms":19988}
+12-12 08:54:23.238  4465  4475 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 73us,1.333ms total 9.626ms
+12-12 08:54:23.703  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":20655000000,"video_position_ms":20655,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.143308,"inference_ms":272.109779,"postprocess_ms":48.784086,"pipeline_ms":333,"completed_elapsed_ms":140081,"count":0,"published":true,"publication_age_ms":333,"displayed_position_ms":20989}
+12-12 08:54:24.745  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":21671000000,"video_position_ms":21671,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":8.344721,"inference_ms":288.836301,"postprocess_ms":49.949148,"pipeline_ms":359,"completed_elapsed_ms":141123,"count":0,"published":true,"publication_age_ms":359,"displayed_position_ms":22031}
+12-12 08:54:25.463  4465  4477 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 84us,2.001ms total 19.972ms
+12-12 08:54:25.757  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":22686000000,"video_position_ms":22686,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.036039,"inference_ms":286.772021,"postprocess_ms":53.929286,"pipeline_ms":353,"completed_elapsed_ms":142132,"count":0,"published":true,"publication_age_ms":356,"displayed_position_ms":23042}
+12-12 08:54:26.810  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":23700000000,"video_position_ms":23700,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.012811,"inference_ms":325.725806,"postprocess_ms":55.644562,"pipeline_ms":394,"completed_elapsed_ms":143187,"count":2,"published":true,"publication_age_ms":395,"displayed_position_ms":24095}
+12-12 08:54:27.729  4465  4499 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 3(5668KB) LOS objects, 49% free, 14MB/29MB, paused 58us,1.679ms total 25.970ms
+12-12 08:54:27.825  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":24723000000,"video_position_ms":24723,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.052353,"inference_ms":318.50003,"postprocess_ms":57.29416,"pipeline_ms":387,"completed_elapsed_ms":144203,"count":0,"published":true,"publication_age_ms":387,"displayed_position_ms":25111}
+12-12 08:54:28.862  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":25749000000,"video_position_ms":25749,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.078974,"inference_ms":320.025447,"postprocess_ms":63.871417,"pipeline_ms":397,"completed_elapsed_ms":145239,"count":0,"published":true,"publication_age_ms":397,"displayed_position_ms":26147}
+12-12 08:54:29.861  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":26781000000,"video_position_ms":26781,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.28053,"inference_ms":276.160888,"postprocess_ms":75.642344,"pipeline_ms":364,"completed_elapsed_ms":146238,"count":0,"published":true,"publication_age_ms":365,"displayed_position_ms":27146}
+12-12 08:54:30.002  4465  4521 I assist.internal: Explicit concurrent mark compact GC freed 320KB AllocSpace bytes, 4(8492KB) LOS objects, 49% free, 14MB/29MB, paused 43us,1.135ms total 10.157ms
+12-12 08:54:30.839  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":27803000000,"video_position_ms":27803,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":7.856141,"inference_ms":256.84251,"postprocess_ms":48.383546,"pipeline_ms":321,"completed_elapsed_ms":147217,"count":0,"published":true,"publication_age_ms":321,"displayed_position_ms":28125}
+12-12 08:54:31.856  4465  4465 I VietnamSigns: FRAME {"source":"video","source_timestamp_ns":28818000000,"video_position_ms":28818,"session":2,"width":1920,"height":1080,"backend":"CPU","preprocess_ms":6.685192,"inference_ms":263.24163,"postprocess_ms":48.53949,"pipeline_ms":323,"completed_elapsed_ms":148234,"count":0,"published":true,"publication_age_ms":323,"displayed_position_ms":29142}

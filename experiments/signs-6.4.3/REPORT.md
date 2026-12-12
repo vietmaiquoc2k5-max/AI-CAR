@@ -37,7 +37,20 @@ Các lượt đầu trên emulator đã hoàn tất MP4 trước CameraX, từng
 
 ## Benchmark cuối
 
-Đang chờ hoàn tất bộ test với ZIP và regression APK cuối. Số liệu đầu được giữ ở [integration-comparison.json](output/integration-comparison.json); các số đo cuối sẽ ghi riêng trong `output/final/integration-comparison.json`.
+Bộ test và regression sau bản sửa `playDemo()` (`7dee53d9`, để `aiEnabled = vehicleRecognitionEnabled && modelReady` thay vì ép `true`) đã hoàn tất trong [output/final-v4/](output/final-v4/integration-comparison.json):
+
+- **Build & Unit Test sau sửa**: Build thường `testDebugUnitTest assembleDebug` và build nội bộ `-PinternalVietnamSigns -PbenchmarkAbi=x86_64` đều thành công (Studio JBR `25.0.4`, Gradle `9.6.0`, SDK `37`; APK nội bộ `109.448.282` bytes, SHA-256 `49b04b7cb9e64cc26ad4ccc84c73cb7d6311ced5c86065daa3fcdde79174ac11`, không có quyền `INTERNET` trong [apk-badging.txt](output/final-v4/apk-badging.txt)). `27/28` unit test passed, `0` failed, `1` skipped (`TrafficLightDatasetEvaluationTest` bị skip do máy hiện không có archive S2TLD ZIP ngoài; bộ [output/final/unit-tests-final/](output/final/unit-tests-final/) trước đó đã chạy đủ `28/28` khi cấp archive S2TLD).
+- **Default OFF & Fixtures (`final-v4`)**: `default` ghi nhận `0` lần nạp model biển báo hay `VideoAI_TIMING`, HUD giữ nguyên ẩn toàn bộ nút/trạng thái làn đường (`LaneDetector` = `0` tham chiếu trong `MainActivity.kt`). `fixtures` đạt `15 TP / 3 FP / 0 FN` (IoU `0,50`, confidence `0,25`) trên cả LiteRT (CPU fallback) và ONNX đối chứng, đủ 82 nhãn tiếng Việt, `NO_SIGN` 0,25×/1,75× và ảnh đen trả `0` detection, `STOP_3478.jpg` 0,25× (`0,9303`) & 1,75× (`0,9211`) ra class `64` (`Dừng lại`).
+- **Kết quả emulator 6 chế độ (`output/final-v4/integration-comparison.json`)** (Android Emulator `emulator-5554`, `x86_64`/API `37`, `0` `FATAL EXCEPTION` / `ANR in `):
+
+| Case | Calls / Published | Stale | Sign FPS (source / completion) | Pipeline p50 / p95 (ms) | Pub age p50 / p95 (ms) | Max PSS (KiB) | YOLO26n (`VideoAI_TIMING`) |
+|---|---|---|---|---|---|---|---|
+| `video-both` | `26 / 26` | `0` (`0,0%`) | `0,960 / 0,976` | `419 / 689` | `419 / 689` | `317.240` | `162` (GPU) |
+| `video-sign-only` | `29 / 29` | `0` (`0,0%`) | `0,976 / 0,984` | `345 / 481` | `345 / 482` | `298.593` | `0` (tắt đúng) |
+| `camera-both` | `28 / 28` | `0` (`0,0%`) | `0,940 / 0,971` | `485 / 673` | `490 / 677` | `302.715` | CameraX hoạt động |
+| `camera-sign-only` | `27 / 27` | `0` (`0,0%`) | `0,981 / 1,002` | `434 / 523` | `439 / 523` | `289.426` | CameraX vehicle OFF |
+
+*(Lưu ý lịch sử: [output/final/](output/final/integration-comparison.json) chạy trước khi build lại sửa `playDemo()`, nên `video-sign-only` ở lượt đó vẫn chạy `VideoAI_TIMING` 168 lần; `final-v4` xác nhận bản sửa đã tắt hoàn toàn `VideoAI_TIMING=0` khi vehicle AI OFF. Ảnh chụp trực quan bổ sung `output/final-v4/video-sign-only-detection.png` xác nhận hiển thị `Đối tượng: 0 · Biển báo: 2` với box, độ tin cậy và nhãn tiếng Việt trên MP4, trong đó có 1 cảnh báo dương tính giả ở ngưỡng `0,40` và 1 biển giới hạn tốc độ `0,35`.)*
 
 Mỗi case chạy khoảng 25 giây sau lần công bố đầu tiên, lấy PSS bằng dumpsys khoảng mỗi hai giây. Sign FPS là tốc độ hoàn thành giữa bản ghi đầu/cuối, không phải FPS render hoặc camera sensor. Pipeline tính từ callback camera/yêu cầu PixelCopy tới hết sign decode, bao gồm thời gian worker chờ/chạy YOLO trước sign. Publication age còn gồm chờ UI. Camera callback age không đo được toàn bộ độ trễ sensor trước callback. RAM là toàn bộ tiến trình; YOLO vẫn được nạp khi worker phương tiện OFF.
 

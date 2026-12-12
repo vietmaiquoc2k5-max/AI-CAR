@@ -1,0 +1,11 @@
+﻿{
+  "tests": 28,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 1,
+  "skipped_note": "TrafficLightDatasetEvaluationTest skipped (external S2TLD ZIP unavailable locally)",
+  "apk": "integration-x86_64.apk",
+  "apk_sha256": "49b04b7cb9e64cc26ad4ccc84c73cb7d6311ced5c86065daa3fcdde79174ac11",
+  "apk_bytes": 109448282,
+  "internet_permission": false
+}

@@ -1,0 +1,1033 @@
+{
+  "abi": "x86_64",
+  "api": 37,
+  "model_sha256": "27f008b93b5a4048cc4a6b541423753ad0039048e3407c57783c1998c4fb6734",
+  "labels": [
+    {
+      "id": 0,
+      "name": "No Entry",
+      "vi": "Cấm đi ngược chiều"
+    },
+    {
+      "id": 1,
+      "name": "Turn Right Only",
+      "vi": "Chỉ được rẽ phải"
+    },
+    {
+      "id": 2,
+      "name": "Speed limit 40km\/h",
+      "vi": "Giới hạn tốc độ 40 km\/h"
+    },
+    {
+      "id": 3,
+      "name": "No Trucks and Bus",
+      "vi": "Cấm xe tải và xe buýt"
+    },
+    {
+      "id": 4,
+      "name": "No Trucks",
+      "vi": "Cấm xe tải"
+    },
+    {
+      "id": 5,
+      "name": "Low Clearance",
+      "vi": "Cảnh báo tĩnh không thấp"
+    },
+    {
+      "id": 6,
+      "name": "No Cars",
+      "vi": "Cấm ô tô"
+    },
+    {
+      "id": 7,
+      "name": "Danger",
+      "vi": "Nguy hiểm"
+    },
+    {
+      "id": 8,
+      "name": "Slow Down",
+      "vi": "Giảm tốc độ"
+    },
+    {
+      "id": 9,
+      "name": "Double curve first to right",
+      "vi": "Nhiều chỗ ngoặt liên tiếp, chỗ đầu tiên sang phải"
+    },
+    {
+      "id": 10,
+      "name": "Obstacle on the Road",
+      "vi": "Chướng ngại vật trên đường"
+    },
+    {
+      "id": 11,
+      "name": "Road with Surveillance Camera",
+      "vi": "Đường có camera giám sát"
+    },
+    {
+      "id": 12,
+      "name": "Speed limit 60km\/h",
+      "vi": "Giới hạn tốc độ 60 km\/h"
+    },
+    {
+      "id": 13,
+      "name": "No Moto",
+      "vi": "Cấm mô tô"
+    },
+    {
+      "id": 14,
+      "name": "Lane Allocation",
+      "vi": "Phân làn đường"
+    },
+    {
+      "id": 15,
+      "name": "Height Limit",
+      "vi": "Hạn chế chiều cao"
+    },
+    {
+      "id": 16,
+      "name": "No Horns",
+      "vi": "Cấm dùng còi"
+    },
+    {
+      "id": 17,
+      "name": "No Left Turn",
+      "vi": "Cấm rẽ trái"
+    },
+    {
+      "id": 18,
+      "name": "No Right Turn",
+      "vi": "Cấm rẽ phải"
+    },
+    {
+      "id": 19,
+      "name": "No U-Turn",
+      "vi": "Cấm quay đầu"
+    },
+    {
+      "id": 20,
+      "name": "No U-Turn and No Left Turn",
+      "vi": "Cấm quay đầu và rẽ trái"
+    },
+    {
+      "id": 21,
+      "name": "No U-Turn and No Right Turn",
+      "vi": "Cấm quay đầu và rẽ phải"
+    },
+    {
+      "id": 22,
+      "name": "Traffic light ahead",
+      "vi": "Phía trước có đèn tín hiệu giao thông"
+    },
+    {
+      "id": 23,
+      "name": "No Stopping & No Parking",
+      "vi": "Cấm dừng xe và đỗ xe"
+    },
+    {
+      "id": 24,
+      "name": "No Parking",
+      "vi": "Cấm đỗ xe"
+    },
+    {
+      "id": 25,
+      "name": "No Straight and Right Turn",
+      "vi": "Cấm đi thẳng và rẽ phải"
+    },
+    {
+      "id": 26,
+      "name": "No Left or Right Turn",
+      "vi": "Cấm rẽ trái và rẽ phải"
+    },
+    {
+      "id": 27,
+      "name": "Sharp Left Turn",
+      "vi": "Chỗ ngoặt nguy hiểm bên trái"
+    },
+    {
+      "id": 28,
+      "name": "Sharp Right Turn",
+      "vi": "Chỗ ngoặt nguy hiểm bên phải"
+    },
+    {
+      "id": 29,
+      "name": "Intersection with a Minor Road",
+      "vi": "Giao nhau với đường không ưu tiên"
+    },
+    {
+      "id": 30,
+      "name": "Intersection with Equal Roads",
+      "vi": "Giao nhau với đường cùng cấp"
+    },
+    {
+      "id": 31,
+      "name": "No Motobike Left Turn",
+      "vi": "Cấm xe máy rẽ trái"
+    },
+    {
+      "id": 32,
+      "name": "Intersection with a Priority Road",
+      "vi": "Giao nhau với đường ưu tiên"
+    },
+    {
+      "id": 33,
+      "name": "Pedestrian Lane",
+      "vi": "Đường dành cho người đi bộ"
+    },
+    {
+      "id": 34,
+      "name": "Narrow Road Left Side",
+      "vi": "Đường hẹp về phía trái"
+    },
+    {
+      "id": 35,
+      "name": "Narrow Road Right Side",
+      "vi": "Đường hẹp về phía phải"
+    },
+    {
+      "id": 36,
+      "name": "Narrow road both sides",
+      "vi": "Đường hẹp cả hai bên"
+    },
+    {
+      "id": 37,
+      "name": "No Two or Three-wheeled Vehicles",
+      "vi": "Cấm xe hai bánh và ba bánh"
+    },
+    {
+      "id": 38,
+      "name": "Speed Bump",
+      "vi": "Gờ giảm tốc"
+    },
+    {
+      "id": 39,
+      "name": "Speed limit 50km\/h",
+      "vi": "Giới hạn tốc độ 50 km\/h"
+    },
+    {
+      "id": 40,
+      "name": "Speed limit 70km\/h",
+      "vi": "Giới hạn tốc độ 70 km\/h"
+    },
+    {
+      "id": 41,
+      "name": "Speed limit 80km\/h",
+      "vi": "Giới hạn tốc độ 80 km\/h"
+    },
+    {
+      "id": 42,
+      "name": "Level Crossing with Barriers",
+      "vi": "Giao nhau với đường sắt có rào chắn"
+    },
+    {
+      "id": 43,
+      "name": "No U-Turn for Cars",
+      "vi": "Cấm ô tô quay đầu"
+    },
+    {
+      "id": 44,
+      "name": "No bus",
+      "vi": "Cấm xe buýt"
+    },
+    {
+      "id": 45,
+      "name": "No Overtaking",
+      "vi": "Cấm vượt"
+    },
+    {
+      "id": 46,
+      "name": "Children Crossing",
+      "vi": "Trẻ em qua đường"
+    },
+    {
+      "id": 47,
+      "name": "Pedestrian Crossing",
+      "vi": "Người đi bộ qua đường"
+    },
+    {
+      "id": 48,
+      "name": "End of all prohibition",
+      "vi": "Hết các lệnh cấm"
+    },
+    {
+      "id": 49,
+      "name": "Keep left",
+      "vi": "Đi về bên trái"
+    },
+    {
+      "id": 50,
+      "name": "Road Work Ahead",
+      "vi": "Công trường phía trước"
+    },
+    {
+      "id": 51,
+      "name": "One way street",
+      "vi": "Đường một chiều"
+    },
+    {
+      "id": 52,
+      "name": "Turn Left",
+      "vi": "Rẽ trái"
+    },
+    {
+      "id": 53,
+      "name": "Turn Right",
+      "vi": "Rẽ phải"
+    },
+    {
+      "id": 54,
+      "name": "Green Light",
+      "vi": "Đèn xanh"
+    },
+    {
+      "id": 55,
+      "name": "Red Light",
+      "vi": "Đèn đỏ"
+    },
+    {
+      "id": 56,
+      "name": "Roundabout",
+      "vi": "Đi theo vòng xuyến"
+    },
+    {
+      "id": 57,
+      "name": "Speed limit 10km\/h",
+      "vi": "Giới hạn tốc độ 10 km\/h"
+    },
+    {
+      "id": 58,
+      "name": "Speed limit 100km\/h",
+      "vi": "Giới hạn tốc độ 100 km\/h"
+    },
+    {
+      "id": 59,
+      "name": "Speed limit 110km\/h",
+      "vi": "Giới hạn tốc độ 110 km\/h"
+    },
+    {
+      "id": 60,
+      "name": "Speed limit 120km\/h",
+      "vi": "Giới hạn tốc độ 120 km\/h"
+    },
+    {
+      "id": 61,
+      "name": "Speed limit 20km\/h",
+      "vi": "Giới hạn tốc độ 20 km\/h"
+    },
+    {
+      "id": 62,
+      "name": "Speed limit 30km\/h",
+      "vi": "Giới hạn tốc độ 30 km\/h"
+    },
+    {
+      "id": 63,
+      "name": "Speed limit 90km\/h",
+      "vi": "Giới hạn tốc độ 90 km\/h"
+    },
+    {
+      "id": 64,
+      "name": "Stop",
+      "vi": "Dừng lại"
+    },
+    {
+      "id": 65,
+      "name": "U-Turn Area",
+      "vi": "Nơi quay đầu xe"
+    },
+    {
+      "id": 66,
+      "name": "No Parking on Odd Days",
+      "vi": "Cấm đỗ xe ngày lẻ"
+    },
+    {
+      "id": 67,
+      "name": "No Parking on Even Days",
+      "vi": "Cấm đỗ xe ngày chẵn"
+    },
+    {
+      "id": 68,
+      "name": "Parking",
+      "vi": "Nơi đỗ xe"
+    },
+    {
+      "id": 69,
+      "name": "Bus Stop",
+      "vi": "Điểm dừng xe buýt"
+    },
+    {
+      "id": 70,
+      "name": "Hospital",
+      "vi": "Bệnh viện"
+    },
+    {
+      "id": 71,
+      "name": "No U-Turn and Left Turn for Cars",
+      "vi": "Cấm ô tô quay đầu và rẽ trái"
+    },
+    {
+      "id": 72,
+      "name": "Accident area",
+      "vi": "Khu vực hay xảy ra tai nạn"
+    },
+    {
+      "id": 73,
+      "name": "Dual carriageway",
+      "vi": "Đường đôi"
+    },
+    {
+      "id": 74,
+      "name": "No left turn for cars",
+      "vi": "Cấm ô tô rẽ trái"
+    },
+    {
+      "id": 75,
+      "name": "Steep ascent",
+      "vi": "Dốc lên nguy hiểm"
+    },
+    {
+      "id": 76,
+      "name": "Narrow bridge",
+      "vi": "Cầu hẹp"
+    },
+    {
+      "id": 77,
+      "name": "Uneven road",
+      "vi": "Đường không bằng phẳng"
+    },
+    {
+      "id": 78,
+      "name": "End of 50km\/h speed limit",
+      "vi": "Hết giới hạn tốc độ 50 km\/h"
+    },
+    {
+      "id": 79,
+      "name": "Residential area",
+      "vi": "Khu đông dân cư"
+    },
+    {
+      "id": 80,
+      "name": "sparsely populated area",
+      "vi": "Khu thưa dân cư"
+    },
+    {
+      "id": 81,
+      "name": "Slippery Road",
+      "vi": "Đường trơn"
+    }
+  ],
+  "reference_sha256": "9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063",
+  "backend": "CPU",
+  "pss_kib_models_loaded": 514955,
+  "labeled_images": [
+    {
+      "image": "NO_SIGN_1705.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 38.419246,
+      "inference_ms": 265.110889,
+      "postprocess_ms": 119.53952,
+      "detections": []
+    },
+    {
+      "image": "P-102_1010.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 6.410983,
+      "inference_ms": 249.802904,
+      "postprocess_ms": 47.846164,
+      "detections": [
+        {
+          "id": 0,
+          "vi": "Cấm đi ngược chiều",
+          "score": 0.8251425,
+          "xyxy_px": [
+            57.92678,
+            401.23163,
+            64.49128,
+            407.3247
+          ]
+        },
+        {
+          "id": 1,
+          "vi": "Chỉ được rẽ phải",
+          "score": 0.72251934,
+          "xyxy_px": [
+            59.02437,
+            406.9324,
+            64.50658,
+            412.2427
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.42276433,
+          "xyxy_px": [
+            120.58865,
+            376.32092,
+            129.42773,
+            384.84326
+          ]
+        },
+        {
+          "id": 10,
+          "vi": "Chướng ngại vật trên đường",
+          "score": 0.2694019,
+          "xyxy_px": [
+            279.66302,
+            182.6423,
+            338.44342,
+            228.32169
+          ]
+        }
+      ]
+    },
+    {
+      "image": "STOP_3478.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 6.102417,
+      "inference_ms": 239.192537,
+      "postprocess_ms": 46.823014,
+      "detections": [
+        {
+          "id": 64,
+          "vi": "Dừng lại",
+          "score": 0.9196768,
+          "xyxy_px": [
+            118.256165,
+            129.59328,
+            546.28815,
+            560.00256
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_40_0468.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 6.409702,
+      "inference_ms": 305.947435,
+      "postprocess_ms": 49.745701,
+      "detections": [
+        {
+          "id": 2,
+          "vi": "Giới hạn tốc độ 40 km\/h",
+          "score": 0.90606797,
+          "xyxy_px": [
+            110.2449,
+            205.74606,
+            132.25296,
+            227.03195
+          ]
+        },
+        {
+          "id": 47,
+          "vi": "Người đi bộ qua đường",
+          "score": 0.82302845,
+          "xyxy_px": [
+            109.427216,
+            227.25351,
+            131.19568,
+            244.15121
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_50_2914.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 6.037876,
+      "inference_ms": 236.601872,
+      "postprocess_ms": 63.798419,
+      "detections": [
+        {
+          "id": 28,
+          "vi": "Chỗ ngoặt nguy hiểm bên phải",
+          "score": 0.94308865,
+          "xyxy_px": [
+            125.81192,
+            232.0715,
+            150.28006,
+            254.52475
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.8822954,
+          "xyxy_px": [
+            101.05293,
+            160.89682,
+            115.96181,
+            176.40555
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.8000668,
+          "xyxy_px": [
+            218.02615,
+            172.49423,
+            232.52719,
+            187.79971
+          ]
+        },
+        {
+          "id": 69,
+          "vi": "Điểm dừng xe buýt",
+          "score": 0.76579905,
+          "xyxy_px": [
+            124.39366,
+            252.6795,
+            149.1327,
+            286.36334
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.7371087,
+          "xyxy_px": [
+            0,
+            166.84183,
+            6.2774324,
+            187.28116
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_60_6418.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 5.754225,
+      "inference_ms": 263.19869,
+      "postprocess_ms": 47.630915,
+      "detections": [
+        {
+          "id": 15,
+          "vi": "Hạn chế chiều cao",
+          "score": 0.93556535,
+          "xyxy_px": [
+            20.274582,
+            147.77496,
+            32.39171,
+            169.57391
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.90307206,
+          "xyxy_px": [
+            366.6052,
+            260.21573,
+            384.09775,
+            291.3627
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.8583708,
+          "xyxy_px": [
+            196.94824,
+            257.9792,
+            218.88959,
+            295.84576
+          ]
+        },
+        {
+          "id": 29,
+          "vi": "Giao nhau với đường không ưu tiên",
+          "score": 0.8101361,
+          "xyxy_px": [
+            367.71753,
+            227.4089,
+            386.16833,
+            259.5943
+          ]
+        },
+        {
+          "id": 5,
+          "vi": "Cảnh báo tĩnh không thấp",
+          "score": 0.728294,
+          "xyxy_px": [
+            45.99437,
+            153.7041,
+            57.25093,
+            173.20303
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_80_3715.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 6.284364,
+      "inference_ms": 240.83867,
+      "postprocess_ms": 47.168329,
+      "detections": [
+        {
+          "id": 41,
+          "vi": "Giới hạn tốc độ 80 km\/h",
+          "score": 0.93206954,
+          "xyxy_px": [
+            258.94733,
+            140.031,
+            435.15118,
+            469.99792
+          ]
+        }
+      ]
+    }
+  ],
+  "reference_images": [
+    {
+      "image": "NO_SIGN_1705.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 0,
+      "inference_ms": 222.955324,
+      "postprocess_ms": 0,
+      "detections": []
+    },
+    {
+      "image": "P-102_1010.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 0,
+      "inference_ms": 182.437249,
+      "postprocess_ms": 0,
+      "detections": [
+        {
+          "id": 0,
+          "vi": "Cấm đi ngược chiều",
+          "score": 0.82514286,
+          "xyxy_px": [
+            57.926773,
+            401.23163,
+            64.49128,
+            407.3247
+          ]
+        },
+        {
+          "id": 1,
+          "vi": "Chỉ được rẽ phải",
+          "score": 0.72251934,
+          "xyxy_px": [
+            59.02436,
+            406.9324,
+            64.506584,
+            412.2427
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.42276505,
+          "xyxy_px": [
+            120.58865,
+            376.32092,
+            129.42773,
+            384.84326
+          ]
+        },
+        {
+          "id": 10,
+          "vi": "Chướng ngại vật trên đường",
+          "score": 0.2694007,
+          "xyxy_px": [
+            279.66302,
+            182.64227,
+            338.44342,
+            228.32172
+          ]
+        }
+      ]
+    },
+    {
+      "image": "STOP_3478.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 0,
+      "inference_ms": 184.34502,
+      "postprocess_ms": 0,
+      "detections": [
+        {
+          "id": 64,
+          "vi": "Dừng lại",
+          "score": 0.9196767,
+          "xyxy_px": [
+            118.256226,
+            129.59332,
+            546.28815,
+            560.0025
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_40_0468.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 0,
+      "inference_ms": 208.514904,
+      "postprocess_ms": 0,
+      "detections": [
+        {
+          "id": 2,
+          "vi": "Giới hạn tốc độ 40 km\/h",
+          "score": 0.9060675,
+          "xyxy_px": [
+            110.2449,
+            205.74606,
+            132.25296,
+            227.03195
+          ]
+        },
+        {
+          "id": 47,
+          "vi": "Người đi bộ qua đường",
+          "score": 0.8230281,
+          "xyxy_px": [
+            109.427216,
+            227.25351,
+            131.19568,
+            244.15121
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_50_2914.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 0,
+      "inference_ms": 188.10349,
+      "postprocess_ms": 0,
+      "detections": [
+        {
+          "id": 28,
+          "vi": "Chỗ ngoặt nguy hiểm bên phải",
+          "score": 0.94308877,
+          "xyxy_px": [
+            125.81192,
+            232.0715,
+            150.28006,
+            254.52475
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.882296,
+          "xyxy_px": [
+            101.052925,
+            160.89682,
+            115.961815,
+            176.40555
+          ]
+        },
+        {
+          "id": 39,
+          "vi": "Giới hạn tốc độ 50 km\/h",
+          "score": 0.8000676,
+          "xyxy_px": [
+            218.02615,
+            172.49423,
+            232.52719,
+            187.79971
+          ]
+        },
+        {
+          "id": 69,
+          "vi": "Điểm dừng xe buýt",
+          "score": 0.7657999,
+          "xyxy_px": [
+            124.39366,
+            252.6795,
+            149.1327,
+            286.36334
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.737109,
+          "xyxy_px": [
+            0,
+            166.84183,
+            6.2774353,
+            187.28116
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_60_6418.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 0,
+      "inference_ms": 173.810358,
+      "postprocess_ms": 0,
+      "detections": [
+        {
+          "id": 15,
+          "vi": "Hạn chế chiều cao",
+          "score": 0.93556505,
+          "xyxy_px": [
+            20.274582,
+            147.77498,
+            32.39171,
+            169.5739
+          ]
+        },
+        {
+          "id": 12,
+          "vi": "Giới hạn tốc độ 60 km\/h",
+          "score": 0.9030719,
+          "xyxy_px": [
+            366.6052,
+            260.21573,
+            384.09775,
+            291.3627
+          ]
+        },
+        {
+          "id": 23,
+          "vi": "Cấm dừng xe và đỗ xe",
+          "score": 0.85837054,
+          "xyxy_px": [
+            196.94824,
+            257.9792,
+            218.88959,
+            295.84576
+          ]
+        },
+        {
+          "id": 29,
+          "vi": "Giao nhau với đường không ưu tiên",
+          "score": 0.8101353,
+          "xyxy_px": [
+            367.71753,
+            227.40887,
+            386.16833,
+            259.5943
+          ]
+        },
+        {
+          "id": 5,
+          "vi": "Cảnh báo tĩnh không thấp",
+          "score": 0.72829527,
+          "xyxy_px": [
+            45.99436,
+            153.70413,
+            57.25094,
+            173.20303
+          ]
+        }
+      ]
+    },
+    {
+      "image": "speed_80_3715.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 0,
+      "inference_ms": 175.44486,
+      "postprocess_ms": 0,
+      "detections": [
+        {
+          "id": 41,
+          "vi": "Giới hạn tốc độ 80 km\/h",
+          "score": 0.9320695,
+          "xyxy_px": [
+            258.94733,
+            140.03104,
+            435.15118,
+            469.9979
+          ]
+        }
+      ]
+    }
+  ],
+  "lighting_checks": [
+    {
+      "image": "synthetic_gain_0.25_NO_SIGN_1705.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 9.27802,
+      "inference_ms": 250.604554,
+      "postprocess_ms": 46.849901,
+      "detections": []
+    },
+    {
+      "image": "synthetic_gain_1.75_NO_SIGN_1705.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 6.280377,
+      "inference_ms": 253.449326,
+      "postprocess_ms": 54.799887,
+      "detections": []
+    },
+    {
+      "image": "synthetic_gain_0.25_STOP_3478.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 6.065365,
+      "inference_ms": 237.653582,
+      "postprocess_ms": 47.830879,
+      "detections": [
+        {
+          "id": 64,
+          "vi": "Dừng lại",
+          "score": 0.9302801,
+          "xyxy_px": [
+            129.40247,
+            130.11638,
+            542.2353,
+            557.8641
+          ]
+        }
+      ]
+    },
+    {
+      "image": "synthetic_gain_1.75_STOP_3478.jpg",
+      "width": 640,
+      "height": 640,
+      "preprocess_ms": 5.716326,
+      "inference_ms": 275.231645,
+      "postprocess_ms": 49.441404,
+      "detections": [
+        {
+          "id": 64,
+          "vi": "Dừng lại",
+          "score": 0.92106235,
+          "xyxy_px": [
+            132.69397,
+            142.6718,
+            539.12665,
+            532.1109
+          ]
+        }
+      ]
+    },
+    {
+      "image": "synthetic_black",
+      "width": 640,
+      "height": 360,
+      "preprocess_ms": 5.902062,
+      "inference_ms": 248.241927,
+      "postprocess_ms": 47.172913,
+      "detections": []
+    }
+  ],
+  "ort_libraries": [
+    "libonnxruntime4j_jni.so",
+    "libonnxruntime.so"
+  ]
+}
