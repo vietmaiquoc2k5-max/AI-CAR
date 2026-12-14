@@ -36,6 +36,17 @@ See [actual validation and limits](HYBRID_MAP_REPORT.md) and
 is a declared urban HCM pilot extent; nationwide offline coverage and routing are
 not claimed. Only the pilot gains Internet/network-state permissions.
 
+## Phase 7.4 — Online route preview and navigation trial
+
+The same GPS Pilot adds configurable OSRM car routes, user-triggered Nominatim
+search, real route geometry/steps/ETA, local route restore and conservative GPS
+progress/reroute trials. See [build and usage](experiments/hybrid-navigation-7.4/README.md),
+[navigation results](HYBRID_NAVIGATION_REPORT.md), [engine evaluation](ROUTING_ENGINE_EVALUATION.md),
+[tests](NAVIGATION_TEST_REPORT.md) and [measured benchmark](ROUTING_BENCHMARK.md).
+BRouter 1.7.10 runs in test-only feasibility checks; operational offline routing
+and automatic turn speech remain disabled pending restriction and field validation.
+The Phase 7.3 map/search data and main camera app remain unchanged.
+
 ## Build
 
 Install Android SDK Platform 37 and Build-Tools 36.0.0, then run on Windows:

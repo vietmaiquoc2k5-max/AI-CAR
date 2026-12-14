@@ -1,0 +1,125 @@
+{
+  "abi": "x86_64",
+  "evidence": "Real network/native Android routes using PUBLIC OSM planning fixtures; no injected GPS; no field-drive or legal-restriction accuracy claim",
+  "online_routes": [
+    {
+      "id": "hcm-01",
+      "elapsed_ms": 888,
+      "available": true,
+      "distance_m": 7095.4,
+      "duration_s": 438.4,
+      "geometry_points": 122,
+      "maneuvers": 8,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-02",
+      "elapsed_ms": 265,
+      "available": true,
+      "distance_m": 6587.9,
+      "duration_s": 399.6,
+      "geometry_points": 96,
+      "maneuvers": 11,
+      "alternatives": 0
+    },
+    {
+      "id": "vn-05",
+      "elapsed_ms": 547,
+      "available": true,
+      "distance_m": 96339.2,
+      "duration_s": 5327.9,
+      "geometry_points": 971,
+      "maneuvers": 40,
+      "alternatives": 0
+    }
+  ],
+  "online_requests": 3,
+  "online_available": 3,
+  "public_fixture_recalculation_available": true,
+  "public_fixture_recalculation_ms": 267,
+  "gps_triggered_reroute_field_validated": false,
+  "public_geocoder_queries": [
+    {
+      "query": "Ben Thanh Market Ho Chi Minh City",
+      "available": true,
+      "results": 1,
+      "repeat_cached": true
+    },
+    {
+      "query": "Hoan Kiem Hanoi",
+      "available": true,
+      "results": 1,
+      "repeat_cached": true
+    },
+    {
+      "query": "Nha Trang Vietnam",
+      "available": true,
+      "results": 4,
+      "repeat_cached": true
+    }
+  ],
+  "no_route_response_rejected": true,
+  "cancelled_queued_generation_zero_http": true,
+  "offline_routing_mode_zero_http": true,
+  "offline_feasibility_routes": [
+    {
+      "id": "hcm-01",
+      "available": true,
+      "elapsed_ms": 631,
+      "pss_kb_after": 62335,
+      "distance_m": 6893,
+      "geometry_points": 113,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-02",
+      "available": true,
+      "elapsed_ms": 216,
+      "pss_kb_after": 48162,
+      "distance_m": 6654,
+      "geometry_points": 140,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-03",
+      "available": true,
+      "elapsed_ms": 892,
+      "pss_kb_after": 47678,
+      "distance_m": 15624,
+      "geometry_points": 333,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    }
+  ],
+  "offline_graph_bytes": 36005066,
+  "offline_operational_enabled": false,
+  "conditional_restrictions_validated": false,
+  "actual_online_route_on_offline_map": true,
+  "private_route_screenshots_saved": true,
+  "orientation_retains_route": true,
+  "network_validated_during_loss": false,
+  "both_emulator_radios_disabled": true,
+  "route_retained_during_real_network_loss": true,
+  "vietnamese_voice": {
+    "network_disabled_during_probe": true,
+    "automatic_guidance_enabled": false,
+    "available": true,
+    "voice_requires_network": false,
+    "synthesis_completed": true,
+    "audio_bytes": 107306
+  },
+  "network_validated_after_restore": true,
+  "network_settings_restored": true,
+  "route_session_roundtrip": true,
+  "public_route_replay_fresh_then_weak_gps": true,
+  "cancel_clears_route": true,
+  "old_database_trip_hashes_preserved": true,
+  "old_files_hashed": 11,
+  "status": "PASS",
+  "tested_apk_sha256": "fa5bed00213fe2b36c5af13918d27489713abd169b5016f6d0babfe0044bd4d5"
+}

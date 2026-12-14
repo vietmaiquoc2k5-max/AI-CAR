@@ -1,0 +1,686 @@
+{
+  "abi": "arm64-v8a",
+  "evidence": "Real network/native Android routes using PUBLIC OSM planning fixtures; no injected GPS; no field-drive or legal-restriction accuracy claim",
+  "online_routes": [
+    {
+      "id": "hcm-01",
+      "elapsed_ms": 824,
+      "available": true,
+      "distance_m": 7095.4,
+      "duration_s": 438.4,
+      "geometry_points": 122,
+      "maneuvers": 8,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-02",
+      "elapsed_ms": 211,
+      "available": true,
+      "distance_m": 6587.9,
+      "duration_s": 399.6,
+      "geometry_points": 96,
+      "maneuvers": 11,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-03",
+      "elapsed_ms": 408,
+      "available": true,
+      "distance_m": 16059.7,
+      "duration_s": 1138.1,
+      "geometry_points": 419,
+      "maneuvers": 26,
+      "alternatives": 1
+    },
+    {
+      "id": "hcm-04",
+      "elapsed_ms": 231,
+      "available": true,
+      "distance_m": 12096.6,
+      "duration_s": 852.3,
+      "geometry_points": 267,
+      "maneuvers": 20,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-05",
+      "elapsed_ms": 466,
+      "available": true,
+      "distance_m": 13001.2,
+      "duration_s": 932.4,
+      "geometry_points": 287,
+      "maneuvers": 22,
+      "alternatives": 1
+    },
+    {
+      "id": "hcm-06",
+      "elapsed_ms": 401,
+      "available": true,
+      "distance_m": 15675,
+      "duration_s": 1090.1,
+      "geometry_points": 416,
+      "maneuvers": 26,
+      "alternatives": 1
+    },
+    {
+      "id": "hcm-07",
+      "elapsed_ms": 206,
+      "available": true,
+      "distance_m": 16156.5,
+      "duration_s": 1061.1,
+      "geometry_points": 506,
+      "maneuvers": 27,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-08",
+      "elapsed_ms": 207,
+      "available": true,
+      "distance_m": 14819.8,
+      "duration_s": 982.9,
+      "geometry_points": 410,
+      "maneuvers": 25,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-09",
+      "elapsed_ms": 424,
+      "available": true,
+      "distance_m": 18717.5,
+      "duration_s": 1106.6,
+      "geometry_points": 317,
+      "maneuvers": 29,
+      "alternatives": 1
+    },
+    {
+      "id": "hcm-10",
+      "elapsed_ms": 210,
+      "available": true,
+      "distance_m": 21858.3,
+      "duration_s": 1443.9,
+      "geometry_points": 511,
+      "maneuvers": 31,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-11",
+      "elapsed_ms": 428,
+      "available": true,
+      "distance_m": 21630.8,
+      "duration_s": 1537.6,
+      "geometry_points": 558,
+      "maneuvers": 29,
+      "alternatives": 1
+    },
+    {
+      "id": "hcm-12",
+      "elapsed_ms": 196,
+      "available": true,
+      "distance_m": 6579.8,
+      "duration_s": 502.1,
+      "geometry_points": 140,
+      "maneuvers": 16,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-13",
+      "elapsed_ms": 211,
+      "available": true,
+      "distance_m": 8483.5,
+      "duration_s": 592.3,
+      "geometry_points": 204,
+      "maneuvers": 13,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-14",
+      "elapsed_ms": 268,
+      "available": true,
+      "distance_m": 11211.3,
+      "duration_s": 786.3,
+      "geometry_points": 239,
+      "maneuvers": 19,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-15",
+      "elapsed_ms": 481,
+      "available": true,
+      "distance_m": 13940.6,
+      "duration_s": 878.9,
+      "geometry_points": 388,
+      "maneuvers": 21,
+      "alternatives": 1
+    },
+    {
+      "id": "hcm-16",
+      "elapsed_ms": 252,
+      "available": true,
+      "distance_m": 18280.7,
+      "duration_s": 1261.7,
+      "geometry_points": 442,
+      "maneuvers": 29,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-17",
+      "elapsed_ms": 222,
+      "available": true,
+      "distance_m": 11498.4,
+      "duration_s": 799.8,
+      "geometry_points": 254,
+      "maneuvers": 17,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-18",
+      "elapsed_ms": 281,
+      "available": true,
+      "distance_m": 10715.7,
+      "duration_s": 793.9,
+      "geometry_points": 287,
+      "maneuvers": 16,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-19",
+      "elapsed_ms": 651,
+      "available": true,
+      "distance_m": 13951.1,
+      "duration_s": 945.9,
+      "geometry_points": 356,
+      "maneuvers": 22,
+      "alternatives": 1
+    },
+    {
+      "id": "hcm-20",
+      "elapsed_ms": 453,
+      "available": true,
+      "distance_m": 18267,
+      "duration_s": 1258.6,
+      "geometry_points": 486,
+      "maneuvers": 30,
+      "alternatives": 1
+    },
+    {
+      "id": "hcm-21",
+      "elapsed_ms": 235,
+      "available": true,
+      "distance_m": 13938,
+      "duration_s": 934.8,
+      "geometry_points": 368,
+      "maneuvers": 19,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-22",
+      "elapsed_ms": 249,
+      "available": true,
+      "distance_m": 20231.9,
+      "duration_s": 1322.6,
+      "geometry_points": 536,
+      "maneuvers": 20,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-23",
+      "elapsed_ms": 230,
+      "available": true,
+      "distance_m": 7453.5,
+      "duration_s": 521.6,
+      "geometry_points": 170,
+      "maneuvers": 16,
+      "alternatives": 0
+    },
+    {
+      "id": "hcm-24",
+      "elapsed_ms": 257,
+      "available": true,
+      "distance_m": 10002,
+      "duration_s": 765.4,
+      "geometry_points": 314,
+      "maneuvers": 16,
+      "alternatives": 1
+    },
+    {
+      "id": "hcm-25",
+      "elapsed_ms": 798,
+      "available": true,
+      "distance_m": 9325,
+      "duration_s": 694.6,
+      "geometry_points": 217,
+      "maneuvers": 19,
+      "alternatives": 0
+    },
+    {
+      "id": "vn-01",
+      "elapsed_ms": 225,
+      "available": true,
+      "distance_m": 3320.1,
+      "duration_s": 415.8,
+      "geometry_points": 145,
+      "maneuvers": 16,
+      "alternatives": 0
+    },
+    {
+      "id": "vn-02",
+      "elapsed_ms": 207,
+      "available": true,
+      "distance_m": 1149.1,
+      "duration_s": 107.8,
+      "geometry_points": 52,
+      "maneuvers": 7,
+      "alternatives": 0
+    },
+    {
+      "id": "vn-03",
+      "elapsed_ms": 213,
+      "available": true,
+      "distance_m": 1820.1,
+      "duration_s": 180.9,
+      "geometry_points": 41,
+      "maneuvers": 9,
+      "alternatives": 1
+    },
+    {
+      "id": "vn-04",
+      "elapsed_ms": 779,
+      "available": true,
+      "distance_m": 29534.6,
+      "duration_s": 1697,
+      "geometry_points": 841,
+      "maneuvers": 32,
+      "alternatives": 1
+    },
+    {
+      "id": "vn-05",
+      "elapsed_ms": 259,
+      "available": true,
+      "distance_m": 96339.2,
+      "duration_s": 5327.9,
+      "geometry_points": 971,
+      "maneuvers": 40,
+      "alternatives": 0
+    }
+  ],
+  "online_requests": 30,
+  "online_available": 30,
+  "public_fixture_recalculation_available": true,
+  "public_fixture_recalculation_ms": 228,
+  "gps_triggered_reroute_field_validated": false,
+  "public_geocoder_queries": [
+    {
+      "query": "Ben Thanh Market Ho Chi Minh City",
+      "available": true,
+      "results": 1,
+      "repeat_cached": true
+    },
+    {
+      "query": "Hoan Kiem Hanoi",
+      "available": true,
+      "results": 1,
+      "repeat_cached": true
+    },
+    {
+      "query": "Nha Trang Vietnam",
+      "available": true,
+      "results": 4,
+      "repeat_cached": true
+    }
+  ],
+  "no_route_response_rejected": true,
+  "offline_routing_mode_zero_http": true,
+  "offline_feasibility_routes": [
+    {
+      "id": "hcm-01",
+      "available": true,
+      "elapsed_ms": 831,
+      "pss_kb_after": 57349,
+      "distance_m": 6893,
+      "geometry_points": 113,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-02",
+      "available": true,
+      "elapsed_ms": 254,
+      "pss_kb_after": 48520,
+      "distance_m": 6654,
+      "geometry_points": 140,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-03",
+      "available": true,
+      "elapsed_ms": 984,
+      "pss_kb_after": 69185,
+      "distance_m": 15624,
+      "geometry_points": 333,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-04",
+      "available": true,
+      "elapsed_ms": 466,
+      "pss_kb_after": 68885,
+      "distance_m": 12214,
+      "geometry_points": 237,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-05",
+      "available": true,
+      "elapsed_ms": 501,
+      "pss_kb_after": 68965,
+      "distance_m": 13120,
+      "geometry_points": 257,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-06",
+      "available": true,
+      "elapsed_ms": 743,
+      "pss_kb_after": 70265,
+      "distance_m": 16187,
+      "geometry_points": 342,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-07",
+      "available": true,
+      "elapsed_ms": 799,
+      "pss_kb_after": 55712,
+      "distance_m": 14828,
+      "geometry_points": 412,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-08",
+      "available": true,
+      "elapsed_ms": 720,
+      "pss_kb_after": 54004,
+      "distance_m": 14113,
+      "geometry_points": 337,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-09",
+      "available": true,
+      "elapsed_ms": 650,
+      "pss_kb_after": 55336,
+      "distance_m": 14310,
+      "geometry_points": 451,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-10",
+      "available": true,
+      "elapsed_ms": 904,
+      "pss_kb_after": 68347,
+      "distance_m": 21953,
+      "geometry_points": 442,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-11",
+      "available": true,
+      "elapsed_ms": 975,
+      "pss_kb_after": 52063,
+      "distance_m": 21911,
+      "geometry_points": 482,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-12",
+      "available": true,
+      "elapsed_ms": 142,
+      "pss_kb_after": 67387,
+      "distance_m": 6540,
+      "geometry_points": 108,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-13",
+      "available": true,
+      "elapsed_ms": 200,
+      "pss_kb_after": 52411,
+      "distance_m": 8446,
+      "geometry_points": 162,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-14",
+      "available": true,
+      "elapsed_ms": 364,
+      "pss_kb_after": 62475,
+      "distance_m": 11331,
+      "geometry_points": 212,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-15",
+      "available": true,
+      "elapsed_ms": 479,
+      "pss_kb_after": 53955,
+      "distance_m": 13853,
+      "geometry_points": 355,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-16",
+      "available": true,
+      "elapsed_ms": 782,
+      "pss_kb_after": 67371,
+      "distance_m": 18272,
+      "geometry_points": 384,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-17",
+      "available": true,
+      "elapsed_ms": 372,
+      "pss_kb_after": 62871,
+      "distance_m": 11617,
+      "geometry_points": 225,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-18",
+      "available": true,
+      "elapsed_ms": 350,
+      "pss_kb_after": 51731,
+      "distance_m": 10679,
+      "geometry_points": 233,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-19",
+      "available": true,
+      "elapsed_ms": 591,
+      "pss_kb_after": 68679,
+      "distance_m": 13683,
+      "geometry_points": 294,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-20",
+      "available": true,
+      "elapsed_ms": 853,
+      "pss_kb_after": 59880,
+      "distance_m": 17513,
+      "geometry_points": 429,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-21",
+      "available": true,
+      "elapsed_ms": 762,
+      "pss_kb_after": 63820,
+      "distance_m": 13473,
+      "geometry_points": 302,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-22",
+      "available": true,
+      "elapsed_ms": 974,
+      "pss_kb_after": 57216,
+      "distance_m": 20201,
+      "geometry_points": 483,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-23",
+      "available": true,
+      "elapsed_ms": 187,
+      "pss_kb_after": 57628,
+      "distance_m": 7769,
+      "geometry_points": 145,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-24",
+      "available": true,
+      "elapsed_ms": 401,
+      "pss_kb_after": 49944,
+      "distance_m": 9771,
+      "geometry_points": 260,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-25",
+      "available": true,
+      "elapsed_ms": 390,
+      "pss_kb_after": 68420,
+      "distance_m": 9478,
+      "geometry_points": 208,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-01-repeat",
+      "available": true,
+      "elapsed_ms": 119,
+      "pss_kb_after": 53670,
+      "distance_m": 6893,
+      "geometry_points": 113,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-02-repeat",
+      "available": true,
+      "elapsed_ms": 118,
+      "pss_kb_after": 65344,
+      "distance_m": 6654,
+      "geometry_points": 140,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-03-repeat",
+      "available": true,
+      "elapsed_ms": 706,
+      "pss_kb_after": 64444,
+      "distance_m": 15624,
+      "geometry_points": 333,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-04-repeat",
+      "available": true,
+      "elapsed_ms": 427,
+      "pss_kb_after": 64840,
+      "distance_m": 12214,
+      "geometry_points": 237,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    },
+    {
+      "id": "hcm-05-repeat",
+      "available": true,
+      "elapsed_ms": 483,
+      "pss_kb_after": 67644,
+      "distance_m": 13120,
+      "geometry_points": 257,
+      "car_mode": true,
+      "turn_restrictions_enabled": true,
+      "error": null
+    }
+  ],
+  "offline_graph_bytes": 36005066,
+  "offline_operational_enabled": false,
+  "conditional_restrictions_validated": false,
+  "actual_online_route_on_offline_map": true,
+  "private_route_screenshots_saved": true,
+  "orientation_retains_route": true,
+  "vietnamese_voice": {
+    "network_disabled_during_probe": false,
+    "automatic_guidance_enabled": false,
+    "available": true,
+    "voice_requires_network": false,
+    "synthesis_completed": true,
+    "audio_bytes": 107292
+  },
+  "route_session_roundtrip": true,
+  "public_route_replay_fresh_then_weak_gps": true,
+  "cancel_clears_route": true,
+  "old_database_trip_hashes_preserved": true,
+  "old_files_hashed": 3,
+  "status": "PASS",
+  "tested_apk_sha256": "bf1d3e17fedc1e9b93bb67d17d2636aba33b6ec3319f19c48de2144006c156f7"
+}

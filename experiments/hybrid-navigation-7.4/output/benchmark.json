@@ -1,0 +1,90 @@
+{
+  "emulator": {
+    "kind": "emulator",
+    "abi": "x86_64",
+    "api": "37",
+    "duration_seconds": 38.0,
+    "app_crash_anr_events": 0,
+    "fatal_exception": false,
+    "process_restarted": false,
+    "previous_data_hashes_preserved": true,
+    "previous_files_hashed": 11,
+    "gps_field_drive_validated": false,
+    "samples": 7,
+    "foreground_samples": 7,
+    "logging_active_samples": 0,
+    "pss_min_mib": 70.43,
+    "pss_peak_mib": 165.33,
+    "foreground_source": "ActivityManager snapshots",
+    "gps_callback_count_end": 20,
+    "fresh_nonmock_gps_observed": true,
+    "installed_apk_sha256": "a5609a7ffc1433f340e2046fd9e2d2c99ee820441679dafd04c2f4e02d7423ce",
+    "hwui_total_frames": 164,
+    "hwui_janky_frames": 144,
+    "hwui_p50_ms": 34,
+    "hwui_p95_ms": 65,
+    "gpu_fps": null,
+    "cpu_gpu_utilization": null,
+    "battery_life_estimate": null,
+    "battery_level_percent": 100,
+    "battery_temperature_tenths_c": 250,
+    "usb_powered_at_end": false,
+    "android_thermal_status_at_end": 0,
+    "activity_launch_first_frame_ms": 1317,
+    "note": "Foreground observation; HWUI statistics are not MapLibre GL GPU FPS. No driving/thermal endurance or 60 FPS claim."
+  },
+  "routing": {
+    "phone": {
+      "online_routes": {
+        "attempted": 30,
+        "available": 30,
+        "min_ms": 208,
+        "median_ms": 264.5,
+        "p95_ms": 745,
+        "max_ms": 855
+      },
+      "offline_feasibility_routes": {
+        "attempted": 30,
+        "available": 30,
+        "min_ms": 110,
+        "median_ms": 503.5,
+        "p95_ms": 990,
+        "max_ms": 992
+      },
+      "public_fixture_recalculation_ms": 226,
+      "offline_test_process_pss_after_queries_peak_mib": 69.73,
+      "offline_graph_bytes": 36005066,
+      "tested_apk_sha256": null,
+      "offline_operational_enabled": false,
+      "restriction_correctness_validated": false
+    },
+    "emulator": {
+      "online_routes": {
+        "attempted": 3,
+        "available": 3,
+        "min_ms": 267,
+        "median_ms": 549,
+        "p95_ms": 1123,
+        "max_ms": 1123
+      },
+      "offline_feasibility_routes": {
+        "attempted": 3,
+        "available": 3,
+        "min_ms": 456,
+        "median_ms": 671,
+        "p95_ms": 1158,
+        "max_ms": 1158
+      },
+      "public_fixture_recalculation_ms": 275,
+      "offline_test_process_pss_after_queries_peak_mib": 60.91,
+      "offline_graph_bytes": 36005066,
+      "tested_apk_sha256": "054637b6aaf616a9dcd172f239fe15d4d29b0978f696f77865d548b62ecf9816",
+      "offline_operational_enabled": false,
+      "restriction_correctness_validated": false
+    }
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 74
+  }
+}

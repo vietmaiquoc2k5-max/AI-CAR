@@ -172,7 +172,7 @@ class MainActivity : Activity(), LocationListener {
                 dp(18) + insets.systemWindowInsetRight, dp(16) + insets.systemWindowInsetBottom)
             insets
         }
-        root.addView(text("AI-CAR  /  HYBRID 7.3", 22f).apply { setTypeface(null, Typeface.BOLD) })
+        root.addView(text("AI-CAR  /  NAVIGATION 7.4", 22f).apply { setTypeface(null, Typeface.BOLD) })
         packageView = text("Đang tải gói dữ liệu • Offline • Không có cảnh báo tự động", 12f, true)
         root.addView(packageView)
         fun card(title: String): LinearLayout = LinearLayout(this).apply {
@@ -247,7 +247,7 @@ class MainActivity : Activity(), LocationListener {
                 if (index == 0) {
                     if (!finePermission()) requestPermissions(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION,Manifest.permission.ACCESS_COARSE_LOCATION),72)
                     else startActivity(Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS))
-                } else AlertDialog.Builder(this).setMessage("Bản đồ online: OpenFreeMap/OSM. Dịch vụ nhận vùng bản đồ đang xem. GPS và CSV lưu cục bộ. Chọn OFFLINE để chặn HTTP; chỉ vùng có gói bản đồ đã cài mới hiển thị được.").setPositiveButton("Đóng",null).show()
+                } else AlertDialog.Builder(this).setMessage("Bản đồ online: OpenFreeMap/OSM. Dịch vụ nhận vùng bản đồ đang xem. GPS và CSV lưu cục bộ. OFFLINE bản đồ chặn HTTP bản đồ; chỉ vùng có gói đã cài mới hiển thị. Định tuyến/tìm online có nguồn riêng và yêu cầu đồng ý gửi dữ liệu.").setPositiveButton("Đóng",null).show()
             }.setNegativeButton("Đóng",null).show()
         }
         home.addView(navigation)
@@ -396,11 +396,13 @@ class MainActivity : Activity(), LocationListener {
         diagnosticView.text = "RTree: ${databaseInfo.optBoolean("rtree_loaded")}  •  RAM PSS: %.1f MiB\n".format(Locale.US, lastPssKb / 1024.0) +
             "Nhịp UI: %.1f Hz • Vẽ giao diện: %.1f FPS\n".format(Locale.US, cadenceHz, drawFps) +
             "Truy vấn live: ${lastQueryMillis?.let { "%.2f ms".format(Locale.US, it) } ?: PilotPolicy.unknown}"
-        val summary = "${speedView.text}   •   ${roadView.text}\n${gpsView.text} • ${accuracyView.text} • Giới hạn OSM: ${limitView.text}"
+        val landscape = resources.configuration.orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE
+        val summary = if (landscape) "${speedView.text} • ${roadView.text} • ${gpsView.text}"
+            else "${speedView.text}   •   ${roadView.text}\n${gpsView.text} • ${accuracyView.text} • Giới hạn OSM: ${limitView.text}"
         mapSummary.textSize = 13f
-        mapSummary.maxLines = 4
+        mapSummary.maxLines = if (landscape) 2 else 4
         mapSummary.text = android.text.SpannableString(summary).apply {
-            setSpan(android.text.style.RelativeSizeSpan(2.3f),0,speedView.text.length,android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            setSpan(android.text.style.RelativeSizeSpan(if (landscape) 1.4f else 2.3f),0,speedView.text.length,android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
         }
         hybridMap.updateLocation(if (fresh) location else null)
     }
@@ -484,7 +486,7 @@ class MainActivity : Activity(), LocationListener {
         val fix = lastLocation?.let { quality(it) }
         val fresh = fix?.let { PilotPolicy.fixIsFresh(it) } == true && finePermission() && gpsEnabled()
         fun average(values: List<Double>): Double = if (values.isEmpty()) 0.0 else values.average()
-        return JSONObject().put("app_version", "7.3-hybrid").put("hybrid_map", hybridMap.diagnostics()).put("abi", Build.SUPPORTED_ABIS.first()).put("api", Build.VERSION.SDK_INT)
+        return JSONObject().put("app_version", "7.4-navigation").put("hybrid_map", hybridMap.diagnostics()).put("abi", Build.SUPPORTED_ABIS.first()).put("api", Build.VERSION.SDK_INT)
             .put("database_state", databaseState).put("database", JSONObject(databaseInfo.toString()))
             .put("fine_location_permission", finePermission()).put("gps_provider_enabled", gpsEnabled())
             .put("gps_subscribed", subscribed).put("gps_callback_count", actualFixes)

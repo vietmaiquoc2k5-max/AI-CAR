@@ -1,80 +1,75 @@
-# Phase 7.3 checkpoint — implementation and validation complete
+# Phase 7.4 checkpoint - final verification IN PROGRESS
 
-Baseline: main `8968fa004dc654fd3354645689455922d59c1bc5`, verified against origin.
-Pre-existing dirty `experiments/vtsr-android-5.5/vendor/YOLOX` is preserved; never stage it.
-Main app, models, CameraX/tracker, lane pause, Phase 7.0/7.1 DBs and old trips are unchanged.
+Baseline main/origin: d71b8cf22e3f866ef5b294417fa17fa0e09da372, verified by ls-remote.
+User request: attachment be92a020-b757-41ef-85d3-3dfc93d34e66/Pasted text.txt.
+Read AGENTS.md and Phase 7.3 reports/architecture. Preserve dirty vendor/YOLOX.
+Main app, models, CameraX/tracker, lane pause, old databases and trips unchanged.
 
-## Current product
+## Current implementation
 
-Existing `experiments/traffic-database-7.2/android`, same `com.aidrive.gpspilot72`,
-versionCode 2 / 7.3-hybrid. MapLibre 12.3.1, OpenFreeMap online, local MVT/glyph map,
-AUTO/ONLINE/OFFLINE, raw GPS marker, follow/recenter/heading, light/dark, local
-package import/delete/rollback and official 34-region names/codes. No routing
-provider/graph or automatic voice. GPS/trip details remain available.
+Existing experiments/traffic-database-7.2/android, com.aidrive.gpspilot72,
+versionCode 3 / 7.4-navigation. OSRM/FOSSGIS online car route API v1, configurable
+HTTPS endpoint, real geometry/distance/duration/steps/alternatives and route overlay.
+Nominatim button-triggered/cached online Vietnam search; FTS5 remains local.
+Developer/user explicitly accepted public Nominatim policy: single active client,
+no autocomplete or GPS bias, 1.5s budgets, disclosure/consent before requests.
+Map and routing modes independent. No operational offline graph/provider.
+Conservative visual navigation trial, weak/stale/ambiguous GPS stop guidance,
+multiple moving off-route fixes, 30s reroute cooldown, route kept on failure.
+GPS >8s gaps require TWO new fixes. Route session restores as preview only.
+Manual Vietnamese TTS capability probe; automatic guidance speech always OFF.
+Collapsed map controls, compact route banner, adaptive landscape layout.
 
-Native FTS5 name search: Vietnamese accent folding, coordinates, local history and
-favorites. Urban HCM map version `7.3-20261214-fts1`: 60,542 named OSM records,
-265 tiles, 63 glyph ranges; bbox `[106.55,10.65,106.85,10.90]`, zoom 7–14. Not the
-whole HCM administrative area or nationwide offline coverage. Map/routing/traffic
-are separate data types; no traffic DB is used as the basemap or a routing graph.
+Queued cancellation fixed: volatile UI generation guard, cancel disables HTTP gate,
+provider/search tickets captured before queueing; canceled tickets cannot send HTTP
+when a later request re-enables networking. Instrumentation verifies zero HTTP.
+Production SOURCE FROZEN unless a real final-test failure requires changes.
 
-## Final local APKs (ignored)
+## FINAL product APKs (all earlier hashes superseded)
 
-- `experiments/hybrid-map-7.3/output/ai-car-hybrid-7.3-arm64-v8a-debug.apk`
-  SHA-256 `c9276f78c45cce9823bda5a8e97f45f83da08be9953d41da05ccdb8b70bd5185`.
-- `experiments/hybrid-map-7.3/output/ai-car-hybrid-7.3-x86_64-debug.apk`
-  SHA-256 `4495f8406bb7178228178fa062d7c1a034535f127176e6aec4a5a6cda684e804`.
-- ZIP `experiments/hybrid-map-7.3/output/hcm-map.zip`
-  SHA-256 `64eb22182774f03c2ce2ee285dba0677aa94641cd2ca0cfbed41cb19d409f1c9`.
+ARM64: experiments/hybrid-navigation-7.4/output/ai-car-hybrid-7.4-arm64-v8a-debug.apk
+103390030 bytes; SHA e4ff0a0c1393b3ffbc2102ce70eb4c0bca49842142093f93d2b98451a4051d69.
+x86_64: experiments/hybrid-navigation-7.4/output/ai-car-hybrid-7.4-x86_64-debug.apk
+103713984 bytes; SHA fa5bed00213fe2b36c5af13918d27489713abd169b5016f6d0babfe0044bd4d5.
+29 unit tests PASS; both builds and Lint PASS (0 errors / 74 warnings).
+artifact-audit.json: identical DEX; no BRouter/RD5 in product; map/traffic hashes unchanged.
 
-Both installed APKs were hashed on device and match audited builds.
-Build/use instructions: `experiments/hybrid-map-7.3/README.md`.
+BRouter 1.7.10 MIT: source archive SHA
+6895a2607ca9c477797996f152455c9c9529135cad5748dfebdc1b9d65ade1ec.
+101 Java sources release 11, test-only JAR. Official E105_N10.rd5 36005066 bytes,
+SHA 875b1afcb7ee5c1f77d239c9743f2f5fb59179a08a68c6c867a2f6ce3bf66470.
+NO-GO operational offline: RestrictionData.isValid only accepts generic restriction
+key; conditional/vehicle restrictions not validated. PBF inventory found 1384
+restriction:conditional + 5 motorcar conditional relations. Valhalla 3.7.0 evaluated,
+not cross-built/JNI integrated. No fabricated graph or routes.
 
-## Validation
+## Active final pipeline - DO NOT duplicate phone actions
 
-Both ABI builds, 13 unit tests, assembleDebug and Lint pass (0 errors).
-Emulator verifies real HCM/Hanoi/Khánh Hòa rendering, offline road features,
-FTS5/accent equivalence, camera retention, themes/orientation, package rejection,
-explicit CSV start/stop, SAF open/cancel and no automatic recording after resume.
-Old 3 databases and 7 CSVs remain hash-identical. Full real network loss triggers
-AUTO fallback/recovery. User explicitly approved emulator WiFi and mobile-data
-changes; both original settings were restored. S24 connectivity/GPS settings unchanged.
+exec session 12381 RUNNING: final emulator 3 real routes + network loss/restore +
+stale-generation gate + offline voice -> installed audit -> S24 final 30 online +
+30 BRouter feasibility + public geocoder -> guarded product UI -> installed audit ->
+900-second phone observation --cold-start --require-foreground -> summarize -> reports.
+All automated routing points are PUBLIC planning fixtures, never physical GPS.
+Old revisions passed 30/30 + 30/30, but evidence must match FINAL APK SHA above.
+Current pipeline overwrites final navigation-phone/emulator.json with tested hashes.
 
-S24 FE SM-S721B ARM64/API 37: install -r, real online/offline/zoom/theme/outside-extent
-UI and name search (36 ms one observed query). Final APK observed for 911.3 seconds,
-0 crash/ANR/restart, old 3 files preserved, no automatic recording. Two physical
-GPS callbacks, fresh/non-mock samples in OFFLINE and ONLINE basemap states. No
-coordinates exported; no ground-truth driving/accuracy validation. PSS sampled
-112.35–380.82 MiB; HWUI p50/p95 7/26 ms. HWUI is not MapLibre GPU FPS; no 60 FPS claim.
+Emulator-only WiFi/mobile toggles authorized previously; restore both initial states.
+Phone network/GPS never changed. User explicitly said phone may be reopened NOW
+and reserved for 15 minutes after another app interrupted the first attempt.
+Owned observer processes from earlier attempts were stopped, phone UI untouched.
+Current observer must stop/save partial evidence if another app takes foreground.
+DO NOT claim 15 minutes until >=900s with all ActivityManager samples foreground.
+App diagnostic foreground can be stale; use ActivityManager, not stale diagnostics.
+Prior incomplete observation metadata remains in output/phone-observation-blocked.json.
 
-Small redacted JSON evidence is in `experiments/hybrid-map-7.3/output/`. Raw logs,
-screenshots, UI XML, private filenames/hashes and thermal/battery data are under
-ignored `output/private/`. CSV contents were not copied/published.
+After emulator stage, update emulator installed audit/capture short on FINAL APK
+without routing/search API overlap. Do not disturb phone's long observation.
+Once final pipeline succeeds, regenerate reports if needed, replace this checkpoint
+with final measured results, inspect/stage source/docs/small redacted JSON only,
+commit locally. NO PUSH until user confirms the specific Phase 7.4 commit.
 
-Reports: `HYBRID_MAP_REPORT.md`, `HYBRID_NAVIGATION_ARCHITECTURE.md`; experiment
-`ANDROID_VALIDATION.md`, `BENCHMARK.md`, `PACKAGE_SIZES.md`, `DATA_SOURCES.md`.
-`write_reports.py` regenerates them from measured, redacted JSON.
-
-## Continuation
-
-Use the existing Phase 7.2 key via `--debug-keystore`; never generate a replacement
-or uninstall on signature mismatch. Correct local key:
-`C:/Users/vietm/.android/debug.keystore` (not workspace `.android/debug.keystore`).
-Build helper uses --no-daemon/--max-workers=2. Unicode Windows paths require an
-ASCII alias verified in the same shell; only remove aliases created for this task.
-PBF cache signatures guard bbox/PBF changes; increase --version and supply actual
-snapshot/update UTC to create a separate package version.
-
-Initial offline rendering stalled on missing glyph dependencies; all required
-ranges now bundled and actual rendered-feature tests pass. Style parsing alone is
-not a render PASS. AndroidX local signature receiver permission is retained; SDK
-ACCESS_WIFI_STATE is removed. Pinned license texts are in pilot assets.
-
-Next: scoped BRouter ARM64 feasibility experiment; compare Valhalla if needed.
-NO-GO for operational navigation/main integration until real graph, one-way/turn/
-conditional restrictions, maneuvers, field GPS and performance gates pass. Full
-HCM/34-region datasets, boundary polygons/mosaic, automatic traffic-package choice
-and a distribution server remain unfinished.
-
-Review/commit source, docs and small results only. Never stage APK/PBF/SQLite/tiles/
-fonts/cache/private captures/keys. No push until the user confirms the specific commit.
+Build key C:/Users/vietm/.android/debug.keystore (never replace/uninstall).
+R: is existing workspace alias; SDK/JDK/Gradle settings in Phase 7.4 README.
+No .git hooks configured earlier. Raw logs/screenshots/UI XML/private names stay
+ignored output/private; graph/JAR/PBF/cache stay ignored data. No device serials,
+private GPS coordinates, speeds or CSV contents in published reports/commit.

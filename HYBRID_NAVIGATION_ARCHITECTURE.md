@@ -1,5 +1,13 @@
 # Phase 7.3 — Hybrid map and navigation foundation
 
+> This document records the Phase 7.3 foundation. The current pilot adds Phase 7.4
+> online routing/search and visual navigation trials; see
+> [navigation report](HYBRID_NAVIGATION_REPORT.md) and
+> [engine evaluation](ROUTING_ENGINE_EVALUATION.md). Map and routing modes are now
+> independent: map OFFLINE blocks renderer HTTP; routing/search OFFLINE blocks
+> provider HTTP. Previously accepted routes remain local. BRouter is test-only,
+> operational offline routing and automatic navigation speech remain disabled.
+
 The existing `experiments/traffic-database-7.2/android` project remains the owner
 of `com.aidrive.gpspilot72`. This is not integrated into `com.aidrive.assist`.
 

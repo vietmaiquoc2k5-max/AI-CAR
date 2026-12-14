@@ -1,0 +1,24 @@
+{
+  "abi": "x86_64",
+  "package": "com.aidrive.gpspilot72",
+  "version": "7.4-navigation",
+  "apk": "ai-car-hybrid-7.4-x86_64-debug.apk",
+  "bytes": 103713984,
+  "sha256": "fa5bed00213fe2b36c5af13918d27489713abd169b5016f6d0babfe0044bd4d5",
+  "native_libraries": {
+    "lib/x86_64/libmaplibre.so": "0b6e1f116b0d6a8e346a40605f9e46eee5e04f0f1afda4e8e201e9bd22058ba3",
+    "lib/x86_64/libsqliteX.so": "5b8ecc6df1e16cf30c55834079afed8bbb03b03d222b443210c8b8da69d748c3"
+  },
+  "traffic_sha256": "dbc1fa5ce892de651262765407d150faf4c80aedee9a0b1094b9bad61807b17f",
+  "map_sha256": "64eb22182774f03c2ce2ee285dba0677aa94641cd2ca0cfbed41cb19d409f1c9",
+  "map_scope": "rectangular pilot extent; simple ways/nodes, no multipolygon relation assembly",
+  "permissions": [
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.INTERNET",
+    "com.aidrive.gpspilot72.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "unit_tests": 29,
+  "failures": 0
+}

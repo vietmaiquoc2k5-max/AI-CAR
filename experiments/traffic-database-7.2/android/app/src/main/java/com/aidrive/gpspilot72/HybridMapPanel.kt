@@ -36,10 +36,13 @@ import org.maplibre.android.module.http.HttpRequestUtil
 import org.maplibre.android.style.expressions.Expression.get
 import org.maplibre.android.style.layers.PropertyFactory.*
 import org.maplibre.android.style.layers.SymbolLayer
+import org.maplibre.android.style.layers.LineLayer
+import org.maplibre.android.style.layers.CircleLayer
 import org.maplibre.android.style.sources.GeoJsonSource
 import org.maplibre.geojson.Feature
 import org.maplibre.geojson.FeatureCollection
 import org.maplibre.geojson.Point
+import org.maplibre.geojson.LineString
 import java.io.IOException
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
@@ -81,6 +84,8 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
     private var loadStarted = 0L
     private var packageMessage = "Đang chuẩn bị bản đồ offline"
     private var destination: LatLng? = null
+    private var currentRoute: RouteResult? = null
+    val navigation: NavigationPanel
     private var searchGeneration = 0
     private var lastSearchMillis: Long? = null
     private val http = OkHttpClient.Builder().connectTimeout(8, TimeUnit.SECONDS).readTimeout(10, TimeUnit.SECONDS)
@@ -141,6 +146,7 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
         }
         controls.addView(modeButton)
         button("Gói offline") { showPackages() }
+        button("Tuyến ô tô") { navigation.showMenu() }
         button("34 tỉnh/thành") {
             val entries = RegionCatalogue.provinces.entries.toList()
             val labels = entries.map { (code,name) ->
@@ -150,6 +156,13 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
             AlertDialog.Builder(activity).setTitle("Danh mục 34 tỉnh/thành").setItems(labels.toTypedArray()) { _, _ -> showPackages() }
                 .setNegativeButton("Đóng",null).show()
         }
+        val advanced = (4 until controls.childCount).map { controls.getChildAt(it) }
+        advanced.forEach { it.visibility = android.view.View.GONE }
+        var expanded = false
+        button("Bản đồ / nguồn") {
+            expanded = !expanded
+            advanced.forEach { it.visibility = if (expanded) android.view.View.VISIBLE else android.view.View.GONE }
+        }
         val controlScroll = android.widget.ScrollView(activity).apply { addView(controls) }
         view.addView(controlScroll, FrameLayout.LayoutParams(dp(138),-1,Gravity.END).apply { topMargin = dp(40); bottomMargin = dp(40) })
         status.addOnLayoutChangeListener { _, _, top, _, bottom, _, _, _, _ ->
@@ -158,15 +171,16 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
             if (params.topMargin != margin) { params.topMargin = margin; controlScroll.layoutParams = params }
         }
         val attribution = TextView(activity).apply {
-            text = android.text.Html.fromHtml("<a href='https://www.openstreetmap.org/copyright'>© OpenStreetMap contributors</a> · <a href='https://openmaptiles.org/'>© OpenMapTiles</a> · <a href='https://openfreemap.org/'>OpenFreeMap</a><br><a href='https://opendatacommons.org/licenses/odbl/1-0/'>ODbL 1.0</a>",android.text.Html.FROM_HTML_MODE_LEGACY)
+            text = android.text.Html.fromHtml("<a href='https://www.openstreetmap.org/copyright'>© OpenStreetMap contributors</a> · <a href='https://openmaptiles.org/'>© OpenMapTiles</a> · <a href='https://openfreemap.org/'>OpenFreeMap</a><br><a href='https://opendatacommons.org/licenses/odbl/1-0/'>ODbL 1.0</a> · <a href='https://www.openstreetmap.org/fixthemap'>Sửa bản đồ</a> · <a href='https://routing.openstreetmap.de/about.html'>OSRM/FOSSGIS</a>",android.text.Html.FROM_HTML_MODE_LEGACY)
             movementMethod = android.text.method.LinkMovementMethod.getInstance()
             setLinkTextColor(Color.WHITE)
             textSize = 10f; setTextColor(Color.WHITE); setBackgroundColor(0xDD142C3C.toInt())
         }
         view.addView(attribution, FrameLayout.LayoutParams(-1,-2,Gravity.BOTTOM))
+        navigation = NavigationPanel(activity,this)
         if (!preferences.getBoolean("privacy_seen", false)) {
             AlertDialog.Builder(activity).setTitle("Bản đồ Hybrid")
-                .setMessage("AUTO dùng OpenFreeMap khi có mạng. Dịch vụ nhận vùng bản đồ bạn đang xem để trả tile, có thể trùng vị trí xe khi bật theo xe. GPS và hành trình được xử lý, lưu tại máy; không tải hành trình lên mạng. OFFLINE chặn mọi HTTP và chỉ dùng gói đã cài.")
+                .setMessage("AUTO dùng OpenFreeMap khi có mạng. Dịch vụ nhận vùng bản đồ bạn đang xem để trả tile, có thể trùng vị trí xe khi bật theo xe. GPS và hành trình được xử lý, lưu tại máy; không tải hành trình lên mạng. OFFLINE bản đồ chặn HTTP bản đồ và chỉ dùng gói đã cài. Định tuyến/tìm online có nguồn riêng và cần đồng ý trước khi gửi.")
                 .setPositiveButton("Đã hiểu") { _, _ -> preferences.edit().putBoolean("privacy_seen",true).apply() }
                 .setNegativeButton("Dùng OFFLINE") { _, _ -> preferences.edit().putBoolean("privacy_seen",true).apply(); setMode(MapMode.OFFLINE) }.show()
         }
@@ -183,8 +197,9 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
             }
             ready.addOnMapLongClickListener { point ->
                 destination = point
-                AlertDialog.Builder(activity).setTitle("Điểm đã chọn").setMessage("Đã chọn điểm trên bản đồ. Tính tuyến và dẫn đường chưa được triển khai.")
-                    .setPositiveButton("Lưu yêu thích") { _, _ -> savePlace(point) }.setNegativeButton("Đóng",null).show()
+                AlertDialog.Builder(activity).setTitle("Điểm đã chọn")
+                    .setPositiveButton("Chọn cho tuyến") { _, _ -> navigation.select(RoutePoint(point.latitude,point.longitude),"Điểm trên bản đồ") }
+                    .setNeutralButton("Lưu yêu thích") { _, _ -> savePlace(point) }.setNegativeButton("Đóng",null).show()
                 true
             }
             if (saved == null) ready.cameraPosition = CameraPosition.Builder().target(LatLng(16.0,106.0)).zoom(4.5).build()
@@ -283,6 +298,7 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
             style.addImage("vehicle-arrow", arrow())
             style.addSource(GeoJsonSource("vehicle", FeatureCollection.fromFeatures(emptyArray<Feature>())))
             style.addLayer(SymbolLayer("vehicle-layer","vehicle").withProperties(iconImage("vehicle-arrow"),iconAllowOverlap(true),iconIgnorePlacement(true),iconRotationAlignment("map"),iconRotate(get("bearing"))))
+            renderRoute()
             map!!.cameraPosition = camera
             updateLocation(location)
         }
@@ -316,6 +332,7 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
     }
     fun updateLocation(fix: Location?) {
         location = fix
+        navigation.updateLocation(fix)
         val features = if (fix == null) emptyArray() else arrayOf(Feature.fromGeometry(Point.fromLngLat(fix.longitude,fix.latitude)).apply {
             addNumberProperty("bearing",if (fix.hasBearing() && fix.hasSpeed() && fix.speed >= 2f) fix.bearing else 0)
         })
@@ -372,6 +389,37 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
     private fun savePlace(point: LatLng) {
         rememberPlace(point,"Điểm đã chọn","",favorite=true)
     }
+    fun markDestination(point: RoutePoint) { destination=LatLng(point.latitude,point.longitude); renderRoute() }
+    fun displayRoute(route: RouteResult?, fit: Boolean) {
+        currentRoute=route; if (route == null) destination=null
+        renderRoute()
+        if (fit && route != null) {
+            follow=false; refreshFollow()
+            val bounds=org.maplibre.android.geometry.LatLngBounds.Builder().includes(route.geometry.map { LatLng(it.latitude,it.longitude) }).build()
+            map?.animateCamera(CameraUpdateFactory.newLatLngBounds(bounds,dp(45),dp(60),dp(155),dp(180)))
+        }
+    }
+    private fun renderRoute() {
+        val style=map?.style ?: return
+        if (style.getSource("route74")==null) {
+            style.addSource(GeoJsonSource("route74",FeatureCollection.fromFeatures(emptyArray<Feature>())))
+            style.addLayerBelow(LineLayer("route74-casing","route74").withProperties(lineColor("#ffffff"),lineWidth(9f),lineOpacity(0.95f)),"vehicle-layer")
+            style.addLayerBelow(LineLayer("route74-line","route74").withProperties(lineColor("#1677ff"),lineWidth(6f)),"vehicle-layer")
+            style.addSource(GeoJsonSource("route74-points",FeatureCollection.fromFeatures(emptyArray<Feature>())))
+            style.addLayerBelow(CircleLayer("route74-endpoints","route74-points").withProperties(circleColor("#0b70ff"),circleRadius(7f),circleStrokeColor("#ffffff"),circleStrokeWidth(3f)),"vehicle-layer")
+        }
+        val r=currentRoute
+        val lines=if (r==null) emptyArray() else arrayOf(Feature.fromGeometry(LineString.fromLngLats(r.geometry.map { Point.fromLngLat(it.longitude,it.latitude) })))
+        style.getSourceAs<GeoJsonSource>("route74")?.setGeoJson(FeatureCollection.fromFeatures(lines))
+        val points=if (r!=null) listOf(r.geometry.first(),r.geometry.last()) else destination?.let { listOf(RoutePoint(it.latitude,it.longitude)) }.orEmpty()
+        style.getSourceAs<GeoJsonSource>("route74-points")?.setGeoJson(FeatureCollection.fromFeatures(points.map { Feature.fromGeometry(Point.fromLngLat(it.longitude,it.latitude)) }))
+    }
+    fun navigationFollow(enabled: Boolean) { follow=enabled; headingUp=enabled; firstGpsCenter=true; refreshFollow(); headingButton.text=if(enabled) "Hướng xe ở trên" else "Bắc ở trên"; center() }
+    fun rememberOnlinePlace(point: RoutePoint,label: String,query: String) {
+        val latLng=LatLng(point.latitude,point.longitude); follow=false; refreshFollow()
+        map?.cameraPosition=CameraPosition.Builder().target(latLng).zoom(15.0).build()
+        rememberPlace(latLng,label,query)
+    }
     private fun rememberPlace(point: LatLng, label: String, query: String, favorite: Boolean = false) {
         val key = if (favorite) "favorites" else "history"
         val values = JSONArray(preferences.getString(key,"[]"))
@@ -390,12 +438,18 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
         AlertDialog.Builder(activity).setTitle("Yêu thích và lịch sử cục bộ").setItems(labels.toTypedArray()) { _, i ->
             val p = all.getJSONArray(i); follow = false; refreshFollow()
             map?.cameraPosition = CameraPosition.Builder().target(LatLng(p.getDouble(1),p.getDouble(0))).zoom(15.0).build()
+            navigation.select(RoutePoint(p.getDouble(1),p.getDouble(0)),p.optString(2,"Điểm đã lưu"))
         }.setNegativeButton("Đóng",null).show()
     }
     fun showSearch() {
+        AlertDialog.Builder(activity).setTitle("Tìm kiếm điểm đến").setItems(arrayOf("Tìm offline / tọa độ","Tìm online toàn Việt Nam","Lịch sử / yêu thích")) { _,i ->
+            when(i) { 0 -> showLocalSearch(); 1 -> navigation.onlineSearch(); else -> showSavedPlaces() }
+        }.setNegativeButton("Đóng",null).show()
+    }
+    fun showLocalSearch() {
         val request = ++searchGeneration
         val input = android.widget.EditText(activity).apply { hint = "Tên đường, địa điểm hoặc vĩ độ, kinh độ"; setSingleLine() }
-        AlertDialog.Builder(activity).setTitle("Tìm điểm • trên máy").setMessage("Tìm tên có dấu/không dấu trong gói offline đang chọn. Tọa độ dùng được ở mọi vùng. Chưa có tìm số nhà hoặc tính tuyến; không gửi truy vấn/vị trí lên mạng.")
+        AlertDialog.Builder(activity).setTitle("Tìm điểm • trên máy").setMessage("Tìm tên trong gói offline đang chọn hoặc tọa độ ở mọi vùng. Điểm đại diện không phải địa chỉ số nhà đã xác minh. Không gửi truy vấn/vị trí lên mạng.")
             .setView(input).setPositiveButton("Tìm") { _, _ ->
                 val query = input.text.toString().trim().take(120)
                 val numbers = query.split(',').map { it.trim().toDoubleOrNull() }
@@ -404,6 +458,7 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
                         val point = LatLng(numbers[0]!!,numbers[1]!!); follow = false; refreshFollow()
                         map?.cameraPosition = CameraPosition.Builder().target(point).zoom(13.0).build()
                         rememberPlace(point,"Tọa độ đã tìm",query)
+                        navigation.select(RoutePoint(point.latitude,point.longitude),"Tọa độ đã chọn")
                     } else android.widget.Toast.makeText(activity,"Tọa độ không hợp lệ",android.widget.Toast.LENGTH_SHORT).show()
                 } else {
                     val pack = selected
@@ -428,6 +483,7 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
                                             follow = false; refreshFollow()
                                             map?.cameraPosition = CameraPosition.Builder().target(point).zoom(15.0).build()
                                             rememberPlace(point,hit.name,query)
+                                            navigation.select(RoutePoint(hit.latitude,hit.longitude),hit.name)
                                         }.setNegativeButton("Đóng",null).show()
                                     }
                                 }
@@ -443,14 +499,16 @@ class HybridMapPanel(private val activity: Activity, saved: Bundle?) {
         .put("installed_map_packages",packages.size).put("map_package",selected?.key ?: JSONObject.NULL).put("rendered_frames",renderedFrames)
         .put("style_load_ms",mapLoadMillis ?: JSONObject.NULL).put("follow",follow).put("heading_up",headingUp).put("dark",dark)
         .put("last_local_search_ms",lastSearchMillis ?: JSONObject.NULL).put("search_rows",selected?.meta?.optLong("search_rows",0) ?: 0)
+        .put("navigation",navigation.diagnostics())
     fun onStart() { mapView.onStart(); started = true; handler.post(tick) }
     fun onResume() { mapView.onResume() }
     fun onPause() { mapView.onPause() }
-    fun onStop() { started = false; searchGeneration++; handler.removeCallbacks(tick); mapView.onStop() }
+    fun onStop() { started = false; searchGeneration++; navigation.onStop(); handler.removeCallbacks(tick); mapView.onStop() }
     fun onLowMemory() { mapView.onLowMemory() }
     fun save(bundle: Bundle) { val state = Bundle(); mapView.onSaveInstanceState(state); bundle.putBundle("map_state",state) }
     fun onDestroy() {
         destroyed = true; started = false; handler.removeCallbacksAndMessages(null)
+        navigation.onDestroy()
         externalAllowed.set(false)
         http.dispatcher.cancelAll(); worker.shutdown(); mapView.onDestroy(); HttpRequestUtil.setOkHttpClient(null)
     }

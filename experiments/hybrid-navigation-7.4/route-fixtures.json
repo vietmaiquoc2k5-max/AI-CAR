@@ -1,0 +1,422 @@
+[
+  {
+    "id": "hcm-01",
+    "start_label": "Nguyễn Thị Huê",
+    "end_label": "Đường Lê Lợi",
+    "start": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "end": [
+      10.8939545,
+      106.5862426
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-02",
+    "start_label": "Đường Lê Lợi",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.8939545,
+      106.5862426
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-03",
+    "start_label": "Hẻm 2 Hàm Nghi",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.7715752,
+      106.7048748
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-04",
+    "start_label": "Hẻm 380 Nam Kỳ Khởi Nghĩa",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.790760400000002,
+      106.68362719999999
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-05",
+    "start_label": "Hẻm 256 Pasteur",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.7867575,
+      106.6895419
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-06",
+    "start_label": "Đường Đồng Khởi",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.7743034,
+      106.7049691
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-07",
+    "start_label": "Đường Nguyễn Thị Minh Khai",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.766112100000003,
+      106.6824047
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-08",
+    "start_label": "Hẻm 702 Điện Biên Phủ",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.7701753,
+      106.6745902
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-09",
+    "start_label": "Hẻm 1570 Võ Văn Kiệt",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.7401758,
+      106.64177190000001
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-10",
+    "start_label": "Mai Chí Thọ",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.7910782,
+      106.7516404
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-11",
+    "start_label": "Nguyễn Văn Linh",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.7335927,
+      106.7234876
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-12",
+    "start_label": "Hẻm 763/2/14 Trường Chinh",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.8112623,
+      106.6324489
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-13",
+    "start_label": "Đường 20 Cộng Hòa",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.804051400000002,
+      106.6528102
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-14",
+    "start_label": "Hẻm 109 Hoàng Văn Thụ",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.799165800000003,
+      106.67680489999998
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-15",
+    "start_label": "Hẻm 535 Phạm Văn Đồng",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.8240827,
+      106.70428560000002
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-16",
+    "start_label": "Song Hành Võ Nguyên Giáp",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.800638800000002,
+      106.73057759999999
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-17",
+    "start_label": "Đường Nguyễn Văn Trỗi",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.793399100000002,
+      106.6793546
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-18",
+    "start_label": "Hẻm 281/60-62 Lê Văn Sỹ",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.7927371,
+      106.6661387
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-19",
+    "start_label": "Đường Đinh Tiên Hoàng",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.792810200000002,
+      106.6959024
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-20",
+    "start_label": "Cầu vượt Nguyễn Hữu Cảnh",
+    "end_label": "Nguyễn Thị Huê",
+    "start": [
+      10.797645,
+      106.72063359999999
+    ],
+    "end": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-21",
+    "start_label": "Nguyễn Thị Huê",
+    "end_label": "Hẻm 702 Điện Biên Phủ",
+    "start": [
+      10.845619199999998,
+      106.60722449999999
+    ],
+    "end": [
+      10.7701753,
+      106.6745902
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-22",
+    "start_label": "Đường Lê Lợi",
+    "end_label": "Hẻm 1570 Võ Văn Kiệt",
+    "start": [
+      10.8939545,
+      106.5862426
+    ],
+    "end": [
+      10.7401758,
+      106.64177190000001
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-23",
+    "start_label": "Hẻm 2 Hàm Nghi",
+    "end_label": "Mai Chí Thọ",
+    "start": [
+      10.7715752,
+      106.7048748
+    ],
+    "end": [
+      10.7910782,
+      106.7516404
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-24",
+    "start_label": "Hẻm 380 Nam Kỳ Khởi Nghĩa",
+    "end_label": "Nguyễn Văn Linh",
+    "start": [
+      10.790760400000002,
+      106.68362719999999
+    ],
+    "end": [
+      10.7335927,
+      106.7234876
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "hcm-25",
+    "start_label": "Hẻm 256 Pasteur",
+    "end_label": "Hẻm 763/2/14 Trường Chinh",
+    "start": [
+      10.7867575,
+      106.6895419
+    ],
+    "end": [
+      10.8112623,
+      106.6324489
+    ],
+    "scope": "Public OSM representative road points; not GPS or restriction oracle"
+  },
+  {
+    "id": "vn-01",
+    "start_label": "Hanoi A",
+    "end_label": "Hanoi B",
+    "start": [
+      21.0283,
+      105.852
+    ],
+    "end": [
+      21.035,
+      105.843
+    ],
+    "scope": "Public planning fixture; route restrictions require separate oracle"
+  },
+  {
+    "id": "vn-02",
+    "start_label": "Da Nang A",
+    "end_label": "Da Nang B",
+    "start": [
+      16.066,
+      108.223
+    ],
+    "end": [
+      16.058,
+      108.223
+    ],
+    "scope": "Public planning fixture; route restrictions require separate oracle"
+  },
+  {
+    "id": "vn-03",
+    "start_label": "Nha Trang A",
+    "end_label": "Nha Trang B",
+    "start": [
+      12.242,
+      109.196
+    ],
+    "end": [
+      12.251,
+      109.196
+    ],
+    "scope": "Public planning fixture; route restrictions require separate oracle"
+  },
+  {
+    "id": "vn-04",
+    "start_label": "HCM-Bien Hoa A",
+    "end_label": "HCM-Bien Hoa B",
+    "start": [
+      10.7756,
+      106.7038
+    ],
+    "end": [
+      10.948,
+      106.823
+    ],
+    "scope": "Public planning fixture; route restrictions require separate oracle"
+  },
+  {
+    "id": "vn-05",
+    "start_label": "HCM-Vung Tau A",
+    "end_label": "HCM-Vung Tau B",
+    "start": [
+      10.7756,
+      106.7038
+    ],
+    "end": [
+      10.345,
+      107.084
+    ],
+    "scope": "Public planning fixture; route restrictions require separate oracle"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "pbf_sha256": "fc36f230256fd4976afb099940aef5ae3c1879baf64dc5993f89847ecfa64c07",
+  "scope": "Vietnam snapshot tag inventory only, not restriction-validation fixtures",
+  "relation_restriction_keys": {
+    "restriction": 2613,
+    "restriction:conditional": 1384,
+    "restriction:motorcar:conditional": 5,
+    "restriction:motorcar": 10,
+    "restriction:taxi:conditional": 18,
+    "restriction:motorcycle": 3,
+    "restriction:coach": 1,
+    "restriction:hgv": 1
+  },
+  "highway_tag_counts": {
+    "bridge": 138438,
+    "layer": 142609,
+    "oneway": 90779,
+    "motor_vehicle:conditional": 519,
+    "access": 20419,
+    "motorcar": 28501,
+    "motor_vehicle": 10947,
+    "access:conditional": 24,
+    "motorcar:conditional": 84,
+    "tunnel": 4243
+  },
+  "public_conditional_examples": [
+    {
+      "osm_relation_id": 2922023,
+      "key": "restriction:conditional",
+      "value": "no_left_turn @ (16:00-18:00)"
+    },
+    {
+      "osm_relation_id": 2993780,
+      "key": "restriction:conditional",
+      "value": "no_left_turn @ (06:00-09:00,16:00-19:00)"
+    },
+    {
+      "osm_relation_id": 3009199,
+      "key": "restriction:conditional",
+      "value": "no_left_turn @ (06:00-09:00,16:00-20:00)"
+    },
+    {
+      "osm_relation_id": 3581768,
+      "key": "restriction:conditional",
+      "value": "no_left_turn @ (06:00-22:00)"
+    },
+    {
+      "osm_relation_id": 9653734,
+      "key": "restriction:conditional",
+      "value": "no_left_turn @ (06:00-22:00)"
+    }
+  ],
+  "routing_restriction_correctness_validated": false
+}

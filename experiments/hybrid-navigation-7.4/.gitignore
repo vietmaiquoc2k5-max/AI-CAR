@@ -1,0 +1,7 @@
+data/
+output/private/
+output/*.log
+output/*.zip
+output/*.apk
+output/*.rd5
+output/*.jar

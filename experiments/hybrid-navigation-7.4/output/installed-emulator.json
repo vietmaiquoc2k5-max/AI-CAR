@@ -1,0 +1,6 @@
+{
+  "kind": "emulator",
+  "abi": "x86_64",
+  "installed_apk_sha256": "fa5bed00213fe2b36c5af13918d27489713abd169b5016f6d0babfe0044bd4d5",
+  "matches_audited_build": true
+}

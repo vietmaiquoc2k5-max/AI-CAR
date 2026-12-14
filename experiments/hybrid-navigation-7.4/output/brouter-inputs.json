@@ -1,0 +1,21 @@
+{
+  "engine": "BRouter",
+  "version": "1.7.10",
+  "source_sha256": "6895a2607ca9c477797996f152455c9c9529135cad5748dfebdc1b9d65ade1ec",
+  "license": "MIT",
+  "java_sources": 101,
+  "jar_bytes": 264843,
+  "jar_sha256": "86a8007248225ea391e0cc4f5282a2812ac0ddcff30fabf2570a5ee0231bc388",
+  "graph": "E105_N10.rd5",
+  "graph_bbox": [
+    105,
+    10,
+    110,
+    15
+  ],
+  "graph_bytes": 36005066,
+  "graph_sha256": "875b1afcb7ee5c1f77d239c9743f2f5fb59179a08a68c6c867a2f6ce3bf66470",
+  "graph_source": "https://brouter.de/brouter/segments4/",
+  "graph_license": "OSM ODbL 1.0",
+  "operational_offline_enabled": false
+}

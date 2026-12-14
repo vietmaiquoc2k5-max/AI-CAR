@@ -1,0 +1,38 @@
+{
+  "artifacts": {
+    "x86_64": {
+      "apk": "ai-car-hybrid-7.4-x86_64-debug.apk",
+      "sha256": "fa5bed00213fe2b36c5af13918d27489713abd169b5016f6d0babfe0044bd4d5",
+      "bytes": 103713984,
+      "graph_in_product": false,
+      "brouter_in_product": false
+    },
+    "arm64-v8a": {
+      "apk": "ai-car-hybrid-7.4-arm64-v8a-debug.apk",
+      "sha256": "e4ff0a0c1393b3ffbc2102ce70eb4c0bca49842142093f93d2b98451a4051d69",
+      "bytes": 103390030,
+      "graph_in_product": false,
+      "brouter_in_product": false
+    }
+  },
+  "identical_dex_across_abis": true,
+  "data_hashes_unchanged": true,
+  "source_sha256": {
+    "app/src/main/java/com/aidrive/gpspilot72/HybridMapPanel.kt": "5da2fb62b57067dbf0f867212898f1aa6a5f01870f9cbeea58774a77ddaaf218",
+    "app/src/main/java/com/aidrive/gpspilot72/HybridPolicy.kt": "74448b3d6e8d22eb3d1fde2a889d251cc9735077ddcc65a4dee8349dc7152501",
+    "app/src/main/java/com/aidrive/gpspilot72/MainActivity.kt": "d3e596c82213aed5ffddf5afc408ec2f7d1fcfedfe1c4db6f9886ef0f46ac183",
+    "app/src/main/java/com/aidrive/gpspilot72/MapPackageStore.kt": "e241dfc16b1633a0201f0b4a442d213ee5793877e915c46e7b72487f42b14e1f",
+    "app/src/main/java/com/aidrive/gpspilot72/NavigationContracts.kt": "40e5cbc484719af7110bd58610a130b91867ccf7af2c38b1392631533eb1da57",
+    "app/src/main/java/com/aidrive/gpspilot72/NavigationPanel.kt": "9160103e2dcacf87cad104c86ae41b1d4b87385a1c7d48297e700f2d5e693b48",
+    "app/src/main/java/com/aidrive/gpspilot72/NavigationProgress.kt": "6cda6680def6bdca9b802ce1bdc19f32df8196f0a9c46c7cb0503aeb4ade0604",
+    "app/src/main/java/com/aidrive/gpspilot72/OfflinePlaceSearch.kt": "48efaeeb4b0794d4375fef466a41f345e74c82e1078a55417be663fce5e3e6af",
+    "app/src/main/java/com/aidrive/gpspilot72/OnlineNavigationServices.kt": "3fa9e532371e8e123092d1da9bf0b536befceeb99f3dd309515b8012cf425c5b",
+    "app/src/main/java/com/aidrive/gpspilot72/PackageStore.kt": "062c83a0b7d5d5ad044458067cb99ab2a2e928d6e766a6b6ae22578bb143e9f3",
+    "app/src/main/java/com/aidrive/gpspilot72/PilotPolicy.kt": "6f16f7c33fd09bbb6472123ffbbca6c1fa351aedecb1dd26a55018d58bf58937",
+    "app/src/main/java/com/aidrive/gpspilot72/RegionCatalogue.kt": "3ac9940fd4cc462bc6ddcae77234c60f590b0a236a036b9509b07eb7d0e6ee88",
+    "app/src/main/java/com/aidrive/gpspilot72/RoadDatabase.kt": "5b2e56aa830fba1b329d2855e6f44db1415b14ec54365e1ee73cc688953e4d7c",
+    "app/src/main/java/com/aidrive/gpspilot72/SearchText.kt": "66bda9e4b0d2f4384e03c6cefe5cec9fbb5604a5ceb8a412f395bdd512aef93b",
+    "app/src/main/java/com/aidrive/gpspilot72/TripLogger.kt": "642b18d48159ece88aa1ea36b4a3a434cf0e3723e30dbe7e6039fdb63964b542",
+    "app/src/main/java/com/aidrive/gpspilot72/VietnameseVoiceTest.kt": "357fe1c37d2a2e06076a63c49f74b38fa1c033a9cfb39aaaf58afd650eac393a"
+  }
+}
