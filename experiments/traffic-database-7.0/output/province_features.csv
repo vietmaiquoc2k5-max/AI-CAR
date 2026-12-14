@@ -1,0 +1,315 @@
+﻿province,kind,count
+UNLOCATED,enforcement_unknown,2
+UNLOCATED,turn_restriction,28
+Thành phố Bắc Ninh,access_or_dimension,2205
+Thành phố Bắc Ninh,barrier,1054
+Thành phố Bắc Ninh,oneway,3033
+Thành phố Bắc Ninh,overtaking,12
+Thành phố Bắc Ninh,speed_camera,3
+Thành phố Bắc Ninh,speed_limit,924
+Thành phố Bắc Ninh,speed_limit_qualified,135
+Thành phố Bắc Ninh,surveillance_unknown,21
+Thành phố Bắc Ninh,traffic_sign,145
+Thành phố Bắc Ninh,traffic_signals,512
+Thành phố Bắc Ninh,turn_restriction,480
+Thành phố Cần Thơ,access_or_dimension,1236
+Thành phố Cần Thơ,barrier,312
+Thành phố Cần Thơ,oneway,2203
+Thành phố Cần Thơ,speed_limit,925
+Thành phố Cần Thơ,speed_limit_qualified,7
+Thành phố Cần Thơ,surveillance_unknown,7
+Thành phố Cần Thơ,traffic_sign,4
+Thành phố Cần Thơ,traffic_signals,98
+Thành phố Cần Thơ,turn_restriction,43
+Thành phố Huế,access_or_dimension,490
+Thành phố Huế,barrier,305
+Thành phố Huế,oneway,1227
+Thành phố Huế,overtaking,2
+Thành phố Huế,speed_limit,579
+Thành phố Huế,speed_limit_qualified,36
+Thành phố Huế,surveillance_unknown,6
+Thành phố Huế,traffic_signals,23
+Thành phố Huế,turn_restriction,15
+Thành phố Hà Nội,access_or_dimension,25609
+Thành phố Hà Nội,barrier,18118
+Thành phố Hà Nội,oneway,15853
+Thành phố Hà Nội,overtaking,232
+Thành phố Hà Nội,speed_camera,1
+Thành phố Hà Nội,speed_limit,14119
+Thành phố Hà Nội,speed_limit_qualified,701
+Thành phố Hà Nội,stop,1
+Thành phố Hà Nội,surveillance_unknown,44
+Thành phố Hà Nội,traffic_sign,182
+Thành phố Hà Nội,traffic_signals,1316
+Thành phố Hà Nội,turn_restriction,1224
+Thành phố Hải Phòng,access_or_dimension,1343
+Thành phố Hải Phòng,barrier,558
+Thành phố Hải Phòng,oneway,3743
+Thành phố Hải Phòng,overtaking,2
+Thành phố Hải Phòng,speed_limit,1456
+Thành phố Hải Phòng,speed_limit_qualified,97
+Thành phố Hải Phòng,surveillance_unknown,3
+Thành phố Hải Phòng,traffic_sign,3
+Thành phố Hải Phòng,traffic_signals,165
+Thành phố Hải Phòng,turn_restriction,106
+Thành phố Hồ Chí Minh,access_or_dimension,21993
+Thành phố Hồ Chí Minh,barrier,8658
+Thành phố Hồ Chí Minh,give_way,4
+Thành phố Hồ Chí Minh,oneway,17761
+Thành phố Hồ Chí Minh,overtaking,45
+Thành phố Hồ Chí Minh,speed_limit,7121
+Thành phố Hồ Chí Minh,speed_limit_qualified,2689
+Thành phố Hồ Chí Minh,stop,4
+Thành phố Hồ Chí Minh,surveillance_unknown,32
+Thành phố Hồ Chí Minh,traffic_sign,48
+Thành phố Hồ Chí Minh,traffic_signals,3577
+Thành phố Hồ Chí Minh,turn_restriction,1597
+Thành phố Quảng Ninh,access_or_dimension,908
+Thành phố Quảng Ninh,barrier,656
+Thành phố Quảng Ninh,oneway,2997
+Thành phố Quảng Ninh,speed_limit,1102
+Thành phố Quảng Ninh,speed_limit_qualified,1283
+Thành phố Quảng Ninh,surveillance_unknown,3
+Thành phố Quảng Ninh,traffic_sign,125
+Thành phố Quảng Ninh,traffic_signals,46
+Thành phố Quảng Ninh,turn_restriction,30
+Thành phố Đà Nẵng,access_or_dimension,7273
+Thành phố Đà Nẵng,barrier,986
+Thành phố Đà Nẵng,give_way,1
+Thành phố Đà Nẵng,oneway,4461
+Thành phố Đà Nẵng,overtaking,4
+Thành phố Đà Nẵng,speed_limit,3400
+Thành phố Đà Nẵng,speed_limit_qualified,303
+Thành phố Đà Nẵng,surveillance_unknown,12
+Thành phố Đà Nẵng,traffic_signals,537
+Thành phố Đà Nẵng,turn_restriction,91
+Thành phố Đồng Nai,access_or_dimension,2021
+Thành phố Đồng Nai,barrier,3327
+Thành phố Đồng Nai,give_way,14
+Thành phố Đồng Nai,oneway,4198
+Thành phố Đồng Nai,overtaking,32
+Thành phố Đồng Nai,speed_camera,2
+Thành phố Đồng Nai,speed_enforcement,2
+Thành phố Đồng Nai,speed_limit,2120
+Thành phố Đồng Nai,speed_limit_qualified,196
+Thành phố Đồng Nai,surveillance_unknown,4
+Thành phố Đồng Nai,traffic_sign,53
+Thành phố Đồng Nai,traffic_signals,343
+Thành phố Đồng Nai,turn_restriction,89
+Tỉnh An Giang,access_or_dimension,743
+Tỉnh An Giang,barrier,595
+Tỉnh An Giang,oneway,1617
+Tỉnh An Giang,speed_limit,673
+Tỉnh An Giang,speed_limit_qualified,23
+Tỉnh An Giang,stop,1
+Tỉnh An Giang,surveillance_unknown,3
+Tỉnh An Giang,traffic_sign,3
+Tỉnh An Giang,traffic_signals,16
+Tỉnh An Giang,turn_restriction,13
+Tỉnh Cao Bằng,access_or_dimension,83
+Tỉnh Cao Bằng,barrier,155
+Tỉnh Cao Bằng,oneway,272
+Tỉnh Cao Bằng,speed_limit,87
+Tỉnh Cao Bằng,speed_limit_qualified,14
+Tỉnh Cao Bằng,traffic_signals,9
+Tỉnh Cà Mau,access_or_dimension,239
+Tỉnh Cà Mau,barrier,130
+Tỉnh Cà Mau,oneway,747
+Tỉnh Cà Mau,speed_limit,242
+Tỉnh Cà Mau,surveillance_unknown,1
+Tỉnh Gia Lai,access_or_dimension,840
+Tỉnh Gia Lai,barrier,251
+Tỉnh Gia Lai,oneway,2515
+Tỉnh Gia Lai,overtaking,4
+Tỉnh Gia Lai,speed_limit,1022
+Tỉnh Gia Lai,traffic_signals,118
+Tỉnh Gia Lai,turn_restriction,15
+Tỉnh Hà Tĩnh,access_or_dimension,290
+Tỉnh Hà Tĩnh,barrier,121
+Tỉnh Hà Tĩnh,oneway,1046
+Tỉnh Hà Tĩnh,overtaking,2
+Tỉnh Hà Tĩnh,speed_limit,633
+Tỉnh Hà Tĩnh,speed_limit_qualified,2
+Tỉnh Hà Tĩnh,turn_restriction,1
+Tỉnh Hưng Yên,access_or_dimension,528
+Tỉnh Hưng Yên,barrier,633
+Tỉnh Hưng Yên,oneway,2136
+Tỉnh Hưng Yên,speed_camera,7
+Tỉnh Hưng Yên,speed_enforcement,1
+Tỉnh Hưng Yên,speed_limit,746
+Tỉnh Hưng Yên,speed_limit_qualified,194
+Tỉnh Hưng Yên,surveillance_unknown,11
+Tỉnh Hưng Yên,traffic_sign,25
+Tỉnh Hưng Yên,traffic_signals,78
+Tỉnh Hưng Yên,turn_restriction,28
+Tỉnh Khánh Hòa,access_or_dimension,1535
+Tỉnh Khánh Hòa,barrier,673
+Tỉnh Khánh Hòa,oneway,2564
+Tỉnh Khánh Hòa,speed_camera,28
+Tỉnh Khánh Hòa,speed_enforcement,24
+Tỉnh Khánh Hòa,speed_limit,1323
+Tỉnh Khánh Hòa,speed_limit_qualified,187
+Tỉnh Khánh Hòa,stop,5
+Tỉnh Khánh Hòa,surveillance_unknown,11
+Tỉnh Khánh Hòa,traffic_sign,22
+Tỉnh Khánh Hòa,traffic_signals,118
+Tỉnh Khánh Hòa,turn_restriction,52
+Tỉnh Lai Châu,access_or_dimension,42
+Tỉnh Lai Châu,barrier,38
+Tỉnh Lai Châu,oneway,177
+Tỉnh Lai Châu,speed_limit,13
+Tỉnh Lai Châu,traffic_sign,2
+Tỉnh Lào Cai,access_or_dimension,669
+Tỉnh Lào Cai,barrier,91
+Tỉnh Lào Cai,oneway,919
+Tỉnh Lào Cai,overtaking,20
+Tỉnh Lào Cai,speed_limit,368
+Tỉnh Lào Cai,speed_limit_qualified,12
+Tỉnh Lào Cai,surveillance_unknown,1
+Tỉnh Lào Cai,traffic_sign,1
+Tỉnh Lào Cai,traffic_signals,11
+Tỉnh Lào Cai,turn_restriction,8
+Tỉnh Lâm Đồng,access_or_dimension,1520
+Tỉnh Lâm Đồng,barrier,709
+Tỉnh Lâm Đồng,oneway,1952
+Tỉnh Lâm Đồng,overtaking,5
+Tỉnh Lâm Đồng,speed_limit,624
+Tỉnh Lâm Đồng,speed_limit_qualified,133
+Tỉnh Lâm Đồng,surveillance_unknown,5
+Tỉnh Lâm Đồng,traffic_sign,2
+Tỉnh Lâm Đồng,traffic_signals,108
+Tỉnh Lâm Đồng,turn_restriction,39
+Tỉnh Lạng Sơn,access_or_dimension,346
+Tỉnh Lạng Sơn,barrier,105
+Tỉnh Lạng Sơn,oneway,618
+Tỉnh Lạng Sơn,speed_limit,511
+Tỉnh Lạng Sơn,speed_limit_qualified,31
+Tỉnh Lạng Sơn,traffic_signals,1
+Tỉnh Lạng Sơn,turn_restriction,10
+Tỉnh Nghệ An,access_or_dimension,774
+Tỉnh Nghệ An,barrier,157
+Tỉnh Nghệ An,oneway,1188
+Tỉnh Nghệ An,overtaking,2
+Tỉnh Nghệ An,speed_limit,524
+Tỉnh Nghệ An,speed_limit_qualified,5
+Tỉnh Nghệ An,traffic_sign,17
+Tỉnh Nghệ An,traffic_signals,17
+Tỉnh Nghệ An,turn_restriction,1
+Tỉnh Ninh Bình,access_or_dimension,474
+Tỉnh Ninh Bình,barrier,156
+Tỉnh Ninh Bình,oneway,2598
+Tỉnh Ninh Bình,speed_limit,1043
+Tỉnh Ninh Bình,speed_limit_qualified,62
+Tỉnh Ninh Bình,surveillance_unknown,2
+Tỉnh Ninh Bình,traffic_sign,2
+Tỉnh Ninh Bình,traffic_signals,50
+Tỉnh Ninh Bình,turn_restriction,8
+Tỉnh Phú Thọ,access_or_dimension,2536
+Tỉnh Phú Thọ,barrier,151
+Tỉnh Phú Thọ,oneway,2320
+Tỉnh Phú Thọ,overtaking,1
+Tỉnh Phú Thọ,speed_limit,456
+Tỉnh Phú Thọ,speed_limit_qualified,4
+Tỉnh Phú Thọ,surveillance_unknown,1
+Tỉnh Phú Thọ,traffic_sign,110
+Tỉnh Phú Thọ,traffic_signals,343
+Tỉnh Phú Thọ,turn_restriction,7
+Tỉnh Quảng Ngãi,access_or_dimension,492
+Tỉnh Quảng Ngãi,barrier,187
+Tỉnh Quảng Ngãi,oneway,1543
+Tỉnh Quảng Ngãi,speed_limit,728
+Tỉnh Quảng Ngãi,traffic_signals,34
+Tỉnh Quảng Ngãi,turn_restriction,9
+Tỉnh Quảng Trị,access_or_dimension,226
+Tỉnh Quảng Trị,barrier,230
+Tỉnh Quảng Trị,oneway,1949
+Tỉnh Quảng Trị,overtaking,7
+Tỉnh Quảng Trị,speed_limit,1897
+Tỉnh Quảng Trị,speed_limit_qualified,122
+Tỉnh Quảng Trị,surveillance_unknown,113
+Tỉnh Quảng Trị,traffic_sign,18
+Tỉnh Quảng Trị,traffic_signals,167
+Tỉnh Quảng Trị,turn_restriction,5
+Tỉnh Sơn La,access_or_dimension,77
+Tỉnh Sơn La,barrier,26
+Tỉnh Sơn La,oneway,129
+Tỉnh Sơn La,speed_limit,61
+Tỉnh Sơn La,speed_limit_qualified,16
+Tỉnh Sơn La,traffic_signals,13
+Tỉnh Thanh Hóa,access_or_dimension,1150
+Tỉnh Thanh Hóa,barrier,129
+Tỉnh Thanh Hóa,oneway,1624
+Tỉnh Thanh Hóa,speed_limit,673
+Tỉnh Thanh Hóa,speed_limit_qualified,34
+Tỉnh Thanh Hóa,surveillance_unknown,9
+Tỉnh Thanh Hóa,traffic_signals,73
+Tỉnh Thanh Hóa,turn_restriction,29
+Tỉnh Thái Nguyên,access_or_dimension,175
+Tỉnh Thái Nguyên,barrier,75
+Tỉnh Thái Nguyên,oneway,963
+Tỉnh Thái Nguyên,speed_limit,246
+Tỉnh Thái Nguyên,speed_limit_qualified,9
+Tỉnh Thái Nguyên,surveillance_unknown,3
+Tỉnh Thái Nguyên,traffic_sign,33
+Tỉnh Thái Nguyên,traffic_signals,65
+Tỉnh Tuyên Quang,access_or_dimension,260
+Tỉnh Tuyên Quang,barrier,65
+Tỉnh Tuyên Quang,oneway,679
+Tỉnh Tuyên Quang,speed_limit,193
+Tỉnh Tuyên Quang,speed_limit_qualified,13
+Tỉnh Tuyên Quang,surveillance_unknown,1
+Tỉnh Tuyên Quang,traffic_signals,21
+Tỉnh Tây Ninh,access_or_dimension,857
+Tỉnh Tây Ninh,barrier,417
+Tỉnh Tây Ninh,oneway,2522
+Tỉnh Tây Ninh,overtaking,1
+Tỉnh Tây Ninh,speed_limit,1116
+Tỉnh Tây Ninh,surveillance_unknown,3
+Tỉnh Tây Ninh,traffic_sign,8
+Tỉnh Tây Ninh,traffic_signals,204
+Tỉnh Tây Ninh,turn_restriction,49
+Tỉnh Vĩnh Long,access_or_dimension,516
+Tỉnh Vĩnh Long,barrier,123
+Tỉnh Vĩnh Long,oneway,1403
+Tỉnh Vĩnh Long,overtaking,81
+Tỉnh Vĩnh Long,speed_enforcement,1
+Tỉnh Vĩnh Long,speed_limit,231
+Tỉnh Vĩnh Long,speed_limit_qualified,3
+Tỉnh Vĩnh Long,surveillance_unknown,1
+Tỉnh Vĩnh Long,traffic_sign,2
+Tỉnh Vĩnh Long,traffic_signals,47
+Tỉnh Vĩnh Long,turn_restriction,18
+Tỉnh Điện Biên,access_or_dimension,32
+Tỉnh Điện Biên,barrier,20
+Tỉnh Điện Biên,oneway,170
+Tỉnh Điện Biên,speed_limit,39
+Tỉnh Điện Biên,speed_limit_qualified,18
+Tỉnh Đắk Lắk,access_or_dimension,757
+Tỉnh Đắk Lắk,barrier,280
+Tỉnh Đắk Lắk,oneway,1423
+Tỉnh Đắk Lắk,overtaking,1
+Tỉnh Đắk Lắk,speed_camera,2
+Tỉnh Đắk Lắk,speed_enforcement,3
+Tỉnh Đắk Lắk,speed_limit,805
+Tỉnh Đắk Lắk,speed_limit_qualified,2
+Tỉnh Đắk Lắk,surveillance_unknown,2
+Tỉnh Đắk Lắk,traffic_sign,2
+Tỉnh Đắk Lắk,traffic_signals,67
+Tỉnh Đắk Lắk,turn_restriction,10
+Tỉnh Đồng Tháp,access_or_dimension,619
+Tỉnh Đồng Tháp,barrier,149
+Tỉnh Đồng Tháp,oneway,1865
+Tỉnh Đồng Tháp,overtaking,1
+Tỉnh Đồng Tháp,speed_limit,865
+Tỉnh Đồng Tháp,speed_limit_qualified,4
+Tỉnh Đồng Tháp,surveillance_unknown,1
+Tỉnh Đồng Tháp,traffic_sign,5
+Tỉnh Đồng Tháp,traffic_signals,65
+Tỉnh Đồng Tháp,turn_restriction,31
+UNASSIGNED,access_or_dimension,172
+UNASSIGNED,barrier,181
+UNASSIGNED,oneway,434
+UNASSIGNED,speed_limit,42
+UNASSIGNED,speed_limit_qualified,5
+UNASSIGNED,traffic_signals,9
+UNASSIGNED,turn_restriction,2

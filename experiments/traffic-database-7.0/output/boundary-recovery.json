@@ -1,0 +1,18 @@
+{
+  "url": "https://api.openstreetmap.org/api/0.6/relation/1887959/full",
+  "retrieved_or_reused_utc": "2026-12-14T08:55:58.764837+00:00",
+  "sha256": "074d9a8454beb00235b2ff20b779efa63a055288115cbaec8e4ca07568e0a83e",
+  "bytes": 4649438,
+  "objects": 21792,
+  "maximum_object_timestamp": "2026-11-25T00:53:22Z",
+  "snapshot_cutoff": "2026-12-13T21:20:59Z",
+  "all_objects_not_newer_than_snapshot": true,
+  "assembled_areas": [
+    1887959
+  ],
+  "geometry_valid": true,
+  "updated_roads": 40431,
+  "updated_features": 6542,
+  "seconds": 5.880564000000959,
+  "original_gap": "Khanh Hoa relation present in PBF but not assembled from clipped members"
+}

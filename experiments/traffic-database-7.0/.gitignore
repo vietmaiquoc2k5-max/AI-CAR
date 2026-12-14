@@ -1,0 +1,6 @@
+.venv/
+data/
+output/*.sqlite*
+output/*.html
+output/*.log
+output/*.png

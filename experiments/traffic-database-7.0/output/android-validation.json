@@ -1,0 +1,9 @@
+{
+  "device": "device",
+  "abi": "x86_64",
+  "api": "37",
+  "pid": "6048",
+  "install": "Success after reuse of emulator debug certificate",
+  "fatal_lines": [],
+  "foreground_activity": "    topResumedActivity=ActivityRecord{55641502 u0 com.aidrive.assist/.MainActivity t167}"
+}

@@ -1,0 +1,15 @@
+{
+  "head": "9d5b04ce",
+  "branch": "main",
+  "preexisting_dirty": "experiments/vtsr-android-5.5/vendor/YOLOX (submodule modified)",
+  "app_source_changes": false,
+  "android_unit_tests": "PASS via temporary ASCII drive alias R:; alias removed after execution",
+  "assembleDebug": "passed",
+  "runtime": "emulator-5554 x86_64 API37 install/launch smoke test; no model experiment or new inference performed",
+  "android_unit_test_totals": {
+    "tests": 54,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  }
+}

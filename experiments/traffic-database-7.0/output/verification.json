@@ -1,0 +1,11 @@
+{
+  "integrity": "ok",
+  "rtree_counts": "equal to located source rows",
+  "foreign_road_links": "all valid",
+  "real_geometry_replay_cases": 300,
+  "expected_way_in_candidates": "all",
+  "oneway_reverse_filter": "all applicable cases passed",
+  "prepared_province_predicate_replay": "300 real points equivalent to original intersects predicate",
+  "corridor_real_way_replay_cases": 200,
+  "database_sha256": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae"
+}

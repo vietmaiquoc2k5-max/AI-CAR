@@ -1,0 +1,13 @@
+{
+  "seconds": 1145.7772798000005,
+  "invalid_geometry": {},
+  "boundary_errors": [],
+  "pbf_sha256": "fc36f230256fd4976afb099940aef5ae3c1879baf64dc5993f89847ecfa64c07",
+  "header": {
+    "generator": "osmium/1.16.0",
+    "osmosis_replication_timestamp": "2026-12-13T21:20:59Z",
+    "osmosis_replication_sequence_number": "4999",
+    "osmosis_replication_base_url": "https://download.geofabrik.de/asia/vietnam/updates"
+  },
+  "integrity_check": "ok"
+}

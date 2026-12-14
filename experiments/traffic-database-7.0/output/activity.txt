@@ -1,0 +1,1 @@
+    topResumedActivity=ActivityRecord{55641502 u0 com.aidrive.assist/.MainActivity t167}

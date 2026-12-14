@@ -1,0 +1,11 @@
+{
+  "bytes": 8206351,
+  "layers": [
+    "HCMC",
+    "Hanoi",
+    "Phan_Rang"
+  ],
+  "speed_geometry": "GeoJSON FeatureCollection",
+  "source_attribution": true,
+  "validation": "generated HTML structure; no browser rendering claim"
+}

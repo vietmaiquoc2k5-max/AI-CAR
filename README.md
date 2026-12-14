@@ -2,6 +2,15 @@
 
 Offline-first Android prototype for landscape in-car displays. Package: `com.aidrive.assist`; minimum Android: API 26; compile SDK: 37.
 
+## Phase 7.0 — Offline Vietnam traffic database research
+
+The independent [traffic database experiment](experiments/traffic-database-7.0/README.md)
+extracts public OSM evidence into local SQLite with RTree indexes, measures coverage,
+and exports an interactive inspection map. See [research results](TRAFFIC_DATABASE_RESEARCH.md)
+for source licenses, actual counts, benchmarks and integration gates. This phase does
+not change Android source or remove the existing traffic-sign module. Large PBF,
+database and map artifacts remain local and are not published to GitHub.
+
 ## Build
 
 Install Android SDK Platform 37 and Build-Tools 36.0.0, then run on Windows:

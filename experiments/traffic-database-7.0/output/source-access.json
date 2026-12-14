@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://vnopenmap.pro.vn/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://data.hochiminhcity.gov.vn/",
+    "status": 200,
+    "bytes_read": 15039,
+    "checked_utc": "2026-12-14T08:32:25.115045+00:00"
+  },
+  {
+    "url": "https://www.csgt.vn/",
+    "status": 200,
+    "bytes_read": 226698,
+    "checked_utc": "2026-12-14T08:32:25.723288+00:00"
+  }
+]

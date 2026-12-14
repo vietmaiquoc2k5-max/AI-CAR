@@ -1,0 +1,31 @@
+{
+  "host": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.3",
+  "sqlite": "3.50.4",
+  "query_plan": [
+    [
+      2,
+      0,
+      166,
+      "SCAN feature_index VIRTUAL TABLE INDEX 2:B0D1B2D3"
+    ]
+  ],
+  "feature_bbox_200m": {
+    "queries": 3000,
+    "p50_ms": 0.09085,
+    "p95_ms": 0.2273,
+    "p99_ms": 0.4059,
+    "max_ms": 2.318,
+    "mean_candidates": 12.26,
+    "cache": "same-connection warm OS cache; first call included"
+  },
+  "road_match_50m": {
+    "queries": 600,
+    "p50_ms": 1.0743,
+    "p95_ms": 2.9937,
+    "p99_ms": 4.5709,
+    "max_ms": 6.2561,
+    "mean_candidates": 2.256666666666667,
+    "cache": "same-connection warm OS cache; first call included"
+  }
+}
