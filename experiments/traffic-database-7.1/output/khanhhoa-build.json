@@ -1,0 +1,117 @@
+{
+  "region": "khanhhoa",
+  "initial_roads": 40431,
+  "roads": 40451,
+  "features": 6555,
+  "relations": 78,
+  "additional_osm_rule_rows": 944,
+  "new_external_observations": 0,
+  "bytes": 20541440,
+  "source_bytes": 2199117824,
+  "source_sha256_before": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae",
+  "source_sha256_after": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae",
+  "database_sha256": "4bf8aed4a112253ed29548368bdc696d7f7562090616bc84af8383cf60d9d903",
+  "seconds": 25.39871149999999,
+  "lossless_geometry_checks": 40451,
+  "lossless_node_sequence_checks": 40451,
+  "road_class_counts": {
+    "secondary": 828,
+    "primary": 498,
+    "residential": 26900,
+    "tertiary": 977,
+    "unclassified": 1633,
+    "trunk": 609,
+    "service": 7596,
+    "trunk_link": 170,
+    "primary_link": 234,
+    "secondary_link": 219,
+    "living_street": 113,
+    "road": 3,
+    "tertiary_link": 109,
+    "motorway": 411,
+    "motorway_link": 151
+  },
+  "length_m_by_class": {
+    "secondary": [
+      981637.7139235015,
+      128064.3839967827
+    ],
+    "primary": [
+      355099.3582333825,
+      109552.9105939621
+    ],
+    "residential": [
+      5797391.971217525,
+      10622.391052035538
+    ],
+    "tertiary": [
+      780232.9008140112,
+      4801.793327630978
+    ],
+    "unclassified": [
+      1141603.1815643085,
+      3573.831999315822
+    ],
+    "trunk": [
+      530913.4615459007,
+      216723.72630374954
+    ],
+    "service": [
+      1415721.5567977452,
+      2058.1933748940723
+    ],
+    "trunk_link": [
+      6085.620761880625,
+      0.0
+    ],
+    "primary_link": [
+      4313.584343701743,
+      0.0
+    ],
+    "secondary_link": [
+      6782.216345264857,
+      0.0
+    ],
+    "living_street": [
+      22892.465956874254,
+      2374.9715051948174
+    ],
+    "road": [
+      94.26563983723052,
+      0.0
+    ],
+    "tertiary_link": [
+      2267.550477266549,
+      26.420515609934082
+    ],
+    "motorway": [
+      481717.8469631809,
+      481717.8469631809
+    ],
+    "motorway_link": [
+      45259.98886742792,
+      26862.621660071738
+    ]
+  },
+  "metadata": {
+    "schema_version": 71,
+    "database_version": "7.1-2026-12-13T212059Z",
+    "source_sha256": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae",
+    "source_snapshot_utc": "2026-12-13T21:20:59Z",
+    "generated_utc": "2026-12-14T08:25:43.242399+00:00",
+    "region": "khanhhoa",
+    "license": "ODbL-1.0; © OpenStreetMap contributors",
+    "geometry_codec": "zlib + little-endian uint32 vertex count + float64 lon/lat; exact Phase7.0 doubles",
+    "nodes_codec": "zlib UTF-8 JSON; ordered OSM IDs",
+    "alerts_enabled": false,
+    "legal_inference_enabled": false,
+    "selection_initial_roads": 40431,
+    "selection_final_roads": 40451,
+    "core_roads": 40431,
+    "halo_m": 100
+  },
+  "tag_retention_roundtrip": {
+    "roads": 40451,
+    "objects": 4967
+  }
+}

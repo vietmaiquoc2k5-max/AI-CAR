@@ -1,0 +1,93 @@
+[
+  {
+    "name": "mapillary_docs",
+    "url": "https://www.mapillary.com/developer/api-documentation",
+    "checked_utc": "2026-12-14T08:17:01.370916+00:00",
+    "status": 200,
+    "bytes": 130263,
+    "sha256": "959bcd8a51df96137109408b2b0fff484a4d22450399a23c7b7c9eb07372f760",
+    "challenge_or_login": false,
+    "captcha_marker_in_html": true
+  },
+  {
+    "name": "mapillary_features",
+    "url": "https://graph.mapillary.com/map_features?bbox=108.95,11.55,109.05,11.65&fields=id,geometry,object_value&limit=1",
+    "checked_utc": "2026-12-14T08:17:01.372062+00:00",
+    "error": "HTTP Error 500: Internal Server Error",
+    "action": "Record blocker and continue; no paid or private fallback"
+  },
+  {
+    "name": "khanhhoa",
+    "url": "https://opendata.khanhhoa.gov.vn/datasets",
+    "checked_utc": "2026-12-14T08:17:01.372695+00:00",
+    "status": 200,
+    "bytes": 82602,
+    "sha256": "a78f05d4fa94ce0c44d7cc4145bb15e6c0567c967d4f12f947bccff5e1745c35",
+    "challenge_or_login": false,
+    "captcha_marker_in_html": false
+  },
+  {
+    "name": "hcm",
+    "url": "https://opendata.hochiminhcity.gov.vn/",
+    "checked_utc": "2026-12-14T08:17:01.373343+00:00",
+    "status": 200,
+    "bytes": 48908,
+    "sha256": "9c35a3c9aa35be5079ed76052407278464f0ff7cee6361a634eabf9e5874ba95",
+    "challenge_or_login": false,
+    "captcha_marker_in_html": false
+  },
+  {
+    "name": "danang",
+    "url": "https://congdulieu.vn/",
+    "checked_utc": "2026-12-14T08:17:01.756521+00:00",
+    "status": 200,
+    "bytes": 200361,
+    "sha256": "a4e6304d797b7431538a2ed9af98f7018a95eee18a16ac4ed90194e4f24df30c",
+    "challenge_or_login": false,
+    "captcha_marker_in_html": true
+  },
+  {
+    "name": "hanoi",
+    "url": "https://data.hanoi.gov.vn/",
+    "checked_utc": "2026-12-14T08:17:01.933247+00:00",
+    "status": 200,
+    "bytes": 21830,
+    "sha256": "f04076795193f270b917e22d996c175543a5342002b6f94c9c1ba67b70dea0db",
+    "challenge_or_login": false,
+    "captcha_marker_in_html": false
+  },
+  {
+    "name": "vnopenmap",
+    "url": "https://vnopenmap.pro.vn/",
+    "checked_utc": "2026-12-14T08:17:02.213575+00:00",
+    "error": "HTTP Error 530: <none>",
+    "action": "Record blocker and continue; no paid or private fallback"
+  },
+  {
+    "name": "official_speed_law",
+    "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/29/470578-1790671323_v1_1790672463_signed.pdf",
+    "checked_utc": "2026-12-14T08:17:02.621996+00:00",
+    "status": 200,
+    "bytes": 653358,
+    "sha256": "f274e989391882085127c7e7273c224b9f657dbd905b83356b764079dacca737",
+    "challenge_or_login": false,
+    "captcha_marker_in_html": false
+  },
+  {
+    "name": "overpass",
+    "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A35%5D%3Barea%5B%22ISO3166-1%22%3D%22VN%22%5D%5B%22admin_level%22%3D%222%22%5D-%3E.vn%3B%28nwr%28area.vn%29%5B%22highway%22%3D%22speed_camera%22%5D%3Bnwr%28area.vn%29%5B%22enforcement%22%5D%3Bnwr%28area.vn%29%5B%22traffic_sign%22%5D%3Bnode%28area.vn%29%5B%22highway%22%3D%22stop%22%5D%3B%29%3Bout%20meta%20center%3B",
+    "checked_utc": "2026-12-14T08:17:02.730551+00:00",
+    "error": "HTTP Error 502: Bad Gateway",
+    "action": "Record blocker and continue; no paid or private fallback"
+  },
+  {
+    "name": "mapillary_terms",
+    "url": "https://www.mapillary.com/terms",
+    "checked_utc": "2026-12-14T07:59:26.821521+00:00",
+    "status": 200,
+    "bytes": 106510,
+    "sha256": "8340b0f0eeff9a89e1637c5ed50eab6db165d7dfdf9d0c78e4b037b455e2b0c6",
+    "challenge_or_login": false,
+    "captcha_marker_in_html": true
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "region": "Khanh_Hoa",
+    "scope": "whole OSM province by way midpoint",
+    "ways": 40431,
+    "road_km": 11528.662123420952,
+    "speed_km": 980.7304902667087,
+    "percent_before": 8.506889002101245,
+    "percent_after": 8.506889002101245
+  },
+  {
+    "region": "HCMC",
+    "scope": "whole OSM province by way midpoint",
+    "ways": 209046,
+    "road_km": 37642.49984451127,
+    "speed_km": 2309.5499634674034,
+    "percent_before": 6.135485084697858,
+    "percent_after": 6.135485084697858
+  },
+  {
+    "region": "Phan_Rang",
+    "scope": "same wholly-contained bbox as Phase7.0",
+    "ways": 9318,
+    "road_km": 2334.2900562346003,
+    "speed_km": 135.77785056764597,
+    "percent_before": 5.816665765464754,
+    "percent_after": 5.816665765464754
+  }
+]

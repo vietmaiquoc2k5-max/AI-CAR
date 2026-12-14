@@ -1,0 +1,591 @@
+{
+  "pages": [
+    {
+      "url": "https://opendata.khanhhoa.gov.vn/datasets?page=1",
+      "status": 200,
+      "links": [
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Đặt lại"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/ke-hoach-phong-chong-thien-tai-theo-tinhvung",
+          "title": "Kế hoạch phòng chống thiên tai theo tỉnh/vùng"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/ke-hoach-phong-chong-thien-tai-theo-tinhvung",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-luc-luong-va-phuong-tien-pctt",
+          "title": "Thống kê lực lượng và phương tiện PCTT"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-luc-luong-va-phuong-tien-pctt",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-du-an-keu-goi-thu-hut-dau-tu-tai-khu-kinh-te-va-khu-cong-nghiep",
+          "title": "Danh mục dự án kêu gọi, thu hút đầu tư tại Khu kinh tế và khu công nghiệp"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-du-an-keu-goi-thu-hut-dau-tu-tai-khu-kinh-te-va-khu-cong-nghiep",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-bao-lich-sat-hach-lai-xe-tu-ngay-10102026-den-24102026",
+          "title": "Thông báo lịch sát hạch lái xe từ ngày 10/10/2026 đến 24/10/2026"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-bao-lich-sat-hach-lai-xe-tu-ngay-10102026-den-24102026",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-thuoc-thu-y-cam",
+          "title": "Danh mục thuốc thú y cấm"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-thuoc-thu-y-cam",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-thuoc-thu-y-duoc-phep",
+          "title": "Danh mục thuốc thú y được phép"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-thuoc-thu-y-duoc-phep",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/ke-hoach-phong-chong-dich-benh",
+          "title": "Kế hoạch phòng chống dịch bệnh"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/ke-hoach-phong-chong-dich-benh",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-quy-mo-san-luong-chan-nuoi",
+          "title": "Thống kê quy mô, sản lượng chăn nuôi"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-quy-mo-san-luong-chan-nuoi",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-du-an-dau-tu-cong",
+          "title": "Danh mục dự án đầu tư công"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-du-an-dau-tu-cong",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thu-tuc-hanh-chinh-linh-vuc-tai-chinh",
+          "title": "Thủ tục hành chính lĩnh vực tài chính"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thu-tuc-hanh-chinh-linh-vuc-tai-chinh",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=1",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=2",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=5",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu mở"
+        }
+      ],
+      "dataset_license": "not_verified",
+      "visible_excerpt_length": 1200
+    },
+    {
+      "url": "https://opendata.khanhhoa.gov.vn/datasets?page=2",
+      "status": 200,
+      "links": [
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Đặt lại"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/cong-khai-du-toan-quyet-toan-ngan-sach-tinh-2",
+          "title": "Công khai dự toán, quyết toán ngân sách tỉnh"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/cong-khai-du-toan-quyet-toan-ngan-sach-tinh-2",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-giong-cay-lam-nghiep-quoc-gia",
+          "title": "Danh mục giống cây lâm nghiệp quốc gia"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-giong-cay-lam-nghiep-quoc-gia",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-dien-tich-rung-do-che-phu",
+          "title": "Thống kê diện tích rừng & độ che phủ"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-dien-tich-rung-do-che-phu",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/ke-hoach-bao-ve-rung-pcccr-2",
+          "title": "Kế hoạch bảo vệ rừng và Phòng cháy chữa cháy rừng"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/ke-hoach-bao-ve-rung-pcccr-2",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-tin-mang-luoi-co-so-giao-duc",
+          "title": "Thông tin mạng lưới cơ sở giáo dục"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-tin-mang-luoi-co-so-giao-duc",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-co-so-ban-buon-thuoc-nguyen-lieu-lam-thuoc-cac-co-so-ban-le-thuoc",
+          "title": "Dữ liệu các cơ sở bán buôn thuốc, nguyên liệu làm thuốc, các cơ sở bán lẻ thuốc"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-co-so-ban-buon-thuoc-nguyen-lieu-lam-thuoc-cac-co-so-ban-le-thuoc",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-co-so-tu-cong-bo-san-pham-an-toan-thuc-pham",
+          "title": "Danh sách cơ sở tự công bố sản phẩm an toàn thực phẩm"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-co-so-tu-cong-bo-san-pham-an-toan-thuc-pham",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-phong-kham-tu-nhan-duoc-cap-phep-hoat-dong",
+          "title": "Danh sách phòng khám tư nhân được cấp phép hoạt động"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-phong-kham-tu-nhan-duoc-cap-phep-hoat-dong",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/gia-nuoc-tuoi-tieu-va-cap-nuoc-sinh-hoat",
+          "title": "Giá nước tưới tiêu và cấp nước sinh hoạt"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/gia-nuoc-tuoi-tieu-va-cap-nuoc-sinh-hoat",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-giay-phep-khai-thac-nuoc-muc-tong-hop",
+          "title": "Danh mục giấy phép khai thác nước (mức tổng hợp)"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-giay-phep-khai-thac-nuoc-muc-tong-hop",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=1",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=1",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=3",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=5",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu mở"
+        }
+      ],
+      "dataset_license": "not_verified",
+      "visible_excerpt_length": 1200
+    },
+    {
+      "url": "https://opendata.khanhhoa.gov.vn/datasets?page=3",
+      "status": 200,
+      "links": [
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Đặt lại"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-ve-danh-sach-cac-cho",
+          "title": "Dữ liệu về danh sách các siêu thị, trung tâm thương mại"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-ve-danh-sach-cac-cho",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-ve-danh-sach-cac-cho-2",
+          "title": "Dữ liệu về danh sách các chợ"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-ve-danh-sach-cac-cho-2",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-don-gia-nhan-cong-xay-dung-2",
+          "title": "Dữ liệu đơn giá nhân công xây dựng"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-don-gia-nhan-cong-xay-dung-2",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-gia-ca-may-va-thiet-bi-thi-cong-xay-dung-2",
+          "title": "Dữ liệu giá ca máy và thiết bị thi công xây dựng"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-gia-ca-may-va-thiet-bi-thi-cong-xay-dung-2",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/chi-so-gia-xay-dung-2",
+          "title": "Chỉ số giá xây dựng"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/chi-so-gia-xay-dung-2",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/chung-chi-hanh-nghe-moi-gioi-bat-dong-san",
+          "title": "Chứng chỉ hành nghề môi giới bất động sản"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/chung-chi-hanh-nghe-moi-gioi-bat-dong-san",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-tin-nang-luc-cua-to-chuc-hoat-dong-thi-nghiem-chuyen-nganh-xay-dung-tren-dia-ban-tinh-khanh-hoa",
+          "title": "Thông tin năng lực của tổ chức hoạt động thí nghiệm chuyên ngành xây dựng trên địa bàn tỉnh Khánh Hòa"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-tin-nang-luc-cua-to-chuc-hoat-dong-thi-nghiem-chuyen-nganh-xay-dung-tren-dia-ban-tinh-khanh-hoa",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-luong-tuyen-co-dinh-hoat-dong-kinh-doanh-van-tai-hanh-khach-bang-xe-o-to",
+          "title": "Dữ liệu các luồng, tuyến cố định hoạt động kinh doanh vận tải hành khách bằng xe ô tô"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-luong-tuyen-co-dinh-hoat-dong-kinh-doanh-van-tai-hanh-khach-bang-xe-o-to",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-co-so-dao-tao-lai-xe-o-to-2",
+          "title": "Dữ liệu các cơ sở đào tạo lái xe ô tô"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-co-so-dao-tao-lai-xe-o-to-2",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-ve-gia-cuoc-van-tai-hanh-khach-bang-xe-o-to-theo-tuyen-co-dinh",
+          "title": "Dữ liệu về giá cước vận tải hành khách bằng xe ô tô theo tuyến cố định"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-ve-gia-cuoc-van-tai-hanh-khach-bang-xe-o-to-theo-tuyen-co-dinh",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=1",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=2",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=4",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=5",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu mở"
+        }
+      ],
+      "dataset_license": "not_verified",
+      "visible_excerpt_length": 1200
+    },
+    {
+      "url": "https://opendata.khanhhoa.gov.vn/datasets?page=4",
+      "status": 200,
+      "links": [
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Đặt lại"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-cang-ben-thuy-noi-dia-khu-neo-dau",
+          "title": "Dữ liệu các cảng, bến thủy nội địa, khu neo đậu"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-cang-ben-thuy-noi-dia-khu-neo-dau",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-tong-hop-ve-bien-che-can-bo-cong-chuc-vien-chuc",
+          "title": "Thống kê tổng hợp về biên chế, cán bộ, công chức, viên chức"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-tong-hop-ve-bien-che-can-bo-cong-chuc-vien-chuc",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-thu-tuc-hanh-chinh-thuoc-linh-vuc-noi-vu",
+          "title": "Danh mục thủ tục hành chính thuộc lĩnh vực Nội vụ"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-thu-tuc-hanh-chinh-thuoc-linh-vuc-noi-vu",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-tong-hop-ket-qua-giai-quyet-thu-tuc-hanh-chinh-thuoc-linh-vuc-noi-vu",
+          "title": "Thống kê tổng hợp kết quả giải quyết thủ tục hành chính thuộc lĩnh vực Nội vụ"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-tong-hop-ket-qua-giai-quyet-thu-tuc-hanh-chinh-thuoc-linh-vuc-noi-vu",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/chi-so-ket-qua-cai-cach-hanh-chinh",
+          "title": "Chỉ số, kết quả cải cách hành chính"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/chi-so-ket-qua-cai-cach-hanh-chinh",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-thong-ke-tong-hop-ve-an-sinh-xa-hoi",
+          "title": "Dữ liệu thống kê tổng hợp về an sinh xã hội"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-thong-ke-tong-hop-ve-an-sinh-xa-hoi",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-co-so-cham-soc-dieu-duong-nguoi-co-cong-duoc-phep-cong-khai",
+          "title": "Danh mục cơ sở chăm sóc, điều dưỡng người có công được phép công khai"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-co-so-cham-soc-dieu-duong-nguoi-co-cong-duoc-phep-cong-khai",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-gia-vat-lieu-xay-dung-2",
+          "title": "Dữ liệu giá vật liệu xây dựng"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-gia-vat-lieu-xay-dung-2",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-du-an-nha-o-xa-hoi-du-dieu-kien-ban-cho-thue-mua-nha-o-xa-hoi-hinh-thanh-trong-tuong-lai-theo-quy-dinh-luat-nha-o",
+          "title": "Danh sách dự án nhà ở xã hội đủ điều kiện bán, cho thuê mua nhà ở xã hội hình thành trong tương lai theo quy định Luật Nhà ở"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-du-an-nha-o-xa-hoi-du-dieu-kien-ban-cho-thue-mua-nha-o-xa-hoi-hinh-thanh-trong-tuong-lai-theo-quy-dinh-luat-nha-o",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-doanh-nghiep-ho-kinh-doanhca-nhan-kinh-doanh-du-kien-kiem-tra-dinh-ky",
+          "title": "Danh sách doanh nghiệp, hộ kinh doanh/cá nhân kinh doanh dự kiến kiểm tra định kỳ"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-doanh-nghiep-ho-kinh-doanhca-nhan-kinh-doanh-du-kien-kiem-tra-dinh-ky",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=1",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=3",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=5",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=5",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu mở"
+        }
+      ],
+      "dataset_license": "not_verified",
+      "visible_excerpt_length": 1200
+    },
+    {
+      "url": "https://opendata.khanhhoa.gov.vn/datasets?page=5",
+      "status": 200,
+      "links": [
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Đặt lại"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-nguoi-hanh-nghe-kham-benh-chua-benh-tai-benh-xa-so-1-cong-an-tinh-khanh-hoa",
+          "title": "Danh sách người hành nghề khám bệnh, chữa bệnh tại Bệnh xá số 1 Công an tỉnh Khánh Hòa"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-nguoi-hanh-nghe-kham-benh-chua-benh-tai-benh-xa-so-1-cong-an-tinh-khanh-hoa",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-va-dia-chi-tru-so-cong-an-xa-phuong-thuoc-cong-an-tinh-khanh-hoa",
+          "title": "Danh sách và địa chỉ trụ sở Công an xã, phường thuộc Công an tỉnh Khánh Hòa"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-va-dia-chi-tru-so-cong-an-xa-phuong-thuoc-cong-an-tinh-khanh-hoa",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-ap-dung-dich-vu-cong",
+          "title": "Danh sách Áp dụng Dịch vụ công"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-ap-dung-dich-vu-cong",
+          "title": "Chi tiết"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=1",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=4",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets?page=5",
+          "title": ""
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu mở"
+        }
+      ],
+      "dataset_license": "not_verified",
+      "visible_excerpt_length": 1200
+    },
+    {
+      "url": "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-cang-ben-thuy-noi-dia-khu-neo-dau",
+      "status": 200,
+      "links": [
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu"
+        },
+        {
+          "url": "https://opendata.khanhhoa.gov.vn/datasets",
+          "title": "Kho dữ liệu mở"
+        }
+      ],
+      "dataset_license": "unspecified",
+      "visible_excerpt_length": 1200
+    },
+    {
+      "url": "https://opendata.hochiminhcity.gov.vn/search/type/dataset",
+      "error": "The read operation timed out"
+    }
+  ],
+  "khanhhoa_dataset_titles": {
+    "https://opendata.khanhhoa.gov.vn/datasets/ke-hoach-phong-chong-thien-tai-theo-tinhvung": "Kế hoạch phòng chống thiên tai theo tỉnh/vùng",
+    "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-luc-luong-va-phuong-tien-pctt": "Thống kê lực lượng và phương tiện PCTT",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-du-an-keu-goi-thu-hut-dau-tu-tai-khu-kinh-te-va-khu-cong-nghiep": "Danh mục dự án kêu gọi, thu hút đầu tư tại Khu kinh tế và khu công nghiệp",
+    "https://opendata.khanhhoa.gov.vn/datasets/thong-bao-lich-sat-hach-lai-xe-tu-ngay-10102026-den-24102026": "Thông báo lịch sát hạch lái xe từ ngày 10/10/2026 đến 24/10/2026",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-thuoc-thu-y-cam": "Danh mục thuốc thú y cấm",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-thuoc-thu-y-duoc-phep": "Danh mục thuốc thú y được phép",
+    "https://opendata.khanhhoa.gov.vn/datasets/ke-hoach-phong-chong-dich-benh": "Kế hoạch phòng chống dịch bệnh",
+    "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-quy-mo-san-luong-chan-nuoi": "Thống kê quy mô, sản lượng chăn nuôi",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-du-an-dau-tu-cong": "Danh mục dự án đầu tư công",
+    "https://opendata.khanhhoa.gov.vn/datasets/thu-tuc-hanh-chinh-linh-vuc-tai-chinh": "Thủ tục hành chính lĩnh vực tài chính",
+    "https://opendata.khanhhoa.gov.vn/datasets/cong-khai-du-toan-quyet-toan-ngan-sach-tinh-2": "Công khai dự toán, quyết toán ngân sách tỉnh",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-giong-cay-lam-nghiep-quoc-gia": "Danh mục giống cây lâm nghiệp quốc gia",
+    "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-dien-tich-rung-do-che-phu": "Thống kê diện tích rừng & độ che phủ",
+    "https://opendata.khanhhoa.gov.vn/datasets/ke-hoach-bao-ve-rung-pcccr-2": "Kế hoạch bảo vệ rừng và Phòng cháy chữa cháy rừng",
+    "https://opendata.khanhhoa.gov.vn/datasets/thong-tin-mang-luoi-co-so-giao-duc": "Thông tin mạng lưới cơ sở giáo dục",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-co-so-ban-buon-thuoc-nguyen-lieu-lam-thuoc-cac-co-so-ban-le-thuoc": "Dữ liệu các cơ sở bán buôn thuốc, nguyên liệu làm thuốc, các cơ sở bán lẻ thuốc",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-co-so-tu-cong-bo-san-pham-an-toan-thuc-pham": "Danh sách cơ sở tự công bố sản phẩm an toàn thực phẩm",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-phong-kham-tu-nhan-duoc-cap-phep-hoat-dong": "Danh sách phòng khám tư nhân được cấp phép hoạt động",
+    "https://opendata.khanhhoa.gov.vn/datasets/gia-nuoc-tuoi-tieu-va-cap-nuoc-sinh-hoat": "Giá nước tưới tiêu và cấp nước sinh hoạt",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-giay-phep-khai-thac-nuoc-muc-tong-hop": "Danh mục giấy phép khai thác nước (mức tổng hợp)",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-ve-danh-sach-cac-cho": "Dữ liệu về danh sách các siêu thị, trung tâm thương mại",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-ve-danh-sach-cac-cho-2": "Dữ liệu về danh sách các chợ",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-don-gia-nhan-cong-xay-dung-2": "Dữ liệu đơn giá nhân công xây dựng",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-gia-ca-may-va-thiet-bi-thi-cong-xay-dung-2": "Dữ liệu giá ca máy và thiết bị thi công xây dựng",
+    "https://opendata.khanhhoa.gov.vn/datasets/chi-so-gia-xay-dung-2": "Chỉ số giá xây dựng",
+    "https://opendata.khanhhoa.gov.vn/datasets/chung-chi-hanh-nghe-moi-gioi-bat-dong-san": "Chứng chỉ hành nghề môi giới bất động sản",
+    "https://opendata.khanhhoa.gov.vn/datasets/thong-tin-nang-luc-cua-to-chuc-hoat-dong-thi-nghiem-chuyen-nganh-xay-dung-tren-dia-ban-tinh-khanh-hoa": "Thông tin năng lực của tổ chức hoạt động thí nghiệm chuyên ngành xây dựng trên địa bàn tỉnh Khánh Hòa",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-luong-tuyen-co-dinh-hoat-dong-kinh-doanh-van-tai-hanh-khach-bang-xe-o-to": "Dữ liệu các luồng, tuyến cố định hoạt động kinh doanh vận tải hành khách bằng xe ô tô",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-co-so-dao-tao-lai-xe-o-to-2": "Dữ liệu các cơ sở đào tạo lái xe ô tô",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-ve-gia-cuoc-van-tai-hanh-khach-bang-xe-o-to-theo-tuyen-co-dinh": "Dữ liệu về giá cước vận tải hành khách bằng xe ô tô theo tuyến cố định",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-cac-cang-ben-thuy-noi-dia-khu-neo-dau": "Dữ liệu các cảng, bến thủy nội địa, khu neo đậu",
+    "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-tong-hop-ve-bien-che-can-bo-cong-chuc-vien-chuc": "Thống kê tổng hợp về biên chế, cán bộ, công chức, viên chức",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-thu-tuc-hanh-chinh-thuoc-linh-vuc-noi-vu": "Danh mục thủ tục hành chính thuộc lĩnh vực Nội vụ",
+    "https://opendata.khanhhoa.gov.vn/datasets/thong-ke-tong-hop-ket-qua-giai-quyet-thu-tuc-hanh-chinh-thuoc-linh-vuc-noi-vu": "Thống kê tổng hợp kết quả giải quyết thủ tục hành chính thuộc lĩnh vực Nội vụ",
+    "https://opendata.khanhhoa.gov.vn/datasets/chi-so-ket-qua-cai-cach-hanh-chinh": "Chỉ số, kết quả cải cách hành chính",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-thong-ke-tong-hop-ve-an-sinh-xa-hoi": "Dữ liệu thống kê tổng hợp về an sinh xã hội",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-muc-co-so-cham-soc-dieu-duong-nguoi-co-cong-duoc-phep-cong-khai": "Danh mục cơ sở chăm sóc, điều dưỡng người có công được phép công khai",
+    "https://opendata.khanhhoa.gov.vn/datasets/du-lieu-gia-vat-lieu-xay-dung-2": "Dữ liệu giá vật liệu xây dựng",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-du-an-nha-o-xa-hoi-du-dieu-kien-ban-cho-thue-mua-nha-o-xa-hoi-hinh-thanh-trong-tuong-lai-theo-quy-dinh-luat-nha-o": "Danh sách dự án nhà ở xã hội đủ điều kiện bán, cho thuê mua nhà ở xã hội hình thành trong tương lai theo quy định Luật Nhà ở",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-doanh-nghiep-ho-kinh-doanhca-nhan-kinh-doanh-du-kien-kiem-tra-dinh-ky": "Danh sách doanh nghiệp, hộ kinh doanh/cá nhân kinh doanh dự kiến kiểm tra định kỳ",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-nguoi-hanh-nghe-kham-benh-chua-benh-tai-benh-xa-so-1-cong-an-tinh-khanh-hoa": "Danh sách người hành nghề khám bệnh, chữa bệnh tại Bệnh xá số 1 Công an tỉnh Khánh Hòa",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-va-dia-chi-tru-so-cong-an-xa-phuong-thuoc-cong-an-tinh-khanh-hoa": "Danh sách và địa chỉ trụ sở Công an xã, phường thuộc Công an tỉnh Khánh Hòa",
+    "https://opendata.khanhhoa.gov.vn/datasets/danh-sach-ap-dung-dich-vu-cong": "Danh sách Áp dụng Dịch vụ công"
+  },
+  "imported_observations": 0,
+  "reason": "No verified geocoded road warning dataset with offline reuse license from these pages"
+}

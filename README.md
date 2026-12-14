@@ -11,6 +11,14 @@ for source licenses, actual counts, benchmarks and integration gates. This phase
 not change Android source or remove the existing traffic-sign module. Large PBF,
 database and map artifacts remain local and are not published to GitHub.
 
+## Phase 7.1 — Mobile traffic data experiment
+
+The separate [Phase 7.1 experiment](experiments/traffic-database-7.1/README.md)
+builds lossless regional SQLite packages, preserves map matching context, studies
+Vietnam speed rules, and validates RTree queries in an isolated Android harness.
+See [measured results and integration decision](TRAFFIC_DATABASE_EXPANSION.md).
+The main app and the Phase 7.0 research database remain unchanged.
+
 ## Build
 
 Install Android SDK Platform 37 and Build-Tools 36.0.0, then run on Windows:

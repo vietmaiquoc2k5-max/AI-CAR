@@ -1,0 +1,14 @@
+{
+  "schema_version": 71,
+  "database_version": "7.1-2026-12-13T212059Z",
+  "source_snapshot_utc": "2026-12-13T21:20:59Z",
+  "source_sha256": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae",
+  "region": "pilot",
+  "license": "ODbL-1.0; © OpenStreetMap contributors",
+  "alerts_enabled": false,
+  "sha256": "084216991f9637028b5394451f8db8c0f23db10e10028dd49389c89d2d70bb4a",
+  "bytes": 185589760,
+  "min_reader_version": 71,
+  "source_url": "https://download.geofabrik.de/asia/vietnam-latest.osm.pbf",
+  "source_attribution_url": "https://www.openstreetmap.org/copyright"
+}

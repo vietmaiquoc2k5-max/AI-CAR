@@ -1,0 +1,307 @@
+{
+  "method": "real OSM geometry replay, not GNSS field evidence",
+  "cases": 432,
+  "by_category": {
+    "HCMC": {
+      "cases": 72,
+      "top1_source": 72,
+      "candidate_set_equal": 72,
+      "expected_in_candidates": 72,
+      "ambiguous": 6,
+      "oneway_reverse_cases": 7,
+      "oneway_reverse_pass": 7
+    },
+    "Phan_Rang": {
+      "cases": 100,
+      "top1_source": 100,
+      "candidate_set_equal": 100,
+      "expected_in_candidates": 100,
+      "ambiguous": 9,
+      "oneway_reverse_cases": 3,
+      "oneway_reverse_pass": 3
+    },
+    "motorway": {
+      "cases": 100,
+      "top1_source": 100,
+      "candidate_set_equal": 100,
+      "expected_in_candidates": 100,
+      "ambiguous": 10,
+      "oneway_reverse_cases": 96,
+      "oneway_reverse_pass": 96
+    },
+    "national_route_QL": {
+      "cases": 12,
+      "top1_source": 12,
+      "candidate_set_equal": 12,
+      "expected_in_candidates": 12,
+      "ambiguous": 3,
+      "oneway_reverse_cases": 11,
+      "oneway_reverse_pass": 11
+    },
+    "Khanh_Hoa": {
+      "cases": 25,
+      "top1_source": 25,
+      "candidate_set_equal": 25,
+      "expected_in_candidates": 25,
+      "ambiguous": 1,
+      "oneway_reverse_cases": 1,
+      "oneway_reverse_pass": 1
+    },
+    "bridge": {
+      "cases": 25,
+      "top1_source": 25,
+      "candidate_set_equal": 25,
+      "expected_in_candidates": 25,
+      "ambiguous": 5,
+      "oneway_reverse_cases": 14,
+      "oneway_reverse_pass": 14
+    },
+    "tunnel": {
+      "cases": 25,
+      "top1_source": 25,
+      "candidate_set_equal": 25,
+      "expected_in_candidates": 25,
+      "ambiguous": 5,
+      "oneway_reverse_cases": 16,
+      "oneway_reverse_pass": 16
+    },
+    "reverse_oneway": {
+      "cases": 23,
+      "top1_source": 23,
+      "candidate_set_equal": 23,
+      "expected_in_candidates": 23,
+      "ambiguous": 5,
+      "oneway_reverse_cases": 23,
+      "oneway_reverse_pass": 23
+    },
+    "service": {
+      "cases": 25,
+      "top1_source": 25,
+      "candidate_set_equal": 25,
+      "expected_in_candidates": 25,
+      "ambiguous": 0,
+      "oneway_reverse_cases": 0,
+      "oneway_reverse_pass": 0
+    },
+    "junction_geometry": {
+      "cases": 25,
+      "top1_source": 25,
+      "candidate_set_equal": 25,
+      "expected_in_candidates": 25,
+      "ambiguous": 25,
+      "oneway_reverse_cases": 8,
+      "oneway_reverse_pass": 8
+    }
+  },
+  "two_way_reverse": {
+    "cases": 25,
+    "pass": 25
+  },
+  "coverage": [
+    {
+      "highway": "living_street",
+      "ways": 494,
+      "road_km": 76.25151853546211,
+      "speed_km": 2.7301780047544155,
+      "percent_before": 3.580490011467376,
+      "percent_after": 3.580490011467376
+    },
+    {
+      "highway": "motorway",
+      "ways": 8001,
+      "road_km": 6459.658516009468,
+      "speed_km": 6248.300634089981,
+      "percent_before": 96.72803320182231,
+      "percent_after": 96.72803320182231
+    },
+    {
+      "highway": "motorway_link",
+      "ways": 3421,
+      "road_km": 979.6238403296445,
+      "speed_km": 489.51329704565416,
+      "percent_before": 49.96951655248941,
+      "percent_after": 49.96951655248941
+    },
+    {
+      "highway": "primary",
+      "ways": 4710,
+      "road_km": 1726.0234883590174,
+      "speed_km": 658.8891038075983,
+      "percent_before": 38.173820243548604,
+      "percent_after": 38.173820243548604
+    },
+    {
+      "highway": "primary_link",
+      "ways": 1544,
+      "road_km": 42.91686167540155,
+      "speed_km": 5.715868631155699,
+      "percent_before": 13.318468331601785,
+      "percent_after": 13.318468331601785
+    },
+    {
+      "highway": "residential",
+      "ways": 131691,
+      "road_km": 25470.587997137412,
+      "speed_km": 397.25317851537017,
+      "percent_before": 1.559654526075396,
+      "percent_after": 1.559654526075396
+    },
+    {
+      "highway": "road",
+      "ways": 43,
+      "road_km": 18.620667010851708,
+      "speed_km": 0.05926285784161472,
+      "percent_before": 0.3182638828516597,
+      "percent_after": 0.3182638828516597
+    },
+    {
+      "highway": "secondary",
+      "ways": 5528,
+      "road_km": 3203.276824361081,
+      "speed_km": 511.0711399624846,
+      "percent_before": 15.954635455660997,
+      "percent_after": 15.954635455660997
+    },
+    {
+      "highway": "secondary_link",
+      "ways": 1035,
+      "road_km": 34.36680059629658,
+      "speed_km": 2.0936813831135606,
+      "percent_before": 6.0921626301727345,
+      "percent_after": 6.0921626301727345
+    },
+    {
+      "highway": "service",
+      "ways": 87377,
+      "road_km": 9330.906651033232,
+      "speed_km": 16.80953007935782,
+      "percent_before": 0.18014894702109643,
+      "percent_after": 0.18014894702109643
+    },
+    {
+      "highway": "tertiary",
+      "ways": 6548,
+      "road_km": 3718.0245402119713,
+      "speed_km": 242.81456366694485,
+      "percent_before": 6.530741285884615,
+      "percent_after": 6.530741285884615
+    },
+    {
+      "highway": "tertiary_link",
+      "ways": 538,
+      "road_km": 17.147234190194204,
+      "speed_km": 1.0221902710613806,
+      "percent_before": 5.961254507423297,
+      "percent_after": 5.961254507423297
+    },
+    {
+      "highway": "trunk",
+      "ways": 3049,
+      "road_km": 1395.5719081136979,
+      "speed_km": 689.856021087622,
+      "percent_before": 49.43177897726924,
+      "percent_after": 49.43177897726924
+    },
+    {
+      "highway": "trunk_link",
+      "ways": 1011,
+      "road_km": 52.20001124232776,
+      "speed_km": 13.56791323237786,
+      "percent_before": 25.9921653453131,
+      "percent_after": 25.9921653453131
+    },
+    {
+      "highway": "unclassified",
+      "ways": 4931,
+      "road_km": 3314.054698892456,
+      "speed_km": 20.88194522299425,
+      "percent_before": 0.6301026120653022,
+      "percent_after": 0.6301026120653022
+    }
+  ],
+  "source_unchanged_sha256": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae",
+  "integrity": "ok",
+  "unlocated_features": 0,
+  "incomplete_relations": 17,
+  "edit_age_not_field_freshness": {
+    "last_osm_edit_before_2024_12_14": 162215,
+    "has_check_or_survey_date_tag": 299
+  },
+  "forward_evidence_with_unverified_context": {
+    "direct_mapped": 15764,
+    "unknown": 244157
+  },
+  "additional_indexed_rules": {
+    "maxaxleload:10": 26,
+    "maxweightrating:2": 1,
+    "maxweightrating:2.5": 2,
+    "maxweightrating:3.5": 1,
+    "minspeed:30": 9,
+    "minspeed:40": 29,
+    "minspeed:50": 9,
+    "minspeed:60": 6379,
+    "minspeed:80": 499,
+    "minspeed:90": 3,
+    "toll:no": 609,
+    "toll:yes": 5575,
+    "toll:yeswikidata=Q24958940": 2
+  },
+  "speed_camera_nodes": 28,
+  "relations_sharing_explicit_camera_device_node": 22,
+  "benchmark": {
+    "phase70_national": {
+      "bbox_200m": {
+        "queries": 1500,
+        "p50_ms": 0.06745000000000001,
+        "p95_ms": 0.1682,
+        "p99_ms": 0.3472,
+        "max_ms": 2.4474,
+        "cache": "warm OS cache; same connection; first call included"
+      },
+      "map_match_50m": {
+        "queries": 600,
+        "p50_ms": 0.6771499999999999,
+        "p95_ms": 1.9268,
+        "p99_ms": 3.4145,
+        "max_ms": 7.7151,
+        "cache": "warm OS cache; same connection; first call included"
+      }
+    },
+    "same_region_raw": {
+      "bbox_200m": {
+        "queries": 1500,
+        "p50_ms": 0.0509,
+        "p95_ms": 0.1131,
+        "p99_ms": 0.2708,
+        "max_ms": 1.5416,
+        "cache": "warm OS cache; same connection; first call included"
+      },
+      "map_match_50m": {
+        "queries": 600,
+        "p50_ms": 0.47909999999999997,
+        "p95_ms": 1.4811,
+        "p99_ms": 2.3569,
+        "max_ms": 3.4273,
+        "cache": "warm OS cache; same connection; first call included"
+      }
+    },
+    "phase71": {
+      "bbox_200m": {
+        "queries": 1500,
+        "p50_ms": 0.04995,
+        "p95_ms": 0.1114,
+        "p99_ms": 0.339,
+        "max_ms": 1.852,
+        "cache": "warm OS cache; same connection; first call included"
+      },
+      "map_match_50m": {
+        "queries": 600,
+        "p50_ms": 0.7485999999999999,
+        "p95_ms": 1.8959,
+        "p99_ms": 2.7355,
+        "max_ms": 11.125,
+        "cache": "warm OS cache; same connection; first call included"
+      }
+    }
+  }
+}

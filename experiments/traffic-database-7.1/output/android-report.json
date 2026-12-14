@@ -1,0 +1,5550 @@
+{
+  "sqlite_version": "3.55.0",
+  "rtree_compile_option": 1,
+  "sqlite_engine": "official_bundled_android_bindings",
+  "status": "completed",
+  "integrity": "ok",
+  "rtree_loaded": true,
+  "database_bytes": 185589760,
+  "bbox_200m": {
+    "queries": 1296,
+    "p50_ms": 0.1775,
+    "p95_ms": 0.5237,
+    "p99_ms": 0.8072,
+    "max_ms": 2.0501
+  },
+  "map_match_50m": {
+    "queries": 1296,
+    "p50_ms": 1.7427,
+    "p95_ms": 6.1968,
+    "p99_ms": 9.4656,
+    "max_ms": 14.8931
+  },
+  "cases": [
+    {
+      "top1": 516054310,
+      "candidate_ids": [
+        516054310
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 516054310,
+      "category": "HCMC"
+    },
+    {
+      "top1": 612182118,
+      "candidate_ids": [
+        612182118,
+        315658225,
+        1581787060
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 612182118,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1236876543,
+      "candidate_ids": [
+        1236876543,
+        614618844
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1236876543,
+      "category": "HCMC"
+    },
+    {
+      "top1": 834567935,
+      "candidate_ids": [
+        615405396,
+        834567935,
+        615405405
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 834567935,
+      "category": "HCMC"
+    },
+    {
+      "top1": 592270119,
+      "candidate_ids": [
+        592270118,
+        592270119
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 592270119,
+      "category": "HCMC"
+    },
+    {
+      "top1": 614370350,
+      "candidate_ids": [
+        1567912290,
+        614370342,
+        614370349,
+        614370350
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 614370350,
+      "category": "HCMC"
+    },
+    {
+      "top1": 503015594,
+      "candidate_ids": [
+        503015594,
+        658958993,
+        612905342,
+        503015593
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 503015594,
+      "category": "HCMC"
+    },
+    {
+      "top1": 604531241,
+      "candidate_ids": [
+        604531241,
+        604811748
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 604531241,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1185423293,
+      "candidate_ids": [
+        230934665,
+        266769168,
+        1185423293
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1185423293,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1190080992,
+      "candidate_ids": [
+        1190080990,
+        1190080992,
+        1190742459
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1190080992,
+      "category": "HCMC"
+    },
+    {
+      "top1": 900638822,
+      "candidate_ids": [
+        900638822,
+        693085797
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 900638822,
+      "category": "HCMC"
+    },
+    {
+      "top1": 607254300,
+      "candidate_ids": [
+        607254302,
+        607254300
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 607254300,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1264691401,
+      "candidate_ids": [
+        1210071502,
+        1264691400,
+        1264691402,
+        1264691401,
+        1293772882,
+        614397400,
+        1213515852,
+        1449280543
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1264691401,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1570688356,
+      "candidate_ids": [
+        1570688357,
+        1570681052,
+        1570688356,
+        609059930
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1570688356,
+      "category": "HCMC"
+    },
+    {
+      "top1": 713974335,
+      "candidate_ids": [
+        705727318,
+        717601111,
+        1270628964,
+        705727315,
+        713974335,
+        1323135663,
+        609078132
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 713974335,
+      "category": "HCMC"
+    },
+    {
+      "top1": 608263239,
+      "candidate_ids": [
+        608263239,
+        506584481,
+        506584464
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 608263239,
+      "category": "HCMC"
+    },
+    {
+      "top1": 776354048,
+      "candidate_ids": [
+        952219901,
+        834341819,
+        776354048
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 776354048,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1070143519,
+      "candidate_ids": [
+        604474769,
+        1070143519,
+        315886658
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1070143519,
+      "category": "HCMC"
+    },
+    {
+      "top1": 308451210,
+      "candidate_ids": [
+        308451210,
+        308451236,
+        359491651
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 308451210,
+      "category": "HCMC"
+    },
+    {
+      "top1": 614334531,
+      "candidate_ids": [
+        614334520,
+        614334531
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 614334531,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1538941027,
+      "candidate_ids": [
+        612171133,
+        1538941027
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1538941027,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1559984549,
+      "candidate_ids": [
+        1559984549,
+        507707312
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1559984549,
+      "category": "HCMC"
+    },
+    {
+      "top1": 409276051,
+      "candidate_ids": [
+        409276051
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 409276051,
+      "category": "HCMC"
+    },
+    {
+      "top1": 373727576,
+      "candidate_ids": [
+        373727576,
+        379717907,
+        32582260
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 373727576,
+      "category": "HCMC"
+    },
+    {
+      "top1": 196546233,
+      "candidate_ids": [
+        32576005,
+        196546233,
+        466671833
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 196546233,
+      "category": "HCMC"
+    },
+    {
+      "top1": 639429174,
+      "candidate_ids": [
+        639429178,
+        639429183,
+        639429174,
+        639429182,
+        609451746
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 639429174,
+      "category": "HCMC"
+    },
+    {
+      "top1": 610974374,
+      "candidate_ids": [
+        137205357,
+        610974374,
+        1570573707
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 610974374,
+      "category": "HCMC"
+    },
+    {
+      "top1": 169081628,
+      "candidate_ids": [
+        169081628,
+        614354360,
+        32578536,
+        520823004
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 169081628,
+      "category": "HCMC"
+    },
+    {
+      "top1": 609967200,
+      "candidate_ids": [
+        193085738,
+        609967203,
+        609967191,
+        609967201,
+        609967200
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 609967200,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1422263121,
+      "candidate_ids": [
+        1361970816,
+        1422263121,
+        1040116018,
+        193940333,
+        193940362,
+        692063963
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1422263121,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1533931656,
+      "candidate_ids": [
+        1533931656,
+        1533931657
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1533931656,
+      "category": "HCMC"
+    },
+    {
+      "top1": 517711024,
+      "candidate_ids": [
+        610142549,
+        610142548,
+        517711011,
+        517711016,
+        517711015,
+        517711029,
+        517711024,
+        517711022
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 517711024,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1570351719,
+      "candidate_ids": [
+        205521412,
+        1046762931,
+        610685339,
+        1372280192,
+        1570351718,
+        1570351719
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1570351719,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1240391177,
+      "candidate_ids": [
+        609359397,
+        592270107,
+        1240391177
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1240391177,
+      "category": "HCMC"
+    },
+    {
+      "top1": 293460418,
+      "candidate_ids": [
+        609102155,
+        293460418,
+        1114743042,
+        1113642959,
+        898232297
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 293460418,
+      "category": "HCMC"
+    },
+    {
+      "top1": 686255380,
+      "candidate_ids": [
+        686255376,
+        686255377,
+        686255380
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 686255380,
+      "category": "HCMC"
+    },
+    {
+      "top1": 848676723,
+      "candidate_ids": [
+        848676724,
+        836270476,
+        836270475,
+        836270477,
+        848676723,
+        848676722,
+        848676715,
+        848676720,
+        848676721,
+        848676726,
+        848676718,
+        848676716,
+        848676719,
+        848676717,
+        852721307
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 848676723,
+      "category": "HCMC"
+    },
+    {
+      "top1": 608179029,
+      "candidate_ids": [
+        608179029,
+        608179031
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 608179029,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1569648128,
+      "candidate_ids": [
+        1569648128
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1569648128,
+      "category": "HCMC"
+    },
+    {
+      "top1": 327262619,
+      "candidate_ids": [
+        327262619
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 327262619,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1568509234,
+      "candidate_ids": [
+        1568509234
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1568509234,
+      "category": "HCMC"
+    },
+    {
+      "top1": 290487470,
+      "candidate_ids": [
+        513474987,
+        290487470
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 290487470,
+      "category": "HCMC"
+    },
+    {
+      "top1": 724380441,
+      "candidate_ids": [
+        1265997672,
+        1265997673,
+        724380441,
+        723872752
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 724380441,
+      "category": "HCMC"
+    },
+    {
+      "top1": 220550022,
+      "candidate_ids": [
+        220550022,
+        205798446,
+        899784859
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 220550022,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1569950136,
+      "candidate_ids": [
+        601478621,
+        1569950136
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1569950136,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1368282106,
+      "candidate_ids": [
+        694943779,
+        1368282106,
+        604776598,
+        854820641
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1368282106,
+      "category": "HCMC"
+    },
+    {
+      "top1": 613206112,
+      "candidate_ids": [
+        613206112
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 613206112,
+      "category": "HCMC"
+    },
+    {
+      "top1": 604169154,
+      "candidate_ids": [
+        32586682,
+        1570996904,
+        604169154
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 604169154,
+      "category": "HCMC"
+    },
+    {
+      "top1": 678340369,
+      "candidate_ids": [
+        678167672,
+        941238523,
+        678340369,
+        1232131641,
+        678340370,
+        678340377,
+        360849871,
+        58377604
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 678340369,
+      "category": "HCMC"
+    },
+    {
+      "top1": 518602461,
+      "candidate_ids": [
+        723855830,
+        518602461,
+        518602459,
+        723855831,
+        518602454,
+        518602456
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 518602461,
+      "category": "HCMC"
+    },
+    {
+      "top1": 606626642,
+      "candidate_ids": [
+        901093866,
+        901435506,
+        606626642,
+        607547721,
+        900711982
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 606626642,
+      "category": "HCMC"
+    },
+    {
+      "top1": 604518142,
+      "candidate_ids": [
+        603177972,
+        897920744,
+        604518142
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 604518142,
+      "category": "HCMC"
+    },
+    {
+      "top1": 899734559,
+      "candidate_ids": [
+        899734559
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 899734559,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1136868491,
+      "candidate_ids": [
+        1165068347,
+        358286574,
+        1294705427,
+        1201231684,
+        1201231683,
+        1201231682,
+        358286573,
+        1136868491,
+        212248994,
+        212248992,
+        211718000
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1136868491,
+      "category": "HCMC"
+    },
+    {
+      "top1": 612180935,
+      "candidate_ids": [
+        612180938,
+        899769197,
+        612180935
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 612180935,
+      "category": "HCMC"
+    },
+    {
+      "top1": 724479606,
+      "candidate_ids": [
+        165367638,
+        724479606
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 724479606,
+      "category": "HCMC"
+    },
+    {
+      "top1": 502729139,
+      "candidate_ids": [
+        502729139,
+        715927527
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 502729139,
+      "category": "HCMC"
+    },
+    {
+      "top1": 604446492,
+      "candidate_ids": [
+        604446492,
+        940320787,
+        604446455
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 604446492,
+      "category": "HCMC"
+    },
+    {
+      "top1": 830815149,
+      "candidate_ids": [
+        952298613,
+        830815149
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 830815149,
+      "category": "HCMC"
+    },
+    {
+      "top1": 610338343,
+      "candidate_ids": [
+        234901575,
+        610338343,
+        610338345
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 610338343,
+      "category": "HCMC"
+    },
+    {
+      "top1": 604463692,
+      "candidate_ids": [
+        833604054,
+        291456336,
+        604463692
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 604463692,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1303260815,
+      "candidate_ids": [
+        35114833,
+        35112781,
+        1498140949,
+        952857186,
+        35114901,
+        1303260815,
+        1568459116
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1303260815,
+      "category": "HCMC"
+    },
+    {
+      "top1": 465579016,
+      "candidate_ids": [
+        1116851577,
+        724150795,
+        465579016
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 465579016,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1568503020,
+      "candidate_ids": [
+        606609869,
+        606609850,
+        1568503020
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1568503020,
+      "category": "HCMC"
+    },
+    {
+      "top1": 610338071,
+      "candidate_ids": [
+        610338071,
+        610338070
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 610338071,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1486236798,
+      "candidate_ids": [
+        971692808,
+        517711002,
+        1270907352,
+        1486236798,
+        1455706665
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1486236798,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1240149157,
+      "candidate_ids": [
+        1240149157,
+        1547693833
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1240149157,
+      "category": "HCMC"
+    },
+    {
+      "top1": 678875241,
+      "candidate_ids": [
+        608515641,
+        678875242,
+        678875244,
+        678875246,
+        678875247,
+        678875240,
+        678875241,
+        678875239,
+        678875248
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 678875241,
+      "category": "HCMC"
+    },
+    {
+      "top1": 1359535600,
+      "candidate_ids": [
+        1359535600,
+        606897838
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1359535600,
+      "category": "HCMC"
+    },
+    {
+      "top1": 606221621,
+      "candidate_ids": [
+        606221625,
+        606221621,
+        137138290
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 606221621,
+      "category": "HCMC"
+    },
+    {
+      "top1": 513828697,
+      "candidate_ids": [
+        513828697
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 513828697,
+      "category": "HCMC"
+    },
+    {
+      "top1": 322889061,
+      "candidate_ids": [
+        322889061
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 322889061,
+      "category": "HCMC"
+    },
+    {
+      "top1": 769563391,
+      "candidate_ids": [
+        769563391,
+        769563389
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769563391,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 770104134,
+      "candidate_ids": [
+        770104134
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 770104134,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1321556954,
+      "candidate_ids": [
+        1422323592,
+        1321556954,
+        141645581
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1321556954,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1228023306,
+      "candidate_ids": [
+        1228023306
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1228023306,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769572791,
+      "candidate_ids": [
+        769821012,
+        769572791,
+        769572828
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 769572791,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 770230902,
+      "candidate_ids": [
+        770230896,
+        770230902
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 770230902,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769529552,
+      "candidate_ids": [
+        769529553,
+        769529552,
+        769529554,
+        769529549,
+        772061884,
+        769529550
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769529552,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769597562,
+      "candidate_ids": [
+        769597562,
+        769597563
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769597562,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769819040,
+      "candidate_ids": [
+        769819040
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769819040,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 774164272,
+      "candidate_ids": [
+        769572860,
+        774164272
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 774164272,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 772084869,
+      "candidate_ids": [
+        1513274508,
+        141645782,
+        772084869
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 772084869,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769857416,
+      "candidate_ids": [
+        769857416,
+        769857415
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769857416,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 773682694,
+      "candidate_ids": [
+        773682692,
+        773682694,
+        769820450
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 773682694,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769230717,
+      "candidate_ids": [
+        769230717
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769230717,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1498762024,
+      "candidate_ids": [
+        1498762024,
+        1418008484,
+        1418008485
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1498762024,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 770230858,
+      "candidate_ids": [
+        773737419,
+        770230858,
+        770230859,
+        770230857
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 770230858,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769926852,
+      "candidate_ids": [
+        769926850,
+        769926852,
+        769926853
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769926852,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 772062255,
+      "candidate_ids": [
+        772062255
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 772062255,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1224924361,
+      "candidate_ids": [
+        769820971,
+        1224924361,
+        1224924360
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1224924361,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769528429,
+      "candidate_ids": [
+        769528430,
+        769528431,
+        769528429
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769528429,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769513946,
+      "candidate_ids": [
+        769513946
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769513946,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 261854523,
+      "candidate_ids": [
+        261854523
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 261854523,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1467191846,
+      "candidate_ids": [
+        1467191846
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1467191846,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 771513414,
+      "candidate_ids": [
+        771513414
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 771513414,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 770098922,
+      "candidate_ids": [
+        770098922
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 770098922,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769572209,
+      "candidate_ids": [
+        971562896,
+        769572209,
+        769572210
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769572209,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 261854282,
+      "candidate_ids": [
+        1550285928,
+        261854282
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 261854282,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769898728,
+      "candidate_ids": [
+        769898728
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769898728,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1228023324,
+      "candidate_ids": [
+        1228023324
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1228023324,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769565190,
+      "candidate_ids": [
+        769565190
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769565190,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1482444973,
+      "candidate_ids": [
+        1467191871,
+        1482444973,
+        1467191849
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1482444973,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 711002395,
+      "candidate_ids": [
+        711002395,
+        769570713
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 711002395,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769572194,
+      "candidate_ids": [
+        769572194,
+        769572191,
+        769572189
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769572194,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 771782113,
+      "candidate_ids": [
+        771782112,
+        261854468,
+        1380560227,
+        771782113,
+        771782114
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 771782113,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1516161714,
+      "candidate_ids": [
+        1516161714,
+        1516161780,
+        1516110313
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1516161714,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769855812,
+      "candidate_ids": [
+        769855812
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769855812,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769256569,
+      "candidate_ids": [
+        769256569
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769256569,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 674259605,
+      "candidate_ids": [
+        674259605
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 674259605,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1513926631,
+      "candidate_ids": [
+        141645678,
+        1513926631
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1513926631,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 773067510,
+      "candidate_ids": [
+        773067510,
+        769578206
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 773067510,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 477660913,
+      "candidate_ids": [
+        1241648962,
+        769857433,
+        772288478,
+        477660913
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 477660913,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 770119764,
+      "candidate_ids": [
+        770119764
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 770119764,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769578381,
+      "candidate_ids": [
+        769578381,
+        771513409
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769578381,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 771778873,
+      "candidate_ids": [
+        771778873,
+        1450200221
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 771778873,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769565208,
+      "candidate_ids": [
+        769565208
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769565208,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769802173,
+      "candidate_ids": [
+        769802173,
+        769264358
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769802173,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769597536,
+      "candidate_ids": [
+        769597536
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769597536,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1532194256,
+      "candidate_ids": [
+        1532194256,
+        477678991
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1532194256,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769230740,
+      "candidate_ids": [
+        769230740
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769230740,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 770104133,
+      "candidate_ids": [
+        770104133,
+        477674434
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 770104133,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 773074125,
+      "candidate_ids": [
+        769573501,
+        773074125,
+        769573500
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 773074125,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769529540,
+      "candidate_ids": [
+        769529540,
+        769529541
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769529540,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769594185,
+      "candidate_ids": [
+        769594185,
+        769594183
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769594185,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1482544975,
+      "candidate_ids": [
+        1482544975
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1482544975,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 931979248,
+      "candidate_ids": [
+        931979248
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 931979248,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769926787,
+      "candidate_ids": [
+        769926787,
+        769898738
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769926787,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1532204985,
+      "candidate_ids": [
+        1532204985
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1532204985,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1513376676,
+      "candidate_ids": [
+        1513376675,
+        1513376676
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1513376676,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769594216,
+      "candidate_ids": [
+        769594216
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769594216,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769529032,
+      "candidate_ids": [
+        769529032
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769529032,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769920901,
+      "candidate_ids": [
+        769920901,
+        497360365
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769920901,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 771778885,
+      "candidate_ids": [
+        1585447032,
+        771778885,
+        1189320734,
+        771778884
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 771778885,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769511067,
+      "candidate_ids": [
+        769511067
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769511067,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769798630,
+      "candidate_ids": [
+        769798630
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769798630,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769554206,
+      "candidate_ids": [
+        769554206
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769554206,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769256542,
+      "candidate_ids": [
+        769256542
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769256542,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1370326672,
+      "candidate_ids": [
+        1370326672
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1370326672,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 632125715,
+      "candidate_ids": [
+        770555527,
+        632125715
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 632125715,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 674277133,
+      "candidate_ids": [
+        771789850,
+        674277133,
+        1493308435
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 674277133,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769820394,
+      "candidate_ids": [
+        769820394
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769820394,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769878026,
+      "candidate_ids": [
+        769878026
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769878026,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769565206,
+      "candidate_ids": [
+        769565206
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769565206,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769886236,
+      "candidate_ids": [
+        769886237,
+        769821025,
+        769886236
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769886236,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 487235244,
+      "candidate_ids": [
+        487235244
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 487235244,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 774918967,
+      "candidate_ids": [
+        1516150874,
+        774918967
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 774918967,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769570758,
+      "candidate_ids": [
+        769570758,
+        769570765
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769570758,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 710621171,
+      "candidate_ids": [
+        710621171,
+        773095623,
+        477682439
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 710621171,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1417749354,
+      "candidate_ids": [
+        1417749353,
+        1417749354
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1417749354,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 770101874,
+      "candidate_ids": [
+        770101872,
+        770101871,
+        770101874,
+        770101862
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 770101874,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769230722,
+      "candidate_ids": [
+        769230722,
+        769230740
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769230722,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769801263,
+      "candidate_ids": [
+        769801263
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769801263,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 773682756,
+      "candidate_ids": [
+        773682760,
+        773682756
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 773682756,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 770226042,
+      "candidate_ids": [
+        770226035,
+        770226038,
+        770226042,
+        770226043
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 770226042,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1513382569,
+      "candidate_ids": [
+        1513382569,
+        1482086606
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1513382569,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769573494,
+      "candidate_ids": [
+        769573494,
+        769573491
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769573494,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1513914098,
+      "candidate_ids": [
+        1513914098
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1513914098,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769886220,
+      "candidate_ids": [
+        769886220,
+        769886222
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769886220,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 771529688,
+      "candidate_ids": [
+        771529688,
+        771529689,
+        770104125
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 771529688,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 261854669,
+      "candidate_ids": [
+        261854170,
+        261854669,
+        769565152,
+        769565151
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 261854669,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1513914095,
+      "candidate_ids": [
+        1513914095
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1513914095,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 772057449,
+      "candidate_ids": [
+        772057449
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 772057449,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 477680835,
+      "candidate_ids": [
+        477680835,
+        773736033
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 477680835,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769529539,
+      "candidate_ids": [
+        769529538,
+        769529539
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769529539,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1523960794,
+      "candidate_ids": [
+        1523960794
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1523960794,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 477658335,
+      "candidate_ids": [
+        477658335
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 477658335,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 152170918,
+      "candidate_ids": [
+        769808628,
+        152170919,
+        152170918
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 152170918,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 774546775,
+      "candidate_ids": [
+        150224049,
+        774546775
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 774546775,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769857470,
+      "candidate_ids": [
+        769857470
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769857470,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 774877546,
+      "candidate_ids": [
+        769920845,
+        769920828,
+        774877546
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 774877546,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 769870872,
+      "candidate_ids": [
+        769870872
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769870872,
+      "category": "Phan_Rang"
+    },
+    {
+      "top1": 1585348197,
+      "candidate_ids": [
+        637603949,
+        749749655,
+        1098284146,
+        1266082908,
+        1585348196,
+        1585348197
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1585348197,
+      "category": "motorway"
+    },
+    {
+      "top1": 707569134,
+      "candidate_ids": [
+        898310566,
+        1357908991,
+        1316742161,
+        1172353417,
+        707569134
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 707569134,
+      "category": "motorway"
+    },
+    {
+      "top1": 1039268360,
+      "candidate_ids": [
+        1039268360
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1039268360,
+      "category": "motorway"
+    },
+    {
+      "top1": 1468247712,
+      "candidate_ids": [
+        1519206170,
+        1468247712,
+        1468247710
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1468247712,
+      "category": "motorway"
+    },
+    {
+      "top1": 1257428024,
+      "candidate_ids": [
+        1257428029,
+        1257428032,
+        1257428025,
+        1257428024,
+        1257428019,
+        1257428031
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1257428024,
+      "category": "motorway"
+    },
+    {
+      "top1": 1249959937,
+      "candidate_ids": [
+        1584389485,
+        1324160288,
+        1249959937
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1249959937,
+      "category": "motorway"
+    },
+    {
+      "top1": 715323047,
+      "candidate_ids": [
+        1586856125,
+        715323047,
+        1376785141
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 715323047,
+      "category": "motorway"
+    },
+    {
+      "top1": 1116444014,
+      "candidate_ids": [
+        1116444014,
+        1547216538
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1116444014,
+      "category": "motorway"
+    },
+    {
+      "top1": 693587596,
+      "candidate_ids": [
+        693587596
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 693587596,
+      "category": "motorway"
+    },
+    {
+      "top1": 732103558,
+      "candidate_ids": [
+        1233512183,
+        1233512182,
+        732103558
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 732103558,
+      "category": "motorway"
+    },
+    {
+      "top1": 1549792627,
+      "candidate_ids": [
+        1549792627
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1549792627,
+      "category": "motorway"
+    },
+    {
+      "top1": 1457412209,
+      "candidate_ids": [
+        1548849086,
+        1457412209,
+        1548849087
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1457412209,
+      "category": "motorway"
+    },
+    {
+      "top1": 1458630505,
+      "candidate_ids": [
+        1458630505
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1458630505,
+      "category": "motorway"
+    },
+    {
+      "top1": 1393512527,
+      "candidate_ids": [
+        1393512527
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1393512527,
+      "category": "motorway"
+    },
+    {
+      "top1": 882686972,
+      "candidate_ids": [
+        595593483,
+        631423252,
+        1238492438,
+        1217958306,
+        882686972
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 882686972,
+      "category": "motorway"
+    },
+    {
+      "top1": 1476777828,
+      "candidate_ids": [
+        1476777828
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1476777828,
+      "category": "motorway"
+    },
+    {
+      "top1": 1457412147,
+      "candidate_ids": [
+        1457412147,
+        1550493134
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1457412147,
+      "category": "motorway"
+    },
+    {
+      "top1": 1218490473,
+      "candidate_ids": [
+        1143815486,
+        1218490473,
+        1484073139,
+        1484073142,
+        1484073148
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1218490473,
+      "category": "motorway"
+    },
+    {
+      "top1": 1548849111,
+      "candidate_ids": [
+        1548849107,
+        1548849014,
+        1548849111,
+        1548849108
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1548849111,
+      "category": "motorway"
+    },
+    {
+      "top1": 1177609774,
+      "candidate_ids": [
+        1177609774
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1177609774,
+      "category": "motorway"
+    },
+    {
+      "top1": 917312527,
+      "candidate_ids": [
+        917312527,
+        1459753814
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 917312527,
+      "category": "motorway"
+    },
+    {
+      "top1": 1214874817,
+      "candidate_ids": [
+        1214874816,
+        1214874817
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1214874817,
+      "category": "motorway"
+    },
+    {
+      "top1": 1450076329,
+      "candidate_ids": [
+        1450076329
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1450076329,
+      "category": "motorway"
+    },
+    {
+      "top1": 591596488,
+      "candidate_ids": [
+        1547016150,
+        591596488
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 591596488,
+      "category": "motorway"
+    },
+    {
+      "top1": 1308981678,
+      "candidate_ids": [
+        1308981678
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1308981678,
+      "category": "motorway"
+    },
+    {
+      "top1": 1108418005,
+      "candidate_ids": [
+        1228230598,
+        1108418005,
+        1228230599
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1108418005,
+      "category": "motorway"
+    },
+    {
+      "top1": 1528502677,
+      "candidate_ids": [
+        878058662,
+        1528502676,
+        1528502677,
+        1528502678,
+        1528502679,
+        1528502680,
+        1528502681,
+        1528502682
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1528502677,
+      "category": "motorway"
+    },
+    {
+      "top1": 1021974677,
+      "candidate_ids": [
+        1021974677,
+        1330239423,
+        1548586796
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1021974677,
+      "category": "motorway"
+    },
+    {
+      "top1": 1176125261,
+      "candidate_ids": [
+        1176125261
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1176125261,
+      "category": "motorway"
+    },
+    {
+      "top1": 1546221765,
+      "candidate_ids": [
+        1468436611,
+        1593189428,
+        1546221765
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1546221765,
+      "category": "motorway"
+    },
+    {
+      "top1": 1576573226,
+      "candidate_ids": [
+        1576573225,
+        1576573226,
+        1422681917
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1576573226,
+      "category": "motorway"
+    },
+    {
+      "top1": 1244049821,
+      "candidate_ids": [
+        1244049821
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1244049821,
+      "category": "motorway"
+    },
+    {
+      "top1": 1570449051,
+      "candidate_ids": [
+        1570449051
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1570449051,
+      "category": "motorway"
+    },
+    {
+      "top1": 664652231,
+      "candidate_ids": [
+        664652231,
+        885759794,
+        664652228
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 664652231,
+      "category": "motorway"
+    },
+    {
+      "top1": 654694375,
+      "candidate_ids": [
+        225534127,
+        1460945913,
+        1460945912,
+        253972230,
+        1158577925,
+        253972210,
+        654694375,
+        1460945915,
+        654694374,
+        1460945917,
+        1460945914,
+        1547016208
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 654694375,
+      "category": "motorway"
+    },
+    {
+      "top1": 449226776,
+      "candidate_ids": [
+        709798663,
+        449226776
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 449226776,
+      "category": "motorway"
+    },
+    {
+      "top1": 1292757223,
+      "candidate_ids": [
+        1552584867,
+        1292757223,
+        908340823
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1292757223,
+      "category": "motorway"
+    },
+    {
+      "top1": 1134466818,
+      "candidate_ids": [
+        779462903,
+        1134466818,
+        830571007
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1134466818,
+      "category": "motorway"
+    },
+    {
+      "top1": 1024745152,
+      "candidate_ids": [
+        1024745152,
+        1080260237
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1024745152,
+      "category": "motorway"
+    },
+    {
+      "top1": 715313706,
+      "candidate_ids": [
+        715313707,
+        715316531,
+        715313706,
+        715316530,
+        715323023
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 715313706,
+      "category": "motorway"
+    },
+    {
+      "top1": 395934800,
+      "candidate_ids": [
+        954342605,
+        395934800
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 395934800,
+      "category": "motorway"
+    },
+    {
+      "top1": 1011611356,
+      "candidate_ids": [
+        1011611357,
+        1011611355,
+        1011611356
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1011611356,
+      "category": "motorway"
+    },
+    {
+      "top1": 1249959944,
+      "candidate_ids": [
+        1249959944,
+        885479855
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1249959944,
+      "category": "motorway"
+    },
+    {
+      "top1": 1523547268,
+      "candidate_ids": [
+        1523547268
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1523547268,
+      "category": "motorway"
+    },
+    {
+      "top1": 1527211467,
+      "candidate_ids": [
+        1527211467,
+        1393934457
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1527211467,
+      "category": "motorway"
+    },
+    {
+      "top1": 1552584863,
+      "candidate_ids": [
+        1552584863
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1552584863,
+      "category": "motorway"
+    },
+    {
+      "top1": 707866710,
+      "candidate_ids": [
+        601978418,
+        707866712,
+        1363326993,
+        707866710,
+        707905049,
+        707901403,
+        1576263527
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 707866710,
+      "category": "motorway"
+    },
+    {
+      "top1": 1305949959,
+      "candidate_ids": [
+        1484967660,
+        1484967659,
+        1305949951,
+        1305949959
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1305949959,
+      "category": "motorway"
+    },
+    {
+      "top1": 1548849019,
+      "candidate_ids": [
+        1548849022,
+        1548849107,
+        1548849019,
+        1548849014
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1548849019,
+      "category": "motorway"
+    },
+    {
+      "top1": 1553908802,
+      "candidate_ids": [
+        1578821881,
+        1553908802
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1553908802,
+      "category": "motorway"
+    },
+    {
+      "top1": 1576457240,
+      "candidate_ids": [
+        1493614466,
+        1493614469,
+        1576457240
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1576457240,
+      "category": "motorway"
+    },
+    {
+      "top1": 1474611286,
+      "candidate_ids": [
+        1474611285,
+        1474611286,
+        1175874864,
+        1474611290
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1474611286,
+      "category": "motorway"
+    },
+    {
+      "top1": 1551199013,
+      "candidate_ids": [
+        1476777734,
+        1551199014,
+        1551199013,
+        1551199012
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1551199013,
+      "category": "motorway"
+    },
+    {
+      "top1": 586350743,
+      "candidate_ids": [
+        586350747,
+        586350749,
+        586350743
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 586350743,
+      "category": "motorway"
+    },
+    {
+      "top1": 715313701,
+      "candidate_ids": [
+        715313701,
+        432154931
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 715313701,
+      "category": "motorway"
+    },
+    {
+      "top1": 1155183536,
+      "candidate_ids": [
+        1155183536
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1155183536,
+      "category": "motorway"
+    },
+    {
+      "top1": 1585768075,
+      "candidate_ids": [
+        407607925,
+        1178331667,
+        1585768074,
+        1316066263,
+        1178331662,
+        1585768075
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1585768075,
+      "category": "motorway"
+    },
+    {
+      "top1": 1348479356,
+      "candidate_ids": [
+        1348479356,
+        1348482289
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1348479356,
+      "category": "motorway"
+    },
+    {
+      "top1": 897802480,
+      "candidate_ids": [
+        897802479,
+        897802483,
+        780977317,
+        897802477,
+        897802476,
+        897802480,
+        1585767246
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 897802480,
+      "category": "motorway"
+    },
+    {
+      "top1": 1393512553,
+      "candidate_ids": [
+        834560555,
+        1393512553
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1393512553,
+      "category": "motorway"
+    },
+    {
+      "top1": 1548617530,
+      "candidate_ids": [
+        1548617530,
+        1548617527
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1548617530,
+      "category": "motorway"
+    },
+    {
+      "top1": 595787285,
+      "candidate_ids": [
+        595787287,
+        595787285
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 595787285,
+      "category": "motorway"
+    },
+    {
+      "top1": 1547606553,
+      "candidate_ids": [
+        1547606553
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1547606553,
+      "category": "motorway"
+    },
+    {
+      "top1": 583348163,
+      "candidate_ids": [
+        583348163,
+        1309198289
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 583348163,
+      "category": "motorway"
+    },
+    {
+      "top1": 1326204772,
+      "candidate_ids": [
+        933786555,
+        481829984,
+        1326204772
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1326204772,
+      "category": "motorway"
+    },
+    {
+      "top1": 1195191179,
+      "candidate_ids": [
+        1195191179
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1195191179,
+      "category": "motorway"
+    },
+    {
+      "top1": 1522885000,
+      "candidate_ids": [
+        1522885000
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1522885000,
+      "category": "motorway"
+    },
+    {
+      "top1": 501200944,
+      "candidate_ids": [
+        501200944,
+        1169515714
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 501200944,
+      "category": "motorway"
+    },
+    {
+      "top1": 1529024708,
+      "candidate_ids": [
+        1529024707,
+        1529024708,
+        1356842268
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1529024708,
+      "category": "motorway"
+    },
+    {
+      "top1": 1520334767,
+      "candidate_ids": [
+        1520334767
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1520334767,
+      "category": "motorway"
+    },
+    {
+      "top1": 1548644034,
+      "candidate_ids": [
+        1257427958,
+        1257427957,
+        1548644033,
+        1548644034,
+        1548644032,
+        1548644031,
+        1548644037,
+        1548644038,
+        1585778436
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1548644034,
+      "category": "motorway"
+    },
+    {
+      "top1": 1521453643,
+      "candidate_ids": [
+        1521453643,
+        1456520279,
+        1521453642
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1521453643,
+      "category": "motorway"
+    },
+    {
+      "top1": 1098708405,
+      "candidate_ids": [
+        1098708405,
+        1585785378
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1098708405,
+      "category": "motorway"
+    },
+    {
+      "top1": 729943168,
+      "candidate_ids": [
+        729943168,
+        921592460
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 729943168,
+      "category": "motorway"
+    },
+    {
+      "top1": 1586858521,
+      "candidate_ids": [
+        1586858521
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1586858521,
+      "category": "motorway"
+    },
+    {
+      "top1": 1586760409,
+      "candidate_ids": [
+        479436521,
+        542867550,
+        1586760409
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1586760409,
+      "category": "motorway"
+    },
+    {
+      "top1": 1420258356,
+      "candidate_ids": [
+        1420258342,
+        1420258356
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1420258356,
+      "category": "motorway"
+    },
+    {
+      "top1": 1576456385,
+      "candidate_ids": [
+        1553673878,
+        1576456385
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1576456385,
+      "category": "motorway"
+    },
+    {
+      "top1": 1154321457,
+      "candidate_ids": [
+        1233494925,
+        1154321457
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1154321457,
+      "category": "motorway"
+    },
+    {
+      "top1": 1586683495,
+      "candidate_ids": [
+        1586683495
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1586683495,
+      "category": "motorway"
+    },
+    {
+      "top1": 707869553,
+      "candidate_ids": [
+        709790941,
+        707869553,
+        709808814
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 707869553,
+      "category": "motorway"
+    },
+    {
+      "top1": 857521593,
+      "candidate_ids": [
+        773075167,
+        857521593,
+        857521582
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 857521593,
+      "category": "motorway"
+    },
+    {
+      "top1": 1553670253,
+      "candidate_ids": [
+        1553670253
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1553670253,
+      "category": "motorway"
+    },
+    {
+      "top1": 732103552,
+      "candidate_ids": [
+        732103552,
+        895491588,
+        895486681,
+        895486683
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 732103552,
+      "category": "motorway"
+    },
+    {
+      "top1": 1380596730,
+      "candidate_ids": [
+        1380596730,
+        1586358522,
+        1586358523
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1380596730,
+      "category": "motorway"
+    },
+    {
+      "top1": 1576227885,
+      "candidate_ids": [
+        1576227885
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1576227885,
+      "category": "motorway"
+    },
+    {
+      "top1": 1356816674,
+      "candidate_ids": [
+        1356816674,
+        1356816677
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1356816674,
+      "category": "motorway"
+    },
+    {
+      "top1": 1456520255,
+      "candidate_ids": [
+        481569425,
+        1456520255
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1456520255,
+      "category": "motorway"
+    },
+    {
+      "top1": 591604702,
+      "candidate_ids": [
+        1547016162,
+        591604702
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 591604702,
+      "category": "motorway"
+    },
+    {
+      "top1": 1497241816,
+      "candidate_ids": [
+        1497241816,
+        1484437142
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1497241816,
+      "category": "motorway"
+    },
+    {
+      "top1": 1036712004,
+      "candidate_ids": [
+        502208408,
+        1036712004,
+        1036712003
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1036712004,
+      "category": "motorway"
+    },
+    {
+      "top1": 1195191201,
+      "candidate_ids": [
+        1195191201,
+        1253662411
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1195191201,
+      "category": "motorway"
+    },
+    {
+      "top1": 693587589,
+      "candidate_ids": [
+        693587589
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 693587589,
+      "category": "motorway"
+    },
+    {
+      "top1": 729943222,
+      "candidate_ids": [
+        1160150961,
+        729943222,
+        1118183686,
+        1588088770
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 729943222,
+      "category": "motorway"
+    },
+    {
+      "top1": 1306733116,
+      "candidate_ids": [
+        1331971416,
+        1331971414,
+        1306733116,
+        1331971415,
+        1091279925
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1306733116,
+      "category": "motorway"
+    },
+    {
+      "top1": 1585754973,
+      "candidate_ids": [
+        1576458571,
+        1585754973,
+        1576458494
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1585754973,
+      "category": "motorway"
+    },
+    {
+      "top1": 1224755211,
+      "candidate_ids": [
+        1224755220,
+        892231274,
+        892229429,
+        1224755211,
+        892229433
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1224755211,
+      "category": "motorway"
+    },
+    {
+      "top1": 1529024716,
+      "candidate_ids": [
+        1529024716
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1529024716,
+      "category": "motorway"
+    },
+    {
+      "top1": 1020580079,
+      "candidate_ids": [
+        1233512229,
+        1020580079,
+        1534554411
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1020580079,
+      "category": "motorway"
+    },
+    {
+      "top1": 1356816677,
+      "candidate_ids": [
+        1356816674,
+        1356816677,
+        1356816678
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1356816677,
+      "category": "motorway"
+    },
+    {
+      "top1": 1380583602,
+      "candidate_ids": [
+        146793950,
+        1380583602,
+        1380583605,
+        1380583609,
+        1380663231
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1380583602,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 1593579940,
+      "candidate_ids": [
+        1593579940
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1593579940,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 608833650,
+      "candidate_ids": [
+        608833679,
+        608833650
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 608833650,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 722367537,
+      "candidate_ids": [
+        722367537
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 722367537,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 1279678260,
+      "candidate_ids": [
+        1279678260,
+        1279678259,
+        975360402,
+        774920437,
+        306004336
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1279678260,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 1390903388,
+      "candidate_ids": [
+        1390903279,
+        1222885430,
+        1390903388,
+        1390903389,
+        1012927582,
+        1390903278,
+        1012927578,
+        1012927580
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1390903388,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 722367523,
+      "candidate_ids": [
+        1266018949,
+        1166290028,
+        1266018948,
+        1268545214,
+        722367513,
+        722367523
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 722367523,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 1593572303,
+      "candidate_ids": [
+        1593572303
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1593572303,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 210268960,
+      "candidate_ids": [
+        210268960
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 210268960,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 975924616,
+      "candidate_ids": [
+        331230452,
+        1157624115,
+        1090659720,
+        975924616
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 975924616,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 1593246606,
+      "candidate_ids": [
+        1593246606
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1593246606,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 214587020,
+      "candidate_ids": [
+        151581288,
+        608793322,
+        214588129,
+        214587020,
+        1156511702,
+        1156511712,
+        608793323
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 214587020,
+      "category": "national_route_QL"
+    },
+    {
+      "top1": 773027993,
+      "candidate_ids": [
+        773027993
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 773027993,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 1369577753,
+      "candidate_ids": [
+        771523741,
+        1369577753
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1369577753,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 147711415,
+      "candidate_ids": [
+        147711415
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 147711415,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 771173301,
+      "candidate_ids": [
+        771173301
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 771173301,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 769594233,
+      "candidate_ids": [
+        769594233
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769594233,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 769879351,
+      "candidate_ids": [
+        769879351
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769879351,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 770577335,
+      "candidate_ids": [
+        770577335
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 770577335,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 632156998,
+      "candidate_ids": [
+        632156998
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 632156998,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 769882425,
+      "candidate_ids": [
+        1408776007,
+        769882425
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769882425,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 1388279913,
+      "candidate_ids": [
+        1388279913
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1388279913,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 441752129,
+      "candidate_ids": [
+        441752129
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 441752129,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 1554168241,
+      "candidate_ids": [
+        1554168241
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1554168241,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 769867552,
+      "candidate_ids": [
+        769867551,
+        769867552
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769867552,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 1368608454,
+      "candidate_ids": [
+        1368608453,
+        1368608454,
+        970639443,
+        126760202
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1368608454,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 238290066,
+      "candidate_ids": [
+        238290066,
+        126341448
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 238290066,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 1448153299,
+      "candidate_ids": [
+        1448153299
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1448153299,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 776927595,
+      "candidate_ids": [
+        776927593,
+        776927595
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 776927595,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 1108418002,
+      "candidate_ids": [
+        1108418002
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1108418002,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 769529470,
+      "candidate_ids": [
+        769529465,
+        769529451,
+        769529577,
+        769529470,
+        769529471
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769529470,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 774941765,
+      "candidate_ids": [
+        774941765
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 774941765,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 769794740,
+      "candidate_ids": [
+        769794749,
+        769794740,
+        1557543119
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769794740,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 331803208,
+      "candidate_ids": [
+        331803208
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 331803208,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 774907259,
+      "candidate_ids": [
+        774907260,
+        774907259
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 774907259,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 1576227883,
+      "candidate_ids": [
+        1576227883
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1576227883,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 262481853,
+      "candidate_ids": [
+        262481836,
+        262481853,
+        262481877
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 262481853,
+      "category": "Khanh_Hoa"
+    },
+    {
+      "top1": 1155224338,
+      "candidate_ids": [
+        1155224338
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1155224338,
+      "category": "bridge"
+    },
+    {
+      "top1": 1553670163,
+      "candidate_ids": [
+        1553670167,
+        1553670163,
+        1553670180
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1553670163,
+      "category": "bridge"
+    },
+    {
+      "top1": 33573741,
+      "candidate_ids": [
+        33573741,
+        686297926,
+        608255554
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 33573741,
+      "category": "bridge"
+    },
+    {
+      "top1": 900621629,
+      "candidate_ids": [
+        900621630,
+        900621629,
+        900621628,
+        1061697678
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 900621629,
+      "category": "bridge"
+    },
+    {
+      "top1": 631395840,
+      "candidate_ids": [
+        631395840,
+        631395866,
+        631395869
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 631395840,
+      "category": "bridge"
+    },
+    {
+      "top1": 773075175,
+      "candidate_ids": [
+        773075175
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 773075175,
+      "category": "bridge"
+    },
+    {
+      "top1": 899758917,
+      "candidate_ids": [
+        613289566,
+        899758916,
+        899758917,
+        899758918
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 899758917,
+      "category": "bridge"
+    },
+    {
+      "top1": 503481260,
+      "candidate_ids": [
+        503481259,
+        503481260,
+        611962606
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 503481260,
+      "category": "bridge"
+    },
+    {
+      "top1": 773075191,
+      "candidate_ids": [
+        773075190,
+        1057096834,
+        773075191
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 773075191,
+      "category": "bridge"
+    },
+    {
+      "top1": 1561895589,
+      "candidate_ids": [
+        1361646382,
+        1561895589,
+        1563729124,
+        1563729125,
+        601522752,
+        1562104264,
+        1563729127
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1561895589,
+      "category": "bridge"
+    },
+    {
+      "top1": 262075494,
+      "candidate_ids": [
+        1001032434,
+        1001036338,
+        262075494,
+        262075565
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 262075494,
+      "category": "bridge"
+    },
+    {
+      "top1": 771252119,
+      "candidate_ids": [
+        1232731266,
+        770105764,
+        771252119
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 771252119,
+      "category": "bridge"
+    },
+    {
+      "top1": 1550519775,
+      "candidate_ids": [
+        900608964,
+        1550519774,
+        1550519775
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1550519775,
+      "category": "bridge"
+    },
+    {
+      "top1": 152170959,
+      "candidate_ids": [
+        152170959,
+        769792470,
+        152170962,
+        148609166
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 152170959,
+      "category": "bridge"
+    },
+    {
+      "top1": 1580975441,
+      "candidate_ids": [
+        1580975441,
+        1242142880
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1580975441,
+      "category": "bridge"
+    },
+    {
+      "top1": 1279653236,
+      "candidate_ids": [
+        1231391406,
+        1157293424,
+        1279653237,
+        1279653236,
+        1231391398,
+        1279653654,
+        1157288027,
+        1231391409,
+        1193078680,
+        1231391408
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1279653236,
+      "category": "bridge"
+    },
+    {
+      "top1": 1468247732,
+      "candidate_ids": [
+        1468247734,
+        1468247732,
+        1176085177
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1468247732,
+      "category": "bridge"
+    },
+    {
+      "top1": 609375956,
+      "candidate_ids": [
+        609375960,
+        609375985,
+        609375956,
+        609375953,
+        611024325,
+        520932927,
+        520823139
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 609375956,
+      "category": "bridge"
+    },
+    {
+      "top1": 1228542406,
+      "candidate_ids": [
+        1202034590,
+        1202034588,
+        1228542406,
+        1228542403,
+        1228542405
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1228542406,
+      "category": "bridge"
+    },
+    {
+      "top1": 707562321,
+      "candidate_ids": [
+        898300312,
+        609108597,
+        707562321
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 707562321,
+      "category": "bridge"
+    },
+    {
+      "top1": 213289842,
+      "candidate_ids": [
+        213289844,
+        213290160,
+        876275453,
+        213289842
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 213289842,
+      "category": "bridge"
+    },
+    {
+      "top1": 1224924355,
+      "candidate_ids": [
+        1224924354,
+        1224924355,
+        1224924370
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1224924355,
+      "category": "bridge"
+    },
+    {
+      "top1": 192993044,
+      "candidate_ids": [
+        192993048,
+        1530529093,
+        192993044
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 192993044,
+      "category": "bridge"
+    },
+    {
+      "top1": 1356816689,
+      "candidate_ids": [
+        1356816689
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1356816689,
+      "category": "bridge"
+    },
+    {
+      "top1": 763322919,
+      "candidate_ids": [
+        763322919,
+        1050786870,
+        148235462
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 763322919,
+      "category": "bridge"
+    },
+    {
+      "top1": 1215022700,
+      "candidate_ids": [
+        1215022698,
+        1215022700,
+        1215022699,
+        1215022697
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1215022700,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1319136384,
+      "candidate_ids": [
+        1427314326,
+        1272035156,
+        1346381501,
+        703653227,
+        706298726,
+        59449898,
+        884591387,
+        1319136384
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1319136384,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1472036871,
+      "candidate_ids": [
+        1472036878,
+        1472036891,
+        1550981204,
+        1472036871,
+        1472036870
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1472036871,
+      "category": "tunnel"
+    },
+    {
+      "top1": 184919500,
+      "candidate_ids": [
+        707868348,
+        707868346,
+        184919500,
+        184919491,
+        707869553,
+        709808814
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 184919500,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1158245668,
+      "candidate_ids": [
+        205341875,
+        613725036,
+        613725039,
+        613725040,
+        1158245667,
+        1236561769,
+        1158245668,
+        1158245670,
+        1158245669
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1158245668,
+      "category": "tunnel"
+    },
+    {
+      "top1": 816454626,
+      "candidate_ids": [
+        507733420,
+        816454626
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 816454626,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1570396626,
+      "candidate_ids": [
+        1378576078,
+        1378008353,
+        1570396625,
+        1570396626
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1570396626,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1029977673,
+      "candidate_ids": [
+        1029977673
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1029977673,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1156038988,
+      "candidate_ids": [
+        32582238,
+        1278431103,
+        1156038976,
+        1156038988,
+        1156038986,
+        611412166,
+        611412167,
+        611412165
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1156038988,
+      "category": "tunnel"
+    },
+    {
+      "top1": 666878900,
+      "candidate_ids": [
+        666878904,
+        1252233164,
+        666878901,
+        713975131,
+        666878900,
+        1161617872
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 666878900,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1321734349,
+      "candidate_ids": [
+        1189538693,
+        1309193170,
+        722048945,
+        1321734349,
+        703653226,
+        703653224,
+        211067404,
+        722049123
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1321734349,
+      "category": "tunnel"
+    },
+    {
+      "top1": 498412027,
+      "candidate_ids": [
+        35923669,
+        236739923,
+        498412026,
+        498412027
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 498412027,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1450636916,
+      "candidate_ids": [
+        1450636915,
+        1450636916,
+        1529735742
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1450636916,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1029704447,
+      "candidate_ids": [
+        1029704447
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1029704447,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1314305270,
+      "candidate_ids": [
+        1070268094,
+        1314305270
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1314305270,
+      "category": "tunnel"
+    },
+    {
+      "top1": 228098031,
+      "candidate_ids": [
+        1027579633,
+        225198968,
+        228098031
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 228098031,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1528648593,
+      "candidate_ids": [
+        1528648591,
+        1528648592,
+        1528648593
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1528648593,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1345149386,
+      "candidate_ids": [
+        338317845,
+        1345149386,
+        485640397
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1345149386,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1224924378,
+      "candidate_ids": [
+        1224924377,
+        1224924378,
+        769616383
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1224924378,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1295588533,
+      "candidate_ids": [
+        1295588533,
+        610340684
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1295588533,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1570396630,
+      "candidate_ids": [
+        1570396630
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1570396630,
+      "category": "tunnel"
+    },
+    {
+      "top1": 733237057,
+      "candidate_ids": [
+        294021804,
+        733237056,
+        605200359,
+        733237057
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 733237057,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1222311536,
+      "candidate_ids": [
+        1222311539,
+        1163046490,
+        1222311536
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1222311536,
+      "category": "tunnel"
+    },
+    {
+      "top1": 1518561971,
+      "candidate_ids": [
+        1518010063,
+        1518561971
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1518561971,
+      "category": "tunnel"
+    },
+    {
+      "top1": 895176024,
+      "candidate_ids": [
+        895176024
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 895176024,
+      "category": "tunnel"
+    },
+    {
+      "top1": 883160122,
+      "candidate_ids": [
+        883160122
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 883160122,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1299796583,
+      "candidate_ids": [
+        1299796583
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1299796583,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1503566223,
+      "candidate_ids": [
+        847956662,
+        1503566223,
+        1409643292,
+        1503566224
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1503566223,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 216959076,
+      "candidate_ids": [
+        216959076,
+        1149480389
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 216959076,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 826310023,
+      "candidate_ids": [
+        826559755,
+        826310023
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 826310023,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 604538415,
+      "candidate_ids": [
+        604538415
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 604538415,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 797207494,
+      "candidate_ids": [
+        612828422,
+        797207494
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 797207494,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1409643292,
+      "candidate_ids": [
+        491709394,
+        1409643292
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1409643292,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 408806145,
+      "candidate_ids": [
+        408806145,
+        1175109371
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 408806145,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 503326021,
+      "candidate_ids": [
+        605394826,
+        605394825,
+        503326021
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 503326021,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1170475053,
+      "candidate_ids": [
+        1170475053,
+        904046518
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1170475053,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1503566224,
+      "candidate_ids": [
+        1503566223,
+        1409643292,
+        1503566224
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1503566224,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 826559754,
+      "candidate_ids": [
+        826310363,
+        826559754
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 826559754,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1098556317,
+      "candidate_ids": [
+        1098556318,
+        1098556317,
+        1098557837
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1098556317,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 978331087,
+      "candidate_ids": [
+        1193887746,
+        292986700,
+        978331087,
+        241738593,
+        292986695
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 978331087,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 952305095,
+      "candidate_ids": [
+        1408150539,
+        952305095
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 952305095,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1578090678,
+      "candidate_ids": [
+        1578090678
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1578090678,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 612213657,
+      "candidate_ids": [
+        612213657
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 612213657,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1307238411,
+      "candidate_ids": [
+        172431953,
+        172431954,
+        900603793,
+        1307238411,
+        1307238412
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1307238411,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 464502847,
+      "candidate_ids": [
+        606209715,
+        1028275897,
+        464502847
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 464502847,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1164042049,
+      "candidate_ids": [
+        1164042067,
+        1297874300,
+        172404101,
+        1548318411,
+        1548318410,
+        1164042049
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 1164042049,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 797207498,
+      "candidate_ids": [
+        797207498
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 797207498,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 1581734765,
+      "candidate_ids": [
+        1581734765,
+        503327822,
+        1581183972,
+        503326021
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1581734765,
+      "category": "reverse_oneway"
+    },
+    {
+      "top1": 769510918,
+      "candidate_ids": [
+        769510918
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 769510918,
+      "category": "service"
+    },
+    {
+      "top1": 1202244453,
+      "candidate_ids": [
+        1202244453
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1202244453,
+      "category": "service"
+    },
+    {
+      "top1": 1549082078,
+      "candidate_ids": [
+        1549082078
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1549082078,
+      "category": "service"
+    },
+    {
+      "top1": 146051911,
+      "candidate_ids": [
+        146051911
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 146051911,
+      "category": "service"
+    },
+    {
+      "top1": 624094455,
+      "candidate_ids": [
+        606541581,
+        624094455,
+        624094449,
+        606550739
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 624094455,
+      "category": "service"
+    },
+    {
+      "top1": 607207781,
+      "candidate_ids": [
+        609539066,
+        609539065,
+        607207770,
+        607207781
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 607207781,
+      "category": "service"
+    },
+    {
+      "top1": 609383463,
+      "candidate_ids": [
+        1264081505,
+        609383459,
+        609383463
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 609383463,
+      "category": "service"
+    },
+    {
+      "top1": 623752768,
+      "candidate_ids": [
+        623752768
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 623752768,
+      "category": "service"
+    },
+    {
+      "top1": 554308034,
+      "candidate_ids": [
+        277755048,
+        277755065,
+        554308034
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 554308034,
+      "category": "service"
+    },
+    {
+      "top1": 609385758,
+      "candidate_ids": [
+        695762436,
+        609385757,
+        609385758
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 609385758,
+      "category": "service"
+    },
+    {
+      "top1": 1210216538,
+      "candidate_ids": [
+        462970232,
+        1210216540,
+        1210216541,
+        1210216538,
+        1210216537
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1210216538,
+      "category": "service"
+    },
+    {
+      "top1": 362773768,
+      "candidate_ids": [
+        362773768
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 362773768,
+      "category": "service"
+    },
+    {
+      "top1": 1450208714,
+      "candidate_ids": [
+        1450208714
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1450208714,
+      "category": "service"
+    },
+    {
+      "top1": 609102129,
+      "candidate_ids": [
+        609102129,
+        1424698025,
+        293460417
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 609102129,
+      "category": "service"
+    },
+    {
+      "top1": 1193466206,
+      "candidate_ids": [
+        1193466206,
+        1193466205,
+        613596407
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1193466206,
+      "category": "service"
+    },
+    {
+      "top1": 220972930,
+      "candidate_ids": [
+        205798540,
+        220972930
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 220972930,
+      "category": "service"
+    },
+    {
+      "top1": 1230278521,
+      "candidate_ids": [
+        1570011537,
+        1230278521,
+        606551992
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1230278521,
+      "category": "service"
+    },
+    {
+      "top1": 834569641,
+      "candidate_ids": [
+        605123859,
+        605123856,
+        605123857,
+        605123858,
+        834569641,
+        834569642
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 834569641,
+      "category": "service"
+    },
+    {
+      "top1": 952300136,
+      "candidate_ids": [
+        952300136
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 952300136,
+      "category": "service"
+    },
+    {
+      "top1": 606212487,
+      "candidate_ids": [
+        606212487
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 606212487,
+      "category": "service"
+    },
+    {
+      "top1": 790529502,
+      "candidate_ids": [
+        221424005,
+        790529502
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 790529502,
+      "category": "service"
+    },
+    {
+      "top1": 1568722610,
+      "candidate_ids": [
+        897879433,
+        605145982,
+        1568722612,
+        605146002,
+        1568722609,
+        1568722610
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 1568722610,
+      "category": "service"
+    },
+    {
+      "top1": 607633468,
+      "candidate_ids": [
+        607633466,
+        607633468
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 607633468,
+      "category": "service"
+    },
+    {
+      "top1": 259756323,
+      "candidate_ids": [
+        259756323
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 259756323,
+      "category": "service"
+    },
+    {
+      "top1": 786111012,
+      "candidate_ids": [
+        786111012
+      ],
+      "ambiguous": false,
+      "usable_for_replay": true,
+      "warning_eligible": false,
+      "road_id": 786111012,
+      "category": "service"
+    },
+    {
+      "top1": 32563948,
+      "candidate_ids": [
+        33560819,
+        32563948
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32563948,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32563961,
+      "candidate_ids": [
+        1272225926,
+        32563961
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32563961,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32564336,
+      "candidate_ids": [
+        32564336,
+        217621288
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32564336,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32565345,
+      "candidate_ids": [
+        32565345,
+        1162862932,
+        1240381967,
+        1240381968
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32565345,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32575820,
+      "candidate_ids": [
+        32575820,
+        1344368373
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32575820,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32575823,
+      "candidate_ids": [
+        717286106,
+        511306285,
+        502903922,
+        1267006211,
+        1267886068,
+        32575823,
+        1214999168
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32575823,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32575862,
+      "candidate_ids": [
+        503561779,
+        32575862
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32575862,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32575864,
+      "candidate_ids": [
+        466008499,
+        595379979,
+        32575864,
+        977120850,
+        1265525408,
+        1273365947,
+        1265525447
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32575864,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32576156,
+      "candidate_ids": [
+        1547629469,
+        715462548,
+        32576156
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32576156,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32576164,
+      "candidate_ids": [
+        32576164,
+        1231039300,
+        1271931211
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32576164,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32576379,
+      "candidate_ids": [
+        1582676471,
+        1449653952,
+        32576379
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32576379,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32576414,
+      "candidate_ids": [
+        1235130460,
+        167996321,
+        32576414
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32576414,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32576511,
+      "candidate_ids": [
+        32576511,
+        1266792729,
+        1254815479,
+        32586524,
+        1254815999
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32576511,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32576658,
+      "candidate_ids": [
+        1416761238,
+        1296580498,
+        32576658
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32576658,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32576691,
+      "candidate_ids": [
+        32576691,
+        1568743603,
+        1258476599
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32576691,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577095,
+      "candidate_ids": [
+        32577095,
+        32577094,
+        1408762441,
+        1270777725
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577095,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577146,
+      "candidate_ids": [
+        32577146,
+        713809161,
+        713809160
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577146,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577205,
+      "candidate_ids": [
+        32577205,
+        693035341,
+        606638722
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577205,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577210,
+      "candidate_ids": [
+        604159856,
+        32585319,
+        32577210,
+        929494005
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577210,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577232,
+      "candidate_ids": [
+        1396163001,
+        1421078387,
+        32577232
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577232,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577233,
+      "candidate_ids": [
+        32577233,
+        32771448
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577233,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577483,
+      "candidate_ids": [
+        32577483,
+        1569650021
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577483,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577561,
+      "candidate_ids": [
+        1361605172,
+        1573255575,
+        32577561
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577561,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577684,
+      "candidate_ids": [
+        296122905,
+        296122918,
+        296122573,
+        518517391,
+        607582833,
+        518517393,
+        32577684
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577684,
+      "category": "junction_geometry"
+    },
+    {
+      "top1": 32577686,
+      "candidate_ids": [
+        32577686,
+        899722794,
+        1568448126
+      ],
+      "ambiguous": true,
+      "usable_for_replay": false,
+      "warning_eligible": false,
+      "road_id": 32577686,
+      "category": "junction_geometry"
+    }
+  ],
+  "field_validation": false,
+  "alerts_enabled": false,
+  "abi": "x86_64",
+  "api": 37
+}

@@ -1,0 +1,14 @@
+{
+  "gradle_exit_code": 0,
+  "tasks": [
+    "testDebugUnitTest",
+    "assembleDebug"
+  ],
+  "harness_junit_tests": "NO-SOURCE; real emulator replay used instead",
+  "native_libraries": [
+    "lib/x86_64/libsqliteX.so"
+  ],
+  "apk_sha256": "624b588169859a8bfb66bcb428e416c4c84b957ac2b5aea5e8d185cf464b14a7",
+  "matches_emulator_tested_apk": true,
+  "permissions": []
+}

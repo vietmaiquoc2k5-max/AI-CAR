@@ -1,0 +1,8 @@
+{
+  "actual_package_activation": "passed",
+  "idempotent_reactivation": "passed",
+  "database_sha256": "084216991f9637028b5394451f8db8c0f23db10e10028dd49389c89d2d70bb4a",
+  "bytes": 185589760,
+  "seconds": 31.12621500000023,
+  "rollback_fault_tests": "see tests.json; controlled operational fixtures, not field data"
+}

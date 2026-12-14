@@ -1,0 +1,23 @@
+{
+  "ruleset_version": "VN-74-2026-research-2026-12-14",
+  "source": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-74-2026-vbhn-tt-bxd-470578/68818.htm",
+  "consolidates": ["38/2024/TT-BGTVT", "09/2025/TT-BXD"],
+  "checked_date": "2026-12-14",
+  "pending_draft_not_applied": "https://moc.gov.vn/vn/pages/chitietduthao.aspx?iDuThao=1177",
+  "article_6": {
+    "layouts": ["divided_or_oneway_two_plus_motor_lanes", "undivided_or_oneway_one_motor_lane"],
+    "built_up": [60, 50],
+    "outside_built_up": {
+      "passenger_up_to_28_or_truck_payload_up_to_3_5t": [90, 80],
+      "passenger_over_28_or_truck_payload_over_3_5t_except_tanker": [80, 70],
+      "bus_motorcycle_semitrailer_nontanker_special_except_mixer": [70, 60],
+      "trailer_towing_mixer_tanker": [60, 50]
+    }
+  },
+  "article_7": {"moped_or_special_machine": 40},
+  "article_8": {"four_wheel_passenger": 30, "four_wheel_cargo": 50},
+  "article_9": {"national_maximum_envelope": 120, "minimum_envelope": 60, "route_plan_and_signs_required": true, "minimum_exception_design_60": true},
+  "preconditions": ["verified_vietnam_jurisdiction", "verified_vehicle_class", "verified_non_expressway", "verified_absence_of_applicable_speed_sign", "signed_built_up_boundary_state_for_article_6", "verified_layout_for_article_6", "unknown_conditions_fail_closed"],
+  "inferred_limits_can_warn": false,
+  "osm_direct_values_are_field_verified": false
+}

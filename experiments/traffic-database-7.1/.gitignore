@@ -1,0 +1,9 @@
+data/
+output/*.sqlite*
+output/*.apk
+output/*.log
+output/*.png
+output/*.html
+output/releases/
+.venv/
+android-harness/.gradle/

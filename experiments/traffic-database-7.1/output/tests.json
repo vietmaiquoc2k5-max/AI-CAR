@@ -1,0 +1,8 @@
+{
+  "tests": 23,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "fixtures": "unit/operational only, not traffic field observations"
+}

@@ -1,0 +1,22 @@
+{
+  "device": "emulator-5554",
+  "abi": "x86_64",
+  "api": "37",
+  "package": "com.aidrive.traffic71",
+  "database_sha256": "084216991f9637028b5394451f8db8c0f23db10e10028dd49389c89d2d70bb4a",
+  "status": "completed",
+  "rtree_loaded": true,
+  "cases": 432,
+  "candidate_set_equal_to_python": 432,
+  "top1_equal_to_python": 432,
+  "unambiguous_cases": 363,
+  "unambiguous_top1_equal": 363,
+  "target_anr_lines": [],
+  "foreground": [
+    "topResumedActivity=ActivityRecord{93881322 u0 com.aidrive.traffic71/.MainActivity t11}"
+  ],
+  "field_gps_validation": false,
+  "alerts_enabled": false,
+  "apk_sha256": "624b588169859a8bfb66bcb428e416c4c84b957ac2b5aea5e8d185cf464b14a7",
+  "fatal_exception_lines": []
+}

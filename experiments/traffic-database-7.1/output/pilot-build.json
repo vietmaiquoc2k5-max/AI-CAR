@@ -1,0 +1,118 @@
+{
+  "region": "pilot",
+  "initial_roads": 259921,
+  "roads": 355739,
+  "features": 106547,
+  "relations": 2052,
+  "additional_osm_rule_rows": 13144,
+  "new_external_observations": 0,
+  "bytes": 185589760,
+  "source_bytes": 2199117824,
+  "source_sha256_before": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae",
+  "source_sha256_after": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae",
+  "database_sha256": "084216991f9637028b5394451f8db8c0f23db10e10028dd49389c89d2d70bb4a",
+  "seconds": 57.927177600000505,
+  "lossless_geometry_checks": 355739,
+  "lossless_node_sequence_checks": 355739,
+  "road_class_counts": {
+    "motorway": 8001,
+    "motorway_link": 3421,
+    "trunk": 4295,
+    "residential": 186962,
+    "primary": 6261,
+    "tertiary": 9326,
+    "secondary": 7636,
+    "unclassified": 7960,
+    "service": 116208,
+    "primary_link": 1935,
+    "trunk_link": 1208,
+    "tertiary_link": 680,
+    "secondary_link": 1214,
+    "living_street": 586,
+    "road": 46
+  },
+  "length_m_by_class": {
+    "motorway": [
+      6459658.51600943,
+      6248300.634089943
+    ],
+    "motorway_link": [
+      979623.8403296437,
+      489513.2970456542
+    ],
+    "trunk": [
+      2847195.3873176086,
+      1147702.312383129
+    ],
+    "residential": [
+      39890758.87033726,
+      517517.7529825941
+    ],
+    "primary": [
+      2994248.8620918784,
+      951817.0380885921
+    ],
+    "tertiary": [
+      6692562.0990020335,
+      445152.48974195606
+    ],
+    "secondary": [
+      5759234.963093818,
+      794872.9305887785
+    ],
+    "unclassified": [
+      5896511.657666513,
+      42713.083286150344
+    ],
+    "service": [
+      11988863.785312125,
+      68315.54024768902
+    ],
+    "primary_link": [
+      76937.75799589902,
+      11709.720760071916
+    ],
+    "trunk_link": [
+      73045.70490981468,
+      16529.979601686646
+    ],
+    "tertiary_link": [
+      26757.393289803484,
+      3222.243804301866
+    ],
+    "secondary_link": [
+      45174.33456531547,
+      2794.6977747773035
+    ],
+    "living_street": [
+      97864.5722053083,
+      6075.562673032088
+    ],
+    "road": [
+      20579.720241257564,
+      59.26285784161472
+    ]
+  },
+  "metadata": {
+    "schema_version": 71,
+    "database_version": "7.1-2026-12-13T212059Z",
+    "source_sha256": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae",
+    "source_snapshot_utc": "2026-12-13T21:20:59Z",
+    "generated_utc": "2026-12-14T08:23:41.466953+00:00",
+    "region": "pilot",
+    "license": "ODbL-1.0; © OpenStreetMap contributors",
+    "geometry_codec": "zlib + little-endian uint32 vertex count + float64 lon/lat; exact Phase7.0 doubles",
+    "nodes_codec": "zlib UTF-8 JSON; ordered OSM IDs",
+    "alerts_enabled": false,
+    "legal_inference_enabled": false,
+    "selection_initial_roads": 259921,
+    "selection_final_roads": 355739,
+    "core_roads": 259921,
+    "halo_m": 100
+  },
+  "duplicate_evidence_removed": 0,
+  "tag_retention_roundtrip": {
+    "roads": 355739,
+    "objects": 75345
+  }
+}

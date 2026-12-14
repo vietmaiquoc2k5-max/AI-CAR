@@ -1,0 +1,9 @@
+{
+  "source_national_bytes": 2199117824,
+  "same_region_unoptimized_bytes": 293834752,
+  "optimized_bytes": 185589760,
+  "compression_same_region_percent": 36.838730362295614,
+  "additional_rule_rows_after_identity_dedup": 13144,
+  "existing_identity_duplicates_removed": 0,
+  "source_unchanged_sha256": "892f3329137791c325f4cf3578f848f73dd22453611d828c91ebe4dad16b2bae"
+}

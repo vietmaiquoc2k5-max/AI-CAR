@@ -1,0 +1,4 @@
+{
+  "status": "error",
+  "error": "android.database.sqlite.SQLiteException: no such module: rtree (code 1 SQLITE_ERROR): , while compiling: SELECT id FROM feature_index WHERE min_lon<=? AND max_lon>=? AND min_lat<=? AND max_lat>=?"
+}

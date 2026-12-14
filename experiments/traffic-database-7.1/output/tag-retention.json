@@ -1,0 +1,18 @@
+{
+  "policy": "denylist of six editor/import bookkeeping keys; preserve all unknown semantic keys",
+  "verified_roundtrips": {
+    "pilot": {
+      "roads": 355739,
+      "objects": 75345
+    },
+    "hcm": {
+      "roads": 211846,
+      "objects": 50240
+    },
+    "khanhhoa": {
+      "roads": 40451,
+      "objects": 4967
+    }
+  },
+  "source_unchanged": true
+}

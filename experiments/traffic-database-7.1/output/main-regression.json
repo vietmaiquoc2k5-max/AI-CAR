@@ -1,0 +1,14 @@
+{
+  "gradle_exit_code": 0,
+  "tasks": [
+    "testDebugUnitTest",
+    "assembleDebug"
+  ],
+  "unit_tests": {
+    "tests": 54,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "android_main_source_changed": false
+}

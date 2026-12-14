@@ -1,0 +1,10 @@
+{
+  "source": "https://www.mapillary.com/terms",
+  "retrieved_public_http": true,
+  "navigation_restriction_seen": true,
+  "offline_redistribution_and_gps_use_case_approved": false,
+  "decision": "No import; token and applicable usage rights remain blockers",
+  "osm_license": "ODbL-1.0",
+  "sqlite_runtime_license": "public domain",
+  "unlicensed_external_observations_imported": 0
+}

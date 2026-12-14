@@ -1,0 +1,12 @@
+{
+  "url": "https://www.sqlite.org/2026/sqlite-android-3550000.aar",
+  "version": "3.55.0",
+  "bytes": 3752358,
+  "sha3_256": "1ce7afbda398698da55c2582a93cfc48b497375312249983adf442559768f41c",
+  "published_sha3_256": "1ce7afbda398698da55c2582a93cfc48b497375312249983adf442559768f41c",
+  "sha256": "bcf8f49d34f0140aea2499944dd82912d6bc03dc51f9fe72c2711b990c30b430",
+  "license": "public domain",
+  "license_url": "https://www.sqlite.org/copyright.html",
+  "android_x86_64_library_sha256": "5b8ecc6df1e16cf30c55834079afed8bbb03b03d222b443210c8b8da69d748c3",
+  "static_compile_option_string_ENABLE_RTREE": true
+}
