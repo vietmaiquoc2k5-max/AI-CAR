@@ -1,0 +1,11 @@
+{
+  "evidence": "Emulator package I\/O; not GNSS field validation",
+  "invalid_checksum_rejected": true,
+  "invalid_schema_rejected": true,
+  "hcm_khanhhoa_hcm_roundtrip": true,
+  "original_database_preserved": true,
+  "existing_trip_files_preserved": true,
+  "rtree_on_both_packages": true,
+  "status": "passed",
+  "assertion_groups": 6
+}

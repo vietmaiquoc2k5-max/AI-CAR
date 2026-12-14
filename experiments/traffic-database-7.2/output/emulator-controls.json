@@ -1,0 +1,12 @@
+{
+  "evidence": "Actual emulator UI and CSV I/O; not GNSS field validation",
+  "explicit_start": true,
+  "explicit_stop": true,
+  "automatic_background_stop": true,
+  "existing_logs_preserved": true,
+  "new_trip_files": 2,
+  "csv_start_stop_events": true,
+  "saf_picker_opened_and_cancelled": true,
+  "phone_recording_started_by_test": false,
+  "stopped_trip_emulator_fix_count": 7
+}

@@ -1,0 +1,11 @@
+data/
+output/private/
+output/*.apk
+output/*.log
+output/*.png
+output/*.txt
+**/*.csv
+**/assets/*.sqlite*
+android/.gradle/
+android/.kotlin/
+android/app/.cxx/

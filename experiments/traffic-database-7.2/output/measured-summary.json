@@ -1,0 +1,243 @@
+{
+  "phone": {
+    "model": "SM-S721B",
+    "abi": "arm64-v8a",
+    "api": 37,
+    "page_size": 4096,
+    "device_clock_offset_seconds": 14245,
+    "benchmark": {
+      "run_id": "b5d36e4a-21ba-4e13-936a-59dc8a1526b3",
+      "evidence": "OSM geometry replay; not GNSS field validation",
+      "status": "completed",
+      "geometry_points": 120,
+      "source_way_in_candidates": 120,
+      "points_by_group": {
+        "urban": 40,
+        "national_road": 40,
+        "expressway": 40
+      },
+      "source_way_recall_by_group": {
+        "urban": 40,
+        "national_road": 40,
+        "expressway": 40
+      },
+      "bbox_200m": {
+        "queries": 360,
+        "p50_ms": 0.109296,
+        "p95_ms": 0.866055,
+        "p99_ms": 1.621914,
+        "max_ms": 3.52414
+      },
+      "map_matching_50m": {
+        "queries": 360,
+        "p50_ms": 0.685468,
+        "p95_ms": 5.920976,
+        "p99_ms": 8.593008,
+        "max_ms": 9.687305
+      },
+      "database": {
+        "region": "hcm",
+        "display_name": "TP.HCM",
+        "database_sha256": "dbc1fa5ce892de651262765407d150faf4c80aedee9a0b1094b9bad61807b17f",
+        "database_bytes": 100282368,
+        "sqlite_version": "3.55.0",
+        "rtree_compile_option": 1,
+        "roads_indexed": 211846,
+        "rtree_loaded": true,
+        "read_only": true
+      },
+      "abi": "arm64-v8a",
+      "api": 37,
+      "alerts_enabled": false,
+      "automatic_voice_enabled": false
+    },
+    "sample_count": 15,
+    "ui_choreographer_hz": {
+      "min": 73.48560079443892,
+      "mean": 86.74898499197056,
+      "max": 111.66500498504486
+    },
+    "ui_draw_fps": {
+      "min": 0.9900990099009901,
+      "mean": 2.1210775397174086,
+      "max": 2.991026919242273
+    },
+    "ram_pss_kb": {
+      "min": 77720,
+      "mean": 80891.46666666666,
+      "max": 83964
+    },
+    "reported_gps_accuracy_m": {
+      "min": 2.0408163,
+      "mean": 5.7823129133333335,
+      "max": 16.836735
+    },
+    "gps_callbacks_first": 103,
+    "gps_callbacks_last": 112,
+    "fresh_nonmock_samples": 14,
+    "bearing_available_samples": 3,
+    "live_query_ms_samples": [],
+    "gfx_total_frames": "374",
+    "gfx_janky": "26 (6.95%)",
+    "gfx_p95_ms": "10",
+    "fatal_exception": false,
+    "package_anr": false,
+    "field_drive_validated": false
+  },
+  "emulator": {
+    "model": "sdk_gphone64_x86_64",
+    "abi": "x86_64",
+    "api": 37,
+    "page_size": 4096,
+    "device_clock_offset_seconds": -1,
+    "benchmark": {
+      "run_id": "32794157-dc41-433c-b404-cf170709fa58",
+      "evidence": "OSM geometry replay; not GNSS field validation",
+      "status": "completed",
+      "geometry_points": 120,
+      "source_way_in_candidates": 120,
+      "points_by_group": {
+        "urban": 40,
+        "national_road": 40,
+        "expressway": 40
+      },
+      "source_way_recall_by_group": {
+        "urban": 40,
+        "national_road": 40,
+        "expressway": 40
+      },
+      "bbox_200m": {
+        "queries": 360,
+        "p50_ms": 0.9016,
+        "p95_ms": 5.3648,
+        "p99_ms": 14.0697,
+        "max_ms": 33.1921
+      },
+      "map_matching_50m": {
+        "queries": 360,
+        "p50_ms": 10.9129,
+        "p95_ms": 69.9185,
+        "p99_ms": 115.957,
+        "max_ms": 280.6377
+      },
+      "database": {
+        "region": "hcm",
+        "display_name": "TP.HCM",
+        "database_sha256": "dbc1fa5ce892de651262765407d150faf4c80aedee9a0b1094b9bad61807b17f",
+        "database_bytes": 100282368,
+        "sqlite_version": "3.55.0",
+        "rtree_compile_option": 1,
+        "roads_indexed": 211846,
+        "rtree_loaded": true,
+        "read_only": true
+      },
+      "abi": "x86_64",
+      "api": 37,
+      "alerts_enabled": false,
+      "automatic_voice_enabled": false
+    },
+    "sample_count": 15,
+    "ui_choreographer_hz": {
+      "min": 53.974484789008834,
+      "mean": 56.06838223576606,
+      "max": 57.65407554671968
+    },
+    "ui_draw_fps": {
+      "min": 0.9881422924901185,
+      "mean": 2.8319845171157443,
+      "max": 3.9100684261974585
+    },
+    "ram_pss_kb": {
+      "min": 39319,
+      "mean": 42492.46666666667,
+      "max": 44588
+    },
+    "reported_gps_accuracy_m": {
+      "min": 5,
+      "mean": 5,
+      "max": 5
+    },
+    "gps_callbacks_first": 6,
+    "gps_callbacks_last": 20,
+    "fresh_nonmock_samples": 15,
+    "bearing_available_samples": 15,
+    "live_query_ms_samples": [],
+    "gfx_total_frames": "80",
+    "gfx_janky": "73 (91.25%)",
+    "gfx_p95_ms": "150",
+    "fatal_exception": false,
+    "package_anr": false,
+    "field_drive_validated": false
+  },
+  "hcm_tag_coverage": {
+    "all_core": {
+      "roads": 209046,
+      "length_m": 37642499.84451127,
+      "speed_tagged_length_m": 2309549.9634674033,
+      "speed_tagged_percent": 6.135485084697858,
+      "interpretation": "Any retained maxspeed tag; not necessarily usable, applicable or field verified"
+    },
+    "urban": {
+      "roads": 119126,
+      "length_m": 26165645.98209673,
+      "speed_tagged_length_m": 1529435.6481263395,
+      "speed_tagged_percent": 5.8452050034339775,
+      "interpretation": "Any retained maxspeed tag; not necessarily usable, applicable or field verified"
+    },
+    "national_road": {
+      "roads": 1558,
+      "length_m": 681153.2611198756,
+      "speed_tagged_length_m": 292772.1085148488,
+      "speed_tagged_percent": 42.98182585715083,
+      "interpretation": "Any retained maxspeed tag; not necessarily usable, applicable or field verified"
+    },
+    "expressway": {
+      "roads": 243,
+      "length_m": 200308.8902041985,
+      "speed_tagged_length_m": 194969.07527002876,
+      "speed_tagged_percent": 97.33420971544186,
+      "interpretation": "Any retained maxspeed tag; not necessarily usable, applicable or field verified"
+    }
+  },
+  "emulator_controls": {
+    "evidence": "Actual emulator UI and CSV I/O; not GNSS field validation",
+    "explicit_start": true,
+    "explicit_stop": true,
+    "automatic_background_stop": true,
+    "existing_logs_preserved": true,
+    "new_trip_files": 2,
+    "csv_start_stop_events": true,
+    "saf_picker_opened_and_cancelled": true,
+    "phone_recording_started_by_test": false,
+    "stopped_trip_emulator_fix_count": 7
+  },
+  "package_tests": {
+    "evidence": "Emulator package I/O; not GNSS field validation",
+    "invalid_checksum_rejected": true,
+    "invalid_schema_rejected": true,
+    "hcm_khanhhoa_hcm_roundtrip": true,
+    "original_database_preserved": true,
+    "existing_trip_files_preserved": true,
+    "rtree_on_both_packages": true,
+    "status": "passed",
+    "assertion_groups": 6
+  },
+  "arm64_build": {
+    "abi": "arm64-v8a",
+    "package": "com.aidrive.gpspilot72",
+    "apk": "ai-car-gps-pilot-7.2-arm64-v8a-debug.apk",
+    "bytes": 56479565,
+    "sha256": "2724385a70839eb6a0481d891c71ff252f247223550ec20e2d7fc39576e456fe",
+    "native_library_sha256": "cf9a07e66fe7c9d53c958a3ca9dbce441e287b64d89bcec8153f807cf3acf295",
+    "region": "hcm",
+    "database_sha256": "dbc1fa5ce892de651262765407d150faf4c80aedee9a0b1094b9bad61807b17f",
+    "database_bytes": 100282368,
+    "permissions": [
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.ACCESS_FINE_LOCATION"
+    ],
+    "tests": 9,
+    "failures": 0,
+    "errors": 0
+  }
+}

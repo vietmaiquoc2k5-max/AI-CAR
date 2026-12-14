@@ -1,0 +1,18 @@
+{
+  "abi": "x86_64",
+  "package": "com.aidrive.gpspilot72",
+  "apk": "ai-car-gps-pilot-7.2-x86_64-debug.apk",
+  "bytes": 56524994,
+  "sha256": "7ccca7761f80c13c397ff7c02eb1a990a928be8ecc9d6243c3c23a362d5b7cb0",
+  "native_library_sha256": "5b8ecc6df1e16cf30c55834079afed8bbb03b03d222b443210c8b8da69d748c3",
+  "region": "hcm",
+  "database_sha256": "dbc1fa5ce892de651262765407d150faf4c80aedee9a0b1094b9bad61807b17f",
+  "database_bytes": 100282368,
+  "permissions": [
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION"
+  ],
+  "tests": 9,
+  "failures": 0,
+  "errors": 0
+}

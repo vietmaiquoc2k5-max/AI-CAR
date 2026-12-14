@@ -1,0 +1,13 @@
+{
+  "region": "hcm",
+  "display_name": "TP.HCM",
+  "sha256": "dbc1fa5ce892de651262765407d150faf4c80aedee9a0b1094b9bad61807b17f",
+  "bytes": 100282368,
+  "source_snapshot_utc": "2026-12-13T21:20:59Z",
+  "database_version": "7.1-2026-12-13T212059Z",
+  "schema_version": 71,
+  "roads": 211846,
+  "license": "ODbL-1.0; © OpenStreetMap contributors",
+  "alerts_enabled": false,
+  "logging_default": false
+}

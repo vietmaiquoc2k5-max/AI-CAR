@@ -19,6 +19,13 @@ Vietnam speed rules, and validates RTree queries in an isolated Android harness.
 See [measured results and integration decision](TRAFFIC_DATABASE_EXPANSION.md).
 The main app and the Phase 7.0 research database remain unchanged.
 
+## Phase 7.2 — Offline GPS pilot
+
+Phase 7.2 adds a separate [offline GPS pilot](experiments/traffic-database-7.2/README.md)
+with the TP.HCM regional database, an ARM64 APK for Galaxy S24 FE, optional local
+trip recording and offline package switching. See [device measurements and limits](ANDROID_OFFLINE_GPS_PILOT.md).
+The main Android app is unchanged; automatic traffic alerts remain disabled in the pilot.
+
 ## Build
 
 Install Android SDK Platform 37 and Build-Tools 36.0.0, then run on Windows:

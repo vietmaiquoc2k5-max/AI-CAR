@@ -1,0 +1,91 @@
+{
+  "apk_sha256": "a44bdb710411cbc2a7bc0afa690f7c14c4a667a7986c2bac8a40c302035b4f3a",
+  "evidence": "Earlier measured HCM run; retained separately from final APK validation",
+  "measurement": {
+    "model": "SM-S721B",
+    "abi": "arm64-v8a",
+    "api": 37,
+    "page_size": 4096,
+    "device_clock_offset_seconds": 14244,
+    "benchmark": {
+      "run_id": "468faaf1-33be-44d9-8b5e-7a874876a799",
+      "evidence": "OSM geometry replay; not GNSS field validation",
+      "status": "completed",
+      "geometry_points": 120,
+      "source_way_in_candidates": 120,
+      "points_by_group": {
+        "urban": 40,
+        "national_road": 40,
+        "expressway": 40
+      },
+      "source_way_recall_by_group": {
+        "urban": 40,
+        "national_road": 40,
+        "expressway": 40
+      },
+      "bbox_200m": {
+        "queries": 360,
+        "p50_ms": 0.077304,
+        "p95_ms": 0.217382,
+        "p99_ms": 0.322617,
+        "max_ms": 1.042226
+      },
+      "map_matching_50m": {
+        "queries": 360,
+        "p50_ms": 0.692188,
+        "p95_ms": 1.850665,
+        "p99_ms": 2.476328,
+        "max_ms": 4.309687
+      },
+      "database": {
+        "region": "hcm",
+        "display_name": "TP.HCM",
+        "database_sha256": "dbc1fa5ce892de651262765407d150faf4c80aedee9a0b1094b9bad61807b17f",
+        "database_bytes": 100282368,
+        "sqlite_version": "3.55.0",
+        "rtree_compile_option": 1,
+        "roads_indexed": 211846,
+        "rtree_loaded": true,
+        "read_only": true
+      },
+      "abi": "arm64-v8a",
+      "api": 37,
+      "alerts_enabled": false,
+      "automatic_voice_enabled": false
+    },
+    "sample_count": 25,
+    "ui_choreographer_hz": {
+      "min": 73.558648111332,
+      "mean": 108.97572615742033,
+      "max": 120.63808574277168
+    },
+    "ui_draw_fps": {
+      "min": 0.9910802775024777,
+      "mean": 40.50718738866012,
+      "max": 120.55335968379447
+    },
+    "ram_pss_kb": {
+      "min": 76671,
+      "mean": 87985.88,
+      "max": 93686
+    },
+    "reported_gps_accuracy_m": {
+      "min": 0.5102041,
+      "mean": 7.93367327,
+      "max": 40.30612
+    },
+    "gps_callbacks_first": 0,
+    "gps_callbacks_last": 20,
+    "fresh_nonmock_samples": 20,
+    "bearing_available_samples": 19,
+    "live_query_ms_samples": [
+      8.494336
+    ],
+    "gfx_total_frames": "1160",
+    "gfx_janky": "23 (1.98%)",
+    "gfx_p95_ms": "6",
+    "fatal_exception": false,
+    "package_anr": false,
+    "field_drive_validated": false
+  }
+}

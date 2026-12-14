@@ -1,0 +1,22 @@
+{
+  "region": "hcm",
+  "display_name": "TP.HCM",
+  "sha256": "dbc1fa5ce892de651262765407d150faf4c80aedee9a0b1094b9bad61807b17f",
+  "bytes": 100282368,
+  "source_snapshot_utc": "2026-12-13T21:20:59Z",
+  "database_version": "7.1-2026-12-13T212059Z",
+  "schema_version": 71,
+  "roads": 211846,
+  "license": "ODbL-1.0; © OpenStreetMap contributors",
+  "alerts_enabled": false,
+  "logging_default": false,
+  "source_db_unchanged_sha256": "dbc1fa5ce892de651262765407d150faf4c80aedee9a0b1094b9bad61807b17f",
+  "aar_sha3_256": "1ce7afbda398698da55c2582a93cfc48b497375312249983adf442559768f41c",
+  "arm64_library_sha256": "cf9a07e66fe7c9d53c958a3ca9dbce441e287b64d89bcec8153f807cf3acf295",
+  "benchmark_geometry_points": 120,
+  "core_roads_by_test_group": {
+    "urban": 119126,
+    "national_road": 1558,
+    "expressway": 243
+  }
+}
