@@ -1,0 +1,621 @@
+{
+  "source_sha256": "d967a3ca16e0da46a457c527dc5207242dbd0ea50b6a2ee4b2a18b090314a613",
+  "scope": "Recorded real S24 FE FP32 native PixelCopy outputs; fresh first video session only; media-time replay, not new inference or FPS",
+  "origin_run": "phone-after-cpu3",
+  "rows": [
+    {
+      "video_ms": 82,
+      "detections": [
+        {
+          "class": 14,
+          "confidence": 0.3690609,
+          "xyxy": [
+            660.44696,
+            296.0662,
+            747.1132,
+            429.6372
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 684,
+      "detections": []
+    },
+    {
+      "video_ms": 1386,
+      "detections": []
+    },
+    {
+      "video_ms": 1888,
+      "detections": []
+    },
+    {
+      "video_ms": 2597,
+      "detections": []
+    },
+    {
+      "video_ms": 3202,
+      "detections": [
+        {
+          "class": 65,
+          "confidence": 0.31287572,
+          "xyxy": [
+            1168.1947,
+            167.34943,
+            1201.5847,
+            212.97363
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 4010,
+      "detections": []
+    },
+    {
+      "video_ms": 4618,
+      "detections": []
+    },
+    {
+      "video_ms": 5426,
+      "detections": []
+    },
+    {
+      "video_ms": 6031,
+      "detections": []
+    },
+    {
+      "video_ms": 6860,
+      "detections": []
+    },
+    {
+      "video_ms": 7466,
+      "detections": []
+    },
+    {
+      "video_ms": 8277,
+      "detections": []
+    },
+    {
+      "video_ms": 8887,
+      "detections": []
+    },
+    {
+      "video_ms": 9696,
+      "detections": []
+    },
+    {
+      "video_ms": 10303,
+      "detections": []
+    },
+    {
+      "video_ms": 11114,
+      "detections": []
+    },
+    {
+      "video_ms": 11722,
+      "detections": [
+        {
+          "class": 2,
+          "confidence": 0.40081397,
+          "xyxy": [
+            722.62897,
+            444.7445,
+            740.8348,
+            460.99695
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 12849,
+      "detections": []
+    },
+    {
+      "video_ms": 14093,
+      "detections": []
+    },
+    {
+      "video_ms": 15625,
+      "detections": []
+    },
+    {
+      "video_ms": 16849,
+      "detections": [
+        {
+          "class": 0,
+          "confidence": 0.3900008,
+          "xyxy": [
+            239.1849,
+            237.87405,
+            324.9819,
+            347.29935
+          ]
+        },
+        {
+          "class": 14,
+          "confidence": 0.36005262,
+          "xyxy": [
+            714.31146,
+            411.42426,
+            747.4426,
+            463.42584
+          ]
+        },
+        {
+          "class": 64,
+          "confidence": 0.3004668,
+          "xyxy": [
+            238.94994,
+            238.27826,
+            325.01544,
+            346.3473
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 18182,
+      "detections": [
+        {
+          "class": 69,
+          "confidence": 0.26747385,
+          "xyxy": [
+            671.04675,
+            380.62555,
+            720.0432,
+            456.03058
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 19428,
+      "detections": []
+    },
+    {
+      "video_ms": 21066,
+      "detections": []
+    },
+    {
+      "video_ms": 22398,
+      "detections": []
+    },
+    {
+      "video_ms": 23753,
+      "detections": [
+        {
+          "class": 69,
+          "confidence": 0.37626773,
+          "xyxy": [
+            389.0082,
+            131.48337,
+            470.34348,
+            239.63644
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 25074,
+      "detections": []
+    },
+    {
+      "video_ms": 26718,
+      "detections": []
+    },
+    {
+      "video_ms": 28044,
+      "detections": [
+        {
+          "class": 65,
+          "confidence": 0.354553,
+          "xyxy": [
+            1586.5302,
+            344.01562,
+            1625.7744,
+            405.8932
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 29385,
+      "detections": [
+        {
+          "class": 69,
+          "confidence": 0.29683986,
+          "xyxy": [
+            597.5991,
+            340.85632,
+            673.2469,
+            458.15515
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 30712,
+      "detections": []
+    },
+    {
+      "video_ms": 32358,
+      "detections": []
+    },
+    {
+      "video_ms": 33690,
+      "detections": [
+        {
+          "class": 0,
+          "confidence": 0.7380965,
+          "xyxy": [
+            252.7424,
+            267.16516,
+            328.37384,
+            361.09808
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 34952,
+      "detections": []
+    },
+    {
+      "video_ms": 36279,
+      "detections": []
+    },
+    {
+      "video_ms": 37925,
+      "detections": []
+    },
+    {
+      "video_ms": 39253,
+      "detections": []
+    },
+    {
+      "video_ms": 40573,
+      "detections": []
+    },
+    {
+      "video_ms": 41908,
+      "detections": []
+    },
+    {
+      "video_ms": 43558,
+      "detections": []
+    },
+    {
+      "video_ms": 44679,
+      "detections": [
+        {
+          "class": 11,
+          "confidence": 0.64740187,
+          "xyxy": [
+            298.23944,
+            164.14783,
+            438.9245,
+            412.0252
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 46004,
+      "detections": []
+    },
+    {
+      "video_ms": 46932,
+      "detections": []
+    },
+    {
+      "video_ms": 48561,
+      "detections": []
+    },
+    {
+      "video_ms": 49892,
+      "detections": []
+    },
+    {
+      "video_ms": 51529,
+      "detections": []
+    },
+    {
+      "video_ms": 52789,
+      "detections": []
+    },
+    {
+      "video_ms": 54354,
+      "detections": []
+    },
+    {
+      "video_ms": 55587,
+      "detections": []
+    },
+    {
+      "video_ms": 57121,
+      "detections": []
+    },
+    {
+      "video_ms": 58348,
+      "detections": []
+    },
+    {
+      "video_ms": 59882,
+      "detections": []
+    },
+    {
+      "video_ms": 60807,
+      "detections": []
+    },
+    {
+      "video_ms": 62358,
+      "detections": []
+    },
+    {
+      "video_ms": 63586,
+      "detections": []
+    },
+    {
+      "video_ms": 65157,
+      "detections": []
+    },
+    {
+      "video_ms": 66418,
+      "detections": []
+    },
+    {
+      "video_ms": 67845,
+      "detections": []
+    },
+    {
+      "video_ms": 69085,
+      "detections": []
+    },
+    {
+      "video_ms": 70646,
+      "detections": []
+    },
+    {
+      "video_ms": 71976,
+      "detections": []
+    },
+    {
+      "video_ms": 73514,
+      "detections": []
+    },
+    {
+      "video_ms": 74848,
+      "detections": [
+        {
+          "class": 33,
+          "confidence": 0.67082345,
+          "xyxy": [
+            1502.8209,
+            319.94522,
+            1554.0304,
+            378.72427
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 76484,
+      "detections": [
+        {
+          "class": 0,
+          "confidence": 0.30152088,
+          "xyxy": [
+            20.628464,
+            173.85951,
+            97.685104,
+            302.62128
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 77820,
+      "detections": []
+    },
+    {
+      "video_ms": 79246,
+      "detections": []
+    },
+    {
+      "video_ms": 80579,
+      "detections": []
+    },
+    {
+      "video_ms": 81699,
+      "detections": []
+    },
+    {
+      "video_ms": 82932,
+      "detections": []
+    },
+    {
+      "video_ms": 84487,
+      "detections": []
+    },
+    {
+      "video_ms": 85607,
+      "detections": []
+    },
+    {
+      "video_ms": 86723,
+      "detections": []
+    },
+    {
+      "video_ms": 87956,
+      "detections": []
+    },
+    {
+      "video_ms": 89376,
+      "detections": []
+    },
+    {
+      "video_ms": 90088,
+      "detections": []
+    },
+    {
+      "video_ms": 90993,
+      "detections": []
+    },
+    {
+      "video_ms": 91711,
+      "detections": []
+    },
+    {
+      "video_ms": 92771,
+      "detections": []
+    },
+    {
+      "video_ms": 94001,
+      "detections": []
+    },
+    {
+      "video_ms": 95446,
+      "detections": []
+    },
+    {
+      "video_ms": 96698,
+      "detections": []
+    },
+    {
+      "video_ms": 98263,
+      "detections": []
+    },
+    {
+      "video_ms": 99497,
+      "detections": []
+    },
+    {
+      "video_ms": 100514,
+      "detections": []
+    },
+    {
+      "video_ms": 101748,
+      "detections": []
+    },
+    {
+      "video_ms": 102869,
+      "detections": [
+        {
+          "class": 11,
+          "confidence": 0.321631,
+          "xyxy": [
+            1857.4912,
+            207.41876,
+            1919.8339,
+            328.72723
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 104195,
+      "detections": [
+        {
+          "class": 23,
+          "confidence": 0.51647043,
+          "xyxy": [
+            1367.6847,
+            372.16736,
+            1409.218,
+            413.9015
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 105836,
+      "detections": []
+    },
+    {
+      "video_ms": 106675,
+      "detections": []
+    },
+    {
+      "video_ms": 108308,
+      "detections": []
+    },
+    {
+      "video_ms": 109636,
+      "detections": []
+    },
+    {
+      "video_ms": 111270,
+      "detections": [
+        {
+          "class": 23,
+          "confidence": 0.31837288,
+          "xyxy": [
+            1879.8647,
+            396.51984,
+            1900.0137,
+            418.36322
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 112085,
+      "detections": [
+        {
+          "class": 27,
+          "confidence": 0.25697473,
+          "xyxy": [
+            955.4297,
+            383.62253,
+            983.2555,
+            413.16312
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 113713,
+      "detections": [
+        {
+          "class": 23,
+          "confidence": 0.62763435,
+          "xyxy": [
+            1382.988,
+            398.88602,
+            1415.4354,
+            441.24088
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 115045,
+      "detections": [
+        {
+          "class": 0,
+          "confidence": 0.31009516,
+          "xyxy": [
+            576.144,
+            351.06848,
+            627.605,
+            403.96802
+          ]
+        }
+      ]
+    },
+    {
+      "video_ms": 116681,
+      "detections": []
+    },
+    {
+      "video_ms": 117603,
+      "detections": []
+    },
+    {
+      "video_ms": 119235,
+      "detections": []
+    }
+  ]
+}

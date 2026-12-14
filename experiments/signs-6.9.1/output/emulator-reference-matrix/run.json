@@ -1,0 +1,10 @@
+{
+  "device": "emulator-5554",
+  "mode": "replay",
+  "run": "emulator-reference-matrix",
+  "install": true,
+  "cache": false,
+  "abi": "x86_64",
+  "pid": "6192",
+  "completed": true
+}

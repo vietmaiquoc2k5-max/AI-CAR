@@ -1,0 +1,10 @@
+{
+  "device": "emulator-5554",
+  "mode": "native",
+  "run": "emulator-native-motion",
+  "install": false,
+  "cache": false,
+  "abi": "x86_64",
+  "pid": "6329",
+  "completed": true
+}

@@ -1,0 +1,10 @@
+{
+  "device": "emulator-5554",
+  "mode": "speech",
+  "run": "audio-ab-direct",
+  "install": false,
+  "cache": false,
+  "abi": "x86_64",
+  "pid": "6738",
+  "completed": true
+}

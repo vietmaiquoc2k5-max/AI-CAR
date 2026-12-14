@@ -1,0 +1,1167 @@
+{
+  "scope": "Native inference, fixed media-time replay; not live FPS or source-to-speech latency",
+  "abi": "x86_64",
+  "backend": "CPU",
+  "sampling": "21 selected changing frames including positive passages and negative controls; full-video reference replay is separate",
+  "wall_ms": 41434,
+  "frames": [
+    {
+      "video_ms": 0,
+      "inference_ms": 284.740764,
+      "postprocess_ms": 189.084155,
+      "detections": [],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 6000,
+      "inference_ms": 246.456691,
+      "postprocess_ms": 2.684221,
+      "detections": [],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 9000,
+      "inference_ms": 198.468212,
+      "postprocess_ms": 13.243871,
+      "detections": [
+        {
+          "class": 23,
+          "confidence": 0.7626872,
+          "xyxy": [
+            1468.4213,
+            361.61362,
+            1508.718,
+            410.7335
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 16000,
+      "inference_ms": 283.742413,
+      "postprocess_ms": 5.154115,
+      "detections": [
+        {
+          "class": 29,
+          "confidence": 0.4825735,
+          "xyxy": [
+            531.41003,
+            430.28778,
+            554.0137,
+            457.54742
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 16800,
+      "inference_ms": 298.004565,
+      "postprocess_ms": 3.004852,
+      "detections": [
+        {
+          "class": 64,
+          "confidence": 0.53265816,
+          "xyxy": [
+            272.47745,
+            248.62152,
+            361.0212,
+            354.53476
+          ]
+        },
+        {
+          "class": 0,
+          "confidence": 0.38305545,
+          "xyxy": [
+            272.8802,
+            248.71454,
+            360.7937,
+            353.57446
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 17000,
+      "inference_ms": 276.714427,
+      "postprocess_ms": 4.01124,
+      "detections": [
+        {
+          "class": 14,
+          "confidence": 0.3574782,
+          "xyxy": [
+            711.44226,
+            411.49182,
+            746.2671,
+            466.11035
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 17200,
+      "inference_ms": 313.172364,
+      "postprocess_ms": 6.214568,
+      "detections": [],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 75000,
+      "inference_ms": 295.098214,
+      "postprocess_ms": 2.988854,
+      "detections": [
+        {
+          "class": 33,
+          "confidence": 0.38514692,
+          "xyxy": [
+            1582.5461,
+            302.94278,
+            1633.9878,
+            362.19095
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 80000,
+      "inference_ms": 316.041342,
+      "postprocess_ms": 3.985219,
+      "detections": [
+        {
+          "class": 18,
+          "confidence": 0.47159755,
+          "xyxy": [
+            749.2114,
+            452.22757,
+            765.3419,
+            466.92892
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 83000,
+      "inference_ms": 627.240071,
+      "postprocess_ms": 3.029798,
+      "detections": [],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 83200,
+      "inference_ms": 298.886088,
+      "postprocess_ms": 2.375985,
+      "detections": [],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 83400,
+      "inference_ms": 425.131082,
+      "postprocess_ms": 4.144737,
+      "detections": [],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 83600,
+      "inference_ms": 291.676902,
+      "postprocess_ms": 5.747697,
+      "detections": [],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 83800,
+      "inference_ms": 272.57718,
+      "postprocess_ms": 9.058197,
+      "detections": [],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 84000,
+      "inference_ms": 281.374469,
+      "postprocess_ms": 9.853294,
+      "detections": [
+        {
+          "class": 0,
+          "confidence": 0.8691633,
+          "xyxy": [
+            303.9748,
+            261.52148,
+            390.74817,
+            353.09308
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 100600,
+      "inference_ms": 357.309818,
+      "postprocess_ms": 4.148246,
+      "detections": [],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 100800,
+      "inference_ms": 310.323218,
+      "postprocess_ms": 4.748669,
+      "detections": [
+        {
+          "class": 0,
+          "confidence": 0.720229,
+          "xyxy": [
+            367.17993,
+            292.61728,
+            448.2679,
+            386.5425
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 101000,
+      "inference_ms": 292.60022,
+      "postprocess_ms": 3.399038,
+      "detections": [
+        {
+          "class": 0,
+          "confidence": 0.7253777,
+          "xyxy": [
+            271.28012,
+            253.13809,
+            373.96118,
+            366.58163
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": [
+            {
+              "track": 8,
+              "class": 0,
+              "xyxy": [
+                271.28012,
+                253.13809,
+                373.96118,
+                366.58163
+              ],
+              "first_detection_to_confirmation_media_ms": 200
+            }
+          ]
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": [
+            {
+              "track": 6,
+              "class": 0,
+              "xyxy": [
+                271.28012,
+                253.13809,
+                373.96118,
+                366.58163
+              ],
+              "first_detection_to_confirmation_media_ms": 200
+            }
+          ]
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": [
+            {
+              "track": 6,
+              "class": 0,
+              "xyxy": [
+                271.28012,
+                253.13809,
+                373.96118,
+                366.58163
+              ],
+              "first_detection_to_confirmation_media_ms": 200
+            }
+          ]
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": [
+            {
+              "track": 3,
+              "class": 0,
+              "xyxy": [
+                271.28012,
+                253.13809,
+                373.96118,
+                366.58163
+              ],
+              "first_detection_to_confirmation_media_ms": 200
+            }
+          ]
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": [
+            {
+              "track": 3,
+              "class": 0,
+              "xyxy": [
+                271.28012,
+                253.13809,
+                373.96118,
+                366.58163
+              ],
+              "first_detection_to_confirmation_media_ms": 200
+            }
+          ]
+        }
+      }
+    },
+    {
+      "video_ms": 115600,
+      "inference_ms": 280.853507,
+      "postprocess_ms": 11.138953,
+      "detections": [
+        {
+          "class": 23,
+          "confidence": 0.34103128,
+          "xyxy": [
+            837.6134,
+            472.8371,
+            861.6376,
+            503.02826
+          ]
+        },
+        {
+          "class": 0,
+          "confidence": 0.33560228,
+          "xyxy": [
+            472.6776,
+            302.9687,
+            543.2366,
+            376.01257
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 115800,
+      "inference_ms": 195.85291,
+      "postprocess_ms": 2.820216,
+      "detections": [
+        {
+          "class": 0,
+          "confidence": 0.7628163,
+          "xyxy": [
+            415.07437,
+            265.46786,
+            496.30655,
+            352.1976
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": []
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    },
+    {
+      "video_ms": 116000,
+      "inference_ms": 220.550128,
+      "postprocess_ms": 2.456051,
+      "detections": [
+        {
+          "class": 0,
+          "confidence": 0.38573706,
+          "xyxy": [
+            334.26883,
+            224.98714,
+            428.22183,
+            327.0243
+          ]
+        },
+        {
+          "class": 29,
+          "confidence": 0.2908241,
+          "xyxy": [
+            1304.722,
+            343.217,
+            1328.5836,
+            377.6357
+          ]
+        }
+      ],
+      "matrix": {
+        "0.35-2": {
+          "before": [],
+          "after": [
+            {
+              "track": 9,
+              "class": 0,
+              "xyxy": [
+                334.26883,
+                224.98714,
+                428.22183,
+                327.0243
+              ],
+              "first_detection_to_confirmation_media_ms": 200
+            }
+          ]
+        },
+        "0.35-3": {
+          "before": [],
+          "after": []
+        },
+        "0.4-2": {
+          "before": [],
+          "after": []
+        },
+        "0.4-3": {
+          "before": [],
+          "after": []
+        },
+        "0.45-2": {
+          "before": [],
+          "after": []
+        },
+        "0.45-3": {
+          "before": [],
+          "after": []
+        },
+        "0.55-2": {
+          "before": [],
+          "after": []
+        },
+        "0.55-3": {
+          "before": [],
+          "after": []
+        },
+        "production-0.55-2-mean0.70": {
+          "before": [],
+          "after": []
+        }
+      }
+    }
+  ]
+}

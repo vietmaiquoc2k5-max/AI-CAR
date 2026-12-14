@@ -1,0 +1,10 @@
+{
+  "device": "emulator-5554",
+  "mode": "speech",
+  "run": "queue-final-emulator-speech",
+  "install": true,
+  "abi": "x86_64",
+  "pid": "9822",
+  "completed": true,
+  "apk_sha256": "8383963065bc5a2312809a22d91d85f9ed9b11e6c00a6a8ff5a0629b745f8e16"
+}

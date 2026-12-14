@@ -29,10 +29,16 @@ class OnnxVietnamSignDetector(context: Context) : VietnamSignModel {
     init {
         check(context.applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE != 0)
         val model=File(context.filesDir,"vietnam_sign_reference.onnx")
-        context.assets.open(model.name).use {source->model.outputStream().use {source.copyTo(it)}}
-        val digest=MessageDigest.getInstance("SHA-256")
-        model.inputStream().use {stream->val b=ByteArray(65536);while(true){val n=stream.read(b);if(n<0)break;digest.update(b,0,n)}}
-        check(digest.digest().joinToString("") {"%02x".format(it)}=="9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063")
+        synchronized(OnnxVietnamSignDetector::class.java) {
+            // Camera/video sessions can coexist. Never truncate a live session's model file.
+            val expected="9c171487bc80e00ba6a8dadaaec0914b0760b92511bc58f13328ef7f7f7a8063"
+            if(!model.isFile || modelHash(model)!=expected) {
+                val temporary=File(context.filesDir,"${model.name}.pending")
+                context.assets.open(model.name).use {source->temporary.outputStream().use {source.copyTo(it)}}
+                check(modelHash(temporary)==expected)
+                check(temporary.renameTo(model))
+            }
+        }
         val options=OrtSession.SessionOptions()
         session=try {
             options.setIntraOpNumThreads(1)
@@ -44,6 +50,14 @@ class OnnxVietnamSignDetector(context: Context) : VietnamSignModel {
         check((session.inputInfo["images"]!!.info as TensorInfo).shape.contentEquals(longArrayOf(1,3,640,640)))
         check((session.outputInfo["output0"]!!.info as TensorInfo).shape.contentEquals(longArrayOf(1,86,8400)))
         android.util.Log.i("VietnamSigns","MODEL_LOADED backend=$backend classes=${labels.size}")
+    }
+    private fun modelHash(file: File): String {
+        val digest=MessageDigest.getInstance("SHA-256")
+        file.inputStream().use { stream ->
+            val bytes=ByteArray(65536)
+            while(true) {val count=stream.read(bytes);if(count<0)break;digest.update(bytes,0,count)}
+        }
+        return digest.digest().joinToString("") {"%02x".format(it)}
     }
     override fun detect(source: Bitmap, confidence: Float, nms: Float): VietnamSignFrame {
         check(!closed && owner==Thread.currentThread().id)
@@ -60,7 +74,7 @@ class OnnxVietnamSignDetector(context: Context) : VietnamSignModel {
         session.run(mapOf("images" to inputTensor),mapOf("output0" to outputTensor)).use { }
         val inferred=System.nanoTime()
         output.rewind();output.get(raw);output.rewind()
-        check(raw.all {it.isFinite()})
+        // Decoder rejects nonfinite scores/coordinates while walking the tensor once.
         val detections=VietnamSignGeometry.decode(raw,t,confidence,nms)
         return VietnamSignFrame(detections,(ready-start)/1e6,(inferred-ready)/1e6,(System.nanoTime()-inferred)/1e6)
     }

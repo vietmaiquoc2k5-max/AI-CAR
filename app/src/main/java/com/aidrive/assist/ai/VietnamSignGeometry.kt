@@ -25,13 +25,23 @@ object VietnamSignGeometry {
         require(raw.size == 86 * ANCHORS)
         require(confidence.isFinite() && confidence in 0f..1f && nms.isFinite() && nms in 0f..1f)
         val candidates = ArrayList<VietnamSignBox>()
-        for (i in 0 until ANCHORS) {
-            var score = confidence
-            var id = -1
-            for (c in 0 until CLASSES) {
-                val value = raw[(c + 4) * ANCHORS + i]
-                if (value.isFinite() && value <= 1f && value > score) { score = value; id = c }
+        // The output is channel-major. Walk contiguous scores instead of striding
+        // 8400 floats for every class of every anchor (poor CPU cache locality).
+        val scores = FloatArray(ANCHORS) { confidence }
+        val ids = IntArray(ANCHORS) { -1 }
+        for (c in 0 until CLASSES) {
+            val offset = (c + 4) * ANCHORS
+            for (i in 0 until ANCHORS) {
+                val value = raw[offset+i]
+                // Both comparisons reject NaN and infinities without per-element helper calls.
+                if (value > scores[i] && value <= 1f) {
+                    scores[i] = value; ids[i] = c
+                }
             }
+        }
+        for (i in 0 until ANCHORS) {
+            val score = scores[i]
+            val id = ids[i]
             if (id < 0) continue
             val cx = raw[i]; val cy = raw[ANCHORS+i]
             val w = raw[2*ANCHORS+i]; val h = raw[3*ANCHORS+i]

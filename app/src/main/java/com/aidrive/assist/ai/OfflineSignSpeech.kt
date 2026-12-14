@@ -50,8 +50,8 @@ class OfflineSignSpeech(context: Context, private val changed: (String) -> Unit)
             override fun onStart(id: String) {handler.post {
                 if(id==activeId && !closed) {
                     val sign=active
-                    if(sign==null || !enabled || !queue.started(sign,SystemClock.elapsedRealtime())) cancelActive()
-                    else Log.i("SignVoice","START session=${sign.session} track=${sign.trackId} class=${sign.classId}")
+                    if(sign==null || !enabled || !queue.started(sign,SystemClock.elapsedRealtime())) cancelActive("invalid_start")
+                    else Log.i("SignVoice","START session=${sign.session} track=${sign.trackId} class=${sign.classId} confirmation_to_start_ms=${SystemClock.elapsedRealtime()-sign.confirmedMs} first_detection_to_start_ms=${SystemClock.elapsedRealtime()-sign.firstSeenMs} request_to_start_ms=${SystemClock.elapsedRealtime()-activeAt}")
                 }
             }}
             override fun onDone(id: String) {handler.post {
@@ -67,6 +67,7 @@ class OfflineSignSpeech(context: Context, private val changed: (String) -> Unit)
                 } else if(id==activeId) {
                     Log.i("SignVoice","DONE session=${active?.session} track=${active?.trackId}")
                     active=null;activeId=null
+                    queue.finished(SystemClock.elapsedRealtime())
                 }
             }}
             override fun onStop(id: String, interrupted: Boolean) {handler.post {
@@ -80,7 +81,7 @@ class OfflineSignSpeech(context: Context, private val changed: (String) -> Unit)
             private fun error(id: String) {handler.post {
                 if(closed) return@post
                 if(id=="offline-probe" || id==activeId) {
-                    probing=false;ready=false;cancelActive();queue.clearPending()
+                    probing=false;ready=false;cancelActive("engine_error");queue.clearPending()
                     state("Không tổng hợp được giọng offline; kiểm tra dữ liệu tiếng Việt trong Android")
                 }
             }}
@@ -113,28 +114,32 @@ class OfflineSignSpeech(context: Context, private val changed: (String) -> Unit)
     fun setEnabled(value: Boolean) {
         enabled=value
         handler.removeCallbacks(tick)
-        if(!value) {cancelActive();queue.clearPending()}
+        if(!value) {cancelActive("disabled");queue.clearPending()}
         else {changed(status);handler.post(tick)}
         Log.i("SignVoice","TOGGLE enabled=$value ready=$ready")
     }
     fun reset(newSession: Int) {
-        session=newSession;queue.reset(newSession);cancelActive()
+        session=newSession;queue.reset(newSession);cancelActive("source_or_seek")
         Log.i("SignVoice","RESET session=$session")
     }
     fun update(signs: List<ConfirmedSign>, labels: List<VietnamSignLabel>, frameSession: Int) {
-        if(!enabled || !ready || frameSession!=session) return
+        if(!enabled || !ready || frameSession!=session) {
+            Log.i("SignVoice","REJECT enabled=$enabled ready=$ready frame_session=$frameSession session=$session confirmed=${signs.size}")
+            return
+        }
         active?.let {current->
             val latest=signs.firstOrNull {it.trackId==current.trackId}
-            if(latest==null) cancelActive() else active=current.copy(capturedMs=latest.capturedMs)
+            if(latest!=null) active=current.copy(capturedMs=latest.capturedMs)
         }
-        queue.offer(signs.map {SignAnnouncement(it.trackId,it.box.classId,labels[it.box.classId].vietnamese,frameSession,it.capturedMs)},SystemClock.elapsedRealtime())
+        val now=SystemClock.elapsedRealtime()
+        queue.offer(signs.map {SignAnnouncement(it.trackId,it.box.classId,labels[it.box.classId].vietnamese,frameSession,it.capturedMs,it.confirmedMs,it.firstSeenMs)},now)
+        Log.i("SignVoice","QUEUE confirmed=${signs.size} cooldown_rejected=${queue.cooldownRejected} stale_rejected=${queue.staleRejected} ready=$ready")
     }
     private val tick=object: Runnable {
         override fun run() {
             if(!enabled || closed) return
             val now=SystemClock.elapsedRealtime()
-            if(active?.let {now-it.capturedMs>1500} == true) cancelActive()
-            if(activeId!=null && now-activeAt>20_000) {cancelActive();ready=false;state("Bộ đọc chưa hoàn tất; giọng nói đã dừng")}
+            if(activeId!=null && now-activeAt>20_000) {cancelActive("engine_timeout");ready=false;state("Bộ đọc chưa hoàn tất; giọng nói đã dừng")}
             if(ready && activeId==null && volume>0f) queue.next(now)?.let {sign->
                 val engine=tts ?: return@let
                 if(engine.voice?.isNetworkConnectionRequired!=false) {ready=false;state("Giọng không còn ở chế độ offline; đã dừng");return@let}
@@ -146,16 +151,21 @@ class OfflineSignSpeech(context: Context, private val changed: (String) -> Unit)
                     putString(TextToSpeech.Engine.KEY_FEATURE_NETWORK_SYNTHESIS,"false")
                 }
                 engine.setSpeechRate(rate)
-                if(engine.speak("Nhận diện biển báo: ${sign.name}",TextToSpeech.QUEUE_FLUSH,params,id)!=TextToSpeech.SUCCESS) {
+                Log.i("SignVoice","REQUEST track=${sign.trackId} class=${sign.classId} confirmation_to_request_ms=${now-sign.confirmedMs}")
+                if(engine.speak(sign.name,TextToSpeech.QUEUE_FLUSH,params,id)!=TextToSpeech.SUCCESS) {
                     cancelActive();ready=false;state("Bộ đọc offline từ chối phát âm; đã dừng")
                 }
             }
             handler.postDelayed(this,100)
         }
     }
-    private fun cancelActive() {val hadActive=activeId!=null;active=null;activeId=null;if(hadActive)tts?.stop()}
+    private fun cancelActive(reason: String="engine_rejected") {
+        val hadActive=activeId!=null
+        if(hadActive) Log.i("SignVoice","CANCEL session=$session track=${active?.trackId} reason=$reason")
+        active=null;activeId=null;if(hadActive)tts?.stop()
+    }
     override fun close() {
         closed=true;enabled=false;handler.removeCallbacksAndMessages(null)
-        cancelActive();tts?.stop();tts?.shutdown();tts=null;probe.delete()
+        cancelActive("closed");tts?.stop();tts?.shutdown();tts=null;probe.delete()
     }
 }

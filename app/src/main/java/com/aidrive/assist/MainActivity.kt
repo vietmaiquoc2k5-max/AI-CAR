@@ -107,11 +107,13 @@ class MainActivity : ComponentActivity() {
     private lateinit var modelStatusText: TextView
     private lateinit var signSpeech: com.aidrive.assist.ai.OfflineSignSpeech
     private var signVoiceStatusView: TextView?=null
-    private val signTracks=com.aidrive.assist.ai.VietnamSignTracks()
-    @Volatile private var signTargetFps=1
+    private var signTracks=com.aidrive.assist.ai.VietnamSignTracks()
+    private var debugRawSigns=false
+    @Volatile private var signTargetFps=5
+    @Volatile private var signCpuThreads=4
     private var signVariant="fp32"
     private var signBackend="auto"
-    private var lastVehicleWorkMs=Long.MIN_VALUE
+    @Volatile private var lastVehicleWorkMs=Long.MIN_VALUE
     private lateinit var cameraButton: Button
     private lateinit var aiButton: Button
     private lateinit var soundButton: Button
@@ -133,6 +135,11 @@ class MainActivity : ComponentActivity() {
 
     // CameraX and LiteRT share a single worker so model calls never overlap and native handles stay thread-confined.
     private val cameraExecutor = Executors.newSingleThreadExecutor()
+    private val signExecutor = Executors.newSingleThreadExecutor()
+    private val signInFlight = AtomicBoolean(false)
+    private val signCameraSnapshots=com.aidrive.assist.ai.SignYuvSnapshotCache()
+    private var videoSignBitmap: android.graphics.Bitmap? = null // copied on cameraExecutor while idle
+    @Volatile private var lastSignStartedMs = Long.MIN_VALUE
     private val mainHandler = Handler(Looper.getMainLooper())
     private val framesSinceUpdate = AtomicInteger(0)
     private val aiFramesSinceUpdate = AtomicInteger(0)
@@ -217,9 +224,8 @@ class MainActivity : ComponentActivity() {
     private var darkTheme = true
     private var vehicleRecognitionEnabled = true
     @Volatile private var signExperimentEnabled = false
-    private var vietnamSignDetector: com.aidrive.assist.ai.VietnamSignModel? = null // cameraExecutor only
+    private var vietnamSignDetector: com.aidrive.assist.ai.VietnamSignModel? = null // signExecutor only
     private val signGeneration = AtomicInteger(0)
-    private var lastSignStartedMs = Long.MIN_VALUE // cameraExecutor only
     @Volatile private var signReady = false
     @Volatile private var signStatus = "OFF · internal personal testing"
     private var latestSignCount = 0 // main thread only
@@ -269,12 +275,12 @@ class MainActivity : ComponentActivity() {
         override fun run() {
             if (!videoAnalysisActive || !demoMode || destroyed) return
             if ((!aiEnabled || !modelReady) && (!trafficAiEnabled || !trafficModelReady) && !signExperimentEnabled) {
-                mainHandler.postDelayed(this, VIDEO_SAMPLE_INTERVAL_MS)
+                mainHandler.postDelayed(this, if(signExperimentEnabled && signReady) 33L else VIDEO_SAMPLE_INTERVAL_MS)
                 return
             }
             val video = demoVideo ?: return
             if (video.width <= 0 || video.height <= 0) {
-                mainHandler.postDelayed(this, VIDEO_SAMPLE_INTERVAL_MS)
+                mainHandler.postDelayed(this, if(signExperimentEnabled && signReady) 33L else VIDEO_SAMPLE_INTERVAL_MS)
                 return
             }
             val positionMs = video.currentPosition.toLong()
@@ -296,6 +302,12 @@ class MainActivity : ComponentActivity() {
                 overlay.setDetections(emptyList())
                 objectCountText.text = "Đối tượng: 0" + if (signExperimentEnabled) " · Biển báo: $latestSignCount" else ""
                 trackingDebugText.text = "Tracking reset · video seek"
+            }
+            val now=SystemClock.elapsedRealtime()
+            val vehicleDue=aiEnabled && modelReady && (lastVehicleWorkMs==Long.MIN_VALUE || now-lastVehicleWorkMs>=200)
+            if(!vehicleDue && !signWorkDue(now) && !trafficAiEnabled) {
+                mainHandler.postDelayed(this,33)
+                return
             }
             if ((isRewind || isSeek || positionMs > lastRequestedVideoPositionMs) && videoFrameInFlight.compareAndSet(false, true)) {
                 val session = videoSessionId
@@ -319,7 +331,7 @@ class MainActivity : ComponentActivity() {
                     Log.e("VideoAI", "Could not copy displayed video frame", error)
                 }
             }
-            mainHandler.postDelayed(this, VIDEO_SAMPLE_INTERVAL_MS)
+            mainHandler.postDelayed(this, if(signExperimentEnabled && signReady) 33L else VIDEO_SAMPLE_INTERVAL_MS)
         }
     }
 
@@ -380,9 +392,18 @@ class MainActivity : ComponentActivity() {
         signSpeech.volume=speechPrefs.getFloat("volume",0.7f)
         signSpeech.rate=speechPrefs.getFloat("rate",1f)
         if(applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) {
-            signTargetFps=intent.getIntExtra("debug_sign_fps",1).takeIf {it in listOf(1,2,3,5)} ?: 1
+            signTargetFps=intent.getIntExtra("debug_sign_fps",5).takeIf {it in listOf(1,2,3,5)} ?: 5
             signVariant=intent.getStringExtra("debug_sign_variant")?.takeIf {it in listOf("fp32","fp16","onnx")} ?: "fp32"
+            signCpuThreads=intent.getIntExtra("debug_sign_threads",4).takeIf {it in listOf(1,2,4)} ?: 4
             signBackend=intent.getStringExtra("debug_sign_backend")?.takeIf {it in listOf("auto","cpu","gpu")} ?: "auto"
+        }
+        if(applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) {
+            val gate=intent.getFloatExtra("debug_sign_confidence",0.55f).takeIf {it in listOf(0.35f,0.40f,0.45f,0.55f)} ?: 0.55f
+            val hits=intent.getIntExtra("debug_sign_hits",2).takeIf {it in 2..3} ?: 2
+            val mean=intent.getFloatExtra("debug_sign_mean",0.70f).coerceIn(0f,1f)
+            val peak=intent.getFloatExtra("debug_sign_peak",0f).coerceIn(0f,1f)
+            signTracks=com.aidrive.assist.ai.VietnamSignTracks(gate,hits,if(hits==2) 200 else 350,mean,peak)
+            debugRawSigns=intent.getBooleanExtra("debug_sign_raw",false)
         }
         val debuggable = applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0
         if (debuggable) {
@@ -1206,12 +1227,18 @@ class MainActivity : ComponentActivity() {
         val signCapturedMs = SystemClock.elapsedRealtime()
         try {
             framesSinceUpdate.incrementAndGet()
-            if (!cameraEnabled || destroyed || !admitPerceptionWork(signCapturedMs)) return
+            if (!cameraEnabled || destroyed) return
+            val vehicleDue=aiEnabled && modelReady && (lastVehicleWorkMs==Long.MIN_VALUE || signCapturedMs-lastVehicleWorkMs>=200)
+            val signDue=signWorkDue(signCapturedMs)
+            if(!vehicleDue && !signDue && !trafficAiEnabled) return
+            if(vehicleDue) lastVehicleWorkMs=signCapturedMs
             val logFrame = aiEnabled && modelReady && applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0 && ++debugFrameLogCount % 10 == 0
             val sourceTransform = transformFactory.getOutputTransform(image)
             val frameTimestampNs = image.imageInfo.timestamp
+            if(signDue) submitCameraSigns(image,signCapturedMs,signSession,frameTimestampNs,sourceTransform)
+            if(!vehicleDue && !trafficAiEnabled) return
             // Keep full 80-class diagnostics off the hot path; they are available on static debug checks.
-            val result = if (aiEnabled && modelReady) detector?.detect(image, confidenceThreshold, collectDiagnostics = false) else null
+            val result = if (vehicleDue && aiEnabled && modelReady) detector?.detect(image, confidenceThreshold, collectDiagnostics = false) else null
             if (!cameraRequested || !cameraEnabled || destroyed) return
             val timestampMs = image.imageInfo.timestamp / 1_000_000L
             val tracked = if (result != null) {
@@ -1262,8 +1289,6 @@ class MainActivity : ComponentActivity() {
                 )
             }
             publishDetections(tracked, sourceTransform, image.imageInfo.rotationDegrees, image.width, image.height, trafficResult?.detections.orEmpty(), CocoTrafficDemo.visible(result?.detections.orEmpty(), cocoTrafficDemoEnabled))
-            runVietnamSigns(signCapturedMs, signSession, "camera", frameTimestampNs, image.width, image.height,
-                sourceTransform, null) { it.detect(image) }
         } catch (error: Exception) {
             Log.e("Perception", "Camera frame processing failed", error)
             mainHandler.post {
@@ -1471,14 +1496,16 @@ class MainActivity : ComponentActivity() {
 
     private fun invalidateVietnamSigns() {
         val generation=signGeneration.incrementAndGet()
+        lastSignStartedMs=Long.MIN_VALUE
         signTracks.reset(generation)
         if(::signSpeech.isInitialized) signSpeech.reset(generation)
         latestSignCount = 0
         latestSignVideoPositionMs = null
-        if (::overlay.isInitialized) overlay.setSignDetections(emptyList())
+        if (::overlay.isInitialized) {overlay.setSignDetections(emptyList());overlay.setRawSignDetections(emptyList())}
     }
 
     private fun setVietnamSignsEnabled(enabled: Boolean) {
+        if(destroyed) return
         signExperimentEnabled = enabled && internalSignAssetsAvailable
         invalidateVietnamSigns()
         if (!signExperimentEnabled) {
@@ -1488,22 +1515,25 @@ class MainActivity : ComponentActivity() {
         }
         signStatus = "Loading · 82 lớp"
         cameraExecutor.execute {
-            try {
-                if (vietnamSignDetector == null && !destroyed) {
-                    vietnamSignDetector = if(signVariant=="onnx") com.aidrive.assist.ai.OnnxVietnamSignDetector(applicationContext)
-                    else VietnamTrafficSignDetector.create(applicationContext,signVariant,signBackend)
+            signExecutor.execute {
+                try {
+                    if (vietnamSignDetector == null && !destroyed) {
+                        vietnamSignDetector = if(signVariant=="onnx") com.aidrive.assist.ai.OnnxVietnamSignDetector(applicationContext)
+                        else VietnamTrafficSignDetector.create(applicationContext,signVariant,signBackend,signCpuThreads)
+                    }
+                    signReady = vietnamSignDetector != null
+                    signStatus = "$signVariant 640 · ${vietnamSignDetector?.backend} · 82 lớp"
+                    Log.i("VietnamSigns", "TOGGLE ON ready=$signReady")
+                } catch (error: Exception) {
+                    signReady = false
+                    signExperimentEnabled = false
+                    signStatus = "Model unavailable: ${error.message}"
+                    Log.e("VietnamSigns", "Model initialization failed", error)
                 }
-                signReady = vietnamSignDetector != null
-                signStatus = "$signVariant 640 · ${vietnamSignDetector?.backend} · 82 lớp"
-                Log.i("VietnamSigns", "TOGGLE ON ready=$signReady")
-            } catch (error: Exception) {
-                signReady = false
-                signExperimentEnabled = false
-                signStatus = "Model unavailable: ${error.message}"
-                Log.e("VietnamSigns", "Model initialization failed", error)
             }
         }
     }
+
 
     /** Executes synchronously on cameraExecutor; no frame queue or borrowed bitmap escapes the call. */
     private fun startSignDebugActions() {
@@ -1530,18 +1560,11 @@ class MainActivity : ComponentActivity() {
         },seek.coerceAtLeast(3)*1000L)
     }
 
-    private fun admitPerceptionWork(nowMs: Long): Boolean {
-        val vehicleDue=aiEnabled && modelReady && (lastVehicleWorkMs==Long.MIN_VALUE || nowMs-lastVehicleWorkMs>=200)
-        val signDue=signExperimentEnabled && signReady && (lastSignStartedMs==Long.MIN_VALUE || nowMs-lastSignStartedMs>=1000L/signTargetFps)
-        if(!vehicleDue && !signDue && !trafficAiEnabled) return false
-        if(aiEnabled && modelReady) lastVehicleWorkMs=nowMs
-        return true
-    }
-
     private fun runVietnamSigns(
         capturedMs: Long, generation: Int, source: String, sourceTimestampNs: Long,
         width: Int, height: Int, cameraTransform: androidx.camera.view.transform.OutputTransform?,
-        videoPositionMs: Long?, infer: (com.aidrive.assist.ai.VietnamSignModel) -> VietnamSignFrame,
+        videoPositionMs: Long?,
+        infer: (com.aidrive.assist.ai.VietnamSignModel) -> VietnamSignFrame,
     ) {
         val model = vietnamSignDetector ?: return
         if (!signExperimentEnabled || !signReady || destroyed) return
@@ -1550,19 +1573,25 @@ class MainActivity : ComponentActivity() {
             Log.i("VietnamSigns", "INPUT_DROPPED source=$source ageMs=${now-capturedMs}")
             return
         }
-        if (lastSignStartedMs != Long.MIN_VALUE && now-lastSignStartedMs < 1000L/signTargetFps) return
-        lastSignStartedMs = now
+        val lastStarted = lastSignStartedMs
+        if (lastStarted != Long.MIN_VALUE && now-lastStarted < 1000L/signTargetFps) return
+        lastSignStartedMs=now
         try {
             val result = infer(model)
             signFramesSinceUpdate.incrementAndGet()
             val completedMs = SystemClock.elapsedRealtime()
             val report = org.json.JSONObject()
+                .put("worker",if(source=="video") "video-sign" else "camera-sign")
                 .put("source", source).put("source_timestamp_ns", sourceTimestampNs)
                 .put("video_position_ms", videoPositionMs).put("session", generation)
                 .put("width", width).put("height", height).put("backend", model.backend)
                 .put("preprocess_ms", result.preprocessingMs).put("inference_ms", result.inferenceMs)
                 .put("postprocess_ms", result.postprocessingMs)
                 .put("pipeline_ms", completedMs-capturedMs).put("completed_elapsed_ms", completedMs)
+                .put("raw_detections",org.json.JSONArray(result.detections.map { b ->
+                    org.json.JSONObject().put("class",b.classId).put("confidence",b.confidence)
+                        .put("xyxy",org.json.JSONArray(listOf(b.left,b.top,b.right,b.bottom))) }))
+                .put("captured_elapsed_ms",capturedMs)
                 .put("count", result.detections.size).put("requested_fps",signTargetFps).put("variant",signVariant)
             mainHandler.post {
                 val active = if (source == "video") demoMode && videoAnalysisActive else cameraEnabled && cameraRequested && !demoMode
@@ -1574,34 +1603,42 @@ class MainActivity : ComponentActivity() {
                     .put("displayed_position_ms", displayedPosition)
                 if (!fresh) {report.put("confirmed_count",0);Log.i("VietnamSigns", "FRAME $report");return@post}
                 val confirmed=signTracks.update(result.detections,capturedMs,SystemClock.elapsedRealtime(),generation,sourceTimestampNs)
+                val gates=signTracks.metrics
+                report.put("confidence_rejected",gates.confidenceRejected).put("consensus_rejected",gates.consensusRejected).put("invalid_rejected",gates.invalidRejected)
+                    .put("tracking_rejected",gates.waitingConfirmation).put("duplicate_rejected",gates.duplicateRejected)
+                    .put("new_tracks",gates.newTracks).put("matched_tracks",gates.matched).put("expired_tracks",gates.expired)
+                    .put("confirmation_latency_ms",org.json.JSONArray(confirmed.map {SystemClock.elapsedRealtime()-it.firstSeenMs}))
+                report.put("confirmed",org.json.JSONArray(confirmed.map {t -> org.json.JSONObject()
+                    .put("track",t.trackId).put("class",t.box.classId).put("first_detected_elapsed_ms",t.firstSeenMs)
+                    .put("first_confirmed_elapsed_ms",t.confirmedMs) }))
                 report.put("confirmed_count",confirmed.size).put("track_ids",org.json.JSONArray(confirmed.map {it.trackId}))
                 Log.i("VietnamSigns", "FRAME $report")
                 signSpeech.update(confirmed,model.labels,generation)
-                val mapped = if (source == "camera") {
-                    val target = preview.outputTransform
-                    if (cameraTransform == null || target == null) emptyList() else {
-                        val mapping = CoordinateTransform(cameraTransform, target)
-                        confirmed.map { track ->
-                            val box=track.box
-                            val bounds = RectF(box.left,box.top,box.right,box.bottom)
-                            mapping.mapRect(bounds)
-                            OverlayDetection(bounds, model.labels[box.classId].vietnamese, box.confidence,
-                                "sign:${track.trackId}", capturedMs+VietnamSignFreshness.MAX_AGE_MS)
+                fun mapSigns(items: List<com.aidrive.assist.ai.ConfirmedSign>, raw: Boolean): List<OverlayDetection> {
+                    return items.mapNotNull { track ->
+                        val box=track.box
+                        val bounds=RectF(box.left,box.top,box.right,box.bottom)
+                        if(source=="camera") {
+                            val target=preview.outputTransform
+                            if(cameraTransform==null || target==null) return@mapNotNull null
+                            CoordinateTransform(cameraTransform,target).mapRect(bounds)
+                        } else {
+                            val video=demoVideo ?: return@mapNotNull null
+                            val fit=min(video.width.toFloat()/width,video.height.toFloat()/height)
+                            val x=video.left+(video.width-width*fit)/2f
+                            val y=video.top+(video.height-height*fit)/2f
+                            bounds.set(box.left*fit+x,box.top*fit+y,box.right*fit+x,box.bottom*fit+y)
                         }
-                    }
-                } else {
-                    val video = demoVideo ?: return@post
-                    val fit = min(video.width.toFloat()/width, video.height.toFloat()/height)
-                    val x = video.left+(video.width-width*fit)/2f
-                    val y = video.top+(video.height-height*fit)/2f
-                    confirmed.map { track ->
-                            val box=track.box
-                        OverlayDetection(RectF(box.left*fit+x,box.top*fit+y,box.right*fit+x,box.bottom*fit+y),
-                            model.labels[box.classId].vietnamese,box.confidence,"sign:${track.trackId}",
+                        OverlayDetection(bounds,(if(raw) "RAW ? " else "")+model.labels[box.classId].vietnamese,
+                            box.confidence,(if(raw) "raw:" else "sign:")+track.trackId,
                             capturedMs+VietnamSignFreshness.MAX_AGE_MS)
                     }
                 }
-                latestSignCount = mapped.size
+                val mapped=mapSigns(confirmed,false)
+                overlay.setRawSignDetections(if(debugRawSigns && showBoxes) mapSigns(result.detections.mapIndexed { index,box ->
+                    com.aidrive.assist.ai.ConfirmedSign(-1L-index,box,capturedMs)
+                },true) else emptyList())
+                latestSignCount = confirmed.size
                 latestSignCapturedMs = capturedMs
                 latestSignVideoPositionMs = videoPositionMs
                 overlay.setSignDetections(if(showBoxes) mapped else emptyList())
@@ -1625,8 +1662,11 @@ class MainActivity : ComponentActivity() {
                 signReady=false
                 vietnamSignDetector=null
                 mainHandler.post {invalidateVietnamSigns()}
-                runCatching {VietnamTrafficSignDetector.create(applicationContext,signVariant,"cpu")}
-                    .onSuccess {vietnamSignDetector=it;signReady=true;signStatus="$signVariant 640 · CPU fallback · 82 lớp"}
+                runCatching {VietnamTrafficSignDetector.create(applicationContext,signVariant,"cpu",signCpuThreads)}
+                    .onSuccess {
+                        vietnamSignDetector=it
+                        signReady=true;signStatus="$signVariant 640 · CPU fallback · 82 lớp"
+                    }
                     .onFailure {failure->Log.e("VietnamSigns","CPU recovery failed",failure)}
             } else {
                 Log.e("VietnamSigns", "Frame failed source=$source ts=$sourceTimestampNs", error)
@@ -1829,11 +1869,102 @@ class MainActivity : ComponentActivity() {
         setStatus("VIDEO REPLAY")
     }
 
+    private fun signWorkDue(now: Long): Boolean = signExperimentEnabled && signReady &&
+        !signInFlight.get() && (lastSignStartedMs==Long.MIN_VALUE || now-lastSignStartedMs>=1000L/signTargetFps)
+
+    /** Exactly one owned input across camera/video; no borrowed proxy/bitmap crosses workers. */
+    private fun enqueueSignFrame(capturedMs: Long, generation: Int, source: String, timestampNs: Long,
+                                 width: Int, height: Int,
+                                 transform: androidx.camera.view.transform.OutputTransform?, positionMs: Long?,
+                                 release: () -> Unit = {},
+                                 infer: (com.aidrive.assist.ai.VietnamSignModel) -> VietnamSignFrame) {
+        try {
+            signExecutor.execute {
+                try {
+                    runVietnamSigns(capturedMs,generation,source,timestampNs,width,height,transform,positionMs,infer=infer)
+                } catch(error: Exception) {
+                    if(!destroyed) Log.e("VietnamSigns","Frame failed source=$source-worker",error)
+                } finally {release();signInFlight.set(false)}
+            }
+        } catch(error: Exception) {
+            release();signInFlight.set(false)
+            if(!destroyed) Log.e("VietnamSigns","Frame failed source=$source-submit",error)
+        }
+    }
+
+    private fun submitCameraSigns(image: androidx.camera.core.ImageProxy, capturedMs: Long, generation: Int,
+                                  timestampNs: Long, transform: androidx.camera.view.transform.OutputTransform) {
+        if(!signInFlight.compareAndSet(false,true)) return
+        var release: () -> Unit = {}
+        try {
+            val width=image.width;val height=image.height;val rotation=image.imageInfo.rotationDegrees
+            if(signVariant=="onnx") {
+                // Preserve the existing ONNX camera conversion/rotation, with an owned bitmap.
+                val buffers=image.planes.map {it.buffer}
+                val positions=buffers.map {it.position() to it.limit()}
+                val raw=try {image.toBitmap()} finally {
+                    buffers.forEachIndexed { index,buffer ->
+                        buffer.limit(positions[index].second);buffer.position(positions[index].first)
+                    }
+                }
+                val upright=if(rotation==0) raw else android.graphics.Bitmap.createBitmap(raw,0,0,raw.width,raw.height,
+                    android.graphics.Matrix().apply {postRotate(rotation.toFloat())},true)
+                if(upright!==raw) raw.recycle()
+                release={upright.recycle()}
+                enqueueSignFrame(capturedMs,generation,"camera",timestampNs,width,height,transform,null,release) { model ->
+                    val result=model.detect(upright)
+                    result.copy(detections=result.detections.map { box ->
+                        val corners=listOf(
+                            com.aidrive.assist.ai.VietnamSignGeometry.rawPoint(box.left,box.top,width,height,rotation),
+                            com.aidrive.assist.ai.VietnamSignGeometry.rawPoint(box.right,box.bottom,width,height,rotation))
+                        box.copy(left=corners.minOf {it.first},top=corners.minOf {it.second},
+                            right=corners.maxOf {it.first},bottom=corners.maxOf {it.second})
+                    })
+                }
+            } else {
+                val owned=signCameraSnapshots.copy(image)
+                enqueueSignFrame(capturedMs,generation,"camera",timestampNs,width,height,transform,null) { model ->
+                    check(model is VietnamTrafficSignDetector)
+                    model.detect(owned)
+                }
+            }
+        } catch(error: Exception) {
+            release();signInFlight.set(false)
+            if(!destroyed) Log.e("VietnamSigns","Frame failed source=camera-snapshot",error)
+        }
+    }
+
+    private fun submitVideoSigns(bitmap: android.graphics.Bitmap, capturedMs: Long, generation: Int,
+                                 session: Int, positionMs: Long) {
+        if(destroyed || session!=videoSessionId || generation!=signGeneration.get()) return
+        if(!signInFlight.compareAndSet(false,true)) return
+        try {
+            val previous=videoSignBitmap
+            val snapshot=if(previous!=null && previous.width==bitmap.width && previous.height==bitmap.height) previous
+                else {
+                    previous?.recycle()
+                    android.graphics.Bitmap.createBitmap(bitmap.width,bitmap.height,android.graphics.Bitmap.Config.ARGB_8888)
+                        .also {videoSignBitmap=it}
+                }
+            Canvas(snapshot).drawBitmap(bitmap,0f,0f,null)
+            enqueueSignFrame(capturedMs,generation,"video",positionMs*1_000_000L,snapshot.width,snapshot.height,null,positionMs) { model ->
+                model.detect(snapshot)
+            }
+        } catch(error: Exception) {
+            signInFlight.set(false)
+            if(!destroyed) Log.e("VietnamSigns","Frame failed source=video-snapshot",error)
+        }
+    }
+
     private fun analyzeVideoFrame(session: Int, signSession: Int, positionMs: Long, bitmap: android.graphics.Bitmap, copyStartedAtNs: Long) {
         val signCapturedMs = SystemClock.elapsedRealtime() - (System.nanoTime()-copyStartedAtNs)/1_000_000L
         try {
             if (!videoAnalysisActive || session != videoSessionId || destroyed) return
-            if(!admitPerceptionWork(SystemClock.elapsedRealtime())) return
+            val admissionNow=SystemClock.elapsedRealtime()
+            val vehicleDue=aiEnabled && modelReady && (lastVehicleWorkMs==Long.MIN_VALUE || admissionNow-lastVehicleWorkMs>=200)
+            val signDue=signWorkDue(admissionNow)
+            if(!vehicleDue && !signDue && !trafficAiEnabled) return
+            if(vehicleDue) lastVehicleWorkMs=admissionNow
             if ((!aiEnabled || !modelReady) && (!trafficAiEnabled || !trafficModelReady) && !signExperimentEnabled) return
             val previousPosition = lastAnalyzedVideoPositionMs
             if (previousPosition >= 0 && (positionMs < previousPosition || positionMs - previousPosition > SEEK_RESET_THRESHOLD_MS)) {
@@ -1842,14 +1973,14 @@ class MainActivity : ComponentActivity() {
                 motionAnalyzer.reset()
                 Log.i("VideoAI", "TRACK_RESET from=$previousPosition to=$positionMs loop=$videoLoopIndex")
             }
+            // Dispatch an owned sign snapshot before YOLO work; independent native owners may overlap.
+            if(signDue) submitVideoSigns(bitmap,signCapturedMs,signSession,session,positionMs)
             val copyMs = (System.nanoTime() - copyStartedAtNs) / 1_000_000.0
             // PixelCopy captures the already-oriented frame currently displayed by VideoView.
-            val result = if (aiEnabled && modelReady) detector?.detect(bitmap, videoConfidenceThreshold, rotationDegrees = 0, collectDiagnostics = false) else null
+            val result = if (vehicleDue && aiEnabled && modelReady) detector?.detect(bitmap, videoConfidenceThreshold, rotationDegrees = 0, collectDiagnostics = false) else null
             val trafficResult = if (trafficAiEnabled && trafficModelReady) {
                 trafficInferenceCoordinator.analyzeIfDue(TrafficFrameInput.Video(bitmap), SystemClock.elapsedRealtime())
             } else null
-            runVietnamSigns(signCapturedMs, signSession, "video", positionMs * 1_000_000L,
-                bitmap.width, bitmap.height, null, positionMs) { it.detect(bitmap) }
             if (result == null && trafficResult == null) {
                 videoFramesSinceUpdate.incrementAndGet()
                 lastAnalyzedVideoPositionMs = positionMs
@@ -2191,13 +2322,23 @@ class MainActivity : ComponentActivity() {
         stopVideoAnalysis()
         if (::signSpeech.isInitialized) signSpeech.close()
         cameraExecutor.execute {
-            vietnamSignDetector?.close()
-            vietnamSignDetector = null
-            detector?.close()
-            detector = null
-            trafficInferenceCoordinator.close()
-            vtsrImageRecognizer?.close()
-            vtsrImageRecognizer = null
+            try {
+                detector?.close()
+                detector = null
+                trafficInferenceCoordinator.close()
+                vtsrImageRecognizer?.close()
+                vtsrImageRecognizer = null
+            } finally {
+                // All snapshot writes have drained before the sign owner closes/recycles them.
+                signExecutor.execute {
+                    try {vietnamSignDetector?.close()}
+                    finally {
+                        vietnamSignDetector=null
+                        videoSignBitmap?.recycle();videoSignBitmap=null
+                    }
+                }
+                signExecutor.shutdown()
+            }
         }
         cameraExecutor.shutdown()
         exportExecutor.shutdown()
@@ -2230,6 +2371,7 @@ private class DetectionOverlayView(context: android.content.Context) : View(cont
     private val backgroundPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = 0xE6091822.toInt(); style = Paint.Style.FILL }
     private var detections: List<OverlayDetection> = emptyList()
     private var signDetections: List<OverlayDetection> = emptyList()
+    private var rawSignDetections: List<OverlayDetection> = emptyList()
     private val displayedBounds = HashMap<String, RectF>()
     private var overlaysVisible = true
     @Volatile var lastDrawMs = 0.0
@@ -2248,8 +2390,13 @@ private class DetectionOverlayView(context: android.content.Context) : View(cont
         }
         invalidate()
     }
-    fun visibleSignCount(): Int = signDetections.count { it.expiresAtMs > SystemClock.elapsedRealtime() }
-    fun clear() { setDetections(emptyList()); setSignDetections(emptyList()) }
+    fun setRawSignDetections(value: List<OverlayDetection>) {
+        rawSignDetections=value.map {it.copy(bounds=RectF(it.bounds))}
+        value.minOfOrNull {it.expiresAtMs}?.let { postInvalidateDelayed((it-SystemClock.elapsedRealtime()).coerceAtLeast(1)) }
+        invalidate()
+    }
+    fun visibleSignCount(): Int = signDetections.count { !it.label.startsWith("RAW ? ") && it.expiresAtMs > SystemClock.elapsedRealtime() }
+    fun clear() { setDetections(emptyList()); setSignDetections(emptyList());setRawSignDetections(emptyList()) }
 
     override fun onDraw(canvas: Canvas) {
         val started = System.nanoTime()
@@ -2260,7 +2407,7 @@ private class DetectionOverlayView(context: android.content.Context) : View(cont
         }
         val density = resources.displayMetrics.density
         val margin = 6f * density
-        val visible = detections + signDetections.filter { it.expiresAtMs > SystemClock.elapsedRealtime() }
+        val visible = detections + (signDetections+rawSignDetections).filter { it.expiresAtMs > SystemClock.elapsedRealtime() }
         val activeKeys = visible.mapTo(HashSet(visible.size)) { it.key }
         displayedBounds.keys.retainAll(activeKeys)
         val captionRects = ArrayList<RectF>(visible.size)
@@ -2316,6 +2463,7 @@ private class DetectionOverlayView(context: android.content.Context) : View(cont
             val captionRect = RectF(left, captionTop, left + captionWidth, captionTop + captionHeight)
             captionRects += captionRect
             val corner = minOf(rect.width(), rect.height(), 60f * density) / 2f
+            boxPaint.color=if(detection.key.startsWith("raw:")) Color.YELLOW else ACCENT
             drawCornerFrame(canvas, rect, corner)
             canvas.drawRoundRect(captionRect, 5f * density, 5f * density, backgroundPaint)
             canvas.drawText(caption, left + margin, captionTop + margin - fontMetrics.ascent, textPaint)

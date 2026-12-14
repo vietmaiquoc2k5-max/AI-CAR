@@ -1,0 +1,11 @@
+{
+  "device": "emulator-5554",
+  "mode": "replay",
+  "run": "emulator-final-consensus-matrix",
+  "install": true,
+  "cache": false,
+  "abi": "x86_64",
+  "pid": "7716",
+  "completed": true,
+  "apk_sha256": "8a0a3a0cbeb3a94f9e421ce1dc8080e30ecebfb3b5ba7f5517dd3dc3d0606116"
+}

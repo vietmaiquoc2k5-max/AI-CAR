@@ -1,0 +1,11 @@
+{
+  "device": "emulator-5554",
+  "mode": "speech",
+  "run": "final-direct-direct",
+  "install": false,
+  "cache": false,
+  "abi": "x86_64",
+  "pid": "8689",
+  "completed": true,
+  "apk_sha256": null
+}

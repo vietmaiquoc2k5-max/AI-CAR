@@ -1,0 +1,8 @@
+{
+  "rows": 785,
+  "raw_detections": 171,
+  "raw_nonempty_frames": 142,
+  "confirmed_frames": 0,
+  "tts_start": 0,
+  "limit": "Checkpoint did not log raw boxes/scores or gate reasons. Per-frame confidence/tracking attribution cannot be recovered; current reference/native replay is separate evidence."
+}

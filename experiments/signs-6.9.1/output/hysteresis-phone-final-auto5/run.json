@@ -1,0 +1,11 @@
+{
+  "device": "emulator-5554",
+  "mode": "replay",
+  "run": "hysteresis-phone-final-auto5",
+  "install": false,
+  "reference": "experiments\\signs-6.9.1\\output\\phone-final-auto5-raw.json",
+  "abi": "x86_64",
+  "pid": "10679",
+  "completed": true,
+  "apk_sha256": null
+}

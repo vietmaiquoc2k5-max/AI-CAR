@@ -1,0 +1,11 @@
+{
+  "device": "emulator-5554",
+  "mode": "native",
+  "run": "final-native-motion",
+  "install": true,
+  "cache": false,
+  "abi": "x86_64",
+  "pid": "9391",
+  "completed": true,
+  "apk_sha256": "8a4f147c99adc970f740662daf724cdc4de581d5db14f76bbe083e502069172e"
+}

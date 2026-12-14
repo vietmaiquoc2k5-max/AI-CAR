@@ -1,0 +1,23 @@
+{
+  "source": "video",
+  "variant": "fp32",
+  "fps": 3,
+  "seconds": 125,
+  "run": "phone-after-cpu3",
+  "install": true,
+  "vehicle_backend": "CPU",
+  "sign_backend": "cpu",
+  "voice": true,
+  "toggle": 0,
+  "seek": 0,
+  "confidence": 0.55,
+  "hits": 3,
+  "raw": false,
+  "cache": false,
+  "pid": "10467",
+  "device": "R5CY81PADTF",
+  "abi": "arm64-v8a",
+  "api": 37,
+  "measured_window_seconds": 126.9136823000008,
+  "thermal_scope": "physical S24 FE; dumpsys sampled temperature and thermal status"
+}

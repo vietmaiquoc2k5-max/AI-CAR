@@ -1,0 +1,23 @@
+{
+  "source": "video",
+  "variant": "fp32",
+  "fps": 1,
+  "seconds": 125,
+  "run": "baseline-video",
+  "install": true,
+  "vehicle_backend": "CPU",
+  "sign_backend": "cpu",
+  "voice": true,
+  "toggle": 0,
+  "seek": 0,
+  "confidence": 0.55,
+  "hits": 3,
+  "raw": false,
+  "cache": false,
+  "pid": "3819",
+  "device": "emulator-5554",
+  "abi": "x86_64",
+  "api": 37,
+  "measured_window_seconds": 142.37246149999555,
+  "thermal_scope": "emulated sensors; not Samsung device temperature"
+}

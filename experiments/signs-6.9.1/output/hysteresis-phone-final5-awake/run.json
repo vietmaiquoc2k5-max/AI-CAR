@@ -1,0 +1,11 @@
+{
+  "device": "emulator-5554",
+  "mode": "replay",
+  "run": "hysteresis-phone-final5-awake",
+  "install": false,
+  "reference": "experiments\\signs-6.9.1\\output\\phone-final5-awake-raw.json",
+  "abi": "x86_64",
+  "pid": "10619",
+  "completed": true,
+  "apk_sha256": null
+}

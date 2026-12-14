@@ -1,0 +1,11 @@
+{
+  "device": "emulator-5554",
+  "mode": "replay",
+  "run": "hysteresis-host-matrix",
+  "install": true,
+  "reference": null,
+  "abi": "x86_64",
+  "pid": "10407",
+  "completed": true,
+  "apk_sha256": "5a856b349f8b9eb20462914dd85aaf459d6e74be2b06d4951a1c325b82de21d2"
+}

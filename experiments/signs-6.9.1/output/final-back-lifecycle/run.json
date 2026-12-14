@@ -1,0 +1,7 @@
+{
+  "device": "emulator-5554",
+  "pid": "13287",
+  "native_inference_before_back": true,
+  "native_accelerator_destroy_logged": true,
+  "fatal_exception": false
+}

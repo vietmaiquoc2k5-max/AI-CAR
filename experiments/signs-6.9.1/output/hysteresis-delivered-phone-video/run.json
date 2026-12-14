@@ -1,0 +1,11 @@
+{
+  "device": "emulator-5554",
+  "mode": "replay",
+  "run": "hysteresis-delivered-phone-video",
+  "install": false,
+  "reference": "experiments\\signs-6.9.1\\output\\delivered-phone-video-raw.json",
+  "abi": "x86_64",
+  "pid": "10740",
+  "completed": true,
+  "apk_sha256": null
+}

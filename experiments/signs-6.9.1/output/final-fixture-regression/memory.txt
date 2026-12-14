@@ -1,0 +1,71 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 2915657 Realtime: 2915657
+
+** MEMINFO in pid 8443 [com.aidrive.assist.internal] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   236631   236580        0        0   240336   310892   300991     7193
+  Dalvik Heap    15919    15792        0        0    23908     5466     2733     2733
+ Dalvik Other     6350     2060        0        0    11260                           
+        Stack      784      784        0        0      792                           
+    Other dev       13        0       12        0      320                           
+     .so mmap    33345     1288    29768        0    76424                           
+    .jar mmap     2290        0       92        0    47152                           
+    .apk mmap      553        0      136        0     2788                           
+    .ttf mmap      643        0      396        0     1144                           
+    .dex mmap    18705    18696        0        0    19552                           
+    .oat mmap       48        0        0        0     2080                           
+    .art mmap     8062     7808        0        0    24236                           
+   Other mmap     2339        4       56        0     6284                           
+        Memfd       11        0        0        0      600                           
+      Unknown      975      964        0        0     2380                           
+        TOTAL   326668   283976    30460        0   459256   316358   303724     9926
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    23600                          48144
+         Native Heap:   236580                         240336
+                Code:    50620                         157952
+               Stack:      784                            792
+            Graphics:        0                              0
+       Private Other:     2852
+              System:    12232
+             Unknown:                                   12032
+ 
+           TOTAL PSS:   326668            TOTAL RSS:   459256      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:        5         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       23        AssetManagers:        0
+       Local Binders:       18        Proxy Binders:       53
+       Parcel memory:        6         Parcel count:       25
+    Death Recipients:        0             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):      315                             28
+ Other (nonmalloced):       78                             58
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      311
+  PAGECACHE_OVERFLOW:      101          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            123     9    41    11  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    15     3  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             13            60            14  /data/user/0/com.aidrive.assist.internal/no_backup/androidx.work.workdb

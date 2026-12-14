@@ -1,0 +1,161 @@
+{
+  "source_sha256": "d967a3ca16e0da46a457c527dc5207242dbd0ea50b6a2ee4b2a18b090314a613",
+  "method": "Manual visual review of the unchanged driving video and source-frame crops. Coarse passage intervals, not exhaustive frame/82-class GT. Onset ranges are review estimates, not decoder PTS or exact first visibility.",
+  "events": [
+    {
+      "id": "no-entry-1",
+      "class": 0,
+      "window_ms": [
+        14000,
+        17400
+      ],
+      "onset_estimate_ms": [
+        13000,
+        15000
+      ],
+      "center_x_range": [
+        0,
+        960
+      ]
+    },
+    {
+      "id": "no-entry-2",
+      "class": 0,
+      "window_ms": [
+        31000,
+        34600
+      ],
+      "onset_estimate_ms": [
+        30000,
+        32000
+      ],
+      "center_x_range": [
+        0,
+        960
+      ]
+    },
+    {
+      "id": "no-entry-3",
+      "class": 0,
+      "window_ms": [
+        74000,
+        76800
+      ],
+      "onset_estimate_ms": [
+        73000,
+        75000
+      ],
+      "center_x_range": [
+        0,
+        960
+      ]
+    },
+    {
+      "id": "no-entry-4",
+      "class": 0,
+      "window_ms": [
+        82000,
+        84600
+      ],
+      "onset_estimate_ms": [
+        81000,
+        83000
+      ],
+      "center_x_range": [
+        0,
+        960
+      ]
+    },
+    {
+      "id": "no-entry-5",
+      "class": 0,
+      "window_ms": [
+        99000,
+        101400
+      ],
+      "onset_estimate_ms": [
+        98000,
+        100000
+      ],
+      "center_x_range": [
+        0,
+        960
+      ]
+    },
+    {
+      "id": "no-entry-6",
+      "class": 0,
+      "window_ms": [
+        113000,
+        116400
+      ],
+      "onset_estimate_ms": [
+        112000,
+        114000
+      ],
+      "center_x_range": [
+        0,
+        960
+      ]
+    }
+  ],
+  "reviewed_wrong_labels": [
+    {
+      "class": 69,
+      "window_ms": [
+        6000,
+        8500
+      ],
+      "reason": "Median advertising panel, not a bus stop."
+    },
+    {
+      "class": 69,
+      "window_ms": [
+        22000,
+        25000
+      ],
+      "reason": "Median advertising panel, not a bus stop."
+    },
+    {
+      "class": 64,
+      "window_ms": [
+        15000,
+        17500
+      ],
+      "reason": "Red no-entry sign, not STOP."
+    },
+    {
+      "class": 11,
+      "window_ms": [
+        44000,
+        47000
+      ],
+      "reason": "Blue destination direction board, not surveillance-camera notice."
+    },
+    {
+      "class": 14,
+      "window_ms": [
+        102000,
+        106000
+      ],
+      "reason": "Destination direction board, not lane allocation."
+    },
+    {
+      "class": 33,
+      "window_ms": [
+        74000,
+        76000
+      ],
+      "reason": "Pedestrian crossing sign, not pedestrian-only lane."
+    },
+    {
+      "class": 2,
+      "window_ms": [
+        74000,
+        77000
+      ],
+      "reason": "Truck restriction sign, not 40 km/h speed limit."
+    }
+  ],
+  "unresolved": "Class 23 detections on dark/faded circular roadside signs remain ambiguous at source resolution. Keep them unreviewed, do not count them as proven true or false. Other unreviewed detections are also reported separately. This review does not establish field accuracy. Blue circular sign near 47s is not clear enough to independently resolve class 52 versus 56; keep both unreviewed."
+}
