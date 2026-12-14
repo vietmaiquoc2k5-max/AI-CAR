@@ -4,7 +4,7 @@
   "online_routes": [
     {
       "id": "hcm-01",
-      "elapsed_ms": 888,
+      "elapsed_ms": 1364,
       "available": true,
       "distance_m": 7095.4,
       "duration_s": 438.4,
@@ -14,7 +14,7 @@
     },
     {
       "id": "hcm-02",
-      "elapsed_ms": 265,
+      "elapsed_ms": 769,
       "available": true,
       "distance_m": 6587.9,
       "duration_s": 399.6,
@@ -24,7 +24,7 @@
     },
     {
       "id": "vn-05",
-      "elapsed_ms": 547,
+      "elapsed_ms": 603,
       "available": true,
       "distance_m": 96339.2,
       "duration_s": 5327.9,
@@ -36,7 +36,7 @@
   "online_requests": 3,
   "online_available": 3,
   "public_fixture_recalculation_available": true,
-  "public_fixture_recalculation_ms": 267,
+  "public_fixture_recalculation_ms": 328,
   "gps_triggered_reroute_field_validated": false,
   "public_geocoder_queries": [
     {
@@ -65,8 +65,8 @@
     {
       "id": "hcm-01",
       "available": true,
-      "elapsed_ms": 631,
-      "pss_kb_after": 62335,
+      "elapsed_ms": 670,
+      "pss_kb_after": 62421,
       "distance_m": 6893,
       "geometry_points": 113,
       "car_mode": true,
@@ -76,8 +76,8 @@
     {
       "id": "hcm-02",
       "available": true,
-      "elapsed_ms": 216,
-      "pss_kb_after": 48162,
+      "elapsed_ms": 228,
+      "pss_kb_after": 46352,
       "distance_m": 6654,
       "geometry_points": 140,
       "car_mode": true,
@@ -87,8 +87,8 @@
     {
       "id": "hcm-03",
       "available": true,
-      "elapsed_ms": 892,
-      "pss_kb_after": 47678,
+      "elapsed_ms": 979,
+      "pss_kb_after": 50108,
       "distance_m": 15624,
       "geometry_points": 333,
       "car_mode": true,
@@ -101,6 +101,8 @@
   "conditional_restrictions_validated": false,
   "actual_online_route_on_offline_map": true,
   "private_route_screenshots_saved": true,
+  "portrait_capture_verified_foreground": true,
+  "landscape_capture_verified_foreground": true,
   "orientation_retains_route": true,
   "network_validated_during_loss": false,
   "both_emulator_radios_disabled": true,

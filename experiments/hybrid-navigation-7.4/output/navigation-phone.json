@@ -4,7 +4,7 @@
   "online_routes": [
     {
       "id": "hcm-01",
-      "elapsed_ms": 824,
+      "elapsed_ms": 1709,
       "available": true,
       "distance_m": 7095.4,
       "duration_s": 438.4,
@@ -14,7 +14,7 @@
     },
     {
       "id": "hcm-02",
-      "elapsed_ms": 211,
+      "elapsed_ms": 195,
       "available": true,
       "distance_m": 6587.9,
       "duration_s": 399.6,
@@ -24,7 +24,7 @@
     },
     {
       "id": "hcm-03",
-      "elapsed_ms": 408,
+      "elapsed_ms": 466,
       "available": true,
       "distance_m": 16059.7,
       "duration_s": 1138.1,
@@ -34,7 +34,7 @@
     },
     {
       "id": "hcm-04",
-      "elapsed_ms": 231,
+      "elapsed_ms": 218,
       "available": true,
       "distance_m": 12096.6,
       "duration_s": 852.3,
@@ -44,7 +44,7 @@
     },
     {
       "id": "hcm-05",
-      "elapsed_ms": 466,
+      "elapsed_ms": 421,
       "available": true,
       "distance_m": 13001.2,
       "duration_s": 932.4,
@@ -54,7 +54,7 @@
     },
     {
       "id": "hcm-06",
-      "elapsed_ms": 401,
+      "elapsed_ms": 410,
       "available": true,
       "distance_m": 15675,
       "duration_s": 1090.1,
@@ -64,7 +64,7 @@
     },
     {
       "id": "hcm-07",
-      "elapsed_ms": 206,
+      "elapsed_ms": 232,
       "available": true,
       "distance_m": 16156.5,
       "duration_s": 1061.1,
@@ -74,7 +74,7 @@
     },
     {
       "id": "hcm-08",
-      "elapsed_ms": 207,
+      "elapsed_ms": 522,
       "available": true,
       "distance_m": 14819.8,
       "duration_s": 982.9,
@@ -84,7 +84,7 @@
     },
     {
       "id": "hcm-09",
-      "elapsed_ms": 424,
+      "elapsed_ms": 434,
       "available": true,
       "distance_m": 18717.5,
       "duration_s": 1106.6,
@@ -94,7 +94,7 @@
     },
     {
       "id": "hcm-10",
-      "elapsed_ms": 210,
+      "elapsed_ms": 214,
       "available": true,
       "distance_m": 21858.3,
       "duration_s": 1443.9,
@@ -104,7 +104,7 @@
     },
     {
       "id": "hcm-11",
-      "elapsed_ms": 428,
+      "elapsed_ms": 436,
       "available": true,
       "distance_m": 21630.8,
       "duration_s": 1537.6,
@@ -114,7 +114,7 @@
     },
     {
       "id": "hcm-12",
-      "elapsed_ms": 196,
+      "elapsed_ms": 203,
       "available": true,
       "distance_m": 6579.8,
       "duration_s": 502.1,
@@ -124,7 +124,7 @@
     },
     {
       "id": "hcm-13",
-      "elapsed_ms": 211,
+      "elapsed_ms": 283,
       "available": true,
       "distance_m": 8483.5,
       "duration_s": 592.3,
@@ -134,7 +134,7 @@
     },
     {
       "id": "hcm-14",
-      "elapsed_ms": 268,
+      "elapsed_ms": 280,
       "available": true,
       "distance_m": 11211.3,
       "duration_s": 786.3,
@@ -144,7 +144,7 @@
     },
     {
       "id": "hcm-15",
-      "elapsed_ms": 481,
+      "elapsed_ms": 426,
       "available": true,
       "distance_m": 13940.6,
       "duration_s": 878.9,
@@ -154,7 +154,7 @@
     },
     {
       "id": "hcm-16",
-      "elapsed_ms": 252,
+      "elapsed_ms": 232,
       "available": true,
       "distance_m": 18280.7,
       "duration_s": 1261.7,
@@ -164,7 +164,7 @@
     },
     {
       "id": "hcm-17",
-      "elapsed_ms": 222,
+      "elapsed_ms": 235,
       "available": true,
       "distance_m": 11498.4,
       "duration_s": 799.8,
@@ -174,7 +174,7 @@
     },
     {
       "id": "hcm-18",
-      "elapsed_ms": 281,
+      "elapsed_ms": 248,
       "available": true,
       "distance_m": 10715.7,
       "duration_s": 793.9,
@@ -184,7 +184,7 @@
     },
     {
       "id": "hcm-19",
-      "elapsed_ms": 651,
+      "elapsed_ms": 445,
       "available": true,
       "distance_m": 13951.1,
       "duration_s": 945.9,
@@ -194,7 +194,7 @@
     },
     {
       "id": "hcm-20",
-      "elapsed_ms": 453,
+      "elapsed_ms": 458,
       "available": true,
       "distance_m": 18267,
       "duration_s": 1258.6,
@@ -214,7 +214,7 @@
     },
     {
       "id": "hcm-22",
-      "elapsed_ms": 249,
+      "elapsed_ms": 252,
       "available": true,
       "distance_m": 20231.9,
       "duration_s": 1322.6,
@@ -224,7 +224,7 @@
     },
     {
       "id": "hcm-23",
-      "elapsed_ms": 230,
+      "elapsed_ms": 205,
       "available": true,
       "distance_m": 7453.5,
       "duration_s": 521.6,
@@ -234,7 +234,7 @@
     },
     {
       "id": "hcm-24",
-      "elapsed_ms": 257,
+      "elapsed_ms": 230,
       "available": true,
       "distance_m": 10002,
       "duration_s": 765.4,
@@ -244,7 +244,7 @@
     },
     {
       "id": "hcm-25",
-      "elapsed_ms": 798,
+      "elapsed_ms": 205,
       "available": true,
       "distance_m": 9325,
       "duration_s": 694.6,
@@ -254,7 +254,7 @@
     },
     {
       "id": "vn-01",
-      "elapsed_ms": 225,
+      "elapsed_ms": 203,
       "available": true,
       "distance_m": 3320.1,
       "duration_s": 415.8,
@@ -264,7 +264,7 @@
     },
     {
       "id": "vn-02",
-      "elapsed_ms": 207,
+      "elapsed_ms": 210,
       "available": true,
       "distance_m": 1149.1,
       "duration_s": 107.8,
@@ -274,7 +274,7 @@
     },
     {
       "id": "vn-03",
-      "elapsed_ms": 213,
+      "elapsed_ms": 215,
       "available": true,
       "distance_m": 1820.1,
       "duration_s": 180.9,
@@ -284,7 +284,7 @@
     },
     {
       "id": "vn-04",
-      "elapsed_ms": 779,
+      "elapsed_ms": 447,
       "available": true,
       "distance_m": 29534.6,
       "duration_s": 1697,
@@ -294,7 +294,7 @@
     },
     {
       "id": "vn-05",
-      "elapsed_ms": 259,
+      "elapsed_ms": 427,
       "available": true,
       "distance_m": 96339.2,
       "duration_s": 5327.9,
@@ -306,7 +306,7 @@
   "online_requests": 30,
   "online_available": 30,
   "public_fixture_recalculation_available": true,
-  "public_fixture_recalculation_ms": 228,
+  "public_fixture_recalculation_ms": 266,
   "gps_triggered_reroute_field_validated": false,
   "public_geocoder_queries": [
     {
@@ -329,13 +329,14 @@
     }
   ],
   "no_route_response_rejected": true,
+  "cancelled_queued_generation_zero_http": true,
   "offline_routing_mode_zero_http": true,
   "offline_feasibility_routes": [
     {
       "id": "hcm-01",
       "available": true,
-      "elapsed_ms": 831,
-      "pss_kb_after": 57349,
+      "elapsed_ms": 853,
+      "pss_kb_after": 57012,
       "distance_m": 6893,
       "geometry_points": 113,
       "car_mode": true,
@@ -345,8 +346,8 @@
     {
       "id": "hcm-02",
       "available": true,
-      "elapsed_ms": 254,
-      "pss_kb_after": 48520,
+      "elapsed_ms": 249,
+      "pss_kb_after": 47644,
       "distance_m": 6654,
       "geometry_points": 140,
       "car_mode": true,
@@ -356,8 +357,8 @@
     {
       "id": "hcm-03",
       "available": true,
-      "elapsed_ms": 984,
-      "pss_kb_after": 69185,
+      "elapsed_ms": 988,
+      "pss_kb_after": 52932,
       "distance_m": 15624,
       "geometry_points": 333,
       "car_mode": true,
@@ -367,8 +368,8 @@
     {
       "id": "hcm-04",
       "available": true,
-      "elapsed_ms": 466,
-      "pss_kb_after": 68885,
+      "elapsed_ms": 425,
+      "pss_kb_after": 50924,
       "distance_m": 12214,
       "geometry_points": 237,
       "car_mode": true,
@@ -378,8 +379,8 @@
     {
       "id": "hcm-05",
       "available": true,
-      "elapsed_ms": 501,
-      "pss_kb_after": 68965,
+      "elapsed_ms": 448,
+      "pss_kb_after": 55380,
       "distance_m": 13120,
       "geometry_points": 257,
       "car_mode": true,
@@ -389,8 +390,8 @@
     {
       "id": "hcm-06",
       "available": true,
-      "elapsed_ms": 743,
-      "pss_kb_after": 70265,
+      "elapsed_ms": 695,
+      "pss_kb_after": 59996,
       "distance_m": 16187,
       "geometry_points": 342,
       "car_mode": true,
@@ -401,7 +402,7 @@
       "id": "hcm-07",
       "available": true,
       "elapsed_ms": 799,
-      "pss_kb_after": 55712,
+      "pss_kb_after": 59041,
       "distance_m": 14828,
       "geometry_points": 412,
       "car_mode": true,
@@ -411,8 +412,8 @@
     {
       "id": "hcm-08",
       "available": true,
-      "elapsed_ms": 720,
-      "pss_kb_after": 54004,
+      "elapsed_ms": 724,
+      "pss_kb_after": 59898,
       "distance_m": 14113,
       "geometry_points": 337,
       "car_mode": true,
@@ -422,8 +423,8 @@
     {
       "id": "hcm-09",
       "available": true,
-      "elapsed_ms": 650,
-      "pss_kb_after": 55336,
+      "elapsed_ms": 647,
+      "pss_kb_after": 53865,
       "distance_m": 14310,
       "geometry_points": 451,
       "car_mode": true,
@@ -433,8 +434,8 @@
     {
       "id": "hcm-10",
       "available": true,
-      "elapsed_ms": 904,
-      "pss_kb_after": 68347,
+      "elapsed_ms": 919,
+      "pss_kb_after": 50445,
       "distance_m": 21953,
       "geometry_points": 442,
       "car_mode": true,
@@ -444,8 +445,8 @@
     {
       "id": "hcm-11",
       "available": true,
-      "elapsed_ms": 975,
-      "pss_kb_after": 52063,
+      "elapsed_ms": 981,
+      "pss_kb_after": 53569,
       "distance_m": 21911,
       "geometry_points": 482,
       "car_mode": true,
@@ -455,8 +456,8 @@
     {
       "id": "hcm-12",
       "available": true,
-      "elapsed_ms": 142,
-      "pss_kb_after": 67387,
+      "elapsed_ms": 143,
+      "pss_kb_after": 68881,
       "distance_m": 6540,
       "geometry_points": 108,
       "car_mode": true,
@@ -466,8 +467,8 @@
     {
       "id": "hcm-13",
       "available": true,
-      "elapsed_ms": 200,
-      "pss_kb_after": 52411,
+      "elapsed_ms": 198,
+      "pss_kb_after": 48582,
       "distance_m": 8446,
       "geometry_points": 162,
       "car_mode": true,
@@ -477,8 +478,8 @@
     {
       "id": "hcm-14",
       "available": true,
-      "elapsed_ms": 364,
-      "pss_kb_after": 62475,
+      "elapsed_ms": 367,
+      "pss_kb_after": 62341,
       "distance_m": 11331,
       "geometry_points": 212,
       "car_mode": true,
@@ -489,7 +490,7 @@
       "id": "hcm-15",
       "available": true,
       "elapsed_ms": 479,
-      "pss_kb_after": 53955,
+      "pss_kb_after": 64229,
       "distance_m": 13853,
       "geometry_points": 355,
       "car_mode": true,
@@ -499,8 +500,8 @@
     {
       "id": "hcm-16",
       "available": true,
-      "elapsed_ms": 782,
-      "pss_kb_after": 67371,
+      "elapsed_ms": 772,
+      "pss_kb_after": 69893,
       "distance_m": 18272,
       "geometry_points": 384,
       "car_mode": true,
@@ -510,8 +511,8 @@
     {
       "id": "hcm-17",
       "available": true,
-      "elapsed_ms": 372,
-      "pss_kb_after": 62871,
+      "elapsed_ms": 374,
+      "pss_kb_after": 64167,
       "distance_m": 11617,
       "geometry_points": 225,
       "car_mode": true,
@@ -521,8 +522,8 @@
     {
       "id": "hcm-18",
       "available": true,
-      "elapsed_ms": 350,
-      "pss_kb_after": 51731,
+      "elapsed_ms": 355,
+      "pss_kb_after": 51331,
       "distance_m": 10679,
       "geometry_points": 233,
       "car_mode": true,
@@ -532,8 +533,8 @@
     {
       "id": "hcm-19",
       "available": true,
-      "elapsed_ms": 591,
-      "pss_kb_after": 68679,
+      "elapsed_ms": 584,
+      "pss_kb_after": 65775,
       "distance_m": 13683,
       "geometry_points": 294,
       "car_mode": true,
@@ -543,8 +544,8 @@
     {
       "id": "hcm-20",
       "available": true,
-      "elapsed_ms": 853,
-      "pss_kb_after": 59880,
+      "elapsed_ms": 864,
+      "pss_kb_after": 54599,
       "distance_m": 17513,
       "geometry_points": 429,
       "car_mode": true,
@@ -554,8 +555,8 @@
     {
       "id": "hcm-21",
       "available": true,
-      "elapsed_ms": 762,
-      "pss_kb_after": 63820,
+      "elapsed_ms": 759,
+      "pss_kb_after": 59659,
       "distance_m": 13473,
       "geometry_points": 302,
       "car_mode": true,
@@ -565,8 +566,8 @@
     {
       "id": "hcm-22",
       "available": true,
-      "elapsed_ms": 974,
-      "pss_kb_after": 57216,
+      "elapsed_ms": 969,
+      "pss_kb_after": 58147,
       "distance_m": 20201,
       "geometry_points": 483,
       "car_mode": true,
@@ -576,8 +577,8 @@
     {
       "id": "hcm-23",
       "available": true,
-      "elapsed_ms": 187,
-      "pss_kb_after": 57628,
+      "elapsed_ms": 186,
+      "pss_kb_after": 59163,
       "distance_m": 7769,
       "geometry_points": 145,
       "car_mode": true,
@@ -588,7 +589,7 @@
       "id": "hcm-24",
       "available": true,
       "elapsed_ms": 401,
-      "pss_kb_after": 49944,
+      "pss_kb_after": 49939,
       "distance_m": 9771,
       "geometry_points": 260,
       "car_mode": true,
@@ -598,8 +599,8 @@
     {
       "id": "hcm-25",
       "available": true,
-      "elapsed_ms": 390,
-      "pss_kb_after": 68420,
+      "elapsed_ms": 387,
+      "pss_kb_after": 66183,
       "distance_m": 9478,
       "geometry_points": 208,
       "car_mode": true,
@@ -609,8 +610,8 @@
     {
       "id": "hcm-01-repeat",
       "available": true,
-      "elapsed_ms": 119,
-      "pss_kb_after": 53670,
+      "elapsed_ms": 120,
+      "pss_kb_after": 53547,
       "distance_m": 6893,
       "geometry_points": 113,
       "car_mode": true,
@@ -620,8 +621,8 @@
     {
       "id": "hcm-02-repeat",
       "available": true,
-      "elapsed_ms": 118,
-      "pss_kb_after": 65344,
+      "elapsed_ms": 119,
+      "pss_kb_after": 65215,
       "distance_m": 6654,
       "geometry_points": 140,
       "car_mode": true,
@@ -631,8 +632,8 @@
     {
       "id": "hcm-03-repeat",
       "available": true,
-      "elapsed_ms": 706,
-      "pss_kb_after": 64444,
+      "elapsed_ms": 718,
+      "pss_kb_after": 61059,
       "distance_m": 15624,
       "geometry_points": 333,
       "car_mode": true,
@@ -642,8 +643,8 @@
     {
       "id": "hcm-04-repeat",
       "available": true,
-      "elapsed_ms": 427,
-      "pss_kb_after": 64840,
+      "elapsed_ms": 420,
+      "pss_kb_after": 63287,
       "distance_m": 12214,
       "geometry_points": 237,
       "car_mode": true,
@@ -653,8 +654,8 @@
     {
       "id": "hcm-05-repeat",
       "available": true,
-      "elapsed_ms": 483,
-      "pss_kb_after": 67644,
+      "elapsed_ms": 487,
+      "pss_kb_after": 66218,
       "distance_m": 13120,
       "geometry_points": 257,
       "car_mode": true,
@@ -682,5 +683,5 @@
   "old_database_trip_hashes_preserved": true,
   "old_files_hashed": 3,
   "status": "PASS",
-  "tested_apk_sha256": "bf1d3e17fedc1e9b93bb67d17d2636aba33b6ec3319f19c48de2144006c156f7"
+  "tested_apk_sha256": "e4ff0a0c1393b3ffbc2102ce70eb4c0bca49842142093f93d2b98451a4051d69"
 }

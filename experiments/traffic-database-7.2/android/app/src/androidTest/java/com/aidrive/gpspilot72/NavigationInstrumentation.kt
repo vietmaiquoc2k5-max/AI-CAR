@@ -27,10 +27,15 @@ class NavigationInstrumentation : Instrumentation() {
     private var networkToggle=false
     private fun field(o: Any,name: String): Any?=o.javaClass.getDeclaredField(name).apply { isAccessible=true }.get(o)
     private fun shell(s: String)=android.os.ParcelFileDescriptor.AutoCloseInputStream(uiAutomation.executeShellCommand(s)).bufferedReader().use { it.readText() }
-    private fun screenshot(name: String) {
-        val bitmap=uiAutomation.takeScreenshot() ?: error("Screenshot unavailable")
+    private fun screenshot(name: String): Boolean {
+        fun pilotForeground()=shell("dumpsys activity activities").lineSequence()
+            .filter { "topResumedActivity" in it || "mResumedActivity" in it }.any { targetContext.packageName in it }
+        if(!pilotForeground()) return false
+        val bitmap=uiAutomation.takeScreenshot() ?: return false
+        if(!pilotForeground() || (name=="landscape" && bitmap.width<=bitmap.height)) { bitmap.recycle(); return false }
         File(targetContext.getExternalFilesDir(null),"navigation74-$name.png").outputStream().use { bitmap.compress(android.graphics.Bitmap.CompressFormat.PNG,100,it) }
         bitmap.recycle()
+        return true
     }
     private fun probeVoice(networkDisabled: Boolean): JSONObject {
         val result=JSONObject().put("network_disabled_during_probe",networkDisabled).put("automatic_guidance_enabled",false)
@@ -152,7 +157,8 @@ class NavigationInstrumentation : Instrumentation() {
             report.put("offline_feasibility_routes",offline).put("offline_graph_bytes",File(root,"E105_N10.rd5").length())
                 .put("offline_operational_enabled",false).put("conditional_restrictions_validated",false)
             // Render an actual accepted network route on the existing OFFLINE basemap.
-            activity=startActivitySync(Intent(targetContext,MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+            activity=startActivitySync(Intent(targetContext,MainActivity::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
             val panel=field(activity,"hybridMap") as HybridMapPanel
             runOnMainSync { panel.setMode(MapMode.OFFLINE) }
             waitFor(90) { panel.diagnostics().optBoolean("style_loaded") }
@@ -161,11 +167,13 @@ class NavigationInstrumentation : Instrumentation() {
             runOnMainSync { accept.invoke(nav,routes.first(),false) }
             waitFor(20) { val m=field(panel,"map") as MapLibreMap; m.style?.getSourceAs<GeoJsonSource>("route74")?.querySourceFeatures(null)?.isNotEmpty()==true }
             report.put("actual_online_route_on_offline_map",true)
-            Thread.sleep(1200); screenshot("portrait")
+            Thread.sleep(1200); val portraitCaptured=screenshot("portrait")
             val originalGeometry=routes.first().geometry
             runOnMainSync { panel.displayRoute(routes.first(),true); activity.requestedOrientation=ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE }
             Thread.sleep(1500)
-            screenshot("landscape"); report.put("private_route_screenshots_saved",true)
+            val landscapeCaptured=screenshot("landscape")
+            report.put("private_route_screenshots_saved",portraitCaptured && landscapeCaptured)
+                .put("portrait_capture_verified_foreground",portraitCaptured).put("landscape_capture_verified_foreground",landscapeCaptured)
             check((field(nav,"route") as RouteResult).geometry==originalGeometry)
             runOnMainSync { activity.requestedOrientation=ActivityInfo.SCREEN_ORIENTATION_PORTRAIT }
             report.put("orientation_retains_route",true)

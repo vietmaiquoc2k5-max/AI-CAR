@@ -15,7 +15,9 @@ def main():
     assert tests['tested_apk_sha256']==arm['sha256'] and emulator['tested_apk_sha256']==x86['sha256']
     assert read('installed-phone.json')['installed_apk_sha256']==arm['sha256']
     assert phone['app_crash_anr_events']==0 and not phone['fatal_exception']
+    assert not phone['process_restarted'] and phone['logging_active_samples']==0 and phone['previous_data_hashes_preserved'] is True
     assert phone['duration_seconds']>=900 and phone['samples']>0 and phone['foreground_samples']==phone['samples'], 'Do not claim 15-minute foreground stability without complete observations'
+    assert phone['fresh_diagnostic_samples']==phone['samples'], 'Do not accept stale app status as stability evidence'
     assert emulator.get('network_validated_during_loss') is False and emulator.get('network_validated_after_restore') is True
     assert emulator.get('network_settings_restored') is True
     assert tests.get('cancelled_queued_generation_zero_http') is True and emulator.get('cancelled_queued_generation_zero_http') is True
@@ -65,6 +67,8 @@ Quan sát APK cuối {phone['duration_seconds']} giây, {phone['samples']} mẫu
 {phone['app_crash_anr_events']} crash/ANR, fatal={phone['fatal_exception']},
 restart={phone['process_restarted']}, ghi tự động={phone['logging_active_samples']} mẫu.
 Đây là foreground map/route preview có GPS subscription, không phải lái xe liên tục.
+Lượt quan sát ghi nhận {phone.get('gps_callback_count_end')} callback GPS mới;
+không dùng lượt đo này để xác nhận theo xe hoặc GPS thực địa.
 
 ## Giới hạn và GO / NO-GO
 
@@ -128,6 +132,8 @@ limiter và không phải phép đo server CPU. UI end-to-end một tuyến ghi 
   USB powered {phone.get('usb_powered_at_end')}, nhiệt độ pin
   {phone.get('battery_temperature_tenths_c')} phần mười °C,
   thermal status cuối {phone.get('android_thermal_status_at_end')}.
+- Heartbeat mới ở {phone.get('fresh_diagnostic_samples')}/{phone['samples']} mẫu;
+  độ tuổi diagnostic tối đa {phone.get('max_diagnostic_age_seconds')} giây.
 
 Không suy ra thời lượng pin, memory leak, GPU FPS, nhiệt đường dài hoặc độ đúng
 ETA từ quan sát ngắn. Không có driving ground truth. Emulator SwiftShader là
@@ -147,7 +153,7 @@ build/audit JSON. Raw gfxinfo/meminfo/battery/thermal nằm ignored private.
 | S24 online public fixtures | {on['available']}/{on['attempted']} có route geometry + distance/duration + maneuver thật; có HCM, Hà Nội, Đà Nẵng, Nha Trang, HCM–Biên Hòa, HCM–Vũng Tàu |
 | S24 BRouter feasibility | {off['available']}/{off['attempted']} tính được tuyến; carMode/restrictions bật; **không thông qua gate operational offline** |
 | Online search | 3 truy vấn công khai có kết quả; lặp query cache không thêm HTTP; UI sản phẩm có kết quả thật |
-| Route trên offline basemap | Đạt native source feature + ảnh riêng tư, giữ route khi xoay ngang/dọc trên emulator và S24 |
+| Route trên offline basemap | Đạt native source feature và ảnh UI portrait S24; emulator xác minh ảnh ngang/dọc. S24 giữ geometry khi yêu cầu xoay nhưng ảnh ngang không hợp lệ, không dùng làm bằng chứng UI ngang |
 | Network loss / recovery | Emulator tắt Wi-Fi + mobile theo consent, route giữ nguyên; khôi phục cả hai trạng thái ban đầu={emulator.get('network_settings_restored')} |
 | OFFLINE routing | Không gọi online provider; không có graph operational thì báo unavailable, không tạo đường thẳng |
 | Hủy tác vụ đang chờ / thu hồi consent | Ticket cũ không gọi HTTP dù gate được bật lại; generation guard trước worker và trước network call |
@@ -162,7 +168,7 @@ build/audit JSON. Raw gfxinfo/meminfo/battery/thermal nằm ignored private.
 
 Emulator đã ngắt mạng thật: voice network-required=false, synthesis_completed=
 {voice.get('synthesis_completed')}, {voice.get('audio_bytes')} byte âm thanh. Đây là
-probe tổng hợp file im lặng, không phải xác nhận nghe rõ maneuver khi lái xe.
+probe tổng hợp file, không phát loa; chưa xác nhận nghe rõ maneuver khi lái xe.
 S24 voice khai báo offline, synthesis_completed={phone_voice.get('synthesis_completed')},
 {phone_voice.get('audio_bytes')} byte **khi máy vẫn có mạng**; chưa xác minh offline
 bằng ngắt mạng phone. Không tự tải voice/đổi cài đặt hệ thống.

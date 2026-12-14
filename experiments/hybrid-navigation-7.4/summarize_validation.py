@@ -29,6 +29,9 @@ for kind in ['emulator','phone']:
             match=re.search(pattern,text);summary[key]=int(match[1]) if match else None
     summary['gpu_fps']=None
     summary['cold_process_start']=report.get('cold_process_start',False)
+    ages=[s['diagnostic_age_seconds'] for s in samples if isinstance(s.get('diagnostic_age_seconds'),(int,float))]
+    summary['max_diagnostic_age_seconds']=max(ages) if ages else None
+    summary['fresh_diagnostic_samples']=sum(-2<=age<=10 for age in ages)
     summary['cpu_gpu_utilization']=None
     summary['battery_life_estimate']=None
     private=ROOT/'output/private'/kind

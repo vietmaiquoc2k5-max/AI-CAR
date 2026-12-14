@@ -1,7 +1,7 @@
 {
   "evidence": "Real S24 FE product controls; public selected start/end, no GPS injected/sent to routing and no driving claim",
   "route_via_product_ui": true,
-  "route_ms": 934,
+  "route_ms": 837,
   "guidance_started": false,
   "route_retained_across_theme_and_map_source": true,
   "map_offline_http_delta": 0,

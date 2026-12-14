@@ -1,0 +1,8 @@
+{
+  "phone_portrait_public_route_visually_verified": true,
+  "phone_offline_route_visible": true,
+  "phone_landscape_visual_verified": false,
+  "emulator_landscape_visual_verified": true,
+  "excluded_capture_reason": "Phone landscape capture did not show the pilot in landscape; discarded and not accepted as visual evidence",
+  "private_content_not_in_git": true
+}

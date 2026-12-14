@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 
@@ -30,6 +31,7 @@ def main():
     if a.allow_emulator_network_toggle: args+=['-e','allow_emulator_network_toggle','true']
     args+=[PACKAGE+'.test/'+PACKAGE+'.NavigationInstrumentation']
     result=adb(*args,timeout=1800); (private/'instrumentation.txt').write_text(result,encoding='utf-8')
+    assert re.search(r'INSTRUMENTATION_CODE:\s*-1\b',result) and 'INSTRUMENTATION_FAILED' not in result, 'Runner did not finish successfully; never reuse an old report'
     raw=adb('shell','cat','/sdcard/Android/data/'+PACKAGE+'/files/navigation74-tests.json')
     report=json.loads(raw)
     report['tested_apk_sha256']=hashlib.file_digest(a.apk.open('rb'),'sha256').hexdigest()

@@ -18,6 +18,7 @@ def main():
     p.add_argument('--apk', type=Path); p.add_argument('--seconds', type=int, default=30)
     p.add_argument('--cold-start',action='store_true',help='Stop only this idle pilot before measuring process launch')
     p.add_argument('--require-foreground',action='store_true',help='Stop and preserve partial evidence if another activity takes foreground')
+    p.add_argument('--screenshot',action='store_true',help='Optional final pilot screenshot; default captures metrics only')
     a = p.parse_args(); env=os.environ.copy(); env['ANDROID_USER_HOME']=r'C:\AndroidTestHome'
     def adb(*args, check=True, binary=False):
         result=subprocess.run([str(a.adb),'-s',a.serial,*map(str,args)],env=env,capture_output=True,check=check,timeout=90)
@@ -42,11 +43,21 @@ def main():
         assert not status().get('logging_active'), 'Never stop an app recording a trip'
         adb('shell','am','force-stop',PACKAGE)
     device_start=int(adb('shell','date','-u','+%s'))
+    device_clock_origin=time.monotonic()
     launch=adb('shell','am','start','-W','-n',PACKAGE+'/.MainActivity')
     (private/'launch.txt').write_text(launch,encoding='utf-8'); assert 'Status: ok' in launch
     adb('shell','dumpsys','gfxinfo',PACKAGE,'reset')
     initial_pid=adb('shell','pidof',PACKAGE).split()[0]
+    ready_deadline=time.monotonic()+30
+    while time.monotonic()<ready_deadline:
+        fresh=status()
+        try:
+            if datetime.fromisoformat(fresh['captured_utc'].replace('Z','+00:00')).timestamp()>=device_start: break
+        except (ValueError,KeyError): pass
+        time.sleep(1)
+    else: raise SystemExit('No fresh pilot heartbeat after launch; observation not started')
     samples=[]; start=time.monotonic(); next_progress=60; consecutive_background=0; stopped_for_background=False
+    consecutive_stale=0; stopped_for_stale=False
     while time.monotonic()-start < a.seconds:
         s=status()
         if s:
@@ -57,14 +68,23 @@ def main():
             sample['diagnostic_foreground']=sample['foreground']
             sample['foreground']=any(PACKAGE in line for line in resumed)
             sample['diagnostic_captured_utc']=s.get('captured_utc')
+            try:
+                captured=datetime.fromisoformat(s['captured_utc'].replace('Z','+00:00')).timestamp()
+                sample['diagnostic_age_seconds']=round(device_start+time.monotonic()-device_clock_origin-captured,3)
+            except (ValueError,KeyError): sample['diagnostic_age_seconds']=None
             sample['elapsed_seconds']=round(time.monotonic()-start,3)
             samples.append(sample)
             consecutive_background=0 if sample['foreground'] else consecutive_background+1
+            age=sample['diagnostic_age_seconds']
+            consecutive_stale=0 if age is not None and -2<=age<=10 else consecutive_stale+1
             if time.monotonic()-start >= next_progress:
                 print(json.dumps(dict(kind=a.kind,elapsed_seconds=round(time.monotonic()-start),samples=len(samples),foreground=sample['foreground'],logging_active=sample.get('logging_active'))),flush=True)
                 next_progress+=60
             if a.require_foreground and consecutive_background>=2:
                 stopped_for_background=True
+                break
+            if a.require_foreground and consecutive_stale>=2:
+                stopped_for_stale=True
                 break
         time.sleep(5)
     pid=adb('shell','pidof',PACKAGE).split()[0]
@@ -72,8 +92,13 @@ def main():
     (private/'logcat.txt').write_text(logs,encoding='utf-8')
     for name,command in [('meminfo',['shell','dumpsys','meminfo',PACKAGE]),('gfxinfo',['shell','dumpsys','gfxinfo',PACKAGE,'framestats']),('thermal',['shell','dumpsys','thermalservice']),('battery',['shell','dumpsys','battery'])]:
         (private/(name+'.txt')).write_text(adb(*command),encoding='utf-8')
-    if samples and samples[-1].get('foreground'):
-        (private/'screen.png').write_bytes(adb('exec-out','screencap','-p',binary=True))
+    if a.screenshot and samples and samples[-1].get('foreground'):
+        current=adb('shell','dumpsys','activity','activities')
+        if any(PACKAGE in line for line in current.splitlines() if 'topResumedActivity' in line or 'mResumedActivity' in line):
+            capture=adb('exec-out','screencap','-p',binary=True)
+            current=adb('shell','dumpsys','activity','activities')
+            if any(PACKAGE in line for line in current.splitlines() if 'topResumedActivity' in line or 'mResumedActivity' in line):
+                (private/'screen.png').write_bytes(capture)
     events=adb('logcat','-d','-b','events','-v','epoch','-s','am_anr','am_crash')
     app_events=[]
     for line in events.splitlines():
@@ -83,7 +108,7 @@ def main():
         except (ValueError,IndexError): pass
     after=hashes(); (private/'data-hashes-after.txt').write_text('\n'.join(after),encoding='utf-8')
     report=dict(captured_utc=datetime.now(timezone.utc).isoformat(),kind=a.kind,abi=abi,api=adb('shell','getprop','ro.build.version.sdk'),cold_process_start=a.cold_start,
-                requested_seconds=a.seconds,stopped_for_other_foreground=stopped_for_background,
+                requested_seconds=a.seconds,stopped_for_other_foreground=stopped_for_background,stopped_for_stale_diagnostics=stopped_for_stale,
                 duration_seconds=round(time.monotonic()-start,1),samples=samples,app_crash_anr_events=len(app_events),fatal_exception='FATAL EXCEPTION' in logs,
                 previous_data_hashes_preserved=set(before).issubset(after) if before else None,previous_files_hashed=len(before),
                 process_restarted=pid!=initial_pid,
@@ -91,6 +116,7 @@ def main():
     (ROOT/'output'/('android-'+a.kind+'.json')).write_text(json.dumps(report,indent=2),encoding='utf-8')
     print(json.dumps({k:v for k,v in report.items() if k!='samples'},indent=2))
     if stopped_for_background: raise SystemExit('Observation incomplete: another application took foreground; phone left untouched')
+    if stopped_for_stale: raise SystemExit('Observation incomplete: pilot heartbeat became stale')
 
 
 if __name__=='__main__': main()
