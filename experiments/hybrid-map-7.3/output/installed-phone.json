@@ -1,0 +1,6 @@
+{
+  "kind": "phone",
+  "abi": "arm64-v8a",
+  "installed_apk_sha256": "c9276f78c45cce9823bda5a8e97f45f83da08be9953d41da05ccdb8b70bd5185",
+  "matches_audited_build": true
+}

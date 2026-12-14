@@ -1,0 +1,25 @@
+{
+  "package": "hcm-map.zip",
+  "bytes": 30915301,
+  "uncompressed_bytes": 63260059,
+  "sha256": "64eb22182774f03c2ce2ee285dba0677aa94641cd2ca0cfbed41cb19d409f1c9",
+  "tiles": 265,
+  "features": {
+    "building": 88807,
+    "park": 2312,
+    "place": 9320,
+    "road": 135028,
+    "water": 2096
+  },
+  "bbox": [
+    106.55,
+    10.65,
+    106.85,
+    10.9
+  ],
+  "seconds": 657.3078734000001,
+  "pbf_sha256": "fc36f230256fd4976afb099940aef5ae3c1879baf64dc5993f89847ecfa64c07",
+  "scope": "rectangular pilot extent; simple ways/nodes, no multipolygon relation assembly",
+  "search_rows": 60542,
+  "search_bytes": 7835648
+}

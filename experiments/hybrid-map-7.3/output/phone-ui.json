@@ -1,0 +1,15 @@
+{
+  "evidence": "S24 FE app controls and real map display; public test viewports are not GPS field evidence",
+  "online_style_loaded": true,
+  "offline_external_request_delta": 0,
+  "offline_style_loaded": true,
+  "zoom_controls_used": true,
+  "offline_name_search": true,
+  "local_search_ms": 36,
+  "search_rows": 60542,
+  "outside_offline_extent_reported": true,
+  "theme_toggle": true,
+  "coordinate_history_used": true,
+  "status": "completed",
+  "automatic_recording_started": false
+}

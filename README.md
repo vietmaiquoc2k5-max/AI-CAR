@@ -26,6 +26,16 @@ with the TP.HCM regional database, an ARM64 APK for Galaxy S24 FE, optional loca
 trip recording and offline package switching. See [device measurements and limits](ANDROID_OFFLINE_GPS_PILOT.md).
 The main Android app is unchanged; automatic traffic alerts remain disabled in the pilot.
 
+## Phase 7.3 — Hybrid map foundation
+
+The existing GPS Pilot now has a separate [Hybrid map workflow](experiments/hybrid-map-7.3/README.md)
+using MapLibre, OpenFreeMap online styles and locally generated OSM vector packages.
+The application ID and prior GPS/trip data remain in the Phase 7.2 project.
+See [actual validation and limits](HYBRID_MAP_REPORT.md) and
+[navigation architecture](HYBRID_NAVIGATION_ARCHITECTURE.md). Offline map coverage
+is a declared urban HCM pilot extent; nationwide offline coverage and routing are
+not claimed. Only the pilot gains Internet/network-state permissions.
+
 ## Build
 
 Install Android SDK Platform 37 and Build-Tools 36.0.0, then run on Windows:

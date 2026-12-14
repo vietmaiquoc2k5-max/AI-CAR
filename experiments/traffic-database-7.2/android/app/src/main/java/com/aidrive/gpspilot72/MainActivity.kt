@@ -80,6 +80,8 @@ class MainActivity : Activity(), LocationListener {
     private lateinit var stopButton: Button
     private lateinit var exportButton: Button
     private lateinit var permissionButton: Button
+    private lateinit var hybridMap: HybridMapPanel
+    private lateinit var mapSummary: TextView
 
     private val frameCallback = object : Choreographer.FrameCallback {
         override fun doFrame(frameTimeNanos: Long) {
@@ -126,6 +128,7 @@ class MainActivity : Activity(), LocationListener {
         diagnosticFolder = getExternalFilesDir(null) ?: filesDir
         trips = TripLogger(File(filesDir, "trips"))
         locationManager = getSystemService(LOCATION_SERVICE) as LocationManager
+        hybridMap = HybridMapPanel(this, savedInstanceState)
         buildUi()
         worker.execute {
             try {
@@ -169,7 +172,7 @@ class MainActivity : Activity(), LocationListener {
                 dp(18) + insets.systemWindowInsetRight, dp(16) + insets.systemWindowInsetBottom)
             insets
         }
-        root.addView(text("AI-CAR  /  GPS PILOT 7.2", 22f).apply { setTypeface(null, Typeface.BOLD) })
+        root.addView(text("AI-CAR  /  HYBRID 7.3", 22f).apply { setTypeface(null, Typeface.BOLD) })
         packageView = text("Đang tải gói dữ liệu • Offline • Không có cảnh báo tự động", 12f, true)
         root.addView(packageView)
         fun card(title: String): LinearLayout = LinearLayout(this).apply {
@@ -228,13 +231,40 @@ class MainActivity : Activity(), LocationListener {
         diagnosticView = text("", 11f, true); root.addView(diagnosticView)
         root.addView(text("Nguồn dữ liệu 13/12/2026 • © OpenStreetMap contributors • ODbL 1.0", 10f, true))
         root.addView(text("openstreetmap.org/copyright\nopendatacommons.org/licenses/odbl/1-0/\nSQLite: public domain • sqlite.org/copyright.html", 10f, true))
-        setContentView(scroll)
+        val home = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(Color.rgb(10,18,28)) }
+        mapSummary = text("GPS đang chờ tín hiệu vệ tinh", 19f).apply { setPadding(dp(12),dp(6),dp(12),dp(6)) }
+        home.addView(mapSummary)
+        home.addView(hybridMap.view, LinearLayout.LayoutParams(-1,0,1f))
+        val navigation = LinearLayout(this)
+        val host = android.widget.FrameLayout(this)
+        fun nav(label: String, action: () -> Unit) {
+            navigation.addView(Button(this).apply { text = label; textSize = 12f; setOnClickListener { action() } },LinearLayout.LayoutParams(0,-2,1f))
+        }
+        nav("Tìm điểm") { hybridMap.showSearch() }
+        nav("GPS / Hành trình") { home.visibility = View.GONE; scroll.visibility = View.VISIBLE }
+        nav("Cài đặt") {
+            AlertDialog.Builder(this).setTitle("Cài đặt").setItems(arrayOf("Quyền GPS", "Nguồn và quyền riêng tư")) { _, index ->
+                if (index == 0) {
+                    if (!finePermission()) requestPermissions(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION,Manifest.permission.ACCESS_COARSE_LOCATION),72)
+                    else startActivity(Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS))
+                } else AlertDialog.Builder(this).setMessage("Bản đồ online: OpenFreeMap/OSM. Dịch vụ nhận vùng bản đồ đang xem. GPS và CSV lưu cục bộ. Chọn OFFLINE để chặn HTTP; chỉ vùng có gói bản đồ đã cài mới hiển thị được.").setPositiveButton("Đóng",null).show()
+            }.setNegativeButton("Đóng",null).show()
+        }
+        home.addView(navigation)
+        root.addView(Button(this).apply { text = "Quay về bản đồ"; setOnClickListener { scroll.visibility = View.GONE; home.visibility = View.VISIBLE } },0)
+        scroll.visibility = View.GONE
+        host.addView(home); host.addView(scroll)
+        host.setOnApplyWindowInsetsListener { _, insets ->
+            host.setPadding(insets.systemWindowInsetLeft,insets.systemWindowInsetTop,insets.systemWindowInsetRight,insets.systemWindowInsetBottom); insets
+        }
+        setContentView(host)
         scroll.viewTreeObserver.addOnDrawListener { drawCallbacks++ }
         render()
     }
 
     override fun onResume() {
         super.onResume(); resumed = true
+        hybridMap.onResume()
         frameWindowStart = SystemClock.elapsedRealtime(); frameCallbacks = 0; drawCallbacks = 0
         Choreographer.getInstance().postFrameCallback(frameCallback)
         main.removeCallbacks(tick); main.post(tick)
@@ -242,6 +272,7 @@ class MainActivity : Activity(), LocationListener {
     }
 
     override fun onPause() {
+        hybridMap.onPause()
         resumed = false; sequence++
         locationManager.removeUpdates(this); subscribed = false
         main.removeCallbacks(tick); Choreographer.getInstance().removeFrameCallback(frameCallback)
@@ -251,12 +282,19 @@ class MainActivity : Activity(), LocationListener {
 
     override fun onDestroy() {
         destroyed = true
+        hybridMap.onDestroy()
         worker.execute { trips.stop("activity_destroyed"); database?.close() }
         worker.shutdown(); super.onDestroy()
     }
 
+    override fun onStart() { super.onStart(); hybridMap.onStart() }
+    override fun onStop() { hybridMap.onStop(); super.onStop() }
+    override fun onLowMemory() { super.onLowMemory(); hybridMap.onLowMemory() }
+    override fun onSaveInstanceState(outState: Bundle) { hybridMap.save(outState); super.onSaveInstanceState(outState) }
+
     private fun finePermission() = checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED
     private fun gpsEnabled(): Boolean = try { locationManager.isProviderEnabled(LocationManager.GPS_PROVIDER) } catch (_: Exception) { false }
+    private fun emulatorEnvironment(): Boolean = Build.FINGERPRINT.contains("generic") || Build.MODEL.contains("sdk_gphone")
 
     @SuppressLint("MissingPermission")
     private fun subscribe() {
@@ -284,7 +322,7 @@ class MainActivity : Activity(), LocationListener {
     )
 
     override fun onLocationChanged(location: Location) {
-        if (!resumed || switchingPackage) return
+        if (!resumed) return
         val copy = Location(location); val id = ++sequence
         lastLocation = copy; lastRoad = RoadResult(reason = "Đang kiểm tra đoạn đường"); actualFixes++
         render()
@@ -340,6 +378,7 @@ class MainActivity : Activity(), LocationListener {
             !gpsEnabled() -> "GPS đang tắt"
             location == null -> "GPS đang chờ tín hiệu vệ tinh"
             fix!!.mock -> "Vị trí giả lập • không dùng để kiểm chứng thực địa"
+            emulatorEnvironment() -> "GPS từ emulator • không là kiểm chứng thực địa"
             !fresh -> "GPS cũ hoặc chưa đủ dữ liệu • chờ fix mới"
             else -> "GPS trực tiếp • %.1f giây trước".format(Locale.US, fix.ageMillis / 1000.0)
         }
@@ -357,6 +396,13 @@ class MainActivity : Activity(), LocationListener {
         diagnosticView.text = "RTree: ${databaseInfo.optBoolean("rtree_loaded")}  •  RAM PSS: %.1f MiB\n".format(Locale.US, lastPssKb / 1024.0) +
             "Nhịp UI: %.1f Hz • Vẽ giao diện: %.1f FPS\n".format(Locale.US, cadenceHz, drawFps) +
             "Truy vấn live: ${lastQueryMillis?.let { "%.2f ms".format(Locale.US, it) } ?: PilotPolicy.unknown}"
+        val summary = "${speedView.text}   •   ${roadView.text}\n${gpsView.text} • ${accuracyView.text} • Giới hạn OSM: ${limitView.text}"
+        mapSummary.textSize = 13f
+        mapSummary.maxLines = 4
+        mapSummary.text = android.text.SpannableString(summary).apply {
+            setSpan(android.text.style.RelativeSizeSpan(2.3f),0,speedView.text.length,android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        }
+        hybridMap.updateLocation(if (fresh) location else null)
     }
 
     private fun startRecording() {
@@ -378,6 +424,9 @@ class MainActivity : Activity(), LocationListener {
     @Deprecated("SAF result callback")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == 75 && resultCode == RESULT_OK && data?.data != null) {
+            hybridMap.importPackage(data.data!!); return
+        }
         if (requestCode == 74 && resultCode == RESULT_OK && data?.data != null) {
             switchPackage(uri = data.data); return
         }
@@ -408,7 +457,7 @@ class MainActivity : Activity(), LocationListener {
 
     private fun switchPackage(meta: JSONObject? = null, uri: android.net.Uri? = null) {
         if (switchingPackage) return
-        switchingPackage = true; sequence++; lastLocation = null; lastRoad = RoadResult()
+        switchingPackage = true; sequence++; lastRoad = RoadResult()
         databaseState = "loading"; stopRecording("package_changed"); render()
         worker.execute {
             var opened: RoadDatabase? = null
@@ -435,11 +484,12 @@ class MainActivity : Activity(), LocationListener {
         val fix = lastLocation?.let { quality(it) }
         val fresh = fix?.let { PilotPolicy.fixIsFresh(it) } == true && finePermission() && gpsEnabled()
         fun average(values: List<Double>): Double = if (values.isEmpty()) 0.0 else values.average()
-        return JSONObject().put("app_version", "7.2-pilot").put("abi", Build.SUPPORTED_ABIS.first()).put("api", Build.VERSION.SDK_INT)
+        return JSONObject().put("app_version", "7.3-hybrid").put("hybrid_map", hybridMap.diagnostics()).put("abi", Build.SUPPORTED_ABIS.first()).put("api", Build.VERSION.SDK_INT)
             .put("database_state", databaseState).put("database", JSONObject(databaseInfo.toString()))
             .put("fine_location_permission", finePermission()).put("gps_provider_enabled", gpsEnabled())
             .put("gps_subscribed", subscribed).put("gps_callback_count", actualFixes)
             .put("fresh_nonmock_gps_fix", fix?.let { PilotPolicy.fixIsFresh(it) } ?: false)
+            .put("emulator_environment", emulatorEnvironment()).put("gps_field_drive_validated", false)
             .put("last_fix_age_ms", fix?.ageMillis ?: JSONObject.NULL).put("accuracy_m", fix?.accuracyMeters ?: JSONObject.NULL)
             .put("has_speed", fix?.speedMetersPerSecond != null).put("has_bearing", fix?.bearingDegrees != null)
             .put("has_bearing_accuracy", fix?.bearingAccuracyDegrees != null).put("is_mock", fix?.mock ?: false)

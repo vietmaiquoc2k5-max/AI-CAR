@@ -1,0 +1,13 @@
+{
+  "decoder": "mapbox-vector-tile",
+  "decoder_version": "2.3.0",
+  "tile": "13/6524/3849",
+  "feature_counts": {
+    "road": 5458,
+    "place": 851,
+    "water": 66,
+    "building": 3257,
+    "park": 287
+  },
+  "evidence": "Independent protobuf/geometry decoding of a real offline OSM tile; not Android rendering or GPS validation"
+}

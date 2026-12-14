@@ -1,0 +1,23 @@
+AI-CAR Hybrid GPS Pilot 7.3
+
+MapLibre Native Android 12.3.1: BSD-2-Clause; see MapLibre-BSD-2-Clause.txt.
+https://github.com/maplibre/maplibre-native/tree/android-v12.3.1
+
+OkHttp 4.12.0: Apache-2.0; see OkHttp-Apache-2.0.txt.
+https://github.com/square/okhttp/tree/parent-4.12.0
+
+SQLite Android 3.55.0: public domain.
+https://www.sqlite.org/copyright.html
+
+Map and local search data: copyright OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/copyright
+Source: Geofabrik Vietnam OSM PBF; snapshot and SHA-256 in package metadata/report.
+https://download.geofabrik.de/asia/vietnam.html
+
+Online map: OpenFreeMap / OpenMapTiles / OpenStreetMap.
+https://openfreemap.org/  https://openmaptiles.org/
+
+Noto Sans glyphs: SIL Open Font License 1.1. Full license is included as
+LICENSE-Noto.txt inside the bundled offline map ZIP.
+
+No modified upstream library source or traffic/vehicle control is included.

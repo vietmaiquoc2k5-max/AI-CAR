@@ -1,5 +1,10 @@
 # Phase 7.2 — Android Offline GPS Pilot
 
+> Tài liệu và số đo dưới đây ghi nhận bản Phase 7.2 gốc. Phase 7.3 nâng cấp cùng
+> project/package; build và sử dụng mã hiện tại theo
+> [hướng dẫn Hybrid](../hybrid-map-7.3/README.md). Script `build_pilot.py` gốc chỉ
+> kiểm tra hợp đồng APK 7.2, không dùng để xác minh APK Hybrid mới.
+
 Ứng dụng riêng `com.aidrive.gpspilot72`, tên **AI-CAR GPS Pilot 7.2**.
 Gói mặc định **TP.HCM**, theo điều chỉnh của người dùng; không thay app AI-CAR.
 Xem [báo cáo thực tế](../../ANDROID_OFFLINE_GPS_PILOT.md) và
